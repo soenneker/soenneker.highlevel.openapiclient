@@ -9,7 +9,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     #pragma warning disable CS1591
-    public partial class FormsEventDataSchema : IAdditionalDataHolder, IParsable
+    public partial class SurveysEventDataSchema : IAdditionalDataHolder, IParsable
     #pragma warning restore CS1591
     , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
         // Track explicitly assigned nulls separately from absent properties.
@@ -70,12 +70,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>The contactSessionIds property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchemaContactSessionIds? ContactSessionIds { get => _explicitNullValueContactSessionIds; set { _explicitNullValueContactSessionIds = value; AdditionalData?.Remove("contactSessionIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactSessionIds"); else _explicitNullProperties?.Remove("contactSessionIds"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchemaContactSessionIds? _explicitNullValueContactSessionIds = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchemaContactSessionIds? ContactSessionIds { get => _explicitNullValueContactSessionIds; set { _explicitNullValueContactSessionIds = value; AdditionalData?.Remove("contactSessionIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactSessionIds"); else _explicitNullProperties?.Remove("contactSessionIds"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchemaContactSessionIds? _explicitNullValueContactSessionIds = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchemaContactSessionIds ContactSessionIds { get => _explicitNullValueContactSessionIds; set { _explicitNullValueContactSessionIds = value; AdditionalData?.Remove("contactSessionIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactSessionIds"); else _explicitNullProperties?.Remove("contactSessionIds"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchemaContactSessionIds _explicitNullValueContactSessionIds = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchemaContactSessionIds ContactSessionIds { get => _explicitNullValueContactSessionIds; set { _explicitNullValueContactSessionIds = value; AdditionalData?.Remove("contactSessionIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactSessionIds"); else _explicitNullProperties?.Remove("contactSessionIds"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchemaContactSessionIds _explicitNullValueContactSessionIds = default!;
 #endif
         /// <summary>The domain property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -150,12 +150,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>The page property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.FormsPageDetailsSchema? Page { get => _explicitNullValuePage; set { _explicitNullValuePage = value; AdditionalData?.Remove("page"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("page"); else _explicitNullProperties?.Remove("page"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.FormsPageDetailsSchema? _explicitNullValuePage = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SurveysPageDetailsSchema? Page { get => _explicitNullValuePage; set { _explicitNullValuePage = value; AdditionalData?.Remove("page"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("page"); else _explicitNullProperties?.Remove("page"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SurveysPageDetailsSchema? _explicitNullValuePage = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.FormsPageDetailsSchema Page { get => _explicitNullValuePage; set { _explicitNullValuePage = value; AdditionalData?.Remove("page"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("page"); else _explicitNullProperties?.Remove("page"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.FormsPageDetailsSchema _explicitNullValuePage = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SurveysPageDetailsSchema Page { get => _explicitNullValuePage; set { _explicitNullValuePage = value; AdditionalData?.Remove("page"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("page"); else _explicitNullProperties?.Remove("page"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SurveysPageDetailsSchema _explicitNullValuePage = default!;
 #endif
         /// <summary>The pageVisitType property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -231,21 +231,21 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private string _explicitNullValueVersion = default!;
 #endif
         /// <summary>
-        /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchema"/> and sets the default values.
+        /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchema"/> and sets the default values.
         /// </summary>
-        public FormsEventDataSchema()
+        public SurveysEventDataSchema()
         {
             AdditionalData = new Dictionary<string, object>();
         }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchema"/></returns>
+        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchema"/></returns>
         /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
-        public static global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchema CreateFromDiscriminatorValue(IParseNode parseNode)
+        public static global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchema CreateFromDiscriminatorValue(IParseNode parseNode)
         {
             if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
-            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchema(), parseNode);
+            return global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchema(), parseNode);
         }
         /// <summary>
         /// The deserialization information for the current model
@@ -256,7 +256,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>(18)
             {
                 { "adSource", n => { AdSource = n.GetStringValue(); } },
-                { "contactSessionIds", n => { ContactSessionIds = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchemaContactSessionIds>(global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchemaContactSessionIds.CreateFromDiscriminatorValue); } },
+                { "contactSessionIds", n => { ContactSessionIds = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchemaContactSessionIds>(global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchemaContactSessionIds.CreateFromDiscriminatorValue); } },
                 { "domain", n => { Domain = n.GetStringValue(); } },
                 { "fbEventId", n => { FbEventId = n.GetStringValue(); } },
                 { "fbc", n => { Fbc = n.GetStringValue(); } },
@@ -264,7 +264,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "fingerprint", n => { Fingerprint = n.GetStringValue(); } },
                 { "medium", n => { Medium = n.GetStringValue(); } },
                 { "mediumId", n => { MediumId = n.GetStringValue(); } },
-                { "page", n => { Page = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormsPageDetailsSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.FormsPageDetailsSchema.CreateFromDiscriminatorValue); } },
+                { "page", n => { Page = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SurveysPageDetailsSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.SurveysPageDetailsSchema.CreateFromDiscriminatorValue); } },
                 { "pageVisitType", n => { PageVisitType = n.GetStringValue(); } },
                 { "parentId", n => { ParentId = n.GetStringValue(); } },
                 { "parentName", n => { ParentName = n.GetStringValue(); } },
@@ -283,7 +283,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("adSource", AdSource);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormsEventDataSchemaContactSessionIds>("contactSessionIds", ContactSessionIds);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SurveysEventDataSchemaContactSessionIds>("contactSessionIds", ContactSessionIds);
             writer.WriteStringValue("domain", Domain);
             writer.WriteStringValue("fbc", Fbc);
             writer.WriteStringValue("fbEventId", FbEventId);
@@ -291,7 +291,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("fingerprint", Fingerprint);
             writer.WriteStringValue("medium", Medium);
             writer.WriteStringValue("mediumId", MediumId);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormsPageDetailsSchema>("page", Page);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SurveysPageDetailsSchema>("page", Page);
             writer.WriteStringValue("pageVisitType", PageVisitType);
             writer.WriteStringValue("parentId", ParentId);
             writer.WriteStringValue("parentName", ParentName);
