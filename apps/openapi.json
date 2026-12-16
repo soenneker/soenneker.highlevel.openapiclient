@@ -85655,8 +85655,22 @@
           "traceId": "33a641a2-c4a6-4123-aa82-c5b84f1a14ee"
         }
       },
-      "BulkUpdateMediaObjects200ResponseSchema": { },
-      "BulkDeleteMediaObjects200ResponseSchema": { },
+      "BulkUpdateMediaObjects200ResponseSchema": {
+        "example": [
+          {
+            "updated": true,
+            "id": "686f9817f0d3165be9fbcef6"
+          }
+        ]
+      },
+      "BulkDeleteMediaObjects200ResponseSchema": {
+        "example": [
+          {
+            "deleted": true,
+            "id": "686f630df0d3166d68fbcec2"
+          }
+        ]
+      },
       "medias_LocationAltType": {
         "enum": [
           "location"
@@ -96925,7 +96939,11 @@
             "items": {
               "type": "string"
             },
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "session1",
+              "session2"
+            ]
           }
         },
         "nullable": true
@@ -117011,7 +117029,11 @@
             "items": {
               "type": "string"
             },
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "session1",
+              "session2"
+            ]
           }
         },
         "nullable": true
@@ -150858,15 +150880,18 @@
           },
           "GoogleLocationSchemaMetadata": {
             "type": "object",
-            "description": "Meta data not related to User"
+            "description": "Meta data not related to User",
+            "example": { }
           },
           "GoogleLocationSchemaStorefrontAddress": {
             "type": "object",
-            "description": "Store front address"
+            "description": "Store front address",
+            "example": { }
           },
           "GoogleLocationSchemaRelationshipData": {
             "type": "object",
-            "description": "All locations and chain related to this one"
+            "description": "All locations and chain related to this one",
+            "example": { }
           },
           "AttachGmbLocationDtoLocation": {
             "type": "object"
@@ -151305,15 +151330,18 @@
           },
           "GoogleLocationSchemaMetadataProperty": {
             "type": "object",
-            "description": "Meta data not related to User"
+            "description": "Meta data not related to User",
+            "example": { }
           },
           "GoogleLocationSchemaStorefrontAddressProperty": {
             "type": "object",
-            "description": "Store front address"
+            "description": "Store front address",
+            "example": { }
           },
           "GoogleLocationSchemaRelationshipDataProperty": {
             "type": "object",
-            "description": "All locations and chain related to this one"
+            "description": "All locations and chain related to this one",
+            "example": { }
           },
           "SocialGoogleMediaAccountSchemaPlatformProperty": {
             "example": "google",
@@ -152750,7 +152778,8 @@
             "additionalProperties": {
               "type": "string"
             },
-            "description": "Map of phone numbers to assigned user IDs"
+            "description": "Map of phone numbers to assigned user IDs",
+            "example": { }
           },
           "TwilioAccountResponseDtoNumbers": {
             "type": "object",
@@ -152814,8 +152843,22 @@
               "traceId": "33a641a2-c4a6-4123-aa82-c5b84f1a14ee"
             }
           },
-          "BulkUpdateMediaObjects200Response": { },
-          "BulkDeleteMediaObjects200Response": { },
+          "BulkUpdateMediaObjects200Response": {
+            "example": [
+              {
+                "updated": true,
+                "id": "686f9817f0d3165be9fbcef6"
+              }
+            ]
+          },
+          "BulkDeleteMediaObjects200Response": {
+            "example": [
+              {
+                "deleted": true,
+                "id": "686f630df0d3166d68fbcec2"
+              }
+            ]
+          },
           "ExamplePayload": {
             "type": "object",
             "description": "Placeholder schema for path example refs"
@@ -153700,7 +153743,8 @@
             "type": "object"
           },
           "CustomFieldsInputObjectSchemaFieldValue": {
-            "type": "object"
+            "type": "object",
+            "example": { }
           },
           "UpsertOpportunitySuccessfulResponseDtoOpportunity": {
             "type": "object",
@@ -153744,7 +153788,11 @@
                 "items": {
                   "type": "string"
                 },
-                "nullable": true
+                "nullable": true,
+                "example": [
+                  "session1",
+                  "session2"
+                ]
               }
             }
           },
@@ -153850,8 +153898,8 @@
                 "type": "string",
                 "description": "Company plan. Will be null for sub-account installations due to business sensitivity.",
                 "nullable": true,
-                "example": "agency_monthly_497",
-                "deprecated": true
+                "deprecated": true,
+                "example": "agency_monthly_497"
               },
               "marketplaceAppPlanId": {
                 "type": "string",
@@ -155505,7 +155553,8 @@
           },
           "KnowledgeBaseDataDtoKbMetadata": {
             "type": "object",
-            "description": "Knowledge base metadata"
+            "description": "Knowledge base metadata",
+            "example": { }
           },
           "ExamplePayload": {
             "type": "object",
@@ -155518,7 +155567,8 @@
           },
           "KnowledgeBaseDataDtoKbMetadataProperty": {
             "type": "object",
-            "description": "Knowledge base metadata"
+            "description": "Knowledge base metadata",
+            "example": { }
           }
         }
       }
@@ -156123,7 +156173,8 @@
             ]
           },
           "CustomFieldsInputObjectSchemaFieldValue": {
-            "type": "object"
+            "type": "object",
+            "example": { }
           },
           "FileFieldFieldValue": {
             "type": "object",
@@ -156165,7 +156216,8 @@
             "description": "Placeholder schema for path example refs"
           },
           "CustomFieldsInputObjectSchemaFieldValueProperty": {
-            "type": "object"
+            "type": "object",
+            "example": { }
           },
           "NumericFieldFieldValueProperty": {
             "example": 100,
@@ -156214,7 +156266,11 @@
                 "items": {
                   "type": "string"
                 },
-                "nullable": true
+                "nullable": true,
+                "example": [
+                  "session1",
+                  "session2"
+                ]
               }
             }
           },

@@ -60169,9 +60169,9 @@
             "type": "object"
           }
         ],
-        "example": "google",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "google"
       },
       "SocialGoogleMediaAccountSchemaType": {
         "anyOf": [
@@ -60182,9 +60182,9 @@
             "type": "object"
           }
         ],
-        "example": "location",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "location"
       },
       "CreatePostDtoStatus": {
         "anyOf": [
@@ -60196,9 +60196,9 @@
           }
         ],
         "description": "Status must be one of the following values: null, in_progress, draft, failed, published, scheduled, in_review, notification_sent, deleted",
-        "example": "draft",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "draft"
       },
       "CreatePostDtoType": {
         "anyOf": [
@@ -60210,9 +60210,9 @@
           }
         ],
         "description": "Post Type must be one of the following values: - post, story, reel",
-        "example": "post",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "post"
       },
       "PostCreateRequestStatus": {
         "anyOf": [
@@ -60224,9 +60224,9 @@
           }
         ],
         "description": "Status must be one of the following values: in_progress, draft, failed, published, scheduled, in_review, notification_sent, deleted",
-        "example": "draft",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "draft"
       },
       "AttachFbAccountDtoType": {
         "anyOf": [
@@ -60237,9 +60237,9 @@
             "type": "object"
           }
         ],
-        "example": "page",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "page"
       },
       "SocialMediaFacebookAccountSchemaPlatform": {
         "anyOf": [
@@ -60250,9 +60250,9 @@
             "type": "object"
           }
         ],
-        "example": "facebook",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "facebook"
       },
       "SocialMediaFacebookAccountSchemaType": {
         "anyOf": [
@@ -60264,9 +60264,9 @@
           }
         ],
         "description": "type value must be page",
-        "example": "page",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "page"
       },
       "CsvPostSchemaType": {
         "anyOf": [
@@ -60277,9 +60277,9 @@
             "type": "object"
           }
         ],
-        "example": "post",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "post"
       },
       "TiktokProfileSchemaType": {
         "anyOf": [
@@ -60291,9 +60291,9 @@
           }
         ],
         "description": "Tiktok Account Type must be one of the following values: business, profile",
-        "example": "BUSINESS",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "BUSINESS"
       },
       "GetSocialMediaStatisticsRequest": {
         "required": [
@@ -60526,9 +60526,9 @@
           }
         ],
         "description": "Approval Status must be one of the following values: pending, approved, rejected, not_required",
-        "example": "approved",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "approved"
       },
       "CreatePostDtoTiktokPostDetailsPrivacyLevel": {
         "anyOf": [
@@ -60540,9 +60540,9 @@
           }
         ],
         "description": "privacy level is an enum and must be one of the following values: PUBLIC_TO_EVERYONE, MUTUAL_FOLLOW_FRIENDS, SELF_ONLY",
-        "example": "PUBLIC_TO_EVERYONE",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "PUBLIC_TO_EVERYONE"
       },
       "CreatePostDtoGmbPostDetailsActionType": {
         "anyOf": [
@@ -60554,9 +60554,9 @@
           }
         ],
         "description": "Action Type must be one of the following values: none, order, book, shop, learn_more, call, sign_up",
-        "example": "book",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "book"
       },
       "CreatePostSuccessfulResponseSchemaPostStatus": {
         "anyOf": [
@@ -60568,9 +60568,9 @@
           }
         ],
         "description": "Status must be one of the following values: in_progress, draft, failed, published, scheduled, in_review, notification_sent, deleted",
-        "example": "published",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "published"
       },
       "SocialMediaInstagramAccountResponseDtoResultsPlatform": {
         "anyOf": [
@@ -60581,9 +60581,9 @@
             "type": "object"
           }
         ],
-        "example": "instagram",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "instagram"
       },
       "SocialMediaInstagramAccountResponseDtoResultsType": {
         "anyOf": [
@@ -60594,9 +60594,9 @@
             "type": "object"
           }
         ],
-        "example": "profile",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "profile"
       },
       "SocialMediaLinkedInAccountResponseDtoResultsPlatform": {
         "anyOf": [
@@ -60607,9 +60607,9 @@
             "type": "object"
           }
         ],
-        "example": "linkedin",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "linkedin"
       },
       "SocialMediaLinkedInAccountResponseDtoResultsType": {
         "anyOf": [
@@ -60621,9 +60621,9 @@
           }
         ],
         "description": "type must be one of the following values: page, profile",
-        "example": "profile",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "profile"
       },
       "SocialMediaTwitterAccountResponseDtoResultsPlatform": {
         "anyOf": [
@@ -60634,9 +60634,9 @@
             "type": "object"
           }
         ],
-        "example": "twitter",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "twitter"
       },
       "CsvResponseSchemaCsvStatus": {
         "anyOf": [
@@ -60648,9 +60648,9 @@
           }
         ],
         "description": "status must be one of the following values: pending, in_progress, completed, failed, in_review, importing, deleted",
-        "example": "completed",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "completed"
       },
       "SocialMediaTiktokAccountResponseDtoResultsPlatform": {
         "anyOf": [
@@ -60661,9 +60661,9 @@
             "type": "object"
           }
         ],
-        "example": "tiktok",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "tiktok"
       },
       "SocialMediaTiktokAccountResponseDtoResultsType": {
         "anyOf": [
@@ -60675,9 +60675,9 @@
           }
         ],
         "description": "type must be one of the following values: profile, business",
-        "example": "profile",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "profile"
       },
       "GetSocialMediaStatistics201ResponseResults": {
         "type": "object",
@@ -61042,7 +61042,6 @@
         ],
         "type": "string",
         "description": "source must be one of the following values: composer, recurring, csv",
-        "example": "composer",
         "x-ms-enum": {
           "name": "GetPostFormattedSchemaSource",
           "modelAsString": false,
@@ -61068,7 +61067,8 @@
               "name": "Rss"
             }
           ]
-        }
+        },
+        "example": "composer"
       },
       "AttachLinkedinAccountDtoType": {
         "enum": [
@@ -64230,7 +64230,6 @@
         ],
         "type": "string",
         "description": "State code",
-        "example": "VA",
         "x-ms-enum": {
           "name": "ShippingZoneCountryStateDtoCode",
           "modelAsString": false,
@@ -66528,7 +66527,8 @@
               "name": "Tt"
             }
           ]
-        }
+        },
+        "example": "VA"
       },
       "LocationAltType": {
         "enum": [
@@ -66554,7 +66554,6 @@
         ],
         "type": "string",
         "description": "Type of condition to provide the conditional pricing",
-        "example": "price",
         "x-ms-enum": {
           "name": "ShippingRateSchemaConditionType",
           "modelAsString": false,
@@ -66572,7 +66571,8 @@
               "name": "Weight"
             }
           ]
-        }
+        },
+        "example": "price"
       },
       "ContactAddressCountry": {
         "enum": [
@@ -66826,7 +66826,6 @@
         ],
         "type": "string",
         "description": "Country code of the customer",
-        "example": "US",
         "x-ms-enum": {
           "name": "ContactAddressCountry",
           "modelAsString": false,
@@ -67820,7 +67819,8 @@
               "name": "Zw"
             }
           ]
-        }
+        },
+        "example": "US"
       },
       "ContactAddressState": {
         "enum": [
@@ -68598,7 +68598,6 @@
         ],
         "type": "string",
         "description": "State code of the customer",
-        "example": "US",
         "x-ms-enum": {
           "name": "ContactAddressState",
           "modelAsString": false,
@@ -70896,7 +70895,8 @@
               "name": "Tt"
             }
           ]
-        }
+        },
+        "example": "US"
       },
       "OrderSourceType": {
         "enum": [
@@ -70918,7 +70918,6 @@
         ],
         "type": "string",
         "description": "Source of order",
-        "example": "website",
         "x-ms-enum": {
           "name": "OrderSourceType",
           "modelAsString": false,
@@ -70984,7 +70983,8 @@
               "name": "External"
             }
           ]
-        }
+        },
+        "example": "website"
       },
       "OrderSourceSubType": {
         "enum": [
@@ -71008,7 +71008,6 @@
         ],
         "type": "string",
         "description": "Source subtype of order",
-        "example": "store",
         "x-ms-enum": {
           "name": "OrderSourceSubType",
           "modelAsString": false,
@@ -71082,7 +71081,8 @@
               "name": "QrCode"
             }
           ]
-        }
+        },
+        "example": "store"
       },
       "GetAvailableShippingRatesCountry": {
         "enum": [
@@ -71336,7 +71336,6 @@
         ],
         "type": "string",
         "description": "Country code of the customer",
-        "example": "US",
         "x-ms-enum": {
           "name": "GetAvailableShippingRatesCountry",
           "modelAsString": false,
@@ -72330,7 +72329,8 @@
               "name": "Zw"
             }
           ]
-        }
+        },
+        "example": "US"
       },
       "GetAvailableShippingRatesAmountAvailable": {
         "enum": [
@@ -72584,7 +72584,6 @@
         ],
         "type": "string",
         "description": "it will not calculate the order amount form backend if it is true",
-        "example": "US",
         "x-ms-enum": {
           "name": "GetAvailableShippingRatesAmountAvailable",
           "modelAsString": false,
@@ -73578,7 +73577,8 @@
               "name": "Zw"
             }
           ]
-        }
+        },
+        "example": "US"
       },
       "CreateShippingRateDtoConditionType": {
         "enum": [
@@ -73588,7 +73588,6 @@
         ],
         "type": "string",
         "description": "Type of condition to provide the conditional pricing",
-        "example": "price",
         "x-ms-enum": {
           "name": "CreateShippingRateDtoConditionType",
           "modelAsString": false,
@@ -73606,7 +73605,8 @@
               "name": "Weight"
             }
           ]
-        }
+        },
+        "example": "price"
       },
       "UpdateShippingRateDtoConditionType": {
         "enum": [
@@ -73616,7 +73616,6 @@
         ],
         "type": "string",
         "description": "Type of condition to provide the conditional pricing",
-        "example": "price",
         "x-ms-enum": {
           "name": "UpdateShippingRateDtoConditionType",
           "modelAsString": false,
@@ -73634,7 +73633,8 @@
               "name": "Weight"
             }
           ]
-        }
+        },
+        "example": "price"
       },
       "StoreShippingOriginDtoState": {
         "enum": [
@@ -74412,7 +74412,6 @@
         ],
         "type": "string",
         "description": "State code",
-        "example": "VA",
         "x-ms-enum": {
           "name": "StoreShippingOriginDtoState",
           "modelAsString": false,
@@ -76710,7 +76709,8 @@
               "name": "Tt"
             }
           ]
-        }
+        },
+        "example": "VA"
       },
       "PermissionsDto": {
         "type": "object",
@@ -77206,8 +77206,8 @@
           "email": {
             "type": "string",
             "description": "Email update is no longer supported due to security reasons.",
-            "example": "john@deo.com",
-            "deprecated": true
+            "deprecated": true,
+            "example": "john@deo.com"
           },
           "password": {
             "type": "string",
@@ -78315,7 +78315,6 @@
         ],
         "type": "string",
         "description": "Platform language preference for the user",
-        "example": "en_US",
         "x-ms-enum": {
           "name": "UserSchemaPlatformLanguage",
           "modelAsString": false,
@@ -78373,7 +78372,8 @@
               "name": "No"
             }
           ]
-        }
+        },
+        "example": "en_US"
       },
       "UserSuccessfulResponseDtoScopes": {
         "enum": [
@@ -79349,7 +79349,6 @@
         ],
         "type": "string",
         "description": "Platform language preference for the user",
-        "example": "en_US",
         "x-ms-enum": {
           "name": "UserSuccessfulResponseDtoPlatformLanguage",
           "modelAsString": false,
@@ -79407,7 +79406,8 @@
               "name": "No"
             }
           ]
-        }
+        },
+        "example": "en_US"
       },
       "CreateUserDtoScopesItem": {
         "enum": [
@@ -81339,7 +81339,6 @@
         ],
         "type": "string",
         "description": "Platform language preference for the user",
-        "example": "en_US",
         "x-ms-enum": {
           "name": "CreateUserDtoPlatformLanguage",
           "modelAsString": false,
@@ -81397,7 +81396,8 @@
               "name": "No"
             }
           ]
-        }
+        },
+        "example": "en_US"
       },
       "UpdateUserDtoScopesItem": {
         "enum": [
@@ -83329,7 +83329,6 @@
         ],
         "type": "string",
         "description": "Platform language preference for the user",
-        "example": "en_US",
         "x-ms-enum": {
           "name": "UpdateUserDtoPlatformLanguage",
           "modelAsString": false,
@@ -83387,7 +83386,8 @@
               "name": "No"
             }
           ]
-        }
+        },
+        "example": "en_US"
       },
       "UsersValue20210728Version": {
         "enum": [
@@ -83718,7 +83718,6 @@
           "all"
         ],
         "type": "string",
-        "example": "URL",
         "x-ms-enum": {
           "name": "CreateRedirectParamsAction",
           "modelAsString": false,
@@ -83740,7 +83739,8 @@
               "name": "All"
             }
           ]
-        }
+        },
+        "example": "URL"
       },
       "UpdateRedirectParamsAction": {
         "enum": [
@@ -83750,7 +83750,6 @@
           "all"
         ],
         "type": "string",
-        "example": "URL",
         "x-ms-enum": {
           "name": "UpdateRedirectParamsAction",
           "modelAsString": false,
@@ -83772,7 +83771,8 @@
               "name": "All"
             }
           ]
-        }
+        },
+        "example": "URL"
       },
       "FunnelsValue20210728Version": {
         "enum": [
@@ -83999,9 +83999,9 @@
           }
         ],
         "description": "Association Type can be USER_DEFINED or SYSTEM_DEFINED",
-        "example": "USER_DEFINED",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "USER_DEFINED"
       },
       "CreateAssociationReqDtoFirstObjectLabel": {
         "anyOf": [
@@ -84013,9 +84013,9 @@
           }
         ],
         "description": "First Objects Association Label (custom_objects.children)",
-        "example": "student",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "student"
       },
       "CreateAssociationReqDtoFirstObjectKey": {
         "anyOf": [
@@ -84027,9 +84027,9 @@
           }
         ],
         "description": "First Objects Key",
-        "example": "custom_objects.children",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "custom_objects.children"
       },
       "CreateAssociationReqDtoSecondObjectLabel": {
         "anyOf": [
@@ -84041,9 +84041,9 @@
           }
         ],
         "description": "Second Object Association Label (contact)",
-        "example": "Teacher",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "Teacher"
       },
       "CreateAssociationReqDtoSecondObjectKey": {
         "anyOf": [
@@ -84055,9 +84055,9 @@
           }
         ],
         "description": "Second Objects Key",
-        "example": "contact",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "contact"
       },
       "UpdateAssociationReqDtoFirstObjectLabel": {
         "anyOf": [
@@ -84068,9 +84068,9 @@
             "type": "object"
           }
         ],
-        "example": "student",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "student"
       },
       "UpdateAssociationReqDtoSecondObjectLabel": {
         "anyOf": [
@@ -84081,9 +84081,9 @@
             "type": "object"
           }
         ],
-        "example": "tutor",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "tutor"
       },
       "AssociationsValue20210728Version": {
         "enum": [
@@ -84785,7 +84785,6 @@
         ],
         "type": "string",
         "description": "Address requirements for purchasing this number",
-        "example": "none",
         "x-ms-enum": {
           "name": "AvailablePhoneNumberDtoAddressRequirements",
           "modelAsString": false,
@@ -84807,7 +84806,8 @@
               "name": "Foreign"
             }
           ]
-        }
+        },
+        "example": "none"
       },
       "PurchasePhoneNumberBodyDtoNumberType": {
         "enum": [
@@ -84817,7 +84817,6 @@
         ],
         "type": "string",
         "description": "Type of phone number",
-        "example": "local",
         "x-ms-enum": {
           "name": "PurchasePhoneNumberBodyDtoNumberType",
           "modelAsString": false,
@@ -84835,7 +84834,8 @@
               "name": "Mobile"
             }
           ]
-        }
+        },
+        "example": "local"
       },
       "DetailedPhoneNumberDtoType": {
         "enum": [
@@ -84846,7 +84846,6 @@
         ],
         "type": "string",
         "description": "Type of phone number (local, toll-free, mobile, etc.)",
-        "example": "local",
         "x-ms-enum": {
           "name": "DetailedPhoneNumberDtoType",
           "modelAsString": false,
@@ -84868,7 +84867,8 @@
               "name": "National"
             }
           ]
-        }
+        },
+        "example": "local"
       },
       "DetailedPhoneNumberDtoOrigin": {
         "enum": [
@@ -84878,7 +84878,6 @@
         ],
         "type": "string",
         "description": "Source or origin of the phone number",
-        "example": "twilio",
         "x-ms-enum": {
           "name": "DetailedPhoneNumberDtoOrigin",
           "modelAsString": false,
@@ -84896,7 +84895,8 @@
               "name": "Ported"
             }
           ]
-        }
+        },
+        "example": "twilio"
       },
       "DetailedPhoneNumberDtoInboundCallServiceType": {
         "enum": [
@@ -84906,7 +84906,6 @@
         ],
         "type": "string",
         "description": "Type of inbound call service",
-        "example": "voice_ai",
         "x-ms-enum": {
           "name": "DetailedPhoneNumberDtoInboundCallServiceType",
           "modelAsString": false,
@@ -84924,7 +84923,8 @@
               "name": "Forward"
             }
           ]
-        }
+        },
+        "example": "voice_ai"
       },
       "ActiveNumbers200ResponseAccountStatus": {
         "enum": [
@@ -84934,7 +84934,6 @@
         ],
         "type": "string",
         "description": "Current status of the account",
-        "example": "active",
         "x-ms-enum": {
           "name": "ActiveNumbers200ResponseAccountStatus",
           "modelAsString": false,
@@ -84952,7 +84951,8 @@
               "name": "Closed"
             }
           ]
-        }
+        },
+        "example": "active"
       },
       "PhoneSystemValue20210728Version": {
         "enum": [
@@ -85274,7 +85274,6 @@
         ],
         "type": "string",
         "description": "Type of entity that owns the folder",
-        "example": "location",
         "x-ms-enum": {
           "name": "LocationAltType",
           "modelAsString": false,
@@ -85284,7 +85283,8 @@
               "name": "Location"
             }
           ]
-        }
+        },
+        "example": "location"
       },
       "DeleteMediaObjectsBodyParamsStatus": {
         "enum": [
@@ -85293,7 +85293,6 @@
         ],
         "type": "string",
         "description": "Status to set for the files (deleted or trashed)",
-        "example": "deleted",
         "x-ms-enum": {
           "name": "DeleteMediaObjectsBodyParamsStatus",
           "modelAsString": false,
@@ -85307,7 +85306,8 @@
               "name": "Trashed"
             }
           ]
-        }
+        },
+        "example": "deleted"
       },
       "MediasValue20210728Version": {
         "enum": [
@@ -86029,7 +86029,6 @@
         ],
         "type": "string",
         "description": "Status of the agent",
-        "example": "active",
         "x-ms-enum": {
           "name": "CreatePublicAgentDtoStatus",
           "modelAsString": false,
@@ -86047,7 +86046,8 @@
               "name": "Archived"
             }
           ]
-        }
+        },
+        "example": "active"
       },
       "UpdatePublicAgentMetadataDtoStatus": {
         "enum": [
@@ -86057,7 +86057,6 @@
         ],
         "type": "string",
         "description": "Status of the agent",
-        "example": "active",
         "x-ms-enum": {
           "name": "UpdatePublicAgentMetadataDtoStatus",
           "modelAsString": false,
@@ -86075,7 +86074,8 @@
               "name": "Archived"
             }
           ]
-        }
+        },
+        "example": "active"
       },
       "Value20210415Version": {
         "enum": [
@@ -86793,8 +86793,8 @@
             "type": "boolean",
             "description": "Indicates if sleep functionality is enabled.",
             "default": false,
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "sleepTime": {
             "type": "number",
@@ -86928,8 +86928,8 @@
           "sleepEnabled": {
             "type": "boolean",
             "description": "Indicates if sleep functionality is enabled.",
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "sleepTime": {
             "type": "number",
@@ -87051,8 +87051,8 @@
           "sleepEnabled": {
             "type": "boolean",
             "description": "Indicates if sleep functionality is enabled.",
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "sleepTime": {
             "type": "number",
@@ -87190,8 +87190,8 @@
           "sleepEnabled": {
             "type": "boolean",
             "description": "Indicates if sleep functionality is enabled.",
-            "example": false,
-            "deprecated": true
+            "deprecated": true,
+            "example": false
           },
           "sleepTime": {
             "type": "number",
@@ -87603,7 +87603,6 @@
         ],
         "type": "string",
         "description": "Unit for sleep time (required when sleepAfterBooking is true)",
-        "example": "hours",
         "x-ms-enum": {
           "name": "AppointmentBookingDtoSleepTimeUnit",
           "modelAsString": false,
@@ -87621,7 +87620,8 @@
               "name": "Minutes"
             }
           ]
-        }
+        },
+        "example": "hours"
       },
       "StopBotDtoStopBotDetectionType": {
         "enum": [
@@ -87640,7 +87640,6 @@
         ],
         "type": "string",
         "description": "Time unit for reactivation delay (required when reactivateEnabled is true)",
-        "example": "hours",
         "x-ms-enum": {
           "name": "StopBotDtoSleepTimeUnit",
           "modelAsString": false,
@@ -87658,7 +87657,8 @@
               "name": "Minutes"
             }
           ]
-        }
+        },
+        "example": "hours"
       },
       "HumanHandOverDtoSleepTimeUnit": {
         "enum": [
@@ -87668,7 +87668,6 @@
         ],
         "type": "string",
         "description": "Time unit for reactivation delay (required when reactivateEnabled is true)",
-        "example": "hours",
         "x-ms-enum": {
           "name": "HumanHandOverDtoSleepTimeUnit",
           "modelAsString": false,
@@ -87686,7 +87685,8 @@
               "name": "Minutes"
             }
           ]
-        }
+        },
+        "example": "hours"
       },
       "HumanHandOverDtoHandoverType": {
         "enum": [
@@ -87697,7 +87697,6 @@
         ],
         "type": "string",
         "description": "Type of human handover detection",
-        "example": "contactRequest",
         "x-ms-enum": {
           "name": "HumanHandOverDtoHandoverType",
           "modelAsString": false,
@@ -87719,7 +87718,8 @@
               "name": "Custom"
             }
           ]
-        }
+        },
+        "example": "contactRequest"
       },
       "FollowupSequenceFollowupTimeUnit": {
         "enum": [
@@ -87729,7 +87729,6 @@
         ],
         "type": "string",
         "description": "Time unit for followup delay",
-        "example": "hours",
         "x-ms-enum": {
           "name": "FollowupSequenceFollowupTimeUnit",
           "modelAsString": false,
@@ -87747,7 +87746,8 @@
               "name": "Minutes"
             }
           ]
-        }
+        },
+        "example": "hours"
       },
       "FollowupSettingsTimezoneToUse": {
         "enum": [
@@ -87779,7 +87779,6 @@
         ],
         "type": "string",
         "description": "ID of the followup scenario",
-        "example": "contactIsBusy",
         "x-ms-enum": {
           "name": "AdvancedFollowupDtoScenarioId",
           "modelAsString": false,
@@ -87797,7 +87796,8 @@
               "name": "ContactRequested"
             }
           ]
-        }
+        },
+        "example": "contactIsBusy"
       },
       "TransferBotDtoTransferBotType": {
         "enum": [
@@ -87806,7 +87806,6 @@
         ],
         "type": "string",
         "description": "Type of transfer - Default or Custom",
-        "example": "Custom",
         "x-ms-enum": {
           "name": "TransferBotDtoTransferBotType",
           "modelAsString": false,
@@ -87816,7 +87815,8 @@
               "name": "DefaultValue"
             }
           ]
-        }
+        },
+        "example": "Custom"
       },
       "CreateActionDtoType": {
         "enum": [
@@ -87829,7 +87829,6 @@
           "transferBot"
         ],
         "type": "string",
-        "example": "triggerWorkflow",
         "x-ms-enum": {
           "name": "CreateActionDtoType",
           "modelAsString": false,
@@ -87863,7 +87862,8 @@
               "name": "TransferBot"
             }
           ]
-        }
+        },
+        "example": "triggerWorkflow"
       },
       "ActionDataDtoType": {
         "enum": [
@@ -87877,7 +87877,6 @@
         ],
         "type": "string",
         "description": "Type of the action",
-        "example": "triggerWorkflow",
         "x-ms-enum": {
           "name": "ActionDataDtoType",
           "modelAsString": false,
@@ -87911,7 +87910,8 @@
               "name": "TransferBot"
             }
           ]
-        }
+        },
+        "example": "triggerWorkflow"
       },
       "CreateEmployeeDtoMode": {
         "enum": [
@@ -87921,7 +87921,6 @@
         ],
         "type": "string",
         "description": "Mode of operation - OFF, SUGGESTIVE, or AUTO_PILOT",
-        "example": "auto-pilot",
         "x-ms-enum": {
           "name": "CreateEmployeeDtoMode",
           "modelAsString": false,
@@ -87939,7 +87938,8 @@
               "name": "AutoPilot"
             }
           ]
-        }
+        },
+        "example": "auto-pilot"
       },
       "CreateEmployeeDtoChannelsItem": {
         "enum": [
@@ -87981,7 +87981,6 @@
         ],
         "type": "string",
         "description": "Unit for wait time - SECONDS or MINUTES",
-        "example": "seconds",
         "x-ms-enum": {
           "name": "CreateEmployeeDtoWaitTimeUnit",
           "modelAsString": false,
@@ -87995,7 +87994,8 @@
               "name": "Seconds"
             }
           ]
-        }
+        },
+        "example": "seconds"
       },
       "CreateEmployeeDtoSleepTimeUnit": {
         "enum": [
@@ -88005,7 +88005,6 @@
         ],
         "type": "string",
         "description": "Unit of sleep time - HOURS, MINUTES, or SECONDS (required if sleepEnabled is true). Set to null for indefinite sleep.",
-        "example": "hours",
         "x-ms-enum": {
           "name": "CreateEmployeeDtoSleepTimeUnit",
           "modelAsString": false,
@@ -88023,7 +88022,8 @@
               "name": "Seconds"
             }
           ]
-        }
+        },
+        "example": "hours"
       },
       "ActionsIdDtoType": {
         "enum": [
@@ -88037,7 +88037,6 @@
         ],
         "type": "string",
         "description": "type of action.",
-        "example": "triggerWorkflow",
         "x-ms-enum": {
           "name": "ActionsIdDtoType",
           "modelAsString": false,
@@ -88071,7 +88070,8 @@
               "name": "TransferBot"
             }
           ]
-        }
+        },
+        "example": "triggerWorkflow"
       },
       "EmployeeResponseDtoMode": {
         "enum": [
@@ -88081,7 +88081,6 @@
         ],
         "type": "string",
         "description": "Current operating mode of the agent.",
-        "example": "auto-pilot",
         "x-ms-enum": {
           "name": "EmployeeResponseDtoMode",
           "modelAsString": false,
@@ -88099,7 +88098,8 @@
               "name": "AutoPilot"
             }
           ]
-        }
+        },
+        "example": "auto-pilot"
       },
       "EmployeeResponseDtoChannelsItem": {
         "enum": [
@@ -88141,7 +88141,6 @@
         ],
         "type": "string",
         "description": "Unit for wait time.",
-        "example": "seconds",
         "x-ms-enum": {
           "name": "EmployeeResponseDtoWaitTimeUnit",
           "modelAsString": false,
@@ -88155,7 +88154,8 @@
               "name": "Seconds"
             }
           ]
-        }
+        },
+        "example": "seconds"
       },
       "EmployeeResponseDtoSleepTimeUnit": {
         "enum": [
@@ -88165,7 +88165,6 @@
         ],
         "type": "string",
         "description": "Unit of sleep time.",
-        "example": "hours",
         "x-ms-enum": {
           "name": "EmployeeResponseDtoSleepTimeUnit",
           "modelAsString": false,
@@ -88183,7 +88182,8 @@
               "name": "Seconds"
             }
           ]
-        }
+        },
+        "example": "hours"
       },
       "EmployeeListItemDtoMode": {
         "enum": [
@@ -88193,7 +88193,6 @@
         ],
         "type": "string",
         "description": "Current operating mode of the agent.",
-        "example": "auto-pilot",
         "x-ms-enum": {
           "name": "EmployeeListItemDtoMode",
           "modelAsString": false,
@@ -88211,7 +88210,8 @@
               "name": "AutoPilot"
             }
           ]
-        }
+        },
+        "example": "auto-pilot"
       },
       "EmployeeListItemDtoWaitTimeUnit": {
         "enum": [
@@ -88220,7 +88220,6 @@
         ],
         "type": "string",
         "description": "Unit for wait time.",
-        "example": "seconds",
         "x-ms-enum": {
           "name": "EmployeeListItemDtoWaitTimeUnit",
           "modelAsString": false,
@@ -88234,7 +88233,8 @@
               "name": "Seconds"
             }
           ]
-        }
+        },
+        "example": "seconds"
       },
       "EmployeeListItemDtoSleepTimeUnit": {
         "enum": [
@@ -88244,7 +88244,6 @@
         ],
         "type": "string",
         "description": "Unit of sleep time.",
-        "example": "hours",
         "x-ms-enum": {
           "name": "EmployeeListItemDtoSleepTimeUnit",
           "modelAsString": false,
@@ -88262,7 +88261,8 @@
               "name": "Seconds"
             }
           ]
-        }
+        },
+        "example": "hours"
       },
       "UpdateEmployeeDtoMode": {
         "enum": [
@@ -88331,7 +88331,6 @@
         ],
         "type": "string",
         "description": "Unit for wait time - SECONDS or MINUTES",
-        "example": "seconds",
         "x-ms-enum": {
           "name": "UpdateEmployeeDtoWaitTimeUnit",
           "modelAsString": false,
@@ -88345,7 +88344,8 @@
               "name": "Seconds"
             }
           ]
-        }
+        },
+        "example": "seconds"
       },
       "UpdateEmployeeDtoSleepTimeUnit": {
         "enum": [
@@ -88396,7 +88396,6 @@
           "workflow"
         ],
         "type": "string",
-        "example": "conversation",
         "x-ms-enum": {
           "name": "GetGenerationDetailsSourceParameter",
           "modelAsString": false,
@@ -88410,7 +88409,8 @@
               "name": "Workflow"
             }
           ]
-        }
+        },
+        "example": "conversation"
       },
       "UrlSlugCheckResponseDto": {
         "required": [
@@ -88934,7 +88934,6 @@
           "ARCHIVED"
         ],
         "type": "string",
-        "example": "PUBLISHED",
         "x-ms-enum": {
           "name": "UpdateBlogPostParamsStatus",
           "modelAsString": false,
@@ -88956,7 +88955,8 @@
               "name": "Archived"
             }
           ]
-        }
+        },
+        "example": "PUBLISHED"
       },
       "CreateBlogPostParamsStatus": {
         "enum": [
@@ -88966,7 +88966,6 @@
           "ARCHIVED"
         ],
         "type": "string",
-        "example": "This can be PUBLISHED OR SCHEDULED OR ARCHIVED OR DRAFT",
         "x-ms-enum": {
           "name": "CreateBlogPostParamsStatus",
           "modelAsString": false,
@@ -88988,7 +88987,8 @@
               "name": "Archived"
             }
           ]
-        }
+        },
+        "example": "This can be PUBLISHED OR SCHEDULED OR ARCHIVED OR DRAFT"
       },
       "BlogsValue20210728Version": {
         "enum": [
@@ -89809,9 +89809,9 @@
           }
         ],
         "description": "Object\u0060s Type",
-        "example": "The Object type can either USER_DEFINED or SYSTEM_DEFINED",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "The Object type can either USER_DEFINED or SYSTEM_DEFINED"
       },
       "ICustomFieldAcceptedFormats": {
         "enum": [
@@ -93142,9 +93142,9 @@
           }
         ],
         "description": "Status of the review",
-        "example": "approved",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "approved"
       },
       "PriceUpdateFieldType": {
         "enum": [
@@ -93156,7 +93156,6 @@
         ],
         "type": "string",
         "description": "Type of price update",
-        "example": "INCREASE_BY_AMOUNT",
         "x-ms-enum": {
           "name": "PriceUpdateFieldType",
           "modelAsString": false,
@@ -93182,7 +93181,8 @@
               "name": "ReduceByPercentage"
             }
           ]
-        }
+        },
+        "example": "INCREASE_BY_AMOUNT"
       },
       "ProductsLocationAltType": {
         "enum": [
@@ -93210,7 +93210,6 @@
         ],
         "type": "string",
         "description": "Type of bulk update operation",
-        "example": "bulk-update-price",
         "x-ms-enum": {
           "name": "BulkUpdateDtoType",
           "modelAsString": false,
@@ -93236,7 +93235,8 @@
               "name": "BulkUpdateCurrency"
             }
           ]
-        }
+        },
+        "example": "bulk-update-price"
       },
       "WeightOptionsDtoUnit": {
         "enum": [
@@ -93247,7 +93247,6 @@
         ],
         "type": "string",
         "description": "Weight unit of the product",
-        "example": "kg",
         "x-ms-enum": {
           "name": "WeightOptionsDtoUnit",
           "modelAsString": false,
@@ -93269,7 +93268,8 @@
               "name": "Oz"
             }
           ]
-        }
+        },
+        "example": "kg"
       },
       "PriceDimensionsDtoUnit": {
         "enum": [
@@ -93279,7 +93279,6 @@
         ],
         "type": "string",
         "description": "Unit of the price dimensions",
-        "example": "cm",
         "x-ms-enum": {
           "name": "PriceDimensionsDtoUnit",
           "modelAsString": false,
@@ -93297,7 +93296,8 @@
               "name": "M"
             }
           ]
-        }
+        },
+        "example": "cm"
       },
       "RecurringDtoInterval": {
         "enum": [
@@ -93308,7 +93308,6 @@
         ],
         "type": "string",
         "description": "The interval at which the recurring event occurs.",
-        "example": "day",
         "x-ms-enum": {
           "name": "RecurringDtoInterval",
           "modelAsString": false,
@@ -93330,7 +93329,8 @@
               "name": "Year"
             }
           ]
-        }
+        },
+        "example": "day"
       },
       "PriceMetaDtoSource": {
         "enum": [
@@ -93340,7 +93340,6 @@
         ],
         "type": "string",
         "description": "The source of the price.",
-        "example": "stripe",
         "x-ms-enum": {
           "name": "PriceMetaDtoSource",
           "modelAsString": false,
@@ -93358,7 +93357,8 @@
               "name": "Shopify"
             }
           ]
-        }
+        },
+        "example": "stripe"
       },
       "PriceMetaDtoInternalSource": {
         "enum": [
@@ -93371,7 +93371,6 @@
         ],
         "type": "string",
         "description": "The internal source of the price.",
-        "example": "agency_plan",
         "x-ms-enum": {
           "name": "PriceMetaDtoInternalSource",
           "modelAsString": false,
@@ -93401,7 +93400,8 @@
               "name": "Calendar"
             }
           ]
-        }
+        },
+        "example": "agency_plan"
       },
       "CreatePriceDtoType": {
         "enum": [
@@ -93410,7 +93410,6 @@
         ],
         "type": "string",
         "description": "The type of the price.",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "CreatePriceDtoType",
           "modelAsString": false,
@@ -93424,7 +93423,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "CreatePriceResponseDtoType": {
         "enum": [
@@ -93433,7 +93433,6 @@
         ],
         "type": "string",
         "description": "The type of the price (e.g., one_time).",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "CreatePriceResponseDtoType",
           "modelAsString": false,
@@ -93447,7 +93446,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "DefaultPriceResponseDtoType": {
         "enum": [
@@ -93456,7 +93456,6 @@
         ],
         "type": "string",
         "description": "The type of the price (e.g., one_time).",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "DefaultPriceResponseDtoType",
           "modelAsString": false,
@@ -93470,7 +93469,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "GetPriceResponseDtoType": {
         "enum": [
@@ -93479,7 +93479,6 @@
         ],
         "type": "string",
         "description": "The type of the price (e.g., one_time).",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "GetPriceResponseDtoType",
           "modelAsString": false,
@@ -93493,7 +93492,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "UpdatePriceDtoType": {
         "enum": [
@@ -93502,7 +93502,6 @@
         ],
         "type": "string",
         "description": "The type of the price.",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "UpdatePriceDtoType",
           "modelAsString": false,
@@ -93516,7 +93515,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "UpdatePriceResponseDtoType": {
         "enum": [
@@ -93525,7 +93525,6 @@
         ],
         "type": "string",
         "description": "The type of the price (e.g., one_time).",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "UpdatePriceResponseDtoType",
           "modelAsString": false,
@@ -93539,7 +93538,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "UpdateProductStoreDtoAction": {
         "enum": [
@@ -93548,7 +93548,6 @@
         ],
         "type": "string",
         "description": "Action to include or exclude the product from the store",
-        "example": "include",
         "x-ms-enum": {
           "name": "UpdateProductStoreDtoAction",
           "modelAsString": false,
@@ -93562,7 +93561,8 @@
               "name": "Exclude"
             }
           ]
-        }
+        },
+        "example": "include"
       },
       "ProductMediaDtoType": {
         "enum": [
@@ -93571,7 +93571,6 @@
         ],
         "type": "string",
         "description": "The type of the media file (e.g., image, video will be supporting soon).",
-        "example": "image",
         "x-ms-enum": {
           "name": "ProductMediaDtoType",
           "modelAsString": false,
@@ -93585,7 +93584,8 @@
               "name": "Video"
             }
           ]
-        }
+        },
+        "example": "image"
       },
       "CreateProductDtoProductType": {
         "enum": [
@@ -93671,7 +93671,6 @@
           "rating"
         ],
         "type": "string",
-        "example": "rating",
         "x-ms-enum": {
           "name": "GetProductReviewsSortFieldParameter",
           "modelAsString": false,
@@ -93685,7 +93684,8 @@
               "name": "Rating"
             }
           ]
-        }
+        },
+        "example": "rating"
       },
       "GetProductReviewsSortOrderParameter": {
         "enum": [
@@ -93693,7 +93693,6 @@
           "desc"
         ],
         "type": "string",
-        "example": "desc",
         "x-ms-enum": {
           "name": "GetProductReviewsSortOrderParameter",
           "modelAsString": false,
@@ -93707,7 +93706,8 @@
               "name": "Desc"
             }
           ]
-        }
+        },
+        "example": "desc"
       },
       "ListInvoicesSortOrderParameter": {
         "enum": [
@@ -93715,7 +93715,6 @@
           "desc"
         ],
         "type": "string",
-        "example": "desc",
         "x-ms-enum": {
           "name": "ListInvoicesSortOrderParameter",
           "modelAsString": false,
@@ -93729,7 +93728,8 @@
               "name": "Desc"
             }
           ]
-        }
+        },
+        "example": "desc"
       },
       "WorkflowSchema": {
         "type": "object",
@@ -94682,7 +94682,6 @@
         ],
         "type": "string",
         "description": "Type of discount",
-        "example": "percentage",
         "x-ms-enum": {
           "name": "DiscountDtoType",
           "modelAsString": false,
@@ -94696,7 +94695,8 @@
               "name": "CustomAmount"
             }
           ]
-        }
+        },
+        "example": "percentage"
       },
       "RecipientItemRole": {
         "enum": [
@@ -94705,7 +94705,6 @@
         ],
         "type": "string",
         "description": "Recipient role",
-        "example": "signer",
         "x-ms-enum": {
           "name": "RecipientItemRole",
           "modelAsString": false,
@@ -94719,7 +94718,8 @@
               "name": "Signer"
             }
           ]
-        }
+        },
+        "example": "signer"
       },
       "ProposalEstimateLinksDtoEntityName": {
         "enum": [
@@ -94728,7 +94728,6 @@
         ],
         "type": "string",
         "description": "Entity name that the recipient belongs to",
-        "example": "contacts",
         "x-ms-enum": {
           "name": "ProposalEstimateLinksDtoEntityName",
           "modelAsString": false,
@@ -94742,7 +94741,8 @@
               "name": "Users"
             }
           ]
-        }
+        },
+        "example": "contacts"
       },
       "ProposalEstimateLinksDtoRecipientCategory": {
         "enum": [
@@ -94752,7 +94752,6 @@
         ],
         "type": "string",
         "description": "Recipient category (recipient, cc, or bcc)",
-        "example": "recipient",
         "x-ms-enum": {
           "name": "ProposalEstimateLinksDtoRecipientCategory",
           "modelAsString": false,
@@ -94770,7 +94769,8 @@
               "name": "Bcc"
             }
           ]
-        }
+        },
+        "example": "recipient"
       },
       "DocumentDtoStatusItem": {
         "enum": [
@@ -94841,7 +94841,6 @@
         ],
         "type": "string",
         "description": "Medium to be used for sending the document",
-        "example": "email",
         "x-ms-enum": {
           "name": "SendDocumentDtoMedium",
           "modelAsString": false,
@@ -94855,7 +94854,8 @@
               "name": "Email"
             }
           ]
-        }
+        },
+        "example": "email"
       },
       "TemplateListResponseDtoType": {
         "enum": [
@@ -94865,7 +94865,6 @@
         ],
         "type": "string",
         "description": "Template type",
-        "example": "proposal",
         "x-ms-enum": {
           "name": "TemplateListResponseDtoType",
           "modelAsString": false,
@@ -94883,7 +94882,8 @@
               "name": "ContentLibrary"
             }
           ]
-        }
+        },
+        "example": "proposal"
       },
       "ListDocumentsContractsStatusParameter": {
         "enum": [
@@ -94894,7 +94894,6 @@
           "accepted"
         ],
         "type": "string",
-        "example": "draft",
         "x-ms-enum": {
           "name": "ListDocumentsContractsStatusParameter",
           "modelAsString": false,
@@ -94920,7 +94919,8 @@
               "name": "Accepted"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "ListDocumentsContractsPaymentStatusParameter": {
         "enum": [
@@ -94929,7 +94929,6 @@
           "no_payment"
         ],
         "type": "string",
-        "example": "paid",
         "x-ms-enum": {
           "name": "ListDocumentsContractsPaymentStatusParameter",
           "modelAsString": false,
@@ -94947,7 +94946,8 @@
               "name": "NoPayment"
             }
           ]
-        }
+        },
+        "example": "paid"
       },
       "ProposalsValue20210728Version": {
         "enum": [
@@ -95790,9 +95790,9 @@
             "type": "object"
           }
         ],
-        "example": 220,
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": 220
       },
       "PipelinesResponseSchemaColorRenderMode": {
         "enum": [
@@ -95936,7 +95936,6 @@
         ],
         "type": "string",
         "description": "followers action type",
-        "example": "add",
         "x-ms-enum": {
           "name": "UpsertOpportunityDtoFollowersActionType",
           "modelAsString": false,
@@ -95950,7 +95949,8 @@
               "name": "Remove"
             }
           ]
-        }
+        },
+        "example": "add"
       },
       "UpsertOpportunityDtoStatus": {
         "enum": [
@@ -96319,7 +96319,11 @@
             "items": {
               "type": "string"
             },
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "session1",
+              "session2"
+            ]
           }
         },
         "nullable": true
@@ -96840,8 +96844,8 @@
             "type": "string",
             "description": "Company plan. Will be null for sub-account installations due to business sensitivity.",
             "nullable": true,
-            "example": "agency_monthly_497",
-            "deprecated": true
+            "deprecated": true,
+            "example": "agency_monthly_497"
           },
           "marketplaceAppPlanId": {
             "type": "string",
@@ -96993,8 +96997,8 @@
           "count": {
             "type": "number",
             "description": "Total number of charges",
-            "example": 100,
-            "deprecated": true
+            "deprecated": true,
+            "example": 100
           },
           "pagination": {
             "$ref": "#/components/schemas/GetCharges200ResponsePagination"
@@ -97234,7 +97238,6 @@
         ],
         "type": "string",
         "description": "The price type",
-        "example": "fixed",
         "x-ms-enum": {
           "name": "UsagePlanDtoPriceType",
           "modelAsString": false,
@@ -97248,7 +97251,8 @@
               "name": "Dynamic"
             }
           ]
-        }
+        },
+        "example": "fixed"
       },
       "MigrateConnectionDtoType": {
         "enum": [
@@ -97257,7 +97261,6 @@
         ],
         "type": "string",
         "description": "Type of authentication - basic or oauth2",
-        "example": "oauth2",
         "x-ms-enum": {
           "name": "MigrateConnectionDtoType",
           "modelAsString": false,
@@ -97271,14 +97274,14 @@
               "name": "Basic"
             }
           ]
-        }
+        },
+        "example": "oauth2"
       },
       "MarketplaceValue20210728Version": {
         "enum": [
           "2021-07-28"
         ],
         "type": "string",
-        "example": "2021-07-28",
         "x-ms-enum": {
           "name": "Value20210728Version",
           "modelAsString": false,
@@ -97288,7 +97291,8 @@
               "name": "Value20210728"
             }
           ]
-        }
+        },
+        "example": "2021-07-28"
       },
       "FormQuestionOption": {
         "required": [
@@ -100984,7 +100988,6 @@
         ],
         "type": "string",
         "description": "Question input type \u2014 use a prefilled type for standard fields or CUSTOM / SHORT_ANSWER for freeform questions",
-        "example": "SHORT_ANSWER",
         "x-ms-enum": {
           "name": "FormQuestionType",
           "modelAsString": false,
@@ -101078,7 +101081,8 @@
               "name": "ShortAnswer"
             }
           ]
-        }
+        },
+        "example": "SHORT_ANSWER"
       },
       "CreateLeadFormDtoType": {
         "enum": [
@@ -101087,7 +101091,6 @@
         ],
         "type": "string",
         "description": "Lead form type",
-        "example": "MORE_VOLUME",
         "x-ms-enum": {
           "name": "CreateLeadFormDtoType",
           "modelAsString": false,
@@ -101101,7 +101104,8 @@
               "name": "HigherIntent"
             }
           ]
-        }
+        },
+        "example": "MORE_VOLUME"
       },
       "UpsertCampaignDtoObjective": {
         "enum": [
@@ -101112,7 +101116,6 @@
         ],
         "type": "string",
         "description": "Campaign objective",
-        "example": "LEAD_GENERATION",
         "x-ms-enum": {
           "name": "UpsertCampaignDtoObjective",
           "modelAsString": false,
@@ -101134,7 +101137,8 @@
               "name": "OutcomeSales"
             }
           ]
-        }
+        },
+        "example": "LEAD_GENERATION"
       },
       "UpsertCampaignDtoSpecialAdCategories": {
         "enum": [
@@ -101200,7 +101204,6 @@
         ],
         "type": "string",
         "description": "Geographic location type",
-        "example": "country",
         "x-ms-enum": {
           "name": "AudienceLocationDtoType",
           "modelAsString": false,
@@ -101254,7 +101257,8 @@
               "name": "Address"
             }
           ]
-        }
+        },
+        "example": "country"
       },
       "AudienceLocationDtoSelectionType": {
         "enum": [
@@ -101263,7 +101267,6 @@
         ],
         "type": "string",
         "description": "Whether the location is included or excluded from targeting",
-        "example": "include",
         "x-ms-enum": {
           "name": "AudienceLocationDtoSelectionType",
           "modelAsString": false,
@@ -101277,7 +101280,8 @@
               "name": "Exclude"
             }
           ]
-        }
+        },
+        "example": "include"
       },
       "AudienceLocationDtoRadiusUnit": {
         "enum": [
@@ -101286,7 +101290,6 @@
         ],
         "type": "string",
         "description": "Unit for the targeting radius",
-        "example": "mi",
         "x-ms-enum": {
           "name": "AudienceLocationDtoRadiusUnit",
           "modelAsString": false,
@@ -101300,7 +101303,8 @@
               "name": "Mi"
             }
           ]
-        }
+        },
+        "example": "mi"
       },
       "FacebookAudienceDtoPlacementType": {
         "enum": [
@@ -101309,7 +101313,6 @@
         ],
         "type": "string",
         "description": "Placement strategy \u2014 \u0022auto\u0022 lets Facebook choose, \u0022manual\u0022 uses the placements config",
-        "example": "auto",
         "x-ms-enum": {
           "name": "FacebookAudienceDtoPlacementType",
           "modelAsString": false,
@@ -101323,7 +101326,8 @@
               "name": "Manual"
             }
           ]
-        }
+        },
+        "example": "auto"
       },
       "BudgetBudgetType": {
         "enum": [
@@ -101332,7 +101336,6 @@
         ],
         "type": "string",
         "description": "Budget type",
-        "example": "DAILY",
         "x-ms-enum": {
           "name": "BudgetBudgetType",
           "modelAsString": false,
@@ -101346,7 +101349,8 @@
               "name": "Lifetime"
             }
           ]
-        }
+        },
+        "example": "DAILY"
       },
       "UpsertAdsetDtoMessagingPlatforms": {
         "enum": [
@@ -101382,7 +101386,6 @@
         ],
         "type": "string",
         "description": "Media content type",
-        "example": "IMAGE",
         "x-ms-enum": {
           "name": "MediaDtoType",
           "modelAsString": false,
@@ -101396,7 +101399,8 @@
               "name": "Video"
             }
           ]
-        }
+        },
+        "example": "IMAGE"
       },
       "UpsertAdDtoMediaType": {
         "enum": [
@@ -101429,7 +101433,6 @@
         ],
         "type": "string",
         "description": "Minute mark the schedule starts at",
-        "example": "ZERO",
         "x-ms-enum": {
           "name": "AdScheduleTargetDtoStartMinute",
           "modelAsString": false,
@@ -101451,7 +101454,8 @@
               "name": "FortyFive"
             }
           ]
-        }
+        },
+        "example": "ZERO"
       },
       "AdScheduleTargetDtoEndMinute": {
         "enum": [
@@ -101462,7 +101466,6 @@
         ],
         "type": "string",
         "description": "Minute mark the schedule ends at",
-        "example": "ZERO",
         "x-ms-enum": {
           "name": "AdScheduleTargetDtoEndMinute",
           "modelAsString": false,
@@ -101484,7 +101487,8 @@
               "name": "FortyFive"
             }
           ]
-        }
+        },
+        "example": "ZERO"
       },
       "AdScheduleTargetDtoDayOfWeek": {
         "enum": [
@@ -101498,7 +101502,6 @@
         ],
         "type": "string",
         "description": "Day of the week for this schedule",
-        "example": "MONDAY",
         "x-ms-enum": {
           "name": "AdScheduleTargetDtoDayOfWeek",
           "modelAsString": false,
@@ -101532,7 +101535,8 @@
               "name": "Sunday"
             }
           ]
-        }
+        },
+        "example": "MONDAY"
       },
       "LeadFormAssetPayloadDtoCallToActionType": {
         "enum": [
@@ -101554,7 +101558,6 @@
         ],
         "type": "string",
         "description": "Call to action button type",
-        "example": "GET_QUOTE",
         "x-ms-enum": {
           "name": "LeadFormAssetPayloadDtoCallToActionType",
           "modelAsString": false,
@@ -101620,7 +101623,8 @@
               "name": "VisitSite"
             }
           ]
-        }
+        },
+        "example": "GET_QUOTE"
       },
       "LeadFormAssetPayloadDtoDesiredIntent": {
         "enum": [
@@ -101629,7 +101633,6 @@
         ],
         "type": "string",
         "description": "Desired lead intent level",
-        "example": "HIGH_INTENT",
         "x-ms-enum": {
           "name": "LeadFormAssetPayloadDtoDesiredIntent",
           "modelAsString": false,
@@ -101643,7 +101646,8 @@
               "name": "HighIntent"
             }
           ]
-        }
+        },
+        "example": "HIGH_INTENT"
       },
       "LeadFormAssetPayloadDtoPostSubmitCallToActionType": {
         "enum": [
@@ -101654,7 +101658,6 @@
         ],
         "type": "string",
         "description": "Post-submit CTA button type",
-        "example": "VISIT_SITE",
         "x-ms-enum": {
           "name": "LeadFormAssetPayloadDtoPostSubmitCallToActionType",
           "modelAsString": false,
@@ -101676,7 +101679,8 @@
               "name": "ShopNow"
             }
           ]
-        }
+        },
+        "example": "VISIT_SITE"
       },
       "UpsertConversionDtoType": {
         "enum": [
@@ -101687,7 +101691,6 @@
         ],
         "type": "string",
         "description": "Conversion type",
-        "example": "WEBPAGE",
         "x-ms-enum": {
           "name": "UpsertConversionDtoType",
           "modelAsString": false,
@@ -101709,7 +101712,8 @@
               "name": "LeadFormSubmit"
             }
           ]
-        }
+        },
+        "example": "WEBPAGE"
       },
       "UpsertConversionDtoCountingType": {
         "enum": [
@@ -101718,7 +101722,6 @@
         ],
         "type": "string",
         "description": "How conversions are counted per interaction",
-        "example": "ONE_PER_CLICK",
         "x-ms-enum": {
           "name": "UpsertConversionDtoCountingType",
           "modelAsString": false,
@@ -101732,7 +101735,8 @@
               "name": "ManyPerClick"
             }
           ]
-        }
+        },
+        "example": "ONE_PER_CLICK"
       },
       "UpsertConversionDtoAttributionModel": {
         "enum": [
@@ -101741,7 +101745,6 @@
         ],
         "type": "string",
         "description": "Attribution model used to credit conversions",
-        "example": "GOOGLE_ADS_LAST_CLICK",
         "x-ms-enum": {
           "name": "UpsertConversionDtoAttributionModel",
           "modelAsString": false,
@@ -101755,7 +101758,8 @@
               "name": "GoogleAdsLastClick"
             }
           ]
-        }
+        },
+        "example": "GOOGLE_ADS_LAST_CLICK"
       },
       "UpsertAssetsDtoType": {
         "enum": [
@@ -101765,7 +101769,6 @@
         ],
         "type": "string",
         "description": "Asset type to create or update",
-        "example": "CALL",
         "x-ms-enum": {
           "name": "UpsertAssetsDtoType",
           "modelAsString": false,
@@ -101783,7 +101786,8 @@
               "name": "LeadForm"
             }
           ]
-        }
+        },
+        "example": "CALL"
       },
       "MemberDtoMemberType": {
         "enum": [
@@ -101793,7 +101797,6 @@
         ],
         "type": "string",
         "description": "Member type",
-        "example": "KEYWORD",
         "x-ms-enum": {
           "name": "MemberDtoMemberType",
           "modelAsString": false,
@@ -101811,7 +101814,8 @@
               "name": "App"
             }
           ]
-        }
+        },
+        "example": "KEYWORD"
       },
       "RuleItemDtoName": {
         "enum": [
@@ -101820,7 +101824,6 @@
         ],
         "type": "string",
         "description": "Rule item name",
-        "example": "url__",
         "x-ms-enum": {
           "name": "RuleItemDtoName",
           "modelAsString": false,
@@ -101834,7 +101837,8 @@
               "name": "Referrer"
             }
           ]
-        }
+        },
+        "example": "url__"
       },
       "RequestedPrepopulationStatus": {
         "enum": [
@@ -101842,7 +101846,6 @@
         ],
         "type": "string",
         "description": "Prepopulation status",
-        "example": "REQUESTED",
         "x-ms-enum": {
           "name": "RequestedPrepopulationStatus",
           "modelAsString": false,
@@ -101852,7 +101855,8 @@
               "name": "Requested"
             }
           ]
-        }
+        },
+        "example": "REQUESTED"
       },
       "UpsertSegmentDtoExpansionLevel": {
         "enum": [
@@ -101862,7 +101866,6 @@
         ],
         "type": "string",
         "description": "Expansion level",
-        "example": "BALANCED",
         "x-ms-enum": {
           "name": "UpsertSegmentDtoExpansionLevel",
           "modelAsString": false,
@@ -101880,7 +101883,8 @@
               "name": "Narrow"
             }
           ]
-        }
+        },
+        "example": "BALANCED"
       },
       "GoogleBudgetDtoBudgetType": {
         "enum": [
@@ -102565,7 +102569,6 @@
         ],
         "type": "string",
         "description": "Selection type",
-        "example": "include",
         "x-ms-enum": {
           "name": "GeoLocationDtoSelectionType",
           "modelAsString": false,
@@ -102579,7 +102582,8 @@
               "name": "Exclude"
             }
           ]
-        }
+        },
+        "example": "include"
       },
       "LinkedInMediaDtoType": {
         "enum": [
@@ -102898,7 +102902,6 @@
         ],
         "type": "string",
         "description": "Form state",
-        "example": "PUBLISHED",
         "x-ms-enum": {
           "name": "PublishedState",
           "modelAsString": false,
@@ -102908,7 +102911,8 @@
               "name": "Published"
             }
           ]
-        }
+        },
+        "example": "PUBLISHED"
       },
       "LinkedInUpdateAdStatusBodyDtoOperationType": {
         "enum": [
@@ -102918,7 +102922,6 @@
         ],
         "type": "string",
         "description": "Update operation",
-        "example": "PAUSED",
         "x-ms-enum": {
           "name": "LinkedInUpdateAdStatusBodyDtoOperationType",
           "modelAsString": false,
@@ -102936,7 +102939,8 @@
               "name": "Resume"
             }
           ]
-        }
+        },
+        "example": "PAUSED"
       },
       "LinkedInUpdateAdStatusBodyDtoType": {
         "enum": [
@@ -102946,7 +102950,6 @@
         ],
         "type": "string",
         "description": "Ad object type",
-        "example": "adCampaign",
         "x-ms-enum": {
           "name": "LinkedInUpdateAdStatusBodyDtoType",
           "modelAsString": false,
@@ -102964,14 +102967,14 @@
               "name": "Ad"
             }
           ]
-        }
+        },
+        "example": "adCampaign"
       },
       "AdManagerValue20210728Version": {
         "enum": [
           "2021-07-28"
         ],
         "type": "string",
-        "example": "2021-07-28",
         "x-ms-enum": {
           "name": "Value20210728Version",
           "modelAsString": false,
@@ -102981,7 +102984,8 @@
               "name": "Value20210728"
             }
           ]
-        }
+        },
+        "example": "2021-07-28"
       },
       "FbGetReportingGroupByParameter": {
         "enum": [
@@ -102990,7 +102994,6 @@
           "month"
         ],
         "type": "string",
-        "example": "month",
         "x-ms-enum": {
           "name": "FbGetReportingGroupByParameter",
           "modelAsString": false,
@@ -103008,7 +103011,8 @@
               "name": "Month"
             }
           ]
-        }
+        },
+        "example": "month"
       },
       "FbGetReportingTypeParameter": {
         "enum": [
@@ -103016,7 +103020,6 @@
           "INTEGRATION"
         ],
         "type": "string",
-        "example": "AD_MANAGER or INTEGRATION",
         "x-ms-enum": {
           "name": "FbGetReportingTypeParameter",
           "modelAsString": false,
@@ -103030,7 +103033,8 @@
               "name": "Integration"
             }
           ]
-        }
+        },
+        "example": "AD_MANAGER or INTEGRATION"
       },
       "FbGetReportingFieldsParameterItem": {
         "enum": [
@@ -103094,7 +103098,6 @@
           "INTEGRATION"
         ],
         "type": "string",
-        "example": "INTEGRATION",
         "x-ms-enum": {
           "name": "FbGetReportingListTypeParameter",
           "modelAsString": false,
@@ -103108,7 +103111,8 @@
               "name": "Integration"
             }
           ]
-        }
+        },
+        "example": "INTEGRATION"
       },
       "FbGetInstagramAccountsTypeParameter": {
         "enum": [
@@ -103116,7 +103120,6 @@
           "AD_MANAGER"
         ],
         "type": "string",
-        "example": "INTEGRATION",
         "x-ms-enum": {
           "name": "FbGetInstagramAccountsTypeParameter",
           "modelAsString": false,
@@ -103130,7 +103133,8 @@
               "name": "AdManager"
             }
           ]
-        }
+        },
+        "example": "INTEGRATION"
       },
       "FbGetCustomAudiencesTypeParameter": {
         "enum": [
@@ -103139,7 +103143,6 @@
           "all"
         ],
         "type": "string",
-        "example": "custom",
         "x-ms-enum": {
           "name": "FbGetCustomAudiencesTypeParameter",
           "modelAsString": false,
@@ -103157,7 +103160,8 @@
               "name": "All"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "FbGetCustomAudiencesSourceParameter": {
         "enum": [
@@ -103165,7 +103169,6 @@
           "integration"
         ],
         "type": "string",
-        "example": "ad_manager",
         "x-ms-enum": {
           "name": "FbGetCustomAudiencesSourceParameter",
           "modelAsString": false,
@@ -103179,7 +103182,8 @@
               "name": "Integration"
             }
           ]
-        }
+        },
+        "example": "ad_manager"
       },
       "FbGetEntityTypeParameter": {
         "enum": [
@@ -103187,7 +103191,6 @@
           "INTEGRATION"
         ],
         "type": "string",
-        "example": "AD_MANAGER",
         "x-ms-enum": {
           "name": "FbGetEntityTypeParameter",
           "modelAsString": false,
@@ -103201,7 +103204,8 @@
               "name": "Integration"
             }
           ]
-        }
+        },
+        "example": "AD_MANAGER"
       },
       "FbGetEntityEntityTypeParameter": {
         "enum": [
@@ -103210,7 +103214,6 @@
           "AD"
         ],
         "type": "string",
-        "example": "CAMPAIGN",
         "x-ms-enum": {
           "name": "FbGetEntityEntityTypeParameter",
           "modelAsString": false,
@@ -103228,7 +103231,8 @@
               "name": "Ad"
             }
           ]
-        }
+        },
+        "example": "CAMPAIGN"
       },
       "GoogleGetReportingGroupByParameter": {
         "enum": [
@@ -103237,7 +103241,6 @@
           "month"
         ],
         "type": "string",
-        "example": "month",
         "x-ms-enum": {
           "name": "GoogleGetReportingGroupByParameter",
           "modelAsString": false,
@@ -103255,7 +103258,8 @@
               "name": "Month"
             }
           ]
-        }
+        },
+        "example": "month"
       },
       "GoogleGetReportingTypeParameter": {
         "enum": [
@@ -103263,7 +103267,6 @@
           "INTEGRATION"
         ],
         "type": "string",
-        "example": "AD_MANAGER or INTEGRATION",
         "x-ms-enum": {
           "name": "GoogleGetReportingTypeParameter",
           "modelAsString": false,
@@ -103277,7 +103280,8 @@
               "name": "Integration"
             }
           ]
-        }
+        },
+        "example": "AD_MANAGER or INTEGRATION"
       },
       "GoogleGetReportingFieldsParameterItem": {
         "enum": [
@@ -103336,7 +103340,6 @@
           "INTEGRATION"
         ],
         "type": "string",
-        "example": "INTEGRATION",
         "x-ms-enum": {
           "name": "GoogleGetReportingListTypeParameter",
           "modelAsString": false,
@@ -103350,7 +103353,8 @@
               "name": "Integration"
             }
           ]
-        }
+        },
+        "example": "INTEGRATION"
       },
       "GoogleGetConversionsTypeParameter": {
         "enum": [
@@ -103358,7 +103362,6 @@
           "AD_WORDS"
         ],
         "type": "string",
-        "example": "AD_MANAGER",
         "x-ms-enum": {
           "name": "GoogleGetConversionsTypeParameter",
           "modelAsString": false,
@@ -103372,7 +103375,8 @@
               "name": "AdWords"
             }
           ]
-        }
+        },
+        "example": "AD_MANAGER"
       },
       "GoogleGetAdAccountsTypeParameter": {
         "enum": [
@@ -103380,7 +103384,6 @@
           "AD_MANAGER"
         ],
         "type": "string",
-        "example": "AD_MANAGER",
         "x-ms-enum": {
           "name": "GoogleGetAdAccountsTypeParameter",
           "modelAsString": false,
@@ -103394,7 +103397,8 @@
               "name": "AdManager"
             }
           ]
-        }
+        },
+        "example": "AD_MANAGER"
       },
       "GoogleGetAssetsTypeParameter": {
         "enum": [
@@ -103405,7 +103409,6 @@
           "TEXT"
         ],
         "type": "string",
-        "example": "CALL",
         "x-ms-enum": {
           "name": "GoogleGetAssetsTypeParameter",
           "modelAsString": false,
@@ -103431,7 +103434,8 @@
               "name": "Text"
             }
           ]
-        }
+        },
+        "example": "CALL"
       },
       "GoogleGetEntityTypeParameter": {
         "enum": [
@@ -103439,7 +103443,6 @@
           "INTEGRATION"
         ],
         "type": "string",
-        "example": "AD_MANAGER",
         "x-ms-enum": {
           "name": "GoogleGetEntityTypeParameter",
           "modelAsString": false,
@@ -103453,7 +103456,8 @@
               "name": "Integration"
             }
           ]
-        }
+        },
+        "example": "AD_MANAGER"
       },
       "GoogleGetEntityEntityTypeParameter": {
         "enum": [
@@ -103462,7 +103466,6 @@
           "AD"
         ],
         "type": "string",
-        "example": "CAMPAIGN",
         "x-ms-enum": {
           "name": "GoogleGetEntityEntityTypeParameter",
           "modelAsString": false,
@@ -103480,7 +103483,8 @@
               "name": "Ad"
             }
           ]
-        }
+        },
+        "example": "CAMPAIGN"
       },
       "GoogleGetTargetInterestsTypeParameter": {
         "enum": [
@@ -103488,7 +103492,6 @@
           "IN_MARKET"
         ],
         "type": "string",
-        "example": "AFFINITY",
         "x-ms-enum": {
           "name": "GoogleGetTargetInterestsTypeParameter",
           "modelAsString": false,
@@ -103502,7 +103505,8 @@
               "name": "InMarket"
             }
           ]
-        }
+        },
+        "example": "AFFINITY"
       },
       "GoogleUpsertSegmentTypeParameter": {
         "enum": [
@@ -103512,7 +103516,6 @@
           "LOOKALIKE"
         ],
         "type": "string",
-        "example": "CUSTOM_SEGMENTS",
         "x-ms-enum": {
           "name": "GoogleUpsertSegmentTypeParameter",
           "modelAsString": false,
@@ -103534,7 +103537,8 @@
               "name": "Lookalike"
             }
           ]
-        }
+        },
+        "example": "CUSTOM_SEGMENTS"
       },
       "GoogleDeleteSegmentTypeParameter": {
         "enum": [
@@ -103542,7 +103546,6 @@
           "DATA_SEGMENTS"
         ],
         "type": "string",
-        "example": "CUSTOM_SEGMENTS",
         "x-ms-enum": {
           "name": "GoogleDeleteSegmentTypeParameter",
           "modelAsString": false,
@@ -103556,7 +103559,8 @@
               "name": "DataSegments"
             }
           ]
-        }
+        },
+        "example": "CUSTOM_SEGMENTS"
       },
       "GoogleGetSegmentByIdTypeParameter": {
         "enum": [
@@ -103564,7 +103568,6 @@
           "DATA_SEGMENTS"
         ],
         "type": "string",
-        "example": "CUSTOM_SEGMENTS",
         "x-ms-enum": {
           "name": "GoogleGetSegmentByIdTypeParameter",
           "modelAsString": false,
@@ -103578,7 +103581,8 @@
               "name": "DataSegments"
             }
           ]
-        }
+        },
+        "example": "CUSTOM_SEGMENTS"
       },
       "LiGetAdAnalyticsPivotParameter": {
         "enum": [
@@ -104844,7 +104848,6 @@
         ],
         "type": "string",
         "description": "The product to update rebilling for",
-        "example": "contentAI",
         "x-ms-enum": {
           "name": "UpdateRebillingDtoProduct",
           "modelAsString": false,
@@ -104898,7 +104901,8 @@
               "name": "DomainPurchase"
             }
           ]
-        }
+        },
+        "example": "contentAI"
       },
       "AgencyPlanResponseDtoPricesItemBillingInterval": {
         "enum": [
@@ -104907,7 +104911,6 @@
         ],
         "type": "string",
         "description": "Billing interval for the plan",
-        "example": "month",
         "x-ms-enum": {
           "name": "AgencyPlanResponseDtoPricesItemBillingInterval",
           "modelAsString": false,
@@ -104921,7 +104924,8 @@
               "name": "Year"
             }
           ]
-        }
+        },
+        "example": "month"
       },
       "SaasPlanResponseDtoPricesItemBillingInterval": {
         "enum": [
@@ -104929,7 +104933,6 @@
           "year"
         ],
         "type": "string",
-        "example": "month",
         "x-ms-enum": {
           "name": "SaasPlanResponseDtoPricesItemBillingInterval",
           "modelAsString": false,
@@ -104943,7 +104946,8 @@
               "name": "Year"
             }
           ]
-        }
+        },
+        "example": "month"
       },
       "SaasApiValue20210415Version": {
         "enum": [
@@ -105443,7 +105447,6 @@
         ],
         "type": "string",
         "description": "Source type indicating how the brand board was created",
-        "example": "blank",
         "x-ms-enum": {
           "name": "CreateBrandBoardParamType",
           "modelAsString": false,
@@ -105461,7 +105464,8 @@
               "name": "Snapshot"
             }
           ]
-        }
+        },
+        "example": "blank"
       },
       "MetaDataSourceType": {
         "enum": [
@@ -105471,7 +105475,6 @@
         ],
         "type": "string",
         "description": "How the brand board was created",
-        "example": "blank",
         "x-ms-enum": {
           "name": "MetaDataSourceType",
           "modelAsString": false,
@@ -105489,7 +105492,8 @@
               "name": "Snapshot"
             }
           ]
-        }
+        },
+        "example": "blank"
       },
       "BrandBoardsValue20210728Version": {
         "enum": [
@@ -110779,9 +110783,9 @@
           }
         ],
         "description": "Start Time",
-        "example": "2023-09-25T16:00:00\u002B05:30",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "2023-09-25T16:00:00\u002B05:30"
       },
       "CalendarEventDtoEndTime": {
         "anyOf": [
@@ -110793,9 +110797,9 @@
           }
         ],
         "description": "End Time",
-        "example": "2023-09-25T16:00:00\u002B05:30",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "2023-09-25T16:00:00\u002B05:30"
       },
       "CalendarEventDtoDateAdded": {
         "anyOf": [
@@ -110807,9 +110811,9 @@
           }
         ],
         "description": "Date Added",
-        "example": "2023-09-25T16:00:00\u002B05:30",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "2023-09-25T16:00:00\u002B05:30"
       },
       "CalendarEventDtoDateUpdated": {
         "anyOf": [
@@ -110821,9 +110825,9 @@
           }
         ],
         "description": "Date Updated",
-        "example": "2023-09-25T16:00:00\u002B05:30",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "2023-09-25T16:00:00\u002B05:30"
       },
       "BlockedSlotSuccessfulResponseDtoStartTime": {
         "anyOf": [
@@ -110835,9 +110839,9 @@
           }
         ],
         "description": "Start Time",
-        "example": "2021-06-23T03:30:00\u002B05:30",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "2021-06-23T03:30:00\u002B05:30"
       },
       "BlockedSlotSuccessfulResponseDtoEndTime": {
         "anyOf": [
@@ -110849,9 +110853,9 @@
           }
         ],
         "description": "End Time",
-        "example": "2021-06-23T04:30:00\u002B05:30",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "2021-06-23T04:30:00\u002B05:30"
       },
       "DeleteSchedule200Response": {
         "type": "object",
@@ -110893,7 +110897,6 @@
         ],
         "type": "string",
         "description": "Meeting location type. \n- If \u0060address\u0060 is provided in the request body, the \u0060meetingLocationType\u0060 defaults to **custom**.",
-        "example": "custom",
         "x-ms-enum": {
           "name": "AppointmentCreateSchemaMeetingLocationType",
           "modelAsString": false,
@@ -110927,7 +110930,8 @@
               "name": "Google"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "AppointmentCreateSchemaAppointmentStatus": {
         "enum": [
@@ -110939,7 +110943,6 @@
           "invalid"
         ],
         "type": "string",
-        "example": "confirmed",
         "x-ms-enum": {
           "name": "AppointmentCreateSchemaAppointmentStatus",
           "modelAsString": false,
@@ -110969,7 +110972,8 @@
               "name": "Invalid"
             }
           ]
-        }
+        },
+        "example": "confirmed"
       },
       "AppointmentSchemaResponseAppointmentStatus": {
         "enum": [
@@ -110983,7 +110987,6 @@
           "completed"
         ],
         "type": "string",
-        "example": "confirmed",
         "x-ms-enum": {
           "name": "AppointmentSchemaResponseAppointmentStatus",
           "modelAsString": false,
@@ -111021,7 +111024,8 @@
               "name": "Completed"
             }
           ]
-        }
+        },
+        "example": "confirmed"
       },
       "AppointmentEditSchemaMeetingLocationType": {
         "enum": [
@@ -111035,7 +111039,6 @@
         ],
         "type": "string",
         "description": "Meeting location type. \n- If \u0060address\u0060 is provided in the request body, the \u0060meetingLocationType\u0060 defaults to **custom**.",
-        "example": "custom",
         "x-ms-enum": {
           "name": "AppointmentEditSchemaMeetingLocationType",
           "modelAsString": false,
@@ -111069,7 +111072,8 @@
               "name": "Google"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "AppointmentEditSchemaAppointmentStatus": {
         "enum": [
@@ -111081,7 +111085,6 @@
           "invalid"
         ],
         "type": "string",
-        "example": "confirmed",
         "x-ms-enum": {
           "name": "AppointmentEditSchemaAppointmentStatus",
           "modelAsString": false,
@@ -111111,7 +111114,8 @@
               "name": "Invalid"
             }
           ]
-        }
+        },
+        "example": "confirmed"
       },
       "EmailType": {
         "enum": [
@@ -111119,7 +111123,6 @@
         ],
         "type": "string",
         "description": "Calendar Notification",
-        "example": "email",
         "x-ms-enum": {
           "name": "EmailType",
           "modelAsString": false,
@@ -111129,7 +111132,8 @@
               "name": "Email"
             }
           ]
-        }
+        },
+        "example": "email"
       },
       "LocationConfigurationKind": {
         "enum": [
@@ -111144,7 +111148,6 @@
         ],
         "type": "string",
         "description": "Type of meeting location. zoom_conference/google_conference/ms_teams_conference is not supported in event calendar type",
-        "example": "custom",
         "x-ms-enum": {
           "name": "LocationConfigurationKind",
           "modelAsString": false,
@@ -111182,7 +111185,8 @@
               "name": "MsTeamsConference"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "TeamMemberPriority": {
         "enum": [
@@ -111206,7 +111210,6 @@
         "type": "string",
         "description": "\uD83D\uDEA8 Deprecated! Use \u0060locationConfigurations.kind\u0060 instead.",
         "readOnly": true,
-        "example": "custom",
         "deprecated": true,
         "x-ms-enum": {
           "name": "TeamMemberMeetingLocationType",
@@ -111241,7 +111244,8 @@
               "name": "Booker"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "RecurringFreq": {
         "enum": [
@@ -111387,7 +111391,6 @@
         ],
         "type": "string",
         "description": "Calendar widget type. Choose \u0022default\u0022 for \u0022neo\u0022 and \u0022classic\u0022 for \u0022classic\u0022 layout.",
-        "example": "classic",
         "x-ms-enum": {
           "name": "CalendarCreateDtoWidgetType",
           "modelAsString": false,
@@ -111401,7 +111404,8 @@
               "name": "Classic"
             }
           ]
-        }
+        },
+        "example": "classic"
       },
       "CalendarCreateDtoSlotDurationUnit": {
         "enum": [
@@ -111500,7 +111504,6 @@
         ],
         "type": "string",
         "description": "Unit for minimum scheduling notice",
-        "example": "days",
         "x-ms-enum": {
           "name": "CalendarCreateDtoAllowBookingAfterUnit",
           "modelAsString": false,
@@ -111522,7 +111525,8 @@
               "name": "Months"
             }
           ]
-        }
+        },
+        "example": "days"
       },
       "CalendarCreateDtoAllowBookingForUnit": {
         "enum": [
@@ -111532,7 +111536,6 @@
         ],
         "type": "string",
         "description": "Unit for controlling the duration for which booking would be allowed for",
-        "example": "days",
         "x-ms-enum": {
           "name": "CalendarCreateDtoAllowBookingForUnit",
           "modelAsString": false,
@@ -111550,7 +111553,8 @@
               "name": "Months"
             }
           ]
-        }
+        },
+        "example": "days"
       },
       "CalendarCreateDtoFormSubmitType": {
         "enum": [
@@ -111611,7 +111615,6 @@
         ],
         "type": "string",
         "description": "Type of meeting location. zoom_conference/google_conference/ms_teams_conference is not supported in event calendar type",
-        "example": "custom",
         "x-ms-enum": {
           "name": "LocationConfigurationResponseKind",
           "modelAsString": false,
@@ -111649,7 +111652,8 @@
               "name": "MsTeamsConference"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "TeamMemberResponsePriority": {
         "enum": [
@@ -111673,7 +111677,6 @@
         "type": "string",
         "description": "\uD83D\uDEA8 Deprecated! Use \u0060locationConfigurations.kind\u0060 instead.",
         "readOnly": true,
-        "example": "custom",
         "deprecated": true,
         "x-ms-enum": {
           "name": "TeamMemberResponseMeetingLocationType",
@@ -111708,7 +111711,8 @@
               "name": "Booker"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "CalendarDtoEventType": {
         "enum": [
@@ -111779,7 +111783,6 @@
         ],
         "type": "string",
         "description": "Calendar widget type. Choose \u0022default\u0022 for \u0022neo\u0022 and \u0022classic\u0022 for \u0022classic\u0022 layout.",
-        "example": "classic",
         "x-ms-enum": {
           "name": "CalendarDtoWidgetType",
           "modelAsString": false,
@@ -111793,7 +111796,8 @@
               "name": "Classic"
             }
           ]
-        }
+        },
+        "example": "classic"
       },
       "CalendarDtoSlotDurationUnit": {
         "enum": [
@@ -111892,7 +111896,6 @@
         ],
         "type": "string",
         "description": "Unit for minimum scheduling notice",
-        "example": "days",
         "x-ms-enum": {
           "name": "CalendarDtoAllowBookingAfterUnit",
           "modelAsString": false,
@@ -111914,7 +111917,8 @@
               "name": "Months"
             }
           ]
-        }
+        },
+        "example": "days"
       },
       "CalendarDtoAllowBookingForUnit": {
         "enum": [
@@ -111924,7 +111928,6 @@
         ],
         "type": "string",
         "description": "Unit for controlling the duration for which booking would be allowed for",
-        "example": "days",
         "x-ms-enum": {
           "name": "CalendarDtoAllowBookingForUnit",
           "modelAsString": false,
@@ -111942,7 +111945,8 @@
               "name": "Months"
             }
           ]
-        }
+        },
+        "example": "days"
       },
       "CalendarDtoFormSubmitType": {
         "enum": [
@@ -112018,7 +112022,6 @@
         ],
         "type": "string",
         "description": "Calendar widget type. Choose \u0022default\u0022 for \u0022neo\u0022 and \u0022classic\u0022 for \u0022classic\u0022 layout.",
-        "example": "classic",
         "x-ms-enum": {
           "name": "CalendarUpdateDtoWidgetType",
           "modelAsString": false,
@@ -112032,7 +112035,8 @@
               "name": "Classic"
             }
           ]
-        }
+        },
+        "example": "classic"
       },
       "CalendarUpdateDtoSlotDurationUnit": {
         "enum": [
@@ -112109,7 +112113,6 @@
         ],
         "type": "string",
         "description": "Unit for minimum scheduling notice",
-        "example": "days",
         "x-ms-enum": {
           "name": "CalendarUpdateDtoAllowBookingAfterUnit",
           "modelAsString": false,
@@ -112131,7 +112134,8 @@
               "name": "Months"
             }
           ]
-        }
+        },
+        "example": "days"
       },
       "CalendarUpdateDtoAllowBookingForUnit": {
         "enum": [
@@ -112141,7 +112145,6 @@
         ],
         "type": "string",
         "description": "Unit for controlling the duration for which booking would be allowed for",
-        "example": "days",
         "x-ms-enum": {
           "name": "CalendarUpdateDtoAllowBookingForUnit",
           "modelAsString": false,
@@ -112159,7 +112162,8 @@
               "name": "Months"
             }
           ]
-        }
+        },
+        "example": "days"
       },
       "CalendarUpdateDtoFormSubmitType": {
         "enum": [
@@ -112259,7 +112263,6 @@
           "business"
         ],
         "type": "string",
-        "example": "contact",
         "x-ms-enum": {
           "name": "CalendarNotificationResponseDtoReceiverType",
           "modelAsString": false,
@@ -112289,7 +112292,8 @@
               "name": "Business"
             }
           ]
-        }
+        },
+        "example": "contact"
       },
       "CalendarNotificationResponseDtoChannel": {
         "enum": [
@@ -112299,7 +112303,6 @@
           "whatsapp"
         ],
         "type": "string",
-        "example": "email",
         "x-ms-enum": {
           "name": "CalendarNotificationResponseDtoChannel",
           "modelAsString": false,
@@ -112321,7 +112324,8 @@
               "name": "Whatsapp"
             }
           ]
-        }
+        },
+        "example": "email"
       },
       "CalendarNotificationResponseDtoNotificationType": {
         "enum": [
@@ -112333,7 +112337,6 @@
           "reschedule"
         ],
         "type": "string",
-        "example": "confirmation",
         "x-ms-enum": {
           "name": "CalendarNotificationResponseDtoNotificationType",
           "modelAsString": false,
@@ -112363,7 +112366,8 @@
               "name": "Reschedule"
             }
           ]
-        }
+        },
+        "example": "confirmation"
       },
       "CreateCalendarNotificationDtoReceiverType": {
         "enum": [
@@ -112604,7 +112608,6 @@
         ],
         "type": "string",
         "description": "Type of schedule rule - weekday (recurring) or date (specific date)",
-        "example": "wday",
         "x-ms-enum": {
           "name": "ScheduleRuleDtoType",
           "modelAsString": false,
@@ -112618,7 +112621,8 @@
               "name": "Date"
             }
           ]
-        }
+        },
+        "example": "wday"
       },
       "ScheduleRuleDtoDay": {
         "enum": [
@@ -112632,7 +112636,6 @@
         ],
         "type": "string",
         "description": "Day of week (only for weekday-type rules)",
-        "example": "monday",
         "x-ms-enum": {
           "name": "ScheduleRuleDtoDay",
           "modelAsString": false,
@@ -112666,7 +112669,8 @@
               "name": "Saturday"
             }
           ]
-        }
+        },
+        "example": "monday"
       },
       "CalendarsValue20210415Version": {
         "enum": [
@@ -113160,9 +113164,9 @@
           }
         ],
         "description": "metaData for onboarding",
-        "example": true,
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": true
       },
       "CompaniesValue20210728Version": {
         "enum": [
@@ -115793,9 +115797,9 @@
             "type": "object"
           }
         ],
-        "example": 100,
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": 100
       },
       "MonetoryFieldFieldValue": {
         "anyOf": [
@@ -115806,9 +115810,9 @@
             "type": "object"
           }
         ],
-        "example": 100.5,
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": 100.5
       },
       "DndSettingSchemaStatus": {
         "enum": [
@@ -116152,7 +116156,11 @@
             "items": {
               "type": "string"
             },
-            "nullable": true
+            "nullable": true,
+            "example": [
+              "session1",
+              "session2"
+            ]
           }
         },
         "nullable": true
@@ -116334,7 +116342,6 @@
         ],
         "type": "string",
         "description": "Email verification result",
-        "example": "undeliverable",
         "x-ms-enum": {
           "name": "EmailVerifiedResponseDtoResult",
           "modelAsString": false,
@@ -116360,7 +116367,8 @@
               "name": "CatchAll"
             }
           ]
-        }
+        },
+        "example": "undeliverable"
       },
       "EmailVerifiedResponseDtoRisk": {
         "enum": [
@@ -116371,7 +116379,6 @@
         ],
         "type": "string",
         "description": "Risk level of email sending to bounce",
-        "example": "low",
         "x-ms-enum": {
           "name": "EmailVerifiedResponseDtoRisk",
           "modelAsString": false,
@@ -116393,7 +116400,8 @@
               "name": "Unknown"
             }
           ]
-        }
+        },
+        "example": "low"
       },
       "VerificationBodyDtoType": {
         "enum": [
@@ -116402,7 +116410,6 @@
         ],
         "type": "string",
         "description": "Email Verification type",
-        "example": "email",
         "x-ms-enum": {
           "name": "VerificationBodyDtoType",
           "modelAsString": false,
@@ -116416,7 +116423,8 @@
               "name": "Contact"
             }
           ]
-        }
+        },
+        "example": "email"
       },
       "EmailIsvValue20210728Version": {
         "enum": [
@@ -118976,7 +118984,6 @@
         ],
         "type": "string",
         "description": "The 2 letter country-code in which the business is present for which sub-account is created",
-        "example": "US",
         "x-ms-enum": {
           "name": "CreateLocationDtoCountry",
           "modelAsString": false,
@@ -119970,7 +119977,8 @@
               "name": "Zw"
             }
           ]
-        }
+        },
+        "example": "US"
       },
       "CreateLocationSuccessfulResponseDtoCountry": {
         "enum": [
@@ -120224,7 +120232,6 @@
         ],
         "type": "string",
         "description": "The country in which the business is present for which sub-account is created",
-        "example": "US",
         "x-ms-enum": {
           "name": "CreateLocationSuccessfulResponseDtoCountry",
           "modelAsString": false,
@@ -121218,7 +121225,8 @@
               "name": "Zw"
             }
           ]
-        }
+        },
+        "example": "US"
       },
       "UpdateLocationDtoCountry": {
         "enum": [
@@ -121472,7 +121480,6 @@
         ],
         "type": "string",
         "description": "The country in which the business is present for which sub-account is created",
-        "example": "US",
         "x-ms-enum": {
           "name": "UpdateLocationDtoCountry",
           "modelAsString": false,
@@ -122466,7 +122473,8 @@
               "name": "Zw"
             }
           ]
-        }
+        },
+        "example": "US"
       },
       "CustomFieldSchemaModel": {
         "enum": [
@@ -122475,7 +122483,6 @@
         ],
         "type": "string",
         "description": "Model of the custom field",
-        "example": "opportunity",
         "x-ms-enum": {
           "name": "CustomFieldSchemaModel",
           "modelAsString": false,
@@ -122489,7 +122496,8 @@
               "name": "Opportunity"
             }
           ]
-        }
+        },
+        "example": "opportunity"
       },
       "CreateCustomFieldsDtoModel": {
         "enum": [
@@ -122498,7 +122506,6 @@
         ],
         "type": "string",
         "description": "Model of the custom field you want to create",
-        "example": "opportunity",
         "x-ms-enum": {
           "name": "CreateCustomFieldsDtoModel",
           "modelAsString": false,
@@ -122512,7 +122519,8 @@
               "name": "Opportunity"
             }
           ]
-        }
+        },
+        "example": "opportunity"
       },
       "UpdateCustomFieldsDtoModel": {
         "enum": [
@@ -122521,7 +122529,6 @@
         ],
         "type": "string",
         "description": "Model of the custom field you want to update",
-        "example": "opportunity",
         "x-ms-enum": {
           "name": "UpdateCustomFieldsDtoModel",
           "modelAsString": false,
@@ -122535,7 +122542,8 @@
               "name": "Opportunity"
             }
           ]
-        }
+        },
+        "example": "opportunity"
       },
       "CustomRRulesOptionsIntervalType": {
         "enum": [
@@ -122546,7 +122554,6 @@
           "hourly"
         ],
         "type": "string",
-        "example": "monthly",
         "x-ms-enum": {
           "name": "CustomRRulesOptionsIntervalType",
           "modelAsString": false,
@@ -122572,7 +122579,8 @@
               "name": "Hourly"
             }
           ]
-        }
+        },
+        "example": "monthly"
       },
       "CustomRRulesOptionsDayOfWeek": {
         "enum": [
@@ -122585,7 +122593,6 @@
           "SU"
         ],
         "type": "string",
-        "example": "MO",
         "x-ms-enum": {
           "name": "CustomRRulesOptionsDayOfWeek",
           "modelAsString": false,
@@ -122619,7 +122626,8 @@
               "name": "Su"
             }
           ]
-        }
+        },
+        "example": "MO"
       },
       "LocationsValue20210728Version": {
         "enum": [
@@ -128350,6 +128358,8 @@
           }
         },
         "description": "Business Address",
+        "x-client-original-example": "9931 Beechwood, TX",
+        "x-client-example-repair": "used-property-examples",
         "example": {
           "addressLine1": "9931 Beechwood",
           "addressLine2": "Beechwood",
@@ -128357,9 +128367,7 @@
           "state": "TX",
           "countryCode": "US",
           "postalCode": "559-6993"
-        },
-        "x-client-original-example": "9931 Beechwood, TX",
-        "x-client-example-repair": "used-property-examples"
+        }
       },
       "LateFeesConfigurationDtoFrequency": {
         "required": [
@@ -131957,9 +131965,9 @@
           }
         ],
         "description": "Schedule Status",
-        "example": "draft",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "draft"
       },
       "DeleteInvoice400Response": {
         "type": "object",
@@ -132008,7 +132016,6 @@
         ],
         "type": "string",
         "description": "Price type of the item",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "InvoiceItemDtoType",
           "modelAsString": false,
@@ -132022,7 +132029,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "InvoicesDiscountDtoType": {
         "enum": [
@@ -132031,7 +132039,6 @@
         ],
         "type": "string",
         "description": "Discount type",
-        "example": "percentage",
         "x-ms-enum": {
           "name": "DiscountDtoType",
           "modelAsString": false,
@@ -132045,7 +132052,8 @@
               "name": "FixedValue"
             }
           ]
-        }
+        },
+        "example": "percentage"
       },
       "LateFeesFrequencyDtoInterval": {
         "enum": [
@@ -132058,7 +132066,6 @@
         ],
         "type": "string",
         "description": "Late fees interval",
-        "example": "day",
         "x-ms-enum": {
           "name": "LateFeesFrequencyDtoInterval",
           "modelAsString": false,
@@ -132088,7 +132095,8 @@
               "name": "OneTime"
             }
           ]
-        }
+        },
+        "example": "day"
       },
       "DayInterval": {
         "enum": [
@@ -132096,7 +132104,6 @@
         ],
         "type": "string",
         "description": "Late fees grace interval",
-        "example": "day",
         "x-ms-enum": {
           "name": "DayInterval",
           "modelAsString": false,
@@ -132106,14 +132113,14 @@
               "name": "Day"
             }
           ]
-        }
+        },
+        "example": "day"
       },
       "FixedValueType": {
         "enum": [
           "fixed"
         ],
         "type": "string",
-        "example": "fixed",
         "x-ms-enum": {
           "name": "FixedValueType",
           "modelAsString": false,
@@ -132123,7 +132130,8 @@
               "name": "FixedValue"
             }
           ]
-        }
+        },
+        "example": "fixed"
       },
       "LateFeesConfigurationDtoType": {
         "enum": [
@@ -132132,7 +132140,6 @@
         ],
         "type": "string",
         "description": "Late Fees Type",
-        "example": "fixed",
         "x-ms-enum": {
           "name": "LateFeesConfigurationDtoType",
           "modelAsString": false,
@@ -132146,7 +132153,8 @@
               "name": "Percentage"
             }
           ]
-        }
+        },
+        "example": "fixed"
       },
       "InvoicesLocationAltType": {
         "enum": [
@@ -132154,7 +132162,6 @@
         ],
         "type": "string",
         "description": "Alt Type",
-        "example": "location",
         "x-ms-enum": {
           "name": "LocationAltType",
           "modelAsString": false,
@@ -132164,7 +132171,8 @@
               "name": "Location"
             }
           ]
-        }
+        },
+        "example": "location"
       },
       "CustomRRuleOptionsDtoIntervalType": {
         "enum": [
@@ -132177,7 +132185,6 @@
           "secondly"
         ],
         "type": "string",
-        "example": "monthly",
         "x-ms-enum": {
           "name": "CustomRRuleOptionsDtoIntervalType",
           "modelAsString": false,
@@ -132211,7 +132218,8 @@
               "name": "Secondly"
             }
           ]
-        }
+        },
+        "example": "monthly"
       },
       "CustomRRuleOptionsDtoDayOfWeek": {
         "enum": [
@@ -132224,7 +132232,6 @@
           "su"
         ],
         "type": "string",
-        "example": "mo",
         "x-ms-enum": {
           "name": "CustomRRuleOptionsDtoDayOfWeek",
           "modelAsString": false,
@@ -132258,7 +132265,8 @@
               "name": "Su"
             }
           ]
-        }
+        },
+        "example": "mo"
       },
       "CustomRRuleOptionsDtoMonthOfYear": {
         "enum": [
@@ -132276,7 +132284,6 @@
           "dec"
         ],
         "type": "string",
-        "example": "jan",
         "x-ms-enum": {
           "name": "CustomRRuleOptionsDtoMonthOfYear",
           "modelAsString": false,
@@ -132330,7 +132337,8 @@
               "name": "Dec"
             }
           ]
-        }
+        },
+        "example": "jan"
       },
       "DefaultInvoiceResponseDtoStatus": {
         "enum": [
@@ -132343,7 +132351,6 @@
         ],
         "type": "string",
         "description": "Invoice Status",
-        "example": "draft",
         "x-ms-enum": {
           "name": "DefaultInvoiceResponseDtoStatus",
           "modelAsString": false,
@@ -132373,7 +132380,8 @@
               "name": "PartiallyPaid"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "PaymentScheduleDtoType": {
         "enum": [
@@ -132382,7 +132390,6 @@
         ],
         "type": "string",
         "description": "Payment schedule type",
-        "example": "percentage",
         "x-ms-enum": {
           "name": "PaymentScheduleDtoType",
           "modelAsString": false,
@@ -132396,7 +132403,8 @@
               "name": "Percentage"
             }
           ]
-        }
+        },
+        "example": "percentage"
       },
       "Text2PayDtoAction": {
         "enum": [
@@ -132405,7 +132413,6 @@
         ],
         "type": "string",
         "description": "create invoice in draft mode or send mode",
-        "example": "draft",
         "x-ms-enum": {
           "name": "Text2PayDtoAction",
           "modelAsString": false,
@@ -132419,7 +132426,8 @@
               "name": "Send"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "AddressCountryCode": {
         "enum": [
@@ -133674,7 +133682,6 @@
         ],
         "type": "string",
         "description": "Time condition for the reminder",
-        "example": "before",
         "x-ms-enum": {
           "name": "ReminderDtoReminderTime",
           "modelAsString": false,
@@ -133688,7 +133695,8 @@
               "name": "After"
             }
           ]
-        }
+        },
+        "example": "before"
       },
       "ReminderDtoIntervalType": {
         "enum": [
@@ -133702,7 +133710,6 @@
         ],
         "type": "string",
         "description": "Interval type for the reminder",
-        "example": "daily",
         "x-ms-enum": {
           "name": "ReminderDtoIntervalType",
           "modelAsString": false,
@@ -133736,7 +133743,8 @@
               "name": "Secondly"
             }
           ]
-        }
+        },
+        "example": "daily"
       },
       "ReminderDtoReminderInvoiceCondition": {
         "enum": [
@@ -133745,7 +133753,6 @@
         ],
         "type": "string",
         "description": "Condition for sending the reminder",
-        "example": "invoice_sent",
         "x-ms-enum": {
           "name": "ReminderDtoReminderInvoiceCondition",
           "modelAsString": false,
@@ -133759,7 +133766,8 @@
               "name": "InvoiceOverdue"
             }
           ]
-        }
+        },
+        "example": "invoice_sent"
       },
       "CreateInvoiceResponseDtoStatus": {
         "enum": [
@@ -133772,7 +133780,6 @@
         ],
         "type": "string",
         "description": "Invoice Status",
-        "example": "draft",
         "x-ms-enum": {
           "name": "CreateInvoiceResponseDtoStatus",
           "modelAsString": false,
@@ -133802,7 +133809,8 @@
               "name": "PartiallyPaid"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "GetInvoiceResponseDtoStatus": {
         "enum": [
@@ -133815,7 +133823,6 @@
         ],
         "type": "string",
         "description": "Invoice Status",
-        "example": "draft",
         "x-ms-enum": {
           "name": "GetInvoiceResponseDtoStatus",
           "modelAsString": false,
@@ -133845,7 +133852,8 @@
               "name": "PartiallyPaid"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "UpdateInvoiceResponseDtoStatus": {
         "enum": [
@@ -133858,7 +133866,6 @@
         ],
         "type": "string",
         "description": "Invoice Status",
-        "example": "draft",
         "x-ms-enum": {
           "name": "UpdateInvoiceResponseDtoStatus",
           "modelAsString": false,
@@ -133888,7 +133895,8 @@
               "name": "PartiallyPaid"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "DeleteInvoiceResponseDtoStatus": {
         "enum": [
@@ -133901,7 +133909,6 @@
         ],
         "type": "string",
         "description": "Invoice Status",
-        "example": "draft",
         "x-ms-enum": {
           "name": "DeleteInvoiceResponseDtoStatus",
           "modelAsString": false,
@@ -133931,7 +133938,8 @@
               "name": "PartiallyPaid"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "VoidInvoiceResponseDtoStatus": {
         "enum": [
@@ -133944,7 +133952,6 @@
         ],
         "type": "string",
         "description": "Invoice Status",
-        "example": "draft",
         "x-ms-enum": {
           "name": "VoidInvoiceResponseDtoStatus",
           "modelAsString": false,
@@ -133974,7 +133981,8 @@
               "name": "PartiallyPaid"
             }
           ]
-        }
+        },
+        "example": "draft"
       },
       "SendInvoiceDtoAction": {
         "enum": [
@@ -134017,7 +134025,6 @@
         ],
         "type": "string",
         "description": "manual payment method",
-        "example": "card",
         "x-ms-enum": {
           "name": "RecordPaymentDtoMode",
           "modelAsString": false,
@@ -134043,7 +134050,8 @@
               "name": "Other"
             }
           ]
-        }
+        },
+        "example": "card"
       },
       "EstimateLineItemDtoType": {
         "enum": [
@@ -134052,7 +134060,6 @@
         ],
         "type": "string",
         "description": "Price type of the item",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "EstimateLineItemDtoType",
           "modelAsString": false,
@@ -134066,7 +134073,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "SendEstimateDtoAction": {
         "enum": [
@@ -134106,7 +134114,6 @@
         ],
         "type": "string",
         "description": "Deposit date type",
-        "example": "estimate_accepted",
         "x-ms-enum": {
           "name": "PaymentScheduleDateConfigDtoDepositDateType",
           "modelAsString": false,
@@ -134120,7 +134127,8 @@
               "name": "Custom"
             }
           ]
-        }
+        },
+        "example": "estimate_accepted"
       },
       "PaymentScheduleDateConfigDtoScheduleDateType": {
         "enum": [
@@ -134129,7 +134137,6 @@
         ],
         "type": "string",
         "description": "Payment Schedule Date Type",
-        "example": "regular_interval",
         "x-ms-enum": {
           "name": "PaymentScheduleDateConfigDtoScheduleDateType",
           "modelAsString": false,
@@ -134143,7 +134150,8 @@
               "name": "Custom"
             }
           ]
-        }
+        },
+        "example": "regular_interval"
       },
       "PaymentScheduleConfigDtoType": {
         "enum": [
@@ -134152,7 +134160,6 @@
         ],
         "type": "string",
         "description": "Payment Schedule Type",
-        "example": "fixed",
         "x-ms-enum": {
           "name": "PaymentScheduleConfigDtoType",
           "modelAsString": false,
@@ -134166,7 +134173,8 @@
               "name": "Percentage"
             }
           ]
-        }
+        },
+        "example": "fixed"
       },
       "UpdateEstimateDtoEstimateStatus": {
         "enum": [
@@ -134180,7 +134188,6 @@
         ],
         "type": "string",
         "description": "Estimate Status",
-        "example": "sent",
         "x-ms-enum": {
           "name": "UpdateEstimateDtoEstimateStatus",
           "modelAsString": false,
@@ -134214,7 +134221,8 @@
               "name": "Viewed"
             }
           ]
-        }
+        },
+        "example": "sent"
       },
       "CreateInvoiceFromEstimateDtoVersion": {
         "enum": [
@@ -134223,7 +134231,6 @@
         ],
         "type": "string",
         "description": "Version of the update request",
-        "example": "v2",
         "x-ms-enum": {
           "name": "CreateInvoiceFromEstimateDtoVersion",
           "modelAsString": false,
@@ -134237,7 +134244,8 @@
               "name": "V2"
             }
           ]
-        }
+        },
+        "example": "v2"
       },
       "InvoicesValue20210728Version": {
         "enum": [
@@ -134262,7 +134270,6 @@
           "test"
         ],
         "type": "string",
-        "example": "live",
         "x-ms-enum": {
           "name": "ListInvoiceTemplatesPaymentModeParameter",
           "modelAsString": false,
@@ -134280,7 +134287,8 @@
               "name": "Test"
             }
           ]
-        }
+        },
+        "example": "live"
       },
       "ListInvoiceSchedulesPaymentModeParameter": {
         "enum": [
@@ -134289,7 +134297,6 @@
           "test"
         ],
         "type": "string",
-        "example": "live",
         "x-ms-enum": {
           "name": "ListInvoiceSchedulesPaymentModeParameter",
           "modelAsString": false,
@@ -134307,7 +134314,8 @@
               "name": "Test"
             }
           ]
-        }
+        },
+        "example": "live"
       },
       "ListEstimatesStatusParameter": {
         "enum": [
@@ -134320,7 +134328,6 @@
           "viewed"
         ],
         "type": "string",
-        "example": "sent",
         "x-ms-enum": {
           "name": "ListEstimatesStatusParameter",
           "modelAsString": false,
@@ -134354,7 +134361,8 @@
               "name": "Viewed"
             }
           ]
-        }
+        },
+        "example": "sent"
       },
       "ListInvoicesPaymentModeParameter": {
         "enum": [
@@ -134363,7 +134371,6 @@
           "test"
         ],
         "type": "string",
-        "example": "live",
         "x-ms-enum": {
           "name": "ListInvoicesPaymentModeParameter",
           "modelAsString": false,
@@ -134381,14 +134388,14 @@
               "name": "Test"
             }
           ]
-        }
+        },
+        "example": "live"
       },
       "IssueDateSortField": {
         "enum": [
           "issueDate"
         ],
         "type": "string",
-        "example": "issueDate",
         "x-ms-enum": {
           "name": "IssueDateSortField",
           "modelAsString": false,
@@ -134398,7 +134405,8 @@
               "name": "IssueDate"
             }
           ]
-        }
+        },
+        "example": "issueDate"
       },
       "InvoicesListInvoicesSortOrderParameter": {
         "enum": [
@@ -134406,7 +134414,6 @@
           "descend"
         ],
         "type": "string",
-        "example": "descend",
         "x-ms-enum": {
           "name": "ListInvoicesSortOrderParameter",
           "modelAsString": false,
@@ -134420,7 +134427,8 @@
               "name": "Descend"
             }
           ]
-        }
+        },
+        "example": "descend"
       },
       "BusinessDto": {
         "required": [
@@ -135883,7 +135891,6 @@
           "2021-07-28"
         ],
         "type": "string",
-        "example": "2021-07-28",
         "x-ms-enum": {
           "name": "Value20210728Version",
           "modelAsString": false,
@@ -135893,7 +135900,8 @@
               "name": "Value20210728"
             }
           ]
-        }
+        },
+        "example": "2021-07-28"
       },
       "CreateWhiteLabelIntegrationProviderDto": {
         "required": [
@@ -138852,9 +138860,9 @@
           }
         ],
         "description": "Meta content for the source of order.",
-        "example": "{ domain: \u0022app.gohighlevel.com\u0022, pageId:  \u0022rBVhyYhMsbxbO8ZqOcei\u0022, pageUrl:  \u0022/v2/preview/rBVhyYhMsbxbO8ZqOcei\u0022, stepId:   \u00225a772f62-3fbc-418b-af1b-be8929dd64c2\u0022}",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ domain: \u0022app.gohighlevel.com\u0022, pageId:  \u0022rBVhyYhMsbxbO8ZqOcei\u0022, pageUrl:  \u0022/v2/preview/rBVhyYhMsbxbO8ZqOcei\u0022, stepId:   \u00225a772f62-3fbc-418b-af1b-be8929dd64c2\u0022}"
       },
       "GetOrderResponseSchemaContactSnapshot": {
         "anyOf": [
@@ -138866,9 +138874,9 @@
           }
         ],
         "description": "Contact details of the order.",
-        "example": "{ last_name: \u0022Mcclain\u0022, type: \u0022lead\u0022, first_name_lower_case: \u0022rogan\u0022, email: \u0022anish\u002B11@gohighlevel.com\u0022, last_name_lower_case: \u0022mcclain\u0022, location_id: \u0022o6241QsiRwUIJHyjuhos\u0022, company_name: \u0022Jordan and Cox Trading\u0022}",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ last_name: \u0022Mcclain\u0022, type: \u0022lead\u0022, first_name_lower_case: \u0022rogan\u0022, email: \u0022anish\u002B11@gohighlevel.com\u0022, last_name_lower_case: \u0022mcclain\u0022, location_id: \u0022o6241QsiRwUIJHyjuhos\u0022, company_name: \u0022Jordan and Cox Trading\u0022}"
       },
       "GetOrderResponseSchemaCoupon": {
         "anyOf": [
@@ -138880,9 +138888,9 @@
           }
         ],
         "description": "Coupon details of the order.",
-        "example": "{ code: \u0022FEST10\u0022, _id: \u002263455e48901b43d4ef364a20\u0022 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ code: \u0022FEST10\u0022, _id: \u002263455e48901b43d4ef364a20\u0022 }"
       },
       "GetOrderResponseSchemaMeta": {
         "anyOf": [
@@ -138894,9 +138902,9 @@
           }
         ],
         "description": "Meta details of the order.",
-        "example": "{ couponSessionExpired: true }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ couponSessionExpired: true }"
       },
       "GetOrderResponseSchemaTaxCalculationProvider": {
         "anyOf": [
@@ -138908,9 +138916,9 @@
           }
         ],
         "description": "Provider name for automatic tax calculation",
-        "example": "taxjar",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "taxjar"
       },
       "TxnResponseSchemaStatus": {
         "anyOf": [
@@ -138922,9 +138930,9 @@
           }
         ],
         "description": "The status of the transaction (e.g., succeeded).",
-        "example": "succeeded",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "succeeded"
       },
       "TxnResponseSchemaEntitySourceMeta": {
         "anyOf": [
@@ -138936,9 +138944,9 @@
           }
         ],
         "description": "Meta content for the entity source of transaction.",
-        "example": "{ domain: \u0022app.gohighlevel.com\u0022, pageId:  \u0022rBVhyYhMsbxbO8ZqOcei\u0022, pageUrl:  \u0022/v2/preview/rBVhyYhMsbxbO8ZqOcei\u0022, stepId:   \u00225a772f62-3fbc-418b-af1b-be8929dd64c2\u0022}",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ domain: \u0022app.gohighlevel.com\u0022, pageId:  \u0022rBVhyYhMsbxbO8ZqOcei\u0022, pageUrl:  \u0022/v2/preview/rBVhyYhMsbxbO8ZqOcei\u0022, stepId:   \u00225a772f62-3fbc-418b-af1b-be8929dd64c2\u0022}"
       },
       "TxnResponseSchemaPaymentMethod": {
         "anyOf": [
@@ -138950,9 +138958,9 @@
           }
         ],
         "description": "Transaction payment method details.",
-        "example": "{ card: { \u0022brand\u0022: \u0022discover\u0022, \u0022last4\u0022: \u00220012\u0022 } }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ card: { \u0022brand\u0022: \u0022discover\u0022, \u0022last4\u0022: \u00220012\u0022 } }"
       },
       "GetTxnResponseSchemaContactSnapshot": {
         "anyOf": [
@@ -138964,9 +138972,9 @@
           }
         ],
         "description": "Contact details of the transaction.",
-        "example": "{ last_name: \u0022Mcclain\u0022, type: \u0022lead\u0022, first_name_lower_case: \u0022rogan\u0022, email: \u0022anish\u002B11@gohighlevel.com\u0022, last_name_lower_case: \u0022mcclain\u0022, location_id: \u0022o6241QsiRwUIJHyjuhos\u0022, company_name: \u0022Jordan and Cox Trading\u0022}",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ last_name: \u0022Mcclain\u0022, type: \u0022lead\u0022, first_name_lower_case: \u0022rogan\u0022, email: \u0022anish\u002B11@gohighlevel.com\u0022, last_name_lower_case: \u0022mcclain\u0022, location_id: \u0022o6241QsiRwUIJHyjuhos\u0022, company_name: \u0022Jordan and Cox Trading\u0022}"
       },
       "GetTxnResponseSchemaStatus": {
         "anyOf": [
@@ -138978,9 +138986,9 @@
           }
         ],
         "description": "Transaction status.",
-        "example": "succeeded",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "succeeded"
       },
       "GetTxnResponseSchemaChargeSnapshot": {
         "anyOf": [
@@ -138992,9 +139000,9 @@
           }
         ],
         "description": "Charge snapshot of transaction.",
-        "example": "{ id: \u0022in_1KGcXDCScnf89tZohCsmImwE\u0022, object: \u0022invoice\u0022, account_country: \u0022US\u0022,  account_name:  \u0022GHL-Testing\u0022 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ id: \u0022in_1KGcXDCScnf89tZohCsmImwE\u0022, object: \u0022invoice\u0022, account_country: \u0022US\u0022,  account_name:  \u0022GHL-Testing\u0022 }"
       },
       "GetTxnResponseSchemaPaymentProvider": {
         "anyOf": [
@@ -139006,9 +139014,9 @@
           }
         ],
         "description": "Payment provider details of the transaction.",
-        "example": "{ type: \u0022stripe\u0022, connectedAccount: { _id: \u0022612ca676b484b241fef9d962\u0022, accountId: \u0022acct_1Ihw53CScnf89tZo\u0022 } }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ type: \u0022stripe\u0022, connectedAccount: { _id: \u0022612ca676b484b241fef9d962\u0022, accountId: \u0022acct_1Ihw53CScnf89tZo\u0022 } }"
       },
       "GetTxnResponseSchemaMeta": {
         "anyOf": [
@@ -139020,9 +139028,9 @@
           }
         ],
         "description": "Meta details of the transaction.",
-        "example": "{ stepId: \u0022af7c731e-e36f-4152-bd1a-3f69a31d6d6d\u0022, pageId: \u0022A8ltotc2jZxurJba4e3Y\u0022, pageUrl: \u0022/v2/preview/A8ltotc2jZxurJba4e3Y\u0022 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ stepId: \u0022af7c731e-e36f-4152-bd1a-3f69a31d6d6d\u0022, pageId: \u0022A8ltotc2jZxurJba4e3Y\u0022, pageUrl: \u0022/v2/preview/A8ltotc2jZxurJba4e3Y\u0022 }"
       },
       "GetTxnResponseSchemaQboResponse": {
         "anyOf": [
@@ -139034,9 +139042,9 @@
           }
         ],
         "description": "Qbo details of the transaction.",
-        "example": "{ domain: \u0022QBO\u0022, sparse: false, Id: \u0022180\u0022, SyncToken: \u00220\u0022, TotalAmt: 25 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ domain: \u0022QBO\u0022, sparse: false, Id: \u0022180\u0022, SyncToken: \u00220\u0022, TotalAmt: 25 }"
       },
       "SubscriptionResponseSchemaStatus": {
         "anyOf": [
@@ -139048,9 +139056,9 @@
           }
         ],
         "description": "The status of the subscription (e.g., succeeded).",
-        "example": "active",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "active"
       },
       "SubscriptionResponseSchemaEntitySourceMeta": {
         "anyOf": [
@@ -139062,9 +139070,9 @@
           }
         ],
         "description": "Meta content for the entity source of subscription.",
-        "example": "{ domain: \u0022app.gohighlevel.com\u0022, pageId:  \u0022sxC4lNhFIavEnLZh5KhC\u0022, pageUrl:  \u0022/v2/preview/sxC4lNhFIavEnLZh5KhC\u0022, stepId: \u00227d303d1f-cb85-403d-b548-bf01de5c7bb0\u0022 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ domain: \u0022app.gohighlevel.com\u0022, pageId:  \u0022sxC4lNhFIavEnLZh5KhC\u0022, pageUrl:  \u0022/v2/preview/sxC4lNhFIavEnLZh5KhC\u0022, stepId: \u00227d303d1f-cb85-403d-b548-bf01de5c7bb0\u0022 }"
       },
       "GetSubscriptionResponseSchemaAltType": {
         "anyOf": [
@@ -139076,9 +139084,9 @@
           }
         ],
         "description": "AltType is the type of identifier.",
-        "example": "location",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "location"
       },
       "GetSubscriptionResponseSchemaContactSnapshot": {
         "anyOf": [
@@ -139090,9 +139098,9 @@
           }
         ],
         "description": "Contact details of the subscriber.",
-        "example": "{ last_name: \u0022Mcclain\u0022, type: \u0022lead\u0022, first_name_lower_case: \u0022rogan\u0022, email: \u0022anish\u002B11@gohighlevel.com\u0022, last_name_lower_case: \u0022mcclain\u0022, location_id: \u0022o6241QsiRwUIJHyjuhos\u0022, company_name: \u0022Jordan and Cox Trading\u0022}",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ last_name: \u0022Mcclain\u0022, type: \u0022lead\u0022, first_name_lower_case: \u0022rogan\u0022, email: \u0022anish\u002B11@gohighlevel.com\u0022, last_name_lower_case: \u0022mcclain\u0022, location_id: \u0022o6241QsiRwUIJHyjuhos\u0022, company_name: \u0022Jordan and Cox Trading\u0022}"
       },
       "GetSubscriptionResponseSchemaCoupon": {
         "anyOf": [
@@ -139104,9 +139112,9 @@
           }
         ],
         "description": "Coupon details of the subscription.",
-        "example": "{ _id: \u00226374c6926d119a393fe1e556\u0022, usageCount: 5260, altId: \u0022jVFIxsMY19D94nOSIOEO\u0022, altType: \u0022location\u0022, name: \u0022FREE-100%\u0022, code: \u0022FREE100\u0022, discountType: \u0022percentage\u0022, discountValue: 100 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ _id: \u00226374c6926d119a393fe1e556\u0022, usageCount: 5260, altId: \u0022jVFIxsMY19D94nOSIOEO\u0022, altType: \u0022location\u0022, name: \u0022FREE-100%\u0022, code: \u0022FREE100\u0022, discountType: \u0022percentage\u0022, discountValue: 100 }"
       },
       "GetSubscriptionResponseSchemaStatus": {
         "anyOf": [
@@ -139118,9 +139126,9 @@
           }
         ],
         "description": "Subscription status.",
-        "example": "active",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "active"
       },
       "GetSubscriptionResponseSchemaSubscriptionSnapshot": {
         "anyOf": [
@@ -139132,9 +139140,9 @@
           }
         ],
         "description": "Snapshot of subscription.",
-        "example": "{ status: \u0022ACTIVE\u0022, status_update_time: \u00222022-08-16T11:06:53Z\u0022, id: \u0022I-0UE609H8E43P\u0022, plan_id: \u0022P-82K11750F0313430KMLRGE6Y\u0022, start_time: \u00222022-08-16T11:05:31Z\u0022, quantity: 1 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ status: \u0022ACTIVE\u0022, status_update_time: \u00222022-08-16T11:06:53Z\u0022, id: \u0022I-0UE609H8E43P\u0022, plan_id: \u0022P-82K11750F0313430KMLRGE6Y\u0022, start_time: \u00222022-08-16T11:05:31Z\u0022, quantity: 1 }"
       },
       "GetSubscriptionResponseSchemaPaymentProvider": {
         "anyOf": [
@@ -139146,9 +139154,9 @@
           }
         ],
         "description": "Payment provider details for the subscription.",
-        "example": "{ type: \u0022paypal\u0022, connectedAccount: { _id: \u002264410debdc8f3b0503523abb\u0022, merchantClientId: \u0022AeXtjrxdgsJiCPwQt5jML5pH-0mwmLs-tH7ub4Uo3IrDKvRl34FvJy8niI6E1wmS_pryIRdNllyVl58b\u0022 } }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ type: \u0022paypal\u0022, connectedAccount: { _id: \u002264410debdc8f3b0503523abb\u0022, merchantClientId: \u0022AeXtjrxdgsJiCPwQt5jML5pH-0mwmLs-tH7ub4Uo3IrDKvRl34FvJy8niI6E1wmS_pryIRdNllyVl58b\u0022 } }"
       },
       "GetSubscriptionResponseSchemaMeta": {
         "anyOf": [
@@ -139160,9 +139168,9 @@
           }
         ],
         "description": "Meta details of the subscription.",
-        "example": "{ collection: \u0022transactionsv2\u0022, id: \u00226320652f0f664b6632006920\u0022 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ collection: \u0022transactionsv2\u0022, id: \u00226320652f0f664b6632006920\u0022 }"
       },
       "GetSubscriptionResponseSchemaAutoPayment": {
         "anyOf": [
@@ -139174,9 +139182,9 @@
           }
         ],
         "description": "Auto payment details of the subscription.",
-        "example": "{ customerId: \u0022908879612\u0022, paymentMethodId: \u0022908646635\u0022 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ customerId: \u0022908879612\u0022, paymentMethodId: \u0022908646635\u0022 }"
       },
       "GetSubscriptionResponseSchemaRecurringProduct": {
         "anyOf": [
@@ -139188,9 +139196,9 @@
           }
         ],
         "description": "Recurring product details of the subscription.",
-        "example": "{ locationId: \u0022Z4Bxl8J4SaPEPLq9IQ8g\u0022, funnel: \u0022bQHJWKcyjiKjk4BHv91g\u0022, step: \u00222281a993-8a75-4b48-9912-571f29c99a74\u0022, name: \u0022Sofa Set\u0022 }",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ locationId: \u0022Z4Bxl8J4SaPEPLq9IQ8g\u0022, funnel: \u0022bQHJWKcyjiKjk4BHv91g\u0022, step: \u00222281a993-8a75-4b48-9912-571f29c99a74\u0022, name: \u0022Sofa Set\u0022 }"
       },
       "ConnectCustomProvidersResponseSchemaPaymentProvider": {
         "anyOf": [
@@ -139202,9 +139210,9 @@
           }
         ],
         "description": "Payment provider details.",
-        "example": "{ live: { liveMode: true }, test: { liveMode: false, apiKey: \u0022y5ZQxryRFXZHvUJZdLXXXXXX\u0022, publishableKey: \u0022rzp_test_zPRoVMLOa0A9wo\u0022 }}",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "{ live: { liveMode: true }, test: { liveMode: false, apiKey: \u0022y5ZQxryRFXZHvUJZdLXXXXXX\u0022, publishableKey: \u0022rzp_test_zPRoVMLOa0A9wo\u0022 }}"
       },
       "PaymentsLocationAltType": {
         "enum": [
@@ -139212,7 +139220,6 @@
         ],
         "type": "string",
         "description": "Alt Type",
-        "example": "location",
         "x-ms-enum": {
           "name": "LocationAltType",
           "modelAsString": false,
@@ -139222,7 +139229,8 @@
               "name": "Location"
             }
           ]
-        }
+        },
+        "example": "location"
       },
       "CreateWhiteLabelIntegrationProviderDtoProvider": {
         "enum": [
@@ -139231,10 +139239,6 @@
         ],
         "type": "string",
         "description": "The type of payment provider associated with the integration provider.",
-        "example": {
-          "AUTHORIZE_NET": "authorize-net",
-          "NMI": "nmi"
-        },
         "x-ms-enum": {
           "name": "CreateWhiteLabelIntegrationProviderDtoProvider",
           "modelAsString": false,
@@ -139248,6 +139252,10 @@
               "name": "Nmi"
             }
           ]
+        },
+        "example": {
+          "AUTHORIZE_NET": "authorize-net",
+          "NMI": "nmi"
         }
       },
       "PaymentsOrderSourceType": {
@@ -139449,7 +139457,6 @@
           "other"
         ],
         "type": "string",
-        "example": "mastercard",
         "x-ms-enum": {
           "name": "CardDtoType",
           "modelAsString": false,
@@ -139467,7 +139474,8 @@
               "name": "Other"
             }
           ]
-        }
+        },
+        "example": "mastercard"
       },
       "PostRecordOrderPaymentBodyMode": {
         "enum": [
@@ -139479,7 +139487,6 @@
         ],
         "type": "string",
         "description": "manual payment method",
-        "example": "card",
         "x-ms-enum": {
           "name": "PostRecordOrderPaymentBodyMode",
           "modelAsString": false,
@@ -139505,7 +139512,8 @@
               "name": "Other"
             }
           ]
-        }
+        },
+        "example": "card"
       },
       "PaymentsRecurringDtoInterval": {
         "enum": [
@@ -139516,7 +139524,6 @@
         ],
         "type": "string",
         "description": "The interval at which the recurring event occurs.",
-        "example": "day",
         "x-ms-enum": {
           "name": "RecurringDtoInterval",
           "modelAsString": false,
@@ -139538,7 +139545,8 @@
               "name": "Year"
             }
           ]
-        }
+        },
+        "example": "day"
       },
       "PaymentsDefaultPriceResponseDtoType": {
         "enum": [
@@ -139547,7 +139555,6 @@
         ],
         "type": "string",
         "description": "The type of the price (e.g., one_time).",
-        "example": "one_time",
         "x-ms-enum": {
           "name": "DefaultPriceResponseDtoType",
           "modelAsString": false,
@@ -139561,7 +139568,8 @@
               "name": "Recurring"
             }
           ]
-        }
+        },
+        "example": "one_time"
       },
       "PaymentsCustomRRuleOptionsDtoIntervalType": {
         "enum": [
@@ -139574,7 +139582,6 @@
           "secondly"
         ],
         "type": "string",
-        "example": "monthly",
         "x-ms-enum": {
           "name": "CustomRRuleOptionsDtoIntervalType",
           "modelAsString": false,
@@ -139608,7 +139615,8 @@
               "name": "Secondly"
             }
           ]
-        }
+        },
+        "example": "monthly"
       },
       "PaymentsCustomRRuleOptionsDtoDayOfWeek": {
         "enum": [
@@ -139621,7 +139629,6 @@
           "su"
         ],
         "type": "string",
-        "example": "mo",
         "x-ms-enum": {
           "name": "CustomRRuleOptionsDtoDayOfWeek",
           "modelAsString": false,
@@ -139655,7 +139662,8 @@
               "name": "Su"
             }
           ]
-        }
+        },
+        "example": "mo"
       },
       "PaymentsCustomRRuleOptionsDtoMonthOfYear": {
         "enum": [
@@ -139673,7 +139681,6 @@
           "dec"
         ],
         "type": "string",
-        "example": "jan",
         "x-ms-enum": {
           "name": "CustomRRuleOptionsDtoMonthOfYear",
           "modelAsString": false,
@@ -139727,7 +139734,8 @@
               "name": "Dec"
             }
           ]
-        }
+        },
+        "example": "jan"
       },
       "ApplyToFuturePaymentsConfigDtoType": {
         "enum": [
@@ -139736,7 +139744,6 @@
         ],
         "type": "string",
         "description": "Type of future payments configuration",
-        "example": "fixed",
         "x-ms-enum": {
           "name": "ApplyToFuturePaymentsConfigDtoType",
           "modelAsString": false,
@@ -139750,7 +139757,8 @@
               "name": "FixedValue"
             }
           ]
-        }
+        },
+        "example": "fixed"
       },
       "CouponDtoDiscountType": {
         "enum": [
@@ -139759,7 +139767,6 @@
         ],
         "type": "string",
         "description": "Type of discount (percentage or amount)",
-        "example": "percentage",
         "x-ms-enum": {
           "name": "CouponDtoDiscountType",
           "modelAsString": false,
@@ -139773,7 +139780,8 @@
               "name": "Amount"
             }
           ]
-        }
+        },
+        "example": "percentage"
       },
       "CouponDtoStatus": {
         "enum": [
@@ -139783,7 +139791,6 @@
         ],
         "type": "string",
         "description": "Current status of the coupon",
-        "example": "scheduled",
         "x-ms-enum": {
           "name": "CouponDtoStatus",
           "modelAsString": false,
@@ -139801,7 +139808,8 @@
               "name": "Expired"
             }
           ]
-        }
+        },
+        "example": "scheduled"
       },
       "ApplyToFuturePaymentsConfigType": {
         "enum": [
@@ -139810,7 +139818,6 @@
         ],
         "type": "string",
         "description": "Type of the config",
-        "example": "forever | fixed",
         "x-ms-enum": {
           "name": "ApplyToFuturePaymentsConfigType",
           "modelAsString": false,
@@ -139824,7 +139831,8 @@
               "name": "FixedValue"
             }
           ]
-        }
+        },
+        "example": "forever | fixed"
       },
       "MonthsDurationType": {
         "enum": [
@@ -139832,7 +139840,6 @@
         ],
         "type": "string",
         "description": "Type of the duration",
-        "example": "months",
         "x-ms-enum": {
           "name": "MonthsDurationType",
           "modelAsString": false,
@@ -139842,7 +139849,8 @@
               "name": "Months"
             }
           ]
-        }
+        },
+        "example": "months"
       },
       "CreateCouponParamsDiscountType": {
         "enum": [
@@ -139851,7 +139859,6 @@
         ],
         "type": "string",
         "description": "Discount Type",
-        "example": "amount",
         "x-ms-enum": {
           "name": "CreateCouponParamsDiscountType",
           "modelAsString": false,
@@ -139865,7 +139872,8 @@
               "name": "Amount"
             }
           ]
-        }
+        },
+        "example": "amount"
       },
       "CreateCouponResponseDtoDiscountType": {
         "enum": [
@@ -139874,7 +139882,6 @@
         ],
         "type": "string",
         "description": "Type of discount (percentage or amount)",
-        "example": "percentage",
         "x-ms-enum": {
           "name": "CreateCouponResponseDtoDiscountType",
           "modelAsString": false,
@@ -139888,7 +139895,8 @@
               "name": "Amount"
             }
           ]
-        }
+        },
+        "example": "percentage"
       },
       "CreateCouponResponseDtoStatus": {
         "enum": [
@@ -139898,7 +139906,6 @@
         ],
         "type": "string",
         "description": "Current status of the coupon",
-        "example": "scheduled",
         "x-ms-enum": {
           "name": "CreateCouponResponseDtoStatus",
           "modelAsString": false,
@@ -139916,7 +139923,8 @@
               "name": "Expired"
             }
           ]
-        }
+        },
+        "example": "scheduled"
       },
       "UpdateCouponParamsDiscountType": {
         "enum": [
@@ -139925,7 +139933,6 @@
         ],
         "type": "string",
         "description": "Discount Type",
-        "example": "amount",
         "x-ms-enum": {
           "name": "UpdateCouponParamsDiscountType",
           "modelAsString": false,
@@ -139939,7 +139946,8 @@
               "name": "Amount"
             }
           ]
-        }
+        },
+        "example": "amount"
       },
       "PaymentsValue20210728Version": {
         "enum": [
@@ -139965,7 +139973,6 @@
           "partially_paid"
         ],
         "type": "string",
-        "example": "unpaid",
         "x-ms-enum": {
           "name": "ListOrdersPaymentStatusParameter",
           "modelAsString": false,
@@ -139987,7 +139994,8 @@
               "name": "PartiallyPaid"
             }
           ]
-        }
+        },
+        "example": "unpaid"
       },
       "ListCouponsStatusParameter": {
         "enum": [
@@ -139996,7 +140004,6 @@
           "expired"
         ],
         "type": "string",
-        "example": "active",
         "x-ms-enum": {
           "name": "ListCouponsStatusParameter",
           "modelAsString": false,
@@ -140014,7 +140021,8 @@
               "name": "Expired"
             }
           ]
-        }
+        },
+        "example": "active"
       },
       "VoiceAiLanguage": {
         "enum": [
@@ -142034,7 +142042,6 @@
         ],
         "type": "string",
         "description": "Type of action",
-        "example": "CALL_TRANSFER",
         "x-ms-enum": {
           "name": "AgentActionResponseDtoActionType",
           "modelAsString": false,
@@ -142072,7 +142079,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "CALL_TRANSFER"
       },
       "NumberTransferToType": {
         "enum": [
@@ -142080,7 +142088,6 @@
         ],
         "type": "string",
         "description": "Type of transfer destination (currently only \u0022number\u0022 is supported)",
-        "example": "number",
         "x-ms-enum": {
           "name": "NumberTransferToType",
           "modelAsString": false,
@@ -142090,7 +142097,8 @@
               "name": "Number"
             }
           ]
-        }
+        },
+        "example": "number"
       },
       "CustomActionApiDetailsDtoMethod": {
         "enum": [
@@ -142099,7 +142107,6 @@
         ],
         "type": "string",
         "description": "HTTP method",
-        "example": "GET",
         "x-ms-enum": {
           "name": "CustomActionApiDetailsDtoMethod",
           "modelAsString": false,
@@ -142113,7 +142120,8 @@
               "name": "Get"
             }
           ]
-        }
+        },
+        "example": "GET"
       },
       "CallActionSchemaActionType": {
         "enum": [
@@ -142128,7 +142136,6 @@
         ],
         "type": "string",
         "description": "Action type",
-        "example": "SMS",
         "x-ms-enum": {
           "name": "CallActionSchemaActionType",
           "modelAsString": false,
@@ -142166,7 +142173,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "SMS"
       },
       "CreateSingleActionDtoActionType": {
         "enum": [
@@ -142181,7 +142189,6 @@
         ],
         "type": "string",
         "description": "Type of action",
-        "example": "CALL_TRANSFER",
         "x-ms-enum": {
           "name": "CreateSingleActionDtoActionType",
           "modelAsString": false,
@@ -142219,7 +142226,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "CALL_TRANSFER"
       },
       "CreateActionResponseDtoActionType": {
         "enum": [
@@ -142234,7 +142242,6 @@
         ],
         "type": "string",
         "description": "Type of action",
-        "example": "CALL_TRANSFER",
         "x-ms-enum": {
           "name": "CreateActionResponseDtoActionType",
           "modelAsString": false,
@@ -142272,7 +142279,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "CALL_TRANSFER"
       },
       "UpdateSingleActionDtoActionType": {
         "enum": [
@@ -142287,7 +142295,6 @@
         ],
         "type": "string",
         "description": "Type of action",
-        "example": "CALL_TRANSFER",
         "x-ms-enum": {
           "name": "UpdateSingleActionDtoActionType",
           "modelAsString": false,
@@ -142325,7 +142332,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "CALL_TRANSFER"
       },
       "UpdateActionResponseDtoActionType": {
         "enum": [
@@ -142340,7 +142348,6 @@
         ],
         "type": "string",
         "description": "Type of action",
-        "example": "CALL_TRANSFER",
         "x-ms-enum": {
           "name": "UpdateActionResponseDtoActionType",
           "modelAsString": false,
@@ -142378,7 +142385,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "CALL_TRANSFER"
       },
       "GetActionResponseDtoActionType": {
         "enum": [
@@ -142393,7 +142401,6 @@
         ],
         "type": "string",
         "description": "Type of action",
-        "example": "CALL_TRANSFER",
         "x-ms-enum": {
           "name": "GetActionResponseDtoActionType",
           "modelAsString": false,
@@ -142431,7 +142438,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "CALL_TRANSFER"
       },
       "VoiceAiValue20210415Version": {
         "enum": [
@@ -142482,7 +142490,6 @@
           "KNOWLEDGE_BASE"
         ],
         "type": "string",
-        "example": "SMS,CALL_TRANSFER,WORKFLOW_TRIGGER",
         "x-ms-enum": {
           "name": "GetCallLogsActionTypeParameter",
           "modelAsString": false,
@@ -142520,7 +142527,8 @@
               "name": "KnowledgeBase"
             }
           ]
-        }
+        },
+        "example": "SMS,CALL_TRANSFER,WORKFLOW_TRIGGER"
       },
       "GetCallLogsSortByParameter": {
         "enum": [
@@ -142757,7 +142765,6 @@
         ],
         "type": "string",
         "description": "Type of share link to generate",
-        "example": "permanent_link",
         "x-ms-enum": {
           "name": "CreateSnapshotShareLinkRequestDtoShareType",
           "modelAsString": false,
@@ -142779,7 +142786,8 @@
               "name": "LocationLink"
             }
           ]
-        }
+        },
+        "example": "permanent_link"
       },
       "SnapshotsValue20210728Version": {
         "enum": [
@@ -144535,9 +144543,9 @@
           }
         ],
         "description": "Type of message being sent",
-        "example": "Email",
         "x-client-original-type": "object",
-        "x-client-example-repair": "preserved-object-and-scalar-shapes"
+        "x-client-example-repair": "preserved-object-and-scalar-shapes",
+        "example": "Email"
       },
       "ConversationSchemaLastMessageType": {
         "enum": [
@@ -144586,7 +144594,6 @@
         ],
         "type": "string",
         "description": "Channel/type of the most recent message (SMS, Email, Call, etc)",
-        "example": "TYPE_SMS",
         "x-ms-enum": {
           "name": "ConversationSchemaLastMessageType",
           "modelAsString": false,
@@ -144760,7 +144767,8 @@
               "name": "TypeSmsReaction"
             }
           ]
-        }
+        },
+        "example": "TYPE_SMS"
       },
       "ConversationSchemaType": {
         "enum": [
@@ -144772,7 +144780,6 @@
         ],
         "type": "string",
         "description": "Primary channel/type of the conversation (Phone, Email, etc)",
-        "example": "TYPE_PHONE",
         "x-ms-enum": {
           "name": "ConversationSchemaType",
           "modelAsString": false,
@@ -144798,7 +144805,8 @@
               "name": "TypeGroupSms"
             }
           ]
-        }
+        },
+        "example": "TYPE_PHONE"
       },
       "ConversationDtoLastMessageType": {
         "enum": [
@@ -144847,7 +144855,6 @@
         ],
         "type": "string",
         "description": "Type of the last message sent/received in the conversation.",
-        "example": "TYPE_CALL",
         "x-ms-enum": {
           "name": "ConversationDtoLastMessageType",
           "modelAsString": false,
@@ -145021,7 +145028,8 @@
               "name": "TypeSmsReaction"
             }
           ]
-        }
+        },
+        "example": "TYPE_CALL"
       },
       "CreateCustomSubtypeDtoChannel": {
         "enum": [
@@ -145030,7 +145038,6 @@
         ],
         "type": "string",
         "description": "Communication channel",
-        "example": "email",
         "x-ms-enum": {
           "name": "CreateCustomSubtypeDtoChannel",
           "modelAsString": false,
@@ -145044,7 +145051,8 @@
               "name": "Sms"
             }
           ]
-        }
+        },
+        "example": "email"
       },
       "SubscriptionActionDtoType": {
         "enum": [
@@ -145054,7 +145062,6 @@
         ],
         "type": "string",
         "description": "Type of subscription action",
-        "example": "custom",
         "x-ms-enum": {
           "name": "SubscriptionActionDtoType",
           "modelAsString": false,
@@ -145072,7 +145079,8 @@
               "name": "ResubAll"
             }
           ]
-        }
+        },
+        "example": "custom"
       },
       "OneOnOneSubtypeName": {
         "enum": [
@@ -145080,7 +145088,6 @@
         ],
         "type": "string",
         "description": "Subscription type name (required for default types: \u0022One on One\u0022)",
-        "example": "One on One",
         "x-ms-enum": {
           "name": "OneOnOneSubtypeName",
           "modelAsString": false,
@@ -145090,7 +145097,8 @@
               "name": "OneOnOne"
             }
           ]
-        }
+        },
+        "example": "One on One"
       },
       "SubscriptionActionDtoSubtypeStatus": {
         "enum": [
@@ -145099,7 +145107,6 @@
         ],
         "type": "string",
         "description": "Subscription status",
-        "example": "unsubscribed",
         "x-ms-enum": {
           "name": "SubscriptionActionDtoSubtypeStatus",
           "modelAsString": false,
@@ -145113,7 +145120,8 @@
               "name": "Unsubscribed"
             }
           ]
-        }
+        },
+        "example": "unsubscribed"
       },
       "GetEmailMessageResponseDtoDirection": {
         "enum": [
@@ -145242,7 +145250,6 @@
         ],
         "type": "string",
         "description": "Call status - can be pending, completed, answered, busy, no-answer, failed, canceled, or voicemail",
-        "example": "completed",
         "x-ms-enum": {
           "name": "MessageMetaCallStatus",
           "modelAsString": false,
@@ -145280,7 +145287,8 @@
               "name": "Voicemail"
             }
           ]
-        }
+        },
+        "example": "completed"
       },
       "GetMessageResponseDtoMessageType": {
         "enum": [
@@ -145329,7 +145337,6 @@
         ],
         "type": "string",
         "description": "Type of the message as a string",
-        "example": "SMS",
         "x-ms-enum": {
           "name": "GetMessageResponseDtoMessageType",
           "modelAsString": false,
@@ -145503,7 +145510,8 @@
               "name": "TypeSmsReaction"
             }
           ]
-        }
+        },
+        "example": "SMS"
       },
       "GetMessageResponseDtoDirection": {
         "enum": [
@@ -145648,7 +145656,6 @@
         ],
         "type": "string",
         "description": "Type of message being sent",
-        "example": "Email",
         "x-ms-enum": {
           "name": "SendMessageBodyDtoType",
           "modelAsString": false,
@@ -145678,7 +145685,8 @@
               "name": "Tiktok"
             }
           ]
-        }
+        },
+        "example": "Email"
       },
       "SendMessageBodyDtoEmailReplyMode": {
         "enum": [
@@ -145687,7 +145695,6 @@
         ],
         "type": "string",
         "description": "Mode for email replies",
-        "example": "reply_all",
         "x-ms-enum": {
           "name": "SendMessageBodyDtoEmailReplyMode",
           "modelAsString": false,
@@ -145701,7 +145708,8 @@
               "name": "ReplyAll"
             }
           ]
-        }
+        },
+        "example": "reply_all"
       },
       "SendMessageBodyDtoStatus": {
         "enum": [
@@ -145712,7 +145720,6 @@
         ],
         "type": "string",
         "description": "Message status",
-        "example": "delivered",
         "x-ms-enum": {
           "name": "SendMessageBodyDtoStatus",
           "modelAsString": false,
@@ -145734,7 +145741,8 @@
               "name": "Read"
             }
           ]
-        }
+        },
+        "example": "delivered"
       },
       "SendMessageBodyDtoOptimizationPeriod": {
         "enum": [
@@ -145744,7 +145752,6 @@
         ],
         "type": "string",
         "description": "Optimization period in hours (24h, 48h, or 72h)",
-        "example": "24h",
         "x-ms-enum": {
           "name": "SendMessageBodyDtoOptimizationPeriod",
           "modelAsString": false,
@@ -145762,7 +145769,8 @@
               "name": "Value72H"
             }
           ]
-        }
+        },
+        "example": "24h"
       },
       "SendMessageResponseDtoStatus": {
         "enum": [
@@ -145773,7 +145781,6 @@
         ],
         "type": "string",
         "description": "Message status",
-        "example": "delivered",
         "x-ms-enum": {
           "name": "SendMessageResponseDtoStatus",
           "modelAsString": false,
@@ -145795,7 +145802,8 @@
               "name": "Read"
             }
           ]
-        }
+        },
+        "example": "delivered"
       },
       "CallDataDtoStatus": {
         "enum": [
@@ -145810,7 +145818,6 @@
         ],
         "type": "string",
         "description": "Call status",
-        "example": "completed",
         "x-ms-enum": {
           "name": "CallDataDtoStatus",
           "modelAsString": false,
@@ -145848,7 +145855,8 @@
               "name": "Voicemail"
             }
           ]
-        }
+        },
+        "example": "completed"
       },
       "ProcessMessageBodyDtoType": {
         "enum": [
@@ -145872,7 +145880,6 @@
         ],
         "type": "string",
         "description": "Message Type",
-        "example": "SMS",
         "x-ms-enum": {
           "name": "ProcessMessageBodyDtoType",
           "modelAsString": false,
@@ -145926,7 +145933,8 @@
               "name": "FormSubmission"
             }
           ]
-        }
+        },
+        "example": "SMS"
       },
       "CallType": {
         "enum": [
@@ -145955,7 +145963,6 @@
         ],
         "type": "string",
         "description": "Message status",
-        "example": "read",
         "x-ms-enum": {
           "name": "UpdateMessageStatusDtoStatus",
           "modelAsString": false,
@@ -145977,7 +145984,8 @@
               "name": "Read"
             }
           ]
-        }
+        },
+        "example": "read"
       },
       "ConversationsValue20210415Version": {
         "enum": [
@@ -146001,7 +146009,6 @@
           "desc"
         ],
         "type": "string",
-        "example": "asc",
         "x-ms-enum": {
           "name": "SearchConversationSortParameter",
           "modelAsString": false,
@@ -146015,7 +146022,8 @@
               "name": "Desc"
             }
           ]
-        }
+        },
+        "example": "asc"
       },
       "SearchConversationLastMessageTypeParameter": {
         "enum": [
@@ -146063,7 +146071,6 @@
           "TYPE_SMS_REACTION"
         ],
         "type": "string",
-        "example": "TYPE_SMS",
         "x-ms-enum": {
           "name": "SearchConversationLastMessageTypeParameter",
           "modelAsString": false,
@@ -146237,7 +146244,8 @@
               "name": "TypeSmsReaction"
             }
           ]
-        }
+        },
+        "example": "TYPE_SMS"
       },
       "SearchConversationLastMessageActionParameter": {
         "enum": [
@@ -146245,7 +146253,6 @@
           "manual"
         ],
         "type": "string",
-        "example": "manual",
         "x-ms-enum": {
           "name": "SearchConversationLastMessageActionParameter",
           "modelAsString": false,
@@ -146259,7 +146266,8 @@
               "name": "Manual"
             }
           ]
-        }
+        },
+        "example": "manual"
       },
       "SearchConversationLastMessageDirectionParameter": {
         "enum": [
@@ -146267,7 +146275,6 @@
           "outbound"
         ],
         "type": "string",
-        "example": "inbound",
         "x-ms-enum": {
           "name": "SearchConversationLastMessageDirectionParameter",
           "modelAsString": false,
@@ -146281,7 +146288,8 @@
               "name": "Outbound"
             }
           ]
-        }
+        },
+        "example": "inbound"
       },
       "SearchConversationStatusParameter": {
         "enum": [
@@ -146292,7 +146300,6 @@
           "recents"
         ],
         "type": "string",
-        "example": "all",
         "x-ms-enum": {
           "name": "SearchConversationStatusParameter",
           "modelAsString": false,
@@ -146318,7 +146325,8 @@
               "name": "Recents"
             }
           ]
-        }
+        },
+        "example": "all"
       },
       "SearchConversationSortByParameter": {
         "enum": [
@@ -146329,7 +146337,6 @@
           "due_at"
         ],
         "type": "string",
-        "example": "last_message_date",
         "x-ms-enum": {
           "name": "SearchConversationSortByParameter",
           "modelAsString": false,
@@ -146355,7 +146362,8 @@
               "name": "DueAt"
             }
           ]
-        }
+        },
+        "example": "last_message_date"
       },
       "ExportMessagesByLocationSortByParameter": {
         "enum": [
@@ -146443,7 +146451,6 @@
           "TYPE_FORM_SUBMISSION"
         ],
         "type": "string",
-        "example": "TYPE_SMS,TYPE_CALL",
         "x-ms-enum": {
           "name": "GetMessagesTypeParameter",
           "modelAsString": false,
@@ -146525,7 +146532,8 @@
               "name": "TypeFormSubmission"
             }
           ]
-        }
+        },
+        "example": "TYPE_SMS,TYPE_CALL"
       },
       "MediasUpdateMediaObject200Response": {
         "example": {
@@ -146533,8 +146541,22 @@
           "traceId": "33a641a2-c4a6-4123-aa82-c5b84f1a14ee"
         }
       },
-      "MediasBulkUpdateMediaObjects200Response": {},
-      "MediasBulkDeleteMediaObjects200Response": {},
+      "MediasBulkUpdateMediaObjects200Response": {
+        "example": [
+          {
+            "updated": true,
+            "id": "686f9817f0d3165be9fbcef6"
+          }
+        ]
+      },
+      "MediasBulkDeleteMediaObjects200Response": {
+        "example": [
+          {
+            "deleted": true,
+            "id": "686f630df0d3166d68fbcec2"
+          }
+        ]
+      },
       "ObjectsUpdateObjectRecordRequest": {
         "type": "object"
       },
@@ -150876,15 +150898,18 @@
           },
           "GoogleLocationSchemaMetadata": {
             "type": "object",
-            "description": "Meta data not related to User"
+            "description": "Meta data not related to User",
+            "example": {}
           },
           "GoogleLocationSchemaStorefrontAddress": {
             "type": "object",
-            "description": "Store front address"
+            "description": "Store front address",
+            "example": {}
           },
           "GoogleLocationSchemaRelationshipData": {
             "type": "object",
-            "description": "All locations and chain related to this one"
+            "description": "All locations and chain related to this one",
+            "example": {}
           },
           "AttachGmbLocationDtoLocation": {
             "type": "object"
@@ -151323,15 +151348,18 @@
           },
           "GoogleLocationSchemaMetadataProperty": {
             "type": "object",
-            "description": "Meta data not related to User"
+            "description": "Meta data not related to User",
+            "example": {}
           },
           "GoogleLocationSchemaStorefrontAddressProperty": {
             "type": "object",
-            "description": "Store front address"
+            "description": "Store front address",
+            "example": {}
           },
           "GoogleLocationSchemaRelationshipDataProperty": {
             "type": "object",
-            "description": "All locations and chain related to this one"
+            "description": "All locations and chain related to this one",
+            "example": {}
           },
           "SocialGoogleMediaAccountSchemaPlatformProperty": {
             "example": "google",
@@ -152768,7 +152796,8 @@
             "additionalProperties": {
               "type": "string"
             },
-            "description": "Map of phone numbers to assigned user IDs"
+            "description": "Map of phone numbers to assigned user IDs",
+            "example": {}
           },
           "TwilioAccountResponseDtoNumbers": {
             "type": "object",
@@ -152832,8 +152861,22 @@
               "traceId": "33a641a2-c4a6-4123-aa82-c5b84f1a14ee"
             }
           },
-          "BulkUpdateMediaObjects200Response": {},
-          "BulkDeleteMediaObjects200Response": {},
+          "BulkUpdateMediaObjects200Response": {
+            "example": [
+              {
+                "updated": true,
+                "id": "686f9817f0d3165be9fbcef6"
+              }
+            ]
+          },
+          "BulkDeleteMediaObjects200Response": {
+            "example": [
+              {
+                "deleted": true,
+                "id": "686f630df0d3166d68fbcec2"
+              }
+            ]
+          },
           "ExamplePayload": {
             "type": "object",
             "description": "Placeholder schema for path example refs"
@@ -153718,7 +153761,8 @@
             "type": "object"
           },
           "CustomFieldsInputObjectSchemaFieldValue": {
-            "type": "object"
+            "type": "object",
+            "example": {}
           },
           "UpsertOpportunitySuccessfulResponseDtoOpportunity": {
             "type": "object",
@@ -153762,7 +153806,11 @@
                 "items": {
                   "type": "string"
                 },
-                "nullable": true
+                "nullable": true,
+                "example": [
+                  "session1",
+                  "session2"
+                ]
               }
             }
           },
@@ -153868,8 +153916,8 @@
                 "type": "string",
                 "description": "Company plan. Will be null for sub-account installations due to business sensitivity.",
                 "nullable": true,
-                "example": "agency_monthly_497",
-                "deprecated": true
+                "deprecated": true,
+                "example": "agency_monthly_497"
               },
               "marketplaceAppPlanId": {
                 "type": "string",
@@ -155523,7 +155571,8 @@
           },
           "KnowledgeBaseDataDtoKbMetadata": {
             "type": "object",
-            "description": "Knowledge base metadata"
+            "description": "Knowledge base metadata",
+            "example": {}
           },
           "ExamplePayload": {
             "type": "object",
@@ -155536,7 +155585,8 @@
           },
           "KnowledgeBaseDataDtoKbMetadataProperty": {
             "type": "object",
-            "description": "Knowledge base metadata"
+            "description": "Knowledge base metadata",
+            "example": {}
           }
         }
       }
@@ -156141,7 +156191,8 @@
             ]
           },
           "CustomFieldsInputObjectSchemaFieldValue": {
-            "type": "object"
+            "type": "object",
+            "example": {}
           },
           "FileFieldFieldValue": {
             "type": "object",
@@ -156183,7 +156234,8 @@
             "description": "Placeholder schema for path example refs"
           },
           "CustomFieldsInputObjectSchemaFieldValueProperty": {
-            "type": "object"
+            "type": "object",
+            "example": {}
           },
           "NumericFieldFieldValueProperty": {
             "example": 100,
@@ -156232,7 +156284,11 @@
                 "items": {
                   "type": "string"
                 },
-                "nullable": true
+                "nullable": true,
+                "example": [
+                  "session1",
+                  "session2"
+                ]
               }
             }
           },
@@ -159895,8 +159951,22 @@
         "traceId": "33a641a2-c4a6-4123-aa82-c5b84f1a14ee"
       }
     },
-    "BulkUpdateMediaObjects200ResponseSchema": {},
-    "BulkDeleteMediaObjects200ResponseSchema": {},
+    "BulkUpdateMediaObjects200ResponseSchema": {
+      "example": [
+        {
+          "updated": true,
+          "id": "686f9817f0d3165be9fbcef6"
+        }
+      ]
+    },
+    "BulkDeleteMediaObjects200ResponseSchema": {
+      "example": [
+        {
+          "deleted": true,
+          "id": "686f630df0d3166d68fbcec2"
+        }
+      ]
+    },
     "CreatePublicAgentDtoVersionProperty": {
       "type": "object",
       "description": "Version data for the agent including nodes, edges, and configuration",
