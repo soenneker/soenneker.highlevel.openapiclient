@@ -98,12 +98,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>The others property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.OthersSchema? Others { get => _explicitNullValueOthers; set { _explicitNullValueOthers = value; AdditionalData?.Remove("others"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("others"); else _explicitNullProperties?.Remove("others"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.OthersSchema? _explicitNullValueOthers = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.FormsOthersSchema? Others { get => _explicitNullValueOthers; set { _explicitNullValueOthers = value; AdditionalData?.Remove("others"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("others"); else _explicitNullProperties?.Remove("others"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.FormsOthersSchema? _explicitNullValueOthers = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.OthersSchema Others { get => _explicitNullValueOthers; set { _explicitNullValueOthers = value; AdditionalData?.Remove("others"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("others"); else _explicitNullProperties?.Remove("others"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.OthersSchema _explicitNullValueOthers = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.FormsOthersSchema Others { get => _explicitNullValueOthers; set { _explicitNullValueOthers = value; AdditionalData?.Remove("others"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("others"); else _explicitNullProperties?.Remove("others"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.FormsOthersSchema _explicitNullValueOthers = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.FormsSubmissionsSubmissionsSchema"/> and sets the default values.
@@ -136,7 +136,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "formId", n => { FormId = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "others", n => { Others = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.OthersSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.OthersSchema.CreateFromDiscriminatorValue); } },
+                { "others", n => { Others = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormsOthersSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.FormsOthersSchema.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -152,7 +152,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("formId", FormId);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("name", Name);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.OthersSchema>("others", Others);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormsOthersSchema>("others", Others);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }
