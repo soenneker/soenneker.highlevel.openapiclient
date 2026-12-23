@@ -34,14 +34,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All
         {
         }
         /// <summary>
-        /// The &quot;Get Blog posts by Blog ID&quot; API allows you get blog posts for any given blog site using blog ID.Please use blogs/posts.readonly
+        /// The &quot;Get Blog posts by Blog ID&quot; API returns the blog posts for a given blog site. Use searchTerm to search across post title, description, url slug and category name.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostGetResponseWrapperDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto">When receiving a 404 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostGetResponseWrapperDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All.AllRequestBuilder.AllRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -56,14 +56,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
-                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostGetResponseWrapperDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostGetResponseWrapperDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The &quot;Get Blog posts by Blog ID&quot; API allows you get blog posts for any given blog site using blog ID.Please use blogs/posts.readonly
+        /// The &quot;Get Blog posts by Blog ID&quot; API returns the blog posts for a given blog site. Use searchTerm to search across post title, description, url slug and category name.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,46 +91,38 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All
             return new global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All.AllRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The &quot;Get Blog posts by Blog ID&quot; API allows you get blog posts for any given blog site using blog ID.Please use blogs/posts.readonly
+        /// The &quot;Get Blog posts by Blog ID&quot; API returns the blog posts for a given blog site. Use searchTerm to search across post title, description, url slug and category name.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AllRequestBuilderGetQueryParameters 
         {
+            /// <summary>Identifier of the blog site whose posts are being listed</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("blogId")]
             public string? BlogId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("blogId")]
             public string BlogId { get; set; }
-            #pragma warning restore CS1591
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Maximum number of records to return (0-50)</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
-            #pragma warning restore CS1591
+            /// <summary>Sub-account (location) identifier whose posts are being listed</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string? LocationId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
-            #pragma warning restore CS1591
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Number of records to skip for pagination</summary>
             [QueryParameter("offset")]
             public double? Offset { get; set; }
-            #pragma warning restore CS1591
-            /// <summary>search for any post by name</summary>
+            /// <summary>Free-text search across post title, description, url slug and category name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("searchTerm")]
@@ -140,10 +132,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All
             [QueryParameter("searchTerm")]
             public string SearchTerm { get; set; }
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Filter by publication status</summary>
             [QueryParameter("status")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.GetBlogPostStatusParameter? Status { get; set; }
-            #pragma warning restore CS1591
         }
     }
 }

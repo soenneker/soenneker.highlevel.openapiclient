@@ -59,7 +59,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.FormQuestionOption> Options { get => _explicitNullValueOptions; set { _explicitNullValueOptions = value; AdditionalData?.Remove("options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("options"); else _explicitNullProperties?.Remove("options"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.FormQuestionOption> _explicitNullValueOptions = default!;
 #endif
-        /// <summary>Question input type — use a prefilled type for standard fields or CUSTOM / SHORT_ANSWER for freeform questions</summary>
+        /// <summary>Question input type — use a prefilled type for standard fields or CUSTOM for freeform questions</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.FormQuestionType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.FormQuestionType? _explicitNullValueType = default!;
         /// <summary>

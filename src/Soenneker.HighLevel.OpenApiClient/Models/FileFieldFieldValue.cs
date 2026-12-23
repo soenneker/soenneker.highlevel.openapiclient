@@ -7,10 +7,11 @@ using System.IO;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>
+    /// File upload value (preferred format). An object mapping file identifiers to their metadata and download URLs.Files are uploaded using the **Upload Files to Custom Fields** endpoint (`POST /forms/upload-custom-files`) and associated with the contact. Both the upload response and the Get Contact API return this object.Each key represents a file identifier (the UUID from the upload field name `&lt;custom_field_id&gt;_&lt;file_id&gt;`), with:- `meta`: File metadata.- `url`: File download URL.
+    /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public partial class FileFieldFieldValue : IAdditionalDataHolder, IParsable
-    #pragma warning restore CS1591
     , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
         // Track explicitly assigned nulls separately from absent properties.
         private global::System.Collections.Generic.HashSet<string> _explicitNullProperties = null!;

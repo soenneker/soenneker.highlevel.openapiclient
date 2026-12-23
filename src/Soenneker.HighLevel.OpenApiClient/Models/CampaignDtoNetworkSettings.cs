@@ -26,10 +26,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Target Google Display Network</summary>
+        /// <summary>Serve on the Display/content network</summary>
         public bool? TargetContentNetwork { get => _explicitNullValueTargetContentNetwork; set { _explicitNullValueTargetContentNetwork = value; AdditionalData?.Remove("targetContentNetwork"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("targetContentNetwork"); else _explicitNullProperties?.Remove("targetContentNetwork"); } }
         private bool? _explicitNullValueTargetContentNetwork = default!;
-        /// <summary>Target Google Search Network</summary>
+        /// <summary>Serve on the Search network</summary>
         public bool? TargetSearchNetwork { get => _explicitNullValueTargetSearchNetwork; set { _explicitNullValueTargetSearchNetwork = value; AdditionalData?.Remove("targetSearchNetwork"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("targetSearchNetwork"); else _explicitNullProperties?.Remove("targetSearchNetwork"); } }
         private bool? _explicitNullValueTargetSearchNetwork = default!;
         /// <summary>

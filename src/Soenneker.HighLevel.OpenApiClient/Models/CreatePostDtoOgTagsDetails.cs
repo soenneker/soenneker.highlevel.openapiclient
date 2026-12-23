@@ -22,11 +22,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("metaImage") is { } nullNodeMetaImage && nullNodeMetaImage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MetaImage = null;
             if (parseNode.GetChildNode("metaLink") is null) { _explicitNullValueMetaLink = default!; _explicitNullProperties?.Remove("metaLink"); }
             else if (parseNode.GetChildNode("metaLink") is { } nullNodeMetaLink && nullNodeMetaLink.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MetaLink = null;
+            if (parseNode.GetChildNode("ogDescription") is null) { _explicitNullValueOgDescription = default!; _explicitNullProperties?.Remove("ogDescription"); }
+            else if (parseNode.GetChildNode("ogDescription") is { } nullNodeOgDescription && nullNodeOgDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OgDescription = null;
+            if (parseNode.GetChildNode("ogTitle") is null) { _explicitNullValueOgTitle = default!; _explicitNullProperties?.Remove("ogTitle"); }
+            else if (parseNode.GetChildNode("ogTitle") is { } nullNodeOgTitle && nullNodeOgTitle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OgTitle = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Meta Image</summary>
+        /// <summary>Preview image URL for the shared link.**Best Practices:**- Use high-quality images (1200x630px recommended)- Ensure the image is publicly accessible**Auto-fetch:** Use the Get Metatags API to fetch OG data from a URL.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? MetaImage { get => _explicitNullValueMetaImage; set { _explicitNullValueMetaImage = value; AdditionalData?.Remove("metaImage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metaImage"); else _explicitNullProperties?.Remove("metaImage"); } }
@@ -36,7 +40,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string MetaImage { get => _explicitNullValueMetaImage; set { _explicitNullValueMetaImage = value; AdditionalData?.Remove("metaImage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metaImage"); else _explicitNullProperties?.Remove("metaImage"); } }
         private string _explicitNullValueMetaImage = default!;
 #endif
-        /// <summary>Meta Link</summary>
+        /// <summary>URL of the webpage being shared. This is the destination when users click the link preview.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? MetaLink { get => _explicitNullValueMetaLink; set { _explicitNullValueMetaLink = value; AdditionalData?.Remove("metaLink"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metaLink"); else _explicitNullProperties?.Remove("metaLink"); } }
@@ -45,6 +49,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string MetaLink { get => _explicitNullValueMetaLink; set { _explicitNullValueMetaLink = value; AdditionalData?.Remove("metaLink"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metaLink"); else _explicitNullProperties?.Remove("metaLink"); } }
         private string _explicitNullValueMetaLink = default!;
+#endif
+        /// <summary>Custom description for the link preview. Overrides the page&apos;s og:description meta tag.**Tip:** Keep descriptions under 155 characters for optimal display.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? OgDescription { get => _explicitNullValueOgDescription; set { _explicitNullValueOgDescription = value; AdditionalData?.Remove("ogDescription"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ogDescription"); else _explicitNullProperties?.Remove("ogDescription"); } }
+        private string? _explicitNullValueOgDescription = default!;
+#nullable restore
+#else
+        public string OgDescription { get => _explicitNullValueOgDescription; set { _explicitNullValueOgDescription = value; AdditionalData?.Remove("ogDescription"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ogDescription"); else _explicitNullProperties?.Remove("ogDescription"); } }
+        private string _explicitNullValueOgDescription = default!;
+#endif
+        /// <summary>Custom title for the link preview. Overrides the page&apos;s og:title meta tag.**Tip:** Keep titles concise (50-60 characters) for best display across platforms.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? OgTitle { get => _explicitNullValueOgTitle; set { _explicitNullValueOgTitle = value; AdditionalData?.Remove("ogTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ogTitle"); else _explicitNullProperties?.Remove("ogTitle"); } }
+        private string? _explicitNullValueOgTitle = default!;
+#nullable restore
+#else
+        public string OgTitle { get => _explicitNullValueOgTitle; set { _explicitNullValueOgTitle = value; AdditionalData?.Remove("ogTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ogTitle"); else _explicitNullProperties?.Remove("ogTitle"); } }
+        private string _explicitNullValueOgTitle = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoOgTagsDetails"/> and sets the default values.
@@ -69,10 +93,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "metaImage", n => { MetaImage = n.GetStringValue(); } },
                 { "metaLink", n => { MetaLink = n.GetStringValue(); } },
+                { "ogDescription", n => { OgDescription = n.GetStringValue(); } },
+                { "ogTitle", n => { OgTitle = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -84,6 +110,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("metaImage", MetaImage);
             writer.WriteStringValue("metaLink", MetaLink);
+            writer.WriteStringValue("ogDescription", OgDescription);
+            writer.WriteStringValue("ogTitle", OgTitle);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithBusinessItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/business/{businessId}?locationId={locationId}{&limit*,query*,skip*}", pathParameters)
+        public WithBusinessItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/business/{businessId}?locationId={locationId}{&limit*,query*,skip*,startAfter*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,18 +30,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithBusinessItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/business/{businessId}?locationId={locationId}{&limit*,query*,skip*}", rawUrl)
+        public WithBusinessItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/business/{businessId}?locationId={locationId}{&limit*,query*,skip*,startAfter*}", rawUrl)
         {
         }
         /// <summary>
-        /// Get Contacts By BusinessId
+        /// Returns the contacts in a location that are linked to a business. Results are sorted by contact name (A to Z), then by contact identifier.- Page through results with `limit` and `skip`, or with `startAfter` for large result sets.- `query`: Matches the start of the contact&apos;s name, company name, email or tag, or of the phone number when the value is a number.- Users who can see only their assigned contacts get only contacts assigned to them or that they follow.- Each contact includes `id`, `_id` (the same value as `id`), `firstName`, `lastName`, `email`, `phone`, `assignedTo` and `startAfter`. Other contact fields are not returned.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto">When receiving a 403 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto">When receiving a 429 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSuccessfulResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item.WithBusinessItemRequestBuilder.WithBusinessItemRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -56,14 +58,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "403", global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Contacts By BusinessId
+        /// Returns the contacts in a location that are linked to a business. Results are sorted by contact name (A to Z), then by contact identifier.- Page through results with `limit` and `skip`, or with `startAfter` for large result sets.- `query`: Matches the start of the contact&apos;s name, company name, email or tag, or of the phone number when the value is a number.- Users who can see only their assigned contacts get only contacts assigned to them or that they follow.- Each contact includes `id`, `_id` (the same value as `id`), `firstName`, `lastName`, `email`, `phone`, `assignedTo` and `startAfter`. Other contact fields are not returned.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,62 +95,60 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item
             return new global::Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item.WithBusinessItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get Contacts By BusinessId
+        /// Returns the contacts in a location that are linked to a business. Results are sorted by contact name (A to Z), then by contact identifier.- Page through results with `limit` and `skip`, or with `startAfter` for large result sets.- `query`: Matches the start of the contact&apos;s name, company name, email or tag, or of the phone number when the value is a number.- Users who can see only their assigned contacts get only contacts assigned to them or that they follow.- Each contact includes `id`, `_id` (the same value as `id`), `firstName`, `lastName`, `email`, `phone`, `assignedTo` and `startAfter`. Other contact fields are not returned.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithBusinessItemRequestBuilderGetQueryParameters 
         {
+            /// <summary>Maximum number of records per page (up to 100, default 25)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("limit")]
             public string? Limit { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("limit")]
             public string Limit { get; set; }
-            #pragma warning restore CS1591
 #endif
+            /// <summary>Location Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string? LocationId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
-            #pragma warning restore CS1591
 #endif
+            /// <summary>Matches the start of the contact&apos;s name, company name, email or tag, or of the phone number when the value is a number.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("query")]
             public string? Query { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("query")]
             public string Query { get; set; }
-            #pragma warning restore CS1591
 #endif
+            /// <summary>Number of records to skip</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("skip")]
             public string? Skip { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("skip")]
             public string Skip { get; set; }
-            #pragma warning restore CS1591
+#endif
+            /// <summary>Cursor for the next page. Copy the `startAfter` value of the last contact in the previous response. It holds two values: the contact&apos;s indexed name and its contact identifier.- Send it as one comma-separated string (`startAfter=eleanor sakai,xurJiljRhcxpwRYXbxUU`) or as the parameter repeated twice (`startAfter=eleanor sakai&amp;startAfter=xurJiljRhcxpwRYXbxUU`).- Use the repeated form when the name contains a comma.- When `startAfter` is sent, `skip` is ignored.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("startAfter")]
+            public string? StartAfter { get; set; }
+#nullable restore
+#else
+            [QueryParameter("startAfter")]
+            public string StartAfter { get; set; }
 #endif
         }
     }

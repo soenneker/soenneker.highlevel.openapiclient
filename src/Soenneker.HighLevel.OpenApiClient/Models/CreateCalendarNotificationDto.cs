@@ -71,7 +71,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> AdditionalPhoneNumbers { get => _explicitNullValueAdditionalPhoneNumbers; set { _explicitNullValueAdditionalPhoneNumbers = value; AdditionalData?.Remove("additionalPhoneNumbers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalPhoneNumbers"); else _explicitNullProperties?.Remove("additionalPhoneNumbers"); } }
         private List<string> _explicitNullValueAdditionalPhoneNumbers = default!;
 #endif
-        /// <summary>Specifies the time after which the follow-up notification should be sent. This is not required for other notification types.</summary>
+        /// <summary>When to send a followup: up to 3 entries, each a separate send after the appointment ends. Only for notificationType followup.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto>? AfterTime { get => _explicitNullValueAfterTime; set { _explicitNullValueAfterTime = value; AdditionalData?.Remove("afterTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("afterTime"); else _explicitNullProperties?.Remove("afterTime"); } }
@@ -81,7 +81,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> AfterTime { get => _explicitNullValueAfterTime; set { _explicitNullValueAfterTime = value; AdditionalData?.Remove("afterTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("afterTime"); else _explicitNullProperties?.Remove("afterTime"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> _explicitNullValueAfterTime = default!;
 #endif
-        /// <summary>Specifies the time before which the reminder notification should be sent. This is not required for other notification types.</summary>
+        /// <summary>When to send a reminder: up to 3 entries, each a separate send before the appointment starts. Only for notificationType reminder.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto>? BeforeTime { get => _explicitNullValueBeforeTime; set { _explicitNullValueBeforeTime = value; AdditionalData?.Remove("beforeTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("beforeTime"); else _explicitNullProperties?.Remove("beforeTime"); } }
@@ -91,7 +91,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> BeforeTime { get => _explicitNullValueBeforeTime; set { _explicitNullValueBeforeTime = value; AdditionalData?.Remove("beforeTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("beforeTime"); else _explicitNullProperties?.Remove("beforeTime"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> _explicitNullValueBeforeTime = default!;
 #endif
-        /// <summary>Body  for email notification. Not necessary for in-App notification</summary>
+        /// <summary>Message body for email or SMS. Not used for WhatsApp (templateId) or in-app notifications.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Body { get => _explicitNullValueBody; set { _explicitNullValueBody = value; AdditionalData?.Remove("body"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("body"); else _explicitNullProperties?.Remove("body"); } }
@@ -101,7 +101,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Body { get => _explicitNullValueBody; set { _explicitNullValueBody = value; AdditionalData?.Remove("body"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("body"); else _explicitNullProperties?.Remove("body"); } }
         private string _explicitNullValueBody = default!;
 #endif
-        /// <summary>Notification channel</summary>
+        /// <summary>Channel: email, sms, whatsapp or inApp (in-app notification for users)</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarNotificationDtoChannel? Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarNotificationDtoChannel? _explicitNullValueChannel = default!;
         /// <summary>from address for email notification</summary>
@@ -137,10 +137,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Is the notification active</summary>
         public bool? IsActive { get => _explicitNullValueIsActive; set { _explicitNullValueIsActive = value; AdditionalData?.Remove("isActive"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isActive"); else _explicitNullProperties?.Remove("isActive"); } }
         private bool? _explicitNullValueIsActive = default!;
-        /// <summary>Notification type</summary>
+        /// <summary>When it is sent. booked: an appointment becomes unconfirmed (new). confirmation: it becomes confirmed. cancellation: it is cancelled or marked invalid or no-show. reschedule: its time changes. reminder: before the appointment (beforeTime). followup: after it (afterTime). The visit-* types are for Field Services only.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarNotificationDtoNotificationType? NotificationType { get => _explicitNullValueNotificationType; set { _explicitNullValueNotificationType = value; AdditionalData?.Remove("notificationType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("notificationType"); else _explicitNullProperties?.Remove("notificationType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarNotificationDtoNotificationType? _explicitNullValueNotificationType = default!;
-        /// <summary>notification recipient type</summary>
+        /// <summary>Who receives it. contact: the booked contact. guest: the appointment&apos;s guests. assignedUser: the appointment&apos;s host. emails: the addresses in additionalEmailIds. phoneNumbers: the numbers in additionalPhoneNumbers (SMS or WhatsApp). business: service and rental notifications only. In-app notifications go to selectedUsers.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarNotificationDtoReceiverType? ReceiverType { get => _explicitNullValueReceiverType; set { _explicitNullValueReceiverType = value; AdditionalData?.Remove("receiverType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("receiverType"); else _explicitNullProperties?.Remove("receiverType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarNotificationDtoReceiverType? _explicitNullValueReceiverType = default!;
         /// <summary>Selected users for in-App and business email notifications. Supports user IDs and special keyword &quot;sub_account_admin&quot;</summary>
@@ -153,7 +153,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> SelectedUsers { get => _explicitNullValueSelectedUsers; set { _explicitNullValueSelectedUsers = value; AdditionalData?.Remove("selectedUsers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selectedUsers"); else _explicitNullProperties?.Remove("selectedUsers"); } }
         private List<string> _explicitNullValueSelectedUsers = default!;
 #endif
-        /// <summary>Subject  for email notification. Not necessary for in-App notification</summary>
+        /// <summary>Email subject. Used only when body is set too: an email with a subject but no body sends the default subject and body. Not used for SMS, WhatsApp or in-app notifications.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Subject { get => _explicitNullValueSubject; set { _explicitNullValueSubject = value; AdditionalData?.Remove("subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subject"); else _explicitNullProperties?.Remove("subject"); } }
@@ -163,7 +163,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Subject { get => _explicitNullValueSubject; set { _explicitNullValueSubject = value; AdditionalData?.Remove("subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subject"); else _explicitNullProperties?.Remove("subject"); } }
         private string _explicitNullValueSubject = default!;
 #endif
-        /// <summary>Template ID for email notification. Not necessary for in-App notification</summary>
+        /// <summary>Template id: an email template (used instead of subject and body), or the WhatsApp template for whatsapp.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TemplateId { get => _explicitNullValueTemplateId; set { _explicitNullValueTemplateId = value; AdditionalData?.Remove("templateId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("templateId"); else _explicitNullProperties?.Remove("templateId"); } }

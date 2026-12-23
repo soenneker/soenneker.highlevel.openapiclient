@@ -65,10 +65,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Address { get => _explicitNullValueAddress; set { _explicitNullValueAddress = value; AdditionalData?.Remove("address"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("address"); else _explicitNullProperties?.Remove("address"); } }
         private string _explicitNullValueAddress = default!;
 #endif
-        /// <summary>The appointmentStatus property</summary>
+        /// <summary>Appointment status: new (unconfirmed), confirmed, cancelled, showed, noshow or invalid (completed and active are also accepted). On update, a change of status alone skips the free-slot check.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.AppointmentCreateSchemaAppointmentStatus? AppointmentStatus { get => _explicitNullValueAppointmentStatus; set { _explicitNullValueAppointmentStatus = value; AdditionalData?.Remove("appointmentStatus"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("appointmentStatus"); else _explicitNullProperties?.Remove("appointmentStatus"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.AppointmentCreateSchemaAppointmentStatus? _explicitNullValueAppointmentStatus = default!;
-        /// <summary>Assigned User Id</summary>
+        /// <summary>The host (user id). Must be on the calendar&apos;s team (not checked for collective or event calendars). On update, a new host reassigns the appointment and must be free at that time unless ignoreFreeSlotValidation is true. Event calendars ignore it.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AssignedUserId { get => _explicitNullValueAssignedUserId; set { _explicitNullValueAssignedUserId = value; AdditionalData?.Remove("assignedUserId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedUserId"); else _explicitNullProperties?.Remove("assignedUserId"); } }
@@ -180,7 +180,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }
         private string _explicitNullValueTitle = default!;
 #endif
-        /// <summary>If set to false, the automations will not run</summary>
+        /// <summary>If set to false, the automations will not run. Defaults to true</summary>
         public bool? ToNotify { get => _explicitNullValueToNotify; set { _explicitNullValueToNotify = value; AdditionalData?.Remove("toNotify"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("toNotify"); else _explicitNullProperties?.Remove("toNotify"); } }
         private bool? _explicitNullValueToNotify = default!;
         /// <summary>
@@ -190,6 +190,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             AdditionalData = new Dictionary<string, object>();
             MeetingLocationId = "default";
+            ToNotify = true;
         }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value

@@ -29,7 +29,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Specific date in YYYY-MM-DD format (only for date-type rules)</summary>
+        /// <summary>The date, YYYY-MM-DD (date rules only). At most one rule per date.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Date { get => _explicitNullValueDate; set { _explicitNullValueDate = value; AdditionalData?.Remove("date"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date"); else _explicitNullProperties?.Remove("date"); } }
@@ -39,10 +39,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Date { get => _explicitNullValueDate; set { _explicitNullValueDate = value; AdditionalData?.Remove("date"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date"); else _explicitNullProperties?.Remove("date"); } }
         private string _explicitNullValueDate = default!;
 #endif
-        /// <summary>Day of week (only for weekday-type rules)</summary>
+        /// <summary>Day of the week (wday rules only). At most one rule per day.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleRuleDtoDay? Day { get => _explicitNullValueDay; set { _explicitNullValueDay = value; AdditionalData?.Remove("day"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("day"); else _explicitNullProperties?.Remove("day"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleRuleDtoDay? _explicitNullValueDay = default!;
-        /// <summary>Time intervals for the rule (e.g., 9 AM to 5 PM)</summary>
+        /// <summary>Time ranges for that day, e.g. 09:00-12:00 and 13:00-17:00. Empty on a date rule: unavailable that date (a holiday or day off).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleIntervalDto>? Intervals { get => _explicitNullValueIntervals; set { _explicitNullValueIntervals = value; AdditionalData?.Remove("intervals"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("intervals"); else _explicitNullProperties?.Remove("intervals"); } }
@@ -52,7 +52,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleIntervalDto> Intervals { get => _explicitNullValueIntervals; set { _explicitNullValueIntervals = value; AdditionalData?.Remove("intervals"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("intervals"); else _explicitNullProperties?.Remove("intervals"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleIntervalDto> _explicitNullValueIntervals = default!;
 #endif
-        /// <summary>Type of schedule rule - weekday (recurring) or date (specific date)</summary>
+        /// <summary>wday: weekly hours for one day of the week (set day). date: hours for one date (set date); they replace that weekday&apos;s hours on that date.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleRuleDtoType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleRuleDtoType? _explicitNullValueType = default!;
         /// <summary>

@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions.L
         {
         }
         /// <summary>
-        /// List for actions for an agent
+        /// Deprecated — use GET /conversation-ai/agents/{agentId}/actions instead. List for actions for an agent, including any `customApi` (&quot;API Call&quot;) actions.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.FetchActionsForEmployeeResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -42,6 +42,7 @@ namespace Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions.L
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.FetchActionsForEmployeeResponseDto?> GetAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -63,10 +64,11 @@ namespace Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions.L
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.FetchActionsForEmployeeResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.FetchActionsForEmployeeResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List for actions for an agent
+        /// Deprecated — use GET /conversation-ai/agents/{agentId}/actions instead. List for actions for an agent, including any `customApi` (&quot;API Call&quot;) actions.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -86,6 +88,7 @@ namespace Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions.L
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions.List.ListRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions.List.ListRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions.List.ListRequestBuilder(rawUrl, RequestAdapter);

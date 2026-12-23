@@ -51,7 +51,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The companyId property</summary>
+        /// <summary>Company/Agency ID to associate the user with</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CompanyId { get => _explicitNullValueCompanyId; set { _explicitNullValueCompanyId = value; AdditionalData?.Remove("companyId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyId"); else _explicitNullProperties?.Remove("companyId"); } }
@@ -61,7 +61,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CompanyId { get => _explicitNullValueCompanyId; set { _explicitNullValueCompanyId = value; AdditionalData?.Remove("companyId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyId"); else _explicitNullProperties?.Remove("companyId"); } }
         private string _explicitNullValueCompanyId = default!;
 #endif
-        /// <summary>The email property</summary>
+        /// <summary>Email address of the user (used for login)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Email { get => _explicitNullValueEmail; set { _explicitNullValueEmail = value; AdditionalData?.Remove("email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email"); else _explicitNullProperties?.Remove("email"); } }
@@ -71,7 +71,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Email { get => _explicitNullValueEmail; set { _explicitNullValueEmail = value; AdditionalData?.Remove("email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email"); else _explicitNullProperties?.Remove("email"); } }
         private string _explicitNullValueEmail = default!;
 #endif
-        /// <summary>The firstName property</summary>
+        /// <summary>First name of the user</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FirstName { get => _explicitNullValueFirstName; set { _explicitNullValueFirstName = value; AdditionalData?.Remove("firstName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstName"); else _explicitNullProperties?.Remove("firstName"); } }
@@ -81,7 +81,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FirstName { get => _explicitNullValueFirstName; set { _explicitNullValueFirstName = value; AdditionalData?.Remove("firstName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstName"); else _explicitNullProperties?.Remove("firstName"); } }
         private string _explicitNullValueFirstName = default!;
 #endif
-        /// <summary>The lastName property</summary>
+        /// <summary>Last name of the user</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LastName { get => _explicitNullValueLastName; set { _explicitNullValueLastName = value; AdditionalData?.Remove("lastName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastName"); else _explicitNullProperties?.Remove("lastName"); } }
@@ -91,7 +91,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LastName { get => _explicitNullValueLastName; set { _explicitNullValueLastName = value; AdditionalData?.Remove("lastName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastName"); else _explicitNullProperties?.Remove("lastName"); } }
         private string _explicitNullValueLastName = default!;
 #endif
-        /// <summary>The locationIds property</summary>
+        /// <summary>List of location IDs to assign to the user</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? LocationIds { get => _explicitNullValueLocationIds; set { _explicitNullValueLocationIds = value; AdditionalData?.Remove("locationIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationIds"); else _explicitNullProperties?.Remove("locationIds"); } }
@@ -101,7 +101,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> LocationIds { get => _explicitNullValueLocationIds; set { _explicitNullValueLocationIds = value; AdditionalData?.Remove("locationIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationIds"); else _explicitNullProperties?.Remove("locationIds"); } }
         private List<string> _explicitNullValueLocationIds = default!;
 #endif
-        /// <summary>The password property</summary>
+        /// <summary>Password for the user account. All passwords will be required to meet the following criteria:- Minimum 12 characters- At least one uppercase letter (A–Z)- At least one lowercase letter (a–z)- At least one number (0–9)- At least one special character (e.g., !, @, #, $)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Password { get => _explicitNullValuePassword; set { _explicitNullValuePassword = value; AdditionalData?.Remove("password"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("password"); else _explicitNullProperties?.Remove("password"); } }
@@ -111,17 +111,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Password { get => _explicitNullValuePassword; set { _explicitNullValuePassword = value; AdditionalData?.Remove("password"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("password"); else _explicitNullProperties?.Remove("password"); } }
         private string _explicitNullValuePassword = default!;
 #endif
-        /// <summary>The permissions property</summary>
+        /// <summary>User permissions controlling access to various features</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.PermissionsDto? Permissions { get => _explicitNullValuePermissions; set { _explicitNullValuePermissions = value; AdditionalData?.Remove("permissions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("permissions"); else _explicitNullProperties?.Remove("permissions"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.PermissionsDto? _explicitNullValuePermissions = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPermissions? Permissions { get => _explicitNullValuePermissions; set { _explicitNullValuePermissions = value; AdditionalData?.Remove("permissions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("permissions"); else _explicitNullProperties?.Remove("permissions"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPermissions? _explicitNullValuePermissions = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.PermissionsDto Permissions { get => _explicitNullValuePermissions; set { _explicitNullValuePermissions = value; AdditionalData?.Remove("permissions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("permissions"); else _explicitNullProperties?.Remove("permissions"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.PermissionsDto _explicitNullValuePermissions = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPermissions Permissions { get => _explicitNullValuePermissions; set { _explicitNullValuePermissions = value; AdditionalData?.Remove("permissions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("permissions"); else _explicitNullProperties?.Remove("permissions"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPermissions _explicitNullValuePermissions = default!;
 #endif
-        /// <summary>The phone property</summary>
+        /// <summary>Phone number of the user in E.164 format</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Phone { get => _explicitNullValuePhone; set { _explicitNullValuePhone = value; AdditionalData?.Remove("phone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("phone"); else _explicitNullProperties?.Remove("phone"); } }
@@ -134,7 +134,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Platform language preference for the user</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPlatformLanguage? PlatformLanguage { get => _explicitNullValuePlatformLanguage; set { _explicitNullValuePlatformLanguage = value; AdditionalData?.Remove("platformLanguage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("platformLanguage"); else _explicitNullProperties?.Remove("platformLanguage"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPlatformLanguage? _explicitNullValuePlatformLanguage = default!;
-        /// <summary>The profilePhoto property</summary>
+        /// <summary>URL of the user profile photo</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ProfilePhoto { get => _explicitNullValueProfilePhoto; set { _explicitNullValueProfilePhoto = value; AdditionalData?.Remove("profilePhoto"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profilePhoto"); else _explicitNullProperties?.Remove("profilePhoto"); } }
@@ -144,7 +144,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ProfilePhoto { get => _explicitNullValueProfilePhoto; set { _explicitNullValueProfilePhoto = value; AdditionalData?.Remove("profilePhoto"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profilePhoto"); else _explicitNullProperties?.Remove("profilePhoto"); } }
         private string _explicitNullValueProfilePhoto = default!;
 #endif
-        /// <summary>The role property</summary>
+        /// <summary>User role within the account (admin or user)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Role { get => _explicitNullValueRole; set { _explicitNullValueRole = value; AdditionalData?.Remove("role"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("role"); else _explicitNullProperties?.Remove("role"); } }
@@ -184,7 +184,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoTwilioPhone TwilioPhone { get => _explicitNullValueTwilioPhone; set { _explicitNullValueTwilioPhone = value; AdditionalData?.Remove("twilioPhone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("twilioPhone"); else _explicitNullProperties?.Remove("twilioPhone"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoTwilioPhone _explicitNullValueTwilioPhone = default!;
 #endif
-        /// <summary>The type property</summary>
+        /// <summary>User account type (account for sub-account users, agency for agency-level users)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
@@ -225,7 +225,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "lastName", n => { LastName = n.GetStringValue(); } },
                 { "locationIds", n => { LocationIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "password", n => { Password = n.GetStringValue(); } },
-                { "permissions", n => { Permissions = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PermissionsDto>(global::Soenneker.HighLevel.OpenApiClient.Models.PermissionsDto.CreateFromDiscriminatorValue); } },
+                { "permissions", n => { Permissions = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPermissions>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPermissions.CreateFromDiscriminatorValue); } },
                 { "phone", n => { Phone = n.GetStringValue(); } },
                 { "platformLanguage", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPlatformLanguage>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValuePlatformLanguage = default; _explicitNullProperties?.Remove("platformLanguage"); AdditionalData["platformLanguage"] = unknown; } else { PlatformLanguage = parsed; AdditionalData.Remove("platformLanguage"); } } },
                 { "profilePhoto", n => { ProfilePhoto = n.GetStringValue(); } },
@@ -249,7 +249,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("lastName", LastName);
             writer.WriteCollectionOfPrimitiveValues<string>("locationIds", LocationIds);
             writer.WriteStringValue("password", Password);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PermissionsDto>("permissions", Permissions);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPermissions>("permissions", Permissions);
             writer.WriteStringValue("phone", Phone);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateUserDtoPlatformLanguage>("platformLanguage", PlatformLanguage);
             writer.WriteStringValue("profilePhoto", ProfilePhoto);

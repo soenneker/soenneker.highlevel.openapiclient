@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Requested Results
+    /// The Instagram Professional accounts available to connect, plus reconnect/error context when applicable. See `GetInstagramAccountsSchema` for the full field breakdown.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetInstagramAccountsResponseDtoResults : IAdditionalDataHolder, IParsable
@@ -18,11 +18,29 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("accountId") is null) { _explicitNullValueAccountId = default!; _explicitNullProperties?.Remove("accountId"); }
+            else if (parseNode.GetChildNode("accountId") is { } nullNodeAccountId && nullNodeAccountId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AccountId = null;
             if (parseNode.GetChildNode("accounts") is null) { _explicitNullValueAccounts = default!; _explicitNullProperties?.Remove("accounts"); }
             else if (parseNode.GetChildNode("accounts") is { } nullNodeAccounts && nullNodeAccounts.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Accounts = null;
+            if (parseNode.GetChildNode("error") is null) { _explicitNullValueError = default!; _explicitNullProperties?.Remove("error"); }
+            else if (parseNode.GetChildNode("error") is { } nullNodeError && nullNodeError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Error = null;
+            if (parseNode.GetChildNode("reconnectDetails") is null) { _explicitNullValueReconnectDetails = default!; _explicitNullProperties?.Remove("reconnectDetails"); }
+            else if (parseNode.GetChildNode("reconnectDetails") is { } nullNodeReconnectDetails && nullNodeReconnectDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReconnectDetails = null;
+            if (parseNode.GetChildNode("success") is null) { _explicitNullValueSuccess = default!; _explicitNullProperties?.Remove("success"); }
+            else if (parseNode.GetChildNode("success") is { } nullNodeSuccess && nullNodeSuccess.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Success = null;
         }
 
-        /// <summary>Instagram Account Details</summary>
+        /// <summary>24-character hex identifier of the OAuth connection record this poll is for. Only present when this response came from the &quot;get accounts by request id&quot; flow; echoes the `accountId` delivered by Start OAuth. Null if that flow itself failed.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AccountId { get => _explicitNullValueAccountId; set { _explicitNullValueAccountId = value; AdditionalData?.Remove("accountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountId"); else _explicitNullProperties?.Remove("accountId"); } }
+        private string? _explicitNullValueAccountId = default!;
+#nullable restore
+#else
+        public string AccountId { get => _explicitNullValueAccountId; set { _explicitNullValueAccountId = value; AdditionalData?.Remove("accountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountId"); else _explicitNullProperties?.Remove("accountId"); } }
+        private string _explicitNullValueAccountId = default!;
+#endif
+        /// <summary>Instagram Professional (Business/Creator) accounts the authenticated user can post to. Always an array — empty when the user has no eligible accounts, or when the lookup failed (see `success`/`error` below). Optionally filtered by the `search` query parameter on the request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.InstagramAccountSchema>? Accounts { get => _explicitNullValueAccounts; set { _explicitNullValueAccounts = value; AdditionalData?.Remove("accounts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accounts"); else _explicitNullProperties?.Remove("accounts"); } }
@@ -34,6 +52,29 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Populated only when `success` is false — a generic, retry-safe error summary (never the raw upstream error). `code` is always `INSTAGRAM_API_ERROR`.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResultsErrorProperty? Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResultsErrorProperty? _explicitNullValueError = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResultsErrorProperty Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResultsErrorProperty _explicitNullValueError = default!;
+#endif
+        /// <summary>Only present when this response came from the &quot;get accounts by request id&quot; polling flow (not the direct Get Accounts call). One entry per previously-connected Instagram account that needed re-authentication during the OAuth callback: `isConnected: true` if this login restored access automatically, or `error`/`helpMessage`/`helpUrl` if the account is still not linked to a Page the user manages (or, for direct Instagram login, no longer owned by the user). Each entry also carries the account&apos;s native `originId`, which this shared reconnect schema does not list; note `error` is set as the literal boolean `true` on this platform, not a message string.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? ReconnectDetails { get => _explicitNullValueReconnectDetails; set { _explicitNullValueReconnectDetails = value; AdditionalData?.Remove("reconnectDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reconnectDetails"); else _explicitNullProperties?.Remove("reconnectDetails"); } }
+        private List<string>? _explicitNullValueReconnectDetails = default!;
+#nullable restore
+#else
+        public List<string> ReconnectDetails { get => _explicitNullValueReconnectDetails; set { _explicitNullValueReconnectDetails = value; AdditionalData?.Remove("reconnectDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reconnectDetails"); else _explicitNullProperties?.Remove("reconnectDetails"); } }
+        private List<string> _explicitNullValueReconnectDetails = default!;
+#endif
+        /// <summary>False when the Instagram/Facebook Graph API call failed; omitted entirely on a successful call. The response envelope&apos;s top-level `success` is also set to false in that case.</summary>
+        public bool? Success { get => _explicitNullValueSuccess; set { _explicitNullValueSuccess = value; AdditionalData?.Remove("success"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("success"); else _explicitNullProperties?.Remove("success"); } }
+        private bool? _explicitNullValueSuccess = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResults"/> and sets the default values.
         /// </summary>
@@ -57,9 +98,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(5)
             {
+                { "accountId", n => { AccountId = n.GetStringValue(); } },
                 { "accounts", n => { Accounts = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.InstagramAccountSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.InstagramAccountSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "error", n => { Error = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResultsErrorProperty>(global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResultsErrorProperty.CreateFromDiscriminatorValue); } },
+                { "reconnectDetails", n => { ReconnectDetails = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "success", n => { Success = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -69,7 +114,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("accountId", AccountId);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.InstagramAccountSchema>("accounts", Accounts);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetInstagramAccountsResponseDtoResultsErrorProperty>("error", Error);
+            writer.WriteCollectionOfPrimitiveValues<string>("reconnectDetails", ReconnectDetails);
+            writer.WriteBoolValue("success", Success);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

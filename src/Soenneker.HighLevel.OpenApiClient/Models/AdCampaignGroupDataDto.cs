@@ -25,6 +25,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("adCampaigns") is { } nullNodeAdCampaigns && nullNodeAdCampaigns.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdCampaigns = null;
             if (parseNode.GetChildNode("budget") is null) { _explicitNullValueBudget = default!; _explicitNullProperties?.Remove("budget"); }
             else if (parseNode.GetChildNode("budget") is { } nullNodeBudget && nullNodeBudget.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Budget = null;
+            if (parseNode.GetChildNode("customValueMappings") is null) { _explicitNullValueCustomValueMappings = default!; _explicitNullProperties?.Remove("customValueMappings"); }
+            else if (parseNode.GetChildNode("customValueMappings") is { } nullNodeCustomValueMappings && nullNodeCustomValueMappings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomValueMappings = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("linkedInAdAccountId") is null) { _explicitNullValueLinkedInAdAccountId = default!; _explicitNullProperties?.Remove("linkedInAdAccountId"); }
@@ -45,10 +47,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("unpublishedChanges") is { } nullNodeUnpublishedChanges && nullNodeUnpublishedChanges.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UnpublishedChanges = null;
         }
 
-        /// <summary>The adBudgetOptimization property</summary>
+        /// <summary>Ad budget optimization mode</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoAdBudgetOptimization? AdBudgetOptimization { get => _explicitNullValueAdBudgetOptimization; set { _explicitNullValueAdBudgetOptimization = value; AdditionalData?.Remove("adBudgetOptimization"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("adBudgetOptimization"); else _explicitNullProperties?.Remove("adBudgetOptimization"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoAdBudgetOptimization? _explicitNullValueAdBudgetOptimization = default!;
-        /// <summary>The adCampaignGroupId property</summary>
+        /// <summary>LinkedIn campaign group resource ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AdCampaignGroupId { get => _explicitNullValueAdCampaignGroupId; set { _explicitNullValueAdCampaignGroupId = value; AdditionalData?.Remove("adCampaignGroupId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("adCampaignGroupId"); else _explicitNullProperties?.Remove("adCampaignGroupId"); } }
@@ -58,7 +60,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string AdCampaignGroupId { get => _explicitNullValueAdCampaignGroupId; set { _explicitNullValueAdCampaignGroupId = value; AdditionalData?.Remove("adCampaignGroupId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("adCampaignGroupId"); else _explicitNullProperties?.Remove("adCampaignGroupId"); } }
         private string _explicitNullValueAdCampaignGroupId = default!;
 #endif
-        /// <summary>The adCampaigns property</summary>
+        /// <summary>Child ad campaigns</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignDto>? AdCampaigns { get => _explicitNullValueAdCampaigns; set { _explicitNullValueAdCampaigns = value; AdditionalData?.Remove("adCampaigns"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("adCampaigns"); else _explicitNullProperties?.Remove("adCampaigns"); } }
@@ -70,17 +72,27 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The budget property</summary>
+        /// <summary>Campaign group budget</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInBudgetDto? Budget { get => _explicitNullValueBudget; set { _explicitNullValueBudget = value; AdditionalData?.Remove("budget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budget"); else _explicitNullProperties?.Remove("budget"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInBudgetDto? _explicitNullValueBudget = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoBudget? Budget { get => _explicitNullValueBudget; set { _explicitNullValueBudget = value; AdditionalData?.Remove("budget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budget"); else _explicitNullProperties?.Remove("budget"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoBudget? _explicitNullValueBudget = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInBudgetDto Budget { get => _explicitNullValueBudget; set { _explicitNullValueBudget = value; AdditionalData?.Remove("budget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budget"); else _explicitNullProperties?.Remove("budget"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInBudgetDto _explicitNullValueBudget = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoBudget Budget { get => _explicitNullValueBudget; set { _explicitNullValueBudget = value; AdditionalData?.Remove("budget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budget"); else _explicitNullProperties?.Remove("budget"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoBudget _explicitNullValueBudget = default!;
 #endif
-        /// <summary>The id property</summary>
+        /// <summary>User-provided overrides for custom_values merge tags used in ad copy</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoCustomValueMappings? CustomValueMappings { get => _explicitNullValueCustomValueMappings; set { _explicitNullValueCustomValueMappings = value; AdditionalData?.Remove("customValueMappings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValueMappings"); else _explicitNullProperties?.Remove("customValueMappings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoCustomValueMappings? _explicitNullValueCustomValueMappings = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoCustomValueMappings CustomValueMappings { get => _explicitNullValueCustomValueMappings; set { _explicitNullValueCustomValueMappings = value; AdditionalData?.Remove("customValueMappings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValueMappings"); else _explicitNullProperties?.Remove("customValueMappings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoCustomValueMappings _explicitNullValueCustomValueMappings = default!;
+#endif
+        /// <summary>Internal ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
@@ -90,7 +102,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>The linkedInAdAccountId property</summary>
+        /// <summary>LinkedIn ad account identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LinkedInAdAccountId { get => _explicitNullValueLinkedInAdAccountId; set { _explicitNullValueLinkedInAdAccountId = value; AdditionalData?.Remove("linkedInAdAccountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("linkedInAdAccountId"); else _explicitNullProperties?.Remove("linkedInAdAccountId"); } }
@@ -100,7 +112,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LinkedInAdAccountId { get => _explicitNullValueLinkedInAdAccountId; set { _explicitNullValueLinkedInAdAccountId = value; AdditionalData?.Remove("linkedInAdAccountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("linkedInAdAccountId"); else _explicitNullProperties?.Remove("linkedInAdAccountId"); } }
         private string _explicitNullValueLinkedInAdAccountId = default!;
 #endif
-        /// <summary>The linkedInError property</summary>
+        /// <summary>LinkedIn API error message</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LinkedInError { get => _explicitNullValueLinkedInError; set { _explicitNullValueLinkedInError = value; AdditionalData?.Remove("linkedInError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("linkedInError"); else _explicitNullProperties?.Remove("linkedInError"); } }
@@ -120,7 +132,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>The meta property</summary>
+        /// <summary>Additional metadata</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoMeta? Meta { get => _explicitNullValueMeta; set { _explicitNullValueMeta = value; AdditionalData?.Remove("meta"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("meta"); else _explicitNullProperties?.Remove("meta"); } }
@@ -130,7 +142,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoMeta Meta { get => _explicitNullValueMeta; set { _explicitNullValueMeta = value; AdditionalData?.Remove("meta"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("meta"); else _explicitNullProperties?.Remove("meta"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoMeta _explicitNullValueMeta = default!;
 #endif
-        /// <summary>The name property</summary>
+        /// <summary>Campaign group name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -140,13 +152,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>The objectiveType property</summary>
+        /// <summary>Campaign group objective</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoObjectiveType? ObjectiveType { get => _explicitNullValueObjectiveType; set { _explicitNullValueObjectiveType = value; AdditionalData?.Remove("objectiveType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("objectiveType"); else _explicitNullProperties?.Remove("objectiveType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoObjectiveType? _explicitNullValueObjectiveType = default!;
-        /// <summary>The publishingStatus property</summary>
+        /// <summary>Publishing status</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoPublishingStatus? PublishingStatus { get => _explicitNullValuePublishingStatus; set { _explicitNullValuePublishingStatus = value; AdditionalData?.Remove("publishingStatus"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("publishingStatus"); else _explicitNullProperties?.Remove("publishingStatus"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoPublishingStatus? _explicitNullValuePublishingStatus = default!;
-        /// <summary>The unpublishedChanges property</summary>
+        /// <summary>Whether the campaign group has unpublished changes</summary>
         public bool? UnpublishedChanges { get => _explicitNullValueUnpublishedChanges; set { _explicitNullValueUnpublishedChanges = value; AdditionalData?.Remove("unpublishedChanges"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unpublishedChanges"); else _explicitNullProperties?.Remove("unpublishedChanges"); } }
         private bool? _explicitNullValueUnpublishedChanges = default!;
         /// <summary>
@@ -172,12 +184,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(13)
+            return new Dictionary<string, Action<IParseNode>>(14)
             {
                 { "adBudgetOptimization", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoAdBudgetOptimization>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueAdBudgetOptimization = default; _explicitNullProperties?.Remove("adBudgetOptimization"); AdditionalData["adBudgetOptimization"] = unknown; } else { AdBudgetOptimization = parsed; AdditionalData.Remove("adBudgetOptimization"); } } },
                 { "adCampaignGroupId", n => { AdCampaignGroupId = n.GetStringValue(); } },
                 { "adCampaigns", n => { AdCampaigns = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignDto.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "budget", n => { Budget = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInBudgetDto>(global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInBudgetDto.CreateFromDiscriminatorValue); } },
+                { "budget", n => { Budget = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoBudget>(global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoBudget.CreateFromDiscriminatorValue); } },
+                { "customValueMappings", n => { CustomValueMappings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoCustomValueMappings>(global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoCustomValueMappings.CreateFromDiscriminatorValue); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "linkedInAdAccountId", n => { LinkedInAdAccountId = n.GetStringValue(); } },
                 { "linkedInError", n => { LinkedInError = n.GetStringValue(); } },
@@ -199,7 +212,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoAdBudgetOptimization>("adBudgetOptimization", AdBudgetOptimization);
             writer.WriteStringValue("adCampaignGroupId", AdCampaignGroupId);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignDto>("adCampaigns", AdCampaigns);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInBudgetDto>("budget", Budget);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoBudget>("budget", Budget);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdCampaignGroupDataDtoCustomValueMappings>("customValueMappings", CustomValueMappings);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("linkedInAdAccountId", LinkedInAdAccountId);
             writer.WriteStringValue("linkedInError", LinkedInError);

@@ -36,19 +36,21 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Google.Keywor
         /// <summary>
         /// Retrieve keyword suggestions for Google Ads campaigns
         /// </summary>
+        /// <returns>A List&lt;global::Soenneker.HighLevel.OpenApiClient.Models.GoogleKeywordIdeaDto&gt;</returns>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerInternalServerErrorDto">When receiving a 500 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.KeywordSuggestionDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Google.KeywordIdeas.KeywordIdeasRequestBuilder.KeywordIdeasRequestBuilderPostQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleKeywordIdeaDto>?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.KeywordSuggestionDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Google.KeywordIdeas.KeywordIdeasRequestBuilder.KeywordIdeasRequestBuilderPostQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.KeywordSuggestionDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Google.KeywordIdeas.KeywordIdeasRequestBuilder.KeywordIdeasRequestBuilderPostQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleKeywordIdeaDto>> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.KeywordSuggestionDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Google.KeywordIdeas.KeywordIdeasRequestBuilder.KeywordIdeasRequestBuilderPostQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
@@ -58,10 +60,12 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Google.Keywor
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "500", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerInternalServerErrorDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
-            await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
+            var collectionResult = await RequestAdapter.SendCollectionAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleKeywordIdeaDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GoogleKeywordIdeaDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
+            return collectionResult?.AsList();
         }
         /// <summary>
         /// Retrieve keyword suggestions for Google Ads campaigns

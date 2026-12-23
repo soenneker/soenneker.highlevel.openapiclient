@@ -19,6 +19,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("categories") is null) { _explicitNullValueCategories = default!; _explicitNullProperties?.Remove("categories"); }
             else if (parseNode.GetChildNode("categories") is { } nullNodeCategories && nullNodeCategories.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Categories = null;
+            if (parseNode.GetChildNode("count") is null) { _explicitNullValueCount = default!; _explicitNullProperties?.Remove("count"); }
+            else if (parseNode.GetChildNode("count") is { } nullNodeCount && nullNodeCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Count = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -26,13 +28,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Array of categories</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryResponseDto>? Categories { get => _explicitNullValueCategories; set { _explicitNullValueCategories = value; AdditionalData?.Remove("categories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categories"); else _explicitNullProperties?.Remove("categories"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryResponseDto>? _explicitNullValueCategories = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogCategoryResponseDto>? Categories { get => _explicitNullValueCategories; set { _explicitNullValueCategories = value; AdditionalData?.Remove("categories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categories"); else _explicitNullProperties?.Remove("categories"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogCategoryResponseDto>? _explicitNullValueCategories = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryResponseDto> Categories { get => _explicitNullValueCategories; set { _explicitNullValueCategories = value; AdditionalData?.Remove("categories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categories"); else _explicitNullProperties?.Remove("categories"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryResponseDto> _explicitNullValueCategories = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogCategoryResponseDto> Categories { get => _explicitNullValueCategories; set { _explicitNullValueCategories = value; AdditionalData?.Remove("categories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categories"); else _explicitNullProperties?.Remove("categories"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogCategoryResponseDto> _explicitNullValueCategories = default!;
 #endif
+        /// <summary>Total number of categories matching the query, ignoring limit/offset</summary>
+        public double? Count { get => _explicitNullValueCount; set { _explicitNullValueCount = value; AdditionalData?.Remove("count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("count"); else _explicitNullProperties?.Remove("count"); } }
+        private double? _explicitNullValueCount = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CategoriesResponseDto"/> and sets the default values.
         /// </summary>
@@ -58,7 +63,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "categories", n => { Categories = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryResponseDto>(global::Soenneker.HighLevel.OpenApiClient.Models.CategoryResponseDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "categories", n => { Categories = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BlogCategoryResponseDto>(global::Soenneker.HighLevel.OpenApiClient.Models.BlogCategoryResponseDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "count", n => { Count = n.GetDoubleValue(); } },
             };
         }
         /// <summary>
@@ -68,7 +74,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryResponseDto>("categories", Categories);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BlogCategoryResponseDto>("categories", Categories);
+            writer.WriteDoubleValue("count", Count);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

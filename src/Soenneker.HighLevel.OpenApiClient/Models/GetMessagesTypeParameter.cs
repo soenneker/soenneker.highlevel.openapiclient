@@ -16,17 +16,21 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         TypeSms,
         #pragma warning restore CS1591
-        [EnumMember(Value = "TYPE_RCS")]
-        #pragma warning disable CS1591
-        TypeRcs,
-        #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_EMAIL")]
         #pragma warning disable CS1591
         TypeEmail,
         #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_EXTERNAL_HUBSPOT_EMAIL")]
+        #pragma warning disable CS1591
+        TypeExternalHubspotEmail,
+        #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_FACEBOOK")]
         #pragma warning disable CS1591
         TypeFacebook,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_FACEBOOK_COMMENT")]
+        #pragma warning disable CS1591
+        TypeFacebookComment,
         #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_GMB")]
         #pragma warning disable CS1591
@@ -35,6 +39,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "TYPE_INSTAGRAM")]
         #pragma warning disable CS1591
         TypeInstagram,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_INSTAGRAM_COMMENT")]
+        #pragma warning disable CS1591
+        TypeInstagramComment,
         #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_WHATSAPP")]
         #pragma warning disable CS1591
@@ -76,6 +84,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         TypeTiktok,
         #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_TIKTOK_COMMENT")]
+        #pragma warning disable CS1591
+        TypeTiktokComment,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_RCS")]
+        #pragma warning disable CS1591
+        TypeRcs,
+        #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_ACTIVITY_WHATSAPP")]
         #pragma warning disable CS1591
         TypeActivityWhatsapp,
@@ -83,6 +99,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "TYPE_FORM_SUBMISSION")]
         #pragma warning disable CS1591
         TypeFormSubmission,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_ACTIVITY_SLA")]
+        #pragma warning disable CS1591
+        TypeActivitySla,
         #pragma warning restore CS1591
     }
 }

@@ -61,10 +61,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Address { get => _explicitNullValueAddress; set { _explicitNullValueAddress = value; AdditionalData?.Remove("address"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("address"); else _explicitNullProperties?.Remove("address"); } }
         private string _explicitNullValueAddress = default!;
 #endif
-        /// <summary>The appointmentStatus property</summary>
+        /// <summary>Appointment status: new (unconfirmed), confirmed, cancelled, showed, noshow or invalid (completed and active are also accepted). On update, a change of status alone skips the free-slot check.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.AppointmentEditSchemaAppointmentStatus? AppointmentStatus { get => _explicitNullValueAppointmentStatus; set { _explicitNullValueAppointmentStatus = value; AdditionalData?.Remove("appointmentStatus"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("appointmentStatus"); else _explicitNullProperties?.Remove("appointmentStatus"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.AppointmentEditSchemaAppointmentStatus? _explicitNullValueAppointmentStatus = default!;
-        /// <summary>Assigned User Id</summary>
+        /// <summary>The host (user id). Must be on the calendar&apos;s team (not checked for collective or event calendars). On update, a new host reassigns the appointment and must be free at that time unless ignoreFreeSlotValidation is true. Event calendars ignore it.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AssignedUserId { get => _explicitNullValueAssignedUserId; set { _explicitNullValueAssignedUserId = value; AdditionalData?.Remove("assignedUserId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedUserId"); else _explicitNullProperties?.Remove("assignedUserId"); } }
@@ -74,7 +74,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string AssignedUserId { get => _explicitNullValueAssignedUserId; set { _explicitNullValueAssignedUserId = value; AdditionalData?.Remove("assignedUserId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedUserId"); else _explicitNullProperties?.Remove("assignedUserId"); } }
         private string _explicitNullValueAssignedUserId = default!;
 #endif
-        /// <summary>Calendar Id</summary>
+        /// <summary>Move the appointment to another calendar. Leave out to keep it on its calendar.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CalendarId { get => _explicitNullValueCalendarId; set { _explicitNullValueCalendarId = value; AdditionalData?.Remove("calendarId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendarId"); else _explicitNullProperties?.Remove("calendarId"); } }
@@ -94,7 +94,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private string _explicitNullValueDescription = default!;
 #endif
-        /// <summary>End Time</summary>
+        /// <summary>New end time, ISO 8601 with the UTC offset. Ignored unless startTime is sent too.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EndTime { get => _explicitNullValueEndTime; set { _explicitNullValueEndTime = value; AdditionalData?.Remove("endTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("endTime"); else _explicitNullProperties?.Remove("endTime"); } }
@@ -136,7 +136,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Rrule { get => _explicitNullValueRrule; set { _explicitNullValueRrule = value; AdditionalData?.Remove("rrule"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rrule"); else _explicitNullProperties?.Remove("rrule"); } }
         private string _explicitNullValueRrule = default!;
 #endif
-        /// <summary>Start Time</summary>
+        /// <summary>New start time, ISO 8601 with the UTC offset. Sent without endTime, the appointment keeps its current length (the calendar&apos;s slot duration is used when the appointment moves to another calendar). The new time must be an open slot on the calendar (for the host, on team calendars) unless ignoreFreeSlotValidation is true.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? StartTime { get => _explicitNullValueStartTime; set { _explicitNullValueStartTime = value; AdditionalData?.Remove("startTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("startTime"); else _explicitNullProperties?.Remove("startTime"); } }
@@ -156,7 +156,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }
         private string _explicitNullValueTitle = default!;
 #endif
-        /// <summary>If set to false, the automations will not run</summary>
+        /// <summary>If set to false, the automations will not run. Defaults to true</summary>
         public bool? ToNotify { get => _explicitNullValueToNotify; set { _explicitNullValueToNotify = value; AdditionalData?.Remove("toNotify"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("toNotify"); else _explicitNullProperties?.Remove("toNotify"); } }
         private bool? _explicitNullValueToNotify = default!;
         /// <summary>
@@ -166,6 +166,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             AdditionalData = new Dictionary<string, object>();
             MeetingLocationId = "default";
+            ToNotify = true;
         }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value

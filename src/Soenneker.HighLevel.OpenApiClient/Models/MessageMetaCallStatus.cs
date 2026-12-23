@@ -3,13 +3,26 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Call status - can be pending, completed, answered, busy, no-answer, failed, canceled, or voicemail</summary>
+    /// <summary>Not returned. Call status is returned as meta.call.status</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+    [Obsolete("")]
     public enum MessageMetaCallStatus
     {
         [EnumMember(Value = "pending")]
         #pragma warning disable CS1591
         Pending,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "initiated")]
+        #pragma warning disable CS1591
+        Initiated,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ringing")]
+        #pragma warning disable CS1591
+        Ringing,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "in-progress")]
+        #pragma warning disable CS1591
+        InProgress,
         #pragma warning restore CS1591
         [EnumMember(Value = "completed")]
         #pragma warning disable CS1591

@@ -21,6 +21,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("appointmentId") is { } nullNodeAppointmentId && nullNodeAppointmentId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppointmentId = null;
             if (parseNode.GetChildNode("attachments") is null) { _explicitNullValueAttachments = default!; _explicitNullProperties?.Remove("attachments"); }
             else if (parseNode.GetChildNode("attachments") is { } nullNodeAttachments && nullNodeAttachments.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Attachments = null;
+            if (parseNode.GetChildNode("autoMarkAsRead") is null) { _explicitNullValueAutoMarkAsRead = default!; _explicitNullProperties?.Remove("autoMarkAsRead"); }
+            else if (parseNode.GetChildNode("autoMarkAsRead") is { } nullNodeAutoMarkAsRead && nullNodeAutoMarkAsRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AutoMarkAsRead = null;
             if (parseNode.GetChildNode("contactId") is null) { _explicitNullValueContactId = default!; _explicitNullProperties?.Remove("contactId"); }
             else if (parseNode.GetChildNode("contactId") is { } nullNodeContactId && nullNodeContactId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContactId = null;
             if (parseNode.GetChildNode("conversationProviderId") is null) { _explicitNullValueConversationProviderId = default!; _explicitNullProperties?.Remove("conversationProviderId"); }
@@ -37,16 +39,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("emailReplyMode") is { } nullNodeEmailReplyMode && nullNodeEmailReplyMode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmailReplyMode = null;
             if (parseNode.GetChildNode("emailTo") is null) { _explicitNullValueEmailTo = default!; _explicitNullProperties?.Remove("emailTo"); }
             else if (parseNode.GetChildNode("emailTo") is { } nullNodeEmailTo && nullNodeEmailTo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmailTo = null;
+            if (parseNode.GetChildNode("followId") is null) { _explicitNullValueFollowId = default!; _explicitNullProperties?.Remove("followId"); }
+            else if (parseNode.GetChildNode("followId") is { } nullNodeFollowId && nullNodeFollowId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FollowId = null;
             if (parseNode.GetChildNode("forward") is null) { _explicitNullValueForward = default!; _explicitNullProperties?.Remove("forward"); }
             else if (parseNode.GetChildNode("forward") is { } nullNodeForward && nullNodeForward.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Forward = null;
             if (parseNode.GetChildNode("fromNumber") is null) { _explicitNullValueFromNumber = default!; _explicitNullProperties?.Remove("fromNumber"); }
             else if (parseNode.GetChildNode("fromNumber") is { } nullNodeFromNumber && nullNodeFromNumber.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FromNumber = null;
             if (parseNode.GetChildNode("html") is null) { _explicitNullValueHtml = default!; _explicitNullProperties?.Remove("html"); }
             else if (parseNode.GetChildNode("html") is { } nullNodeHtml && nullNodeHtml.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Html = null;
+            if (parseNode.GetChildNode("mentions") is null) { _explicitNullValueMentions = default!; _explicitNullProperties?.Remove("mentions"); }
+            else if (parseNode.GetChildNode("mentions") is { } nullNodeMentions && nullNodeMentions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mentions = null;
             if (parseNode.GetChildNode("message") is null) { _explicitNullValueMessage = default!; _explicitNullProperties?.Remove("message"); }
             else if (parseNode.GetChildNode("message") is { } nullNodeMessage && nullNodeMessage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Message = null;
-            if (parseNode.GetChildNode("optimizationPeriod") is null) { _explicitNullValueOptimizationPeriod = default!; _explicitNullProperties?.Remove("optimizationPeriod"); }
-            else if (parseNode.GetChildNode("optimizationPeriod") is { } nullNodeOptimizationPeriod && nullNodeOptimizationPeriod.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OptimizationPeriod = null;
+            if (parseNode.GetChildNode("opportunityId") is null) { _explicitNullValueOpportunityId = default!; _explicitNullProperties?.Remove("opportunityId"); }
+            else if (parseNode.GetChildNode("opportunityId") is { } nullNodeOpportunityId && nullNodeOpportunityId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OpportunityId = null;
             if (parseNode.GetChildNode("replyMessageId") is null) { _explicitNullValueReplyMessageId = default!; _explicitNullProperties?.Remove("replyMessageId"); }
             else if (parseNode.GetChildNode("replyMessageId") is { } nullNodeReplyMessageId && nullNodeReplyMessageId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReplyMessageId = null;
             if (parseNode.GetChildNode("scheduledTimestamp") is null) { _explicitNullValueScheduledTimestamp = default!; _explicitNullProperties?.Remove("scheduledTimestamp"); }
@@ -65,8 +71,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("toNumber") is { } nullNodeToNumber && nullNodeToNumber.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ToNumber = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
-            if (parseNode.GetChildNode("usesNativeSchedulingAi") is null) { _explicitNullValueUsesNativeSchedulingAi = default!; _explicitNullProperties?.Remove("usesNativeSchedulingAi"); }
-            else if (parseNode.GetChildNode("usesNativeSchedulingAi") is { } nullNodeUsesNativeSchedulingAi && nullNodeUsesNativeSchedulingAi.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UsesNativeSchedulingAi = null;
+            if (parseNode.GetChildNode("userId") is null) { _explicitNullValueUserId = default!; _explicitNullProperties?.Remove("userId"); }
+            else if (parseNode.GetChildNode("userId") is { } nullNodeUserId && nullNodeUserId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UserId = null;
+            if (parseNode.GetChildNode("whatsapp") is null) { _explicitNullValueWhatsapp = default!; _explicitNullProperties?.Remove("whatsapp"); }
+            else if (parseNode.GetChildNode("whatsapp") is { } nullNodeWhatsapp && nullNodeWhatsapp.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Whatsapp = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -91,6 +99,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Attachments { get => _explicitNullValueAttachments; set { _explicitNullValueAttachments = value; AdditionalData?.Remove("attachments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attachments"); else _explicitNullProperties?.Remove("attachments"); } }
         private List<string> _explicitNullValueAttachments = default!;
 #endif
+        /// <summary>Controls whether sending this message marks the conversation as read for SMS, WhatsApp, RCS, Email, Live Chat, Custom Provider SMS/Email, Instagram, Facebook, and TikTok. For those channels, omitted/true clears unread (existing default); set to false to preserve existing unread inbound messages so the conversation stays in the Unread view. Other channel types only clear unread when this is explicitly true.</summary>
+        public bool? AutoMarkAsRead { get => _explicitNullValueAutoMarkAsRead; set { _explicitNullValueAutoMarkAsRead = value; AdditionalData?.Remove("autoMarkAsRead"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("autoMarkAsRead"); else _explicitNullProperties?.Remove("autoMarkAsRead"); } }
+        private bool? _explicitNullValueAutoMarkAsRead = default!;
         /// <summary>ID of the contact receiving the message</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -101,7 +112,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
         private string _explicitNullValueContactId = default!;
 #endif
-        /// <summary>ID of conversation provider</summary>
+        /// <summary>Required for `Custom` messages. For SMS, supply this ID to select a custom SMS provider. The provider must be connected to the contact’s location.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ConversationProviderId { get => _explicitNullValueConversationProviderId; set { _explicitNullValueConversationProviderId = value; AdditionalData?.Remove("conversationProviderId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversationProviderId"); else _explicitNullProperties?.Remove("conversationProviderId"); } }
@@ -164,6 +175,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EmailTo { get => _explicitNullValueEmailTo; set { _explicitNullValueEmailTo = value; AdditionalData?.Remove("emailTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailTo"); else _explicitNullProperties?.Remove("emailTo"); } }
         private string _explicitNullValueEmailTo = default!;
 #endif
+        /// <summary>Instagram follow ID received from the follow webhook, used for Follow-to-DM private reply</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FollowId { get => _explicitNullValueFollowId; set { _explicitNullValueFollowId = value; AdditionalData?.Remove("followId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followId"); else _explicitNullProperties?.Remove("followId"); } }
+        private string? _explicitNullValueFollowId = default!;
+#nullable restore
+#else
+        public string FollowId { get => _explicitNullValueFollowId; set { _explicitNullValueFollowId = value; AdditionalData?.Remove("followId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followId"); else _explicitNullProperties?.Remove("followId"); } }
+        private string _explicitNullValueFollowId = default!;
+#endif
         /// <summary>Forwarding configuration for emails</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -184,7 +205,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FromNumber { get => _explicitNullValueFromNumber; set { _explicitNullValueFromNumber = value; AdditionalData?.Remove("fromNumber"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fromNumber"); else _explicitNullProperties?.Remove("fromNumber"); } }
         private string _explicitNullValueFromNumber = default!;
 #endif
-        /// <summary>HTML content of the message</summary>
+        /// <summary>HTML body of an email. Provide content through `html`, attachments, a template, or a forwarded email containing content. An email with no sendable content can return HTTP 422.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Html { get => _explicitNullValueHtml; set { _explicitNullValueHtml = value; AdditionalData?.Remove("html"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("html"); else _explicitNullProperties?.Remove("html"); } }
@@ -194,7 +215,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Html { get => _explicitNullValueHtml; set { _explicitNullValueHtml = value; AdditionalData?.Remove("html"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("html"); else _explicitNullProperties?.Remove("html"); } }
         private string _explicitNullValueHtml = default!;
 #endif
-        /// <summary>Text content of the message</summary>
+        /// <summary>Array of user IDs mentioned in the message. Required for InternalComment type. User IDs correspond to team members tagged with `@username&lt;userId&gt;id&lt;/userId&gt;` format in the message text.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? Mentions { get => _explicitNullValueMentions; set { _explicitNullValueMentions = value; AdditionalData?.Remove("mentions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mentions"); else _explicitNullProperties?.Remove("mentions"); } }
+        private List<string>? _explicitNullValueMentions = default!;
+#nullable restore
+#else
+        public List<string> Mentions { get => _explicitNullValueMentions; set { _explicitNullValueMentions = value; AdditionalData?.Remove("mentions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mentions"); else _explicitNullProperties?.Remove("mentions"); } }
+        private List<string> _explicitNullValueMentions = default!;
+#endif
+        /// <summary>Text content of the message. For Email, provide the body using `html`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }
@@ -204,9 +235,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }
         private string _explicitNullValueMessage = default!;
 #endif
-        /// <summary>Optimization period in hours (24h, 48h, or 72h)</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoOptimizationPeriod? OptimizationPeriod { get => _explicitNullValueOptimizationPeriod; set { _explicitNullValueOptimizationPeriod = value; AdditionalData?.Remove("optimizationPeriod"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("optimizationPeriod"); else _explicitNullProperties?.Remove("optimizationPeriod"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoOptimizationPeriod? _explicitNullValueOptimizationPeriod = default!;
+        /// <summary>ID of the associated opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? OpportunityId { get => _explicitNullValueOpportunityId; set { _explicitNullValueOpportunityId = value; AdditionalData?.Remove("opportunityId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("opportunityId"); else _explicitNullProperties?.Remove("opportunityId"); } }
+        private string? _explicitNullValueOpportunityId = default!;
+#nullable restore
+#else
+        public string OpportunityId { get => _explicitNullValueOpportunityId; set { _explicitNullValueOpportunityId = value; AdditionalData?.Remove("opportunityId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("opportunityId"); else _explicitNullProperties?.Remove("opportunityId"); } }
+        private string _explicitNullValueOpportunityId = default!;
+#endif
         /// <summary>ID of message being replied to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -217,10 +255,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ReplyMessageId { get => _explicitNullValueReplyMessageId; set { _explicitNullValueReplyMessageId = value; AdditionalData?.Remove("replyMessageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("replyMessageId"); else _explicitNullProperties?.Remove("replyMessageId"); } }
         private string _explicitNullValueReplyMessageId = default!;
 #endif
-        /// <summary>UTC Timestamp (in seconds) at which the message should be scheduled</summary>
+        /// <summary>Unix timestamp in seconds. Omit to send immediately. Schedule at most 730 days ahead.</summary>
         public double? ScheduledTimestamp { get => _explicitNullValueScheduledTimestamp; set { _explicitNullValueScheduledTimestamp = value; AdditionalData?.Remove("scheduledTimestamp"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduledTimestamp"); else _explicitNullProperties?.Remove("scheduledTimestamp"); } }
         private double? _explicitNullValueScheduledTimestamp = default!;
-        /// <summary>Message status</summary>
+        /// <summary>Message status. Only OAuth callers can supply this field.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoStatus? _explicitNullValueStatus = default!;
         /// <summary>Subject line for email messages</summary>
@@ -236,12 +274,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Type of message being sent</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoSubType? SubType { get => _explicitNullValueSubType; set { _explicitNullValueSubType = value; AdditionalData?.Remove("subType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subType"); else _explicitNullProperties?.Remove("subType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoSubType? _explicitNullValueSubType = default!;
+        public string? SubType { get => _explicitNullValueSubType; set { _explicitNullValueSubType = value; AdditionalData?.Remove("subType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subType"); else _explicitNullProperties?.Remove("subType"); } }
+        private string? _explicitNullValueSubType = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoSubType SubType { get => _explicitNullValueSubType; set { _explicitNullValueSubType = value; AdditionalData?.Remove("subType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subType"); else _explicitNullProperties?.Remove("subType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoSubType _explicitNullValueSubType = default!;
+        public string SubType { get => _explicitNullValueSubType; set { _explicitNullValueSubType = value; AdditionalData?.Remove("subType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subType"); else _explicitNullProperties?.Remove("subType"); } }
+        private string _explicitNullValueSubType = default!;
 #endif
         /// <summary>ID of message template</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -276,9 +314,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Type of message being sent</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoType? _explicitNullValueType = default!;
-        /// <summary>Whether the scheduled email uses native AI for the email scheduling </summary>
-        public bool? UsesNativeSchedulingAi { get => _explicitNullValueUsesNativeSchedulingAi; set { _explicitNullValueUsesNativeSchedulingAi = value; AdditionalData?.Remove("usesNativeSchedulingAi"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("usesNativeSchedulingAi"); else _explicitNullProperties?.Remove("usesNativeSchedulingAi"); } }
-        private bool? _explicitNullValueUsesNativeSchedulingAi = default!;
+        /// <summary>Use this field to specify the user who is making the internal comment when type is &apos;InternalComment&apos;. If not provided, the comment will be attributed to the system or default user.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? UserId { get => _explicitNullValueUserId; set { _explicitNullValueUserId = value; AdditionalData?.Remove("userId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("userId"); else _explicitNullProperties?.Remove("userId"); } }
+        private string? _explicitNullValueUserId = default!;
+#nullable restore
+#else
+        public string UserId { get => _explicitNullValueUserId; set { _explicitNullValueUserId = value; AdditionalData?.Remove("userId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("userId"); else _explicitNullProperties?.Remove("userId"); } }
+        private string _explicitNullValueUserId = default!;
+#endif
+        /// <summary>WhatsApp specific payload. Use this to send media (image, video, audio, document) on a WhatsApp message. Only applies when `type` is `WhatsApp`.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoWhatsapp? Whatsapp { get => _explicitNullValueWhatsapp; set { _explicitNullValueWhatsapp = value; AdditionalData?.Remove("whatsapp"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("whatsapp"); else _explicitNullProperties?.Remove("whatsapp"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoWhatsapp? _explicitNullValueWhatsapp = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoWhatsapp Whatsapp { get => _explicitNullValueWhatsapp; set { _explicitNullValueWhatsapp = value; AdditionalData?.Remove("whatsapp"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("whatsapp"); else _explicitNullProperties?.Remove("whatsapp"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoWhatsapp _explicitNullValueWhatsapp = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDto"/> and sets the default values.
         /// </summary>
@@ -302,10 +357,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(25)
+            return new Dictionary<string, Action<IParseNode>>(29)
             {
                 { "appointmentId", n => { AppointmentId = n.GetStringValue(); } },
                 { "attachments", n => { Attachments = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "autoMarkAsRead", n => { AutoMarkAsRead = n.GetBoolValue(); } },
                 { "contactId", n => { ContactId = n.GetStringValue(); } },
                 { "conversationProviderId", n => { ConversationProviderId = n.GetStringValue(); } },
                 { "customSubtypeId", n => { CustomSubtypeId = n.GetStringValue(); } },
@@ -314,21 +370,24 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "emailFrom", n => { EmailFrom = n.GetStringValue(); } },
                 { "emailReplyMode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoEmailReplyMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEmailReplyMode = default; _explicitNullProperties?.Remove("emailReplyMode"); AdditionalData["emailReplyMode"] = unknown; } else { EmailReplyMode = parsed; AdditionalData.Remove("emailReplyMode"); } } },
                 { "emailTo", n => { EmailTo = n.GetStringValue(); } },
+                { "followId", n => { FollowId = n.GetStringValue(); } },
                 { "forward", n => { Forward = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoForward>(global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoForward.CreateFromDiscriminatorValue); } },
                 { "fromNumber", n => { FromNumber = n.GetStringValue(); } },
                 { "html", n => { Html = n.GetStringValue(); } },
+                { "mentions", n => { Mentions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "message", n => { Message = n.GetStringValue(); } },
-                { "optimizationPeriod", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoOptimizationPeriod>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueOptimizationPeriod = default; _explicitNullProperties?.Remove("optimizationPeriod"); AdditionalData["optimizationPeriod"] = unknown; } else { OptimizationPeriod = parsed; AdditionalData.Remove("optimizationPeriod"); } } },
+                { "opportunityId", n => { OpportunityId = n.GetStringValue(); } },
                 { "replyMessageId", n => { ReplyMessageId = n.GetStringValue(); } },
                 { "scheduledTimestamp", n => { ScheduledTimestamp = n.GetDoubleValue(); } },
                 { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
-                { "subType", n => { SubType = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoSubType>(global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoSubType.CreateFromDiscriminatorValue); } },
+                { "subType", n => { SubType = n.GetStringValue(); } },
                 { "subject", n => { Subject = n.GetStringValue(); } },
                 { "templateId", n => { TemplateId = n.GetStringValue(); } },
                 { "threadId", n => { ThreadId = n.GetStringValue(); } },
                 { "toNumber", n => { ToNumber = n.GetStringValue(); } },
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
-                { "usesNativeSchedulingAi", n => { UsesNativeSchedulingAi = n.GetBoolValue(); } },
+                { "userId", n => { UserId = n.GetStringValue(); } },
+                { "whatsapp", n => { Whatsapp = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoWhatsapp>(global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoWhatsapp.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -340,6 +399,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("appointmentId", AppointmentId);
             writer.WriteCollectionOfPrimitiveValues<string>("attachments", Attachments);
+            writer.WriteBoolValue("autoMarkAsRead", AutoMarkAsRead);
             writer.WriteStringValue("contactId", ContactId);
             writer.WriteStringValue("conversationProviderId", ConversationProviderId);
             writer.WriteStringValue("customSubtypeId", CustomSubtypeId);
@@ -348,21 +408,24 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("emailFrom", EmailFrom);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoEmailReplyMode>("emailReplyMode", EmailReplyMode);
             writer.WriteStringValue("emailTo", EmailTo);
+            writer.WriteStringValue("followId", FollowId);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoForward>("forward", Forward);
             writer.WriteStringValue("fromNumber", FromNumber);
             writer.WriteStringValue("html", Html);
+            writer.WriteCollectionOfPrimitiveValues<string>("mentions", Mentions);
             writer.WriteStringValue("message", Message);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoOptimizationPeriod>("optimizationPeriod", OptimizationPeriod);
+            writer.WriteStringValue("opportunityId", OpportunityId);
             writer.WriteStringValue("replyMessageId", ReplyMessageId);
             writer.WriteDoubleValue("scheduledTimestamp", ScheduledTimestamp);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoStatus>("status", Status);
             writer.WriteStringValue("subject", Subject);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoSubType>("subType", SubType);
+            writer.WriteStringValue("subType", SubType);
             writer.WriteStringValue("templateId", TemplateId);
             writer.WriteStringValue("threadId", ThreadId);
             writer.WriteStringValue("toNumber", ToNumber);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoType>("type", Type);
-            writer.WriteBoolValue("usesNativeSchedulingAi", UsesNativeSchedulingAi);
+            writer.WriteStringValue("userId", UserId);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDtoWhatsapp>("whatsapp", Whatsapp);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

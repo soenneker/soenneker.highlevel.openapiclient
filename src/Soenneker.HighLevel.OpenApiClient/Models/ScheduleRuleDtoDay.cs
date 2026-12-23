@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Day of week (only for weekday-type rules)</summary>
+    /// <summary>Day of the week (wday rules only). At most one rule per day.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum ScheduleRuleDtoDay
     {

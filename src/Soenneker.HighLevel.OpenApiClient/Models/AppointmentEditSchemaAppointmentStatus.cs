@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Appointment status: new (unconfirmed), confirmed, cancelled, showed, noshow or invalid (completed and active are also accepted). On update, a change of status alone skips the free-slot check.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum AppointmentEditSchemaAppointmentStatus
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "new")]
         #pragma warning disable CS1591
@@ -31,6 +30,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "invalid")]
         #pragma warning disable CS1591
         Invalid,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "completed")]
+        #pragma warning disable CS1591
+        Completed,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "active")]
+        #pragma warning disable CS1591
+        Active,
         #pragma warning restore CS1591
     }
 }

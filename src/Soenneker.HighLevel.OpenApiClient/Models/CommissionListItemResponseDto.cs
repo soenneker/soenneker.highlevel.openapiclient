@@ -234,16 +234,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Quantity</summary>
         public double? Qty { get => _explicitNullValueQty; set { _explicitNullValueQty = value; AdditionalData?.Remove("qty"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("qty"); else _explicitNullProperties?.Remove("qty"); } }
         private double? _explicitNullValueQty = default!;
-        /// <summary>Commission status</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private string? _explicitNullValueStatus = default!;
-#nullable restore
-#else
-        public string Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private string _explicitNullValueStatus = default!;
-#endif
+        /// <summary>Commission Status</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CommissionListItemResponseDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CommissionListItemResponseDtoStatus? _explicitNullValueStatus = default!;
         /// <summary>Commission tier</summary>
         public double? Tier { get => _explicitNullValueTier; set { _explicitNullValueTier = value; AdditionalData?.Remove("tier"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tier"); else _explicitNullProperties?.Remove("tier"); } }
         private double? _explicitNullValueTier = default!;
@@ -316,7 +309,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "productId", n => { ProductId = n.GetStringValue(); } },
                 { "productName", n => { ProductName = n.GetStringValue(); } },
                 { "qty", n => { Qty = n.GetDoubleValue(); } },
-                { "status", n => { Status = n.GetStringValue(); } },
+                { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CommissionListItemResponseDtoStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
                 { "tier", n => { Tier = n.GetDoubleValue(); } },
                 { "transactionAt", n => { TransactionAt = n.GetStringValue(); } },
                 { "transactionId", n => { TransactionId = n.GetStringValue(); } },
@@ -351,7 +344,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("productId", ProductId);
             writer.WriteStringValue("productName", ProductName);
             writer.WriteDoubleValue("qty", Qty);
-            writer.WriteStringValue("status", Status);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CommissionListItemResponseDtoStatus>("status", Status);
             writer.WriteDoubleValue("tier", Tier);
             writer.WriteStringValue("transactionAt", TransactionAt);
             writer.WriteStringValue("transactionId", TransactionId);

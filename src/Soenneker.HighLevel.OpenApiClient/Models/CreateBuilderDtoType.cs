@@ -28,5 +28,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Blank,
         #pragma warning restore CS1591
+        [EnumMember(Value = "ai_template")]
+        #pragma warning disable CS1591
+        AiTemplate,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "vibe-editor")]
+        #pragma warning disable CS1591
+        VibeEditor,
+        #pragma warning restore CS1591
     }
 }

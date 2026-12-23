@@ -35,6 +35,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("appoinmentPerDay") is { } nullNodeAppoinmentPerDay && nullNodeAppoinmentPerDay.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppoinmentPerDay = null;
             if (parseNode.GetChildNode("appoinmentPerSlot") is null) { _explicitNullValueAppoinmentPerSlot = default!; _explicitNullProperties?.Remove("appoinmentPerSlot"); }
             else if (parseNode.GetChildNode("appoinmentPerSlot") is { } nullNodeAppoinmentPerSlot && nullNodeAppoinmentPerSlot.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppoinmentPerSlot = null;
+            if (parseNode.GetChildNode("appointmentPerDay") is null) { _explicitNullValueAppointmentPerDay = default!; _explicitNullProperties?.Remove("appointmentPerDay"); }
+            else if (parseNode.GetChildNode("appointmentPerDay") is { } nullNodeAppointmentPerDay && nullNodeAppointmentPerDay.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppointmentPerDay = null;
+            if (parseNode.GetChildNode("appointmentPerSlot") is null) { _explicitNullValueAppointmentPerSlot = default!; _explicitNullProperties?.Remove("appointmentPerSlot"); }
+            else if (parseNode.GetChildNode("appointmentPerSlot") is { } nullNodeAppointmentPerSlot && nullNodeAppointmentPerSlot.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AppointmentPerSlot = null;
             if (parseNode.GetChildNode("autoConfirm") is null) { _explicitNullValueAutoConfirm = default!; _explicitNullProperties?.Remove("autoConfirm"); }
             else if (parseNode.GetChildNode("autoConfirm") is { } nullNodeAutoConfirm && nullNodeAutoConfirm.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AutoConfirm = null;
             if (parseNode.GetChildNode("availabilities") is null) { _explicitNullValueAvailabilities = default!; _explicitNullProperties?.Remove("availabilities"); }
@@ -123,7 +127,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The alertEmail property</summary>
+        /// <summary>Alert email address</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AlertEmail { get => _explicitNullValueAlertEmail; set { _explicitNullValueAlertEmail = value; AdditionalData?.Remove("alertEmail"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("alertEmail"); else _explicitNullProperties?.Remove("alertEmail"); } }
@@ -133,34 +137,43 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string AlertEmail { get => _explicitNullValueAlertEmail; set { _explicitNullValueAlertEmail = value; AdditionalData?.Remove("alertEmail"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("alertEmail"); else _explicitNullProperties?.Remove("alertEmail"); } }
         private string _explicitNullValueAlertEmail = default!;
 #endif
-        /// <summary>Minimum scheduling notice for events</summary>
+        /// <summary>Minimum scheduling notice before a booking (unit: allowBookingAfterUnit). 0 = no minimum.</summary>
         public double? AllowBookingAfter { get => _explicitNullValueAllowBookingAfter; set { _explicitNullValueAllowBookingAfter = value; AdditionalData?.Remove("allowBookingAfter"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowBookingAfter"); else _explicitNullProperties?.Remove("allowBookingAfter"); } }
         private double? _explicitNullValueAllowBookingAfter = default!;
         /// <summary>Unit for minimum scheduling notice</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoAllowBookingAfterUnit? AllowBookingAfterUnit { get => _explicitNullValueAllowBookingAfterUnit; set { _explicitNullValueAllowBookingAfterUnit = value; AdditionalData?.Remove("allowBookingAfterUnit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowBookingAfterUnit"); else _explicitNullProperties?.Remove("allowBookingAfterUnit"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoAllowBookingAfterUnit? _explicitNullValueAllowBookingAfterUnit = default!;
-        /// <summary>Minimum number of days/weeks/months for which to allow booking events</summary>
+        /// <summary>Booking window: how far ahead bookings are allowed (unit: allowBookingForUnit). 0 = no limit.</summary>
         public double? AllowBookingFor { get => _explicitNullValueAllowBookingFor; set { _explicitNullValueAllowBookingFor = value; AdditionalData?.Remove("allowBookingFor"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowBookingFor"); else _explicitNullProperties?.Remove("allowBookingFor"); } }
         private double? _explicitNullValueAllowBookingFor = default!;
         /// <summary>Unit for controlling the duration for which booking would be allowed for</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoAllowBookingForUnit? AllowBookingForUnit { get => _explicitNullValueAllowBookingForUnit; set { _explicitNullValueAllowBookingForUnit = value; AdditionalData?.Remove("allowBookingForUnit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowBookingForUnit"); else _explicitNullProperties?.Remove("allowBookingForUnit"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoAllowBookingForUnit? _explicitNullValueAllowBookingForUnit = default!;
-        /// <summary>The allowCancellation property</summary>
+        /// <summary>Allow cancellation of appointments</summary>
         public bool? AllowCancellation { get => _explicitNullValueAllowCancellation; set { _explicitNullValueAllowCancellation = value; AdditionalData?.Remove("allowCancellation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowCancellation"); else _explicitNullProperties?.Remove("allowCancellation"); } }
         private bool? _explicitNullValueAllowCancellation = default!;
-        /// <summary>The allowReschedule property</summary>
+        /// <summary>Allow rescheduling of appointments</summary>
         public bool? AllowReschedule { get => _explicitNullValueAllowReschedule; set { _explicitNullValueAllowReschedule = value; AdditionalData?.Remove("allowReschedule"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowReschedule"); else _explicitNullProperties?.Remove("allowReschedule"); } }
         private bool? _explicitNullValueAllowReschedule = default!;
-        /// <summary>Number of appointments that can be booked for a given day</summary>
+        /// <summary>Deprecated: use appointmentPerDay instead. Daily booking limit (unset = no limit).</summary>
+        [Obsolete("")]
         public double? AppoinmentPerDay { get => _explicitNullValueAppoinmentPerDay; set { _explicitNullValueAppoinmentPerDay = value; AdditionalData?.Remove("appoinmentPerDay"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("appoinmentPerDay"); else _explicitNullProperties?.Remove("appoinmentPerDay"); } }
         private double? _explicitNullValueAppoinmentPerDay = default!;
-        /// <summary>The appoinmentPerSlot property</summary>
+        /// <summary>Deprecated: use appointmentPerSlot instead. Maximum bookings per slot (per user)</summary>
+        [Obsolete("")]
         public double? AppoinmentPerSlot { get => _explicitNullValueAppoinmentPerSlot; set { _explicitNullValueAppoinmentPerSlot = value; AdditionalData?.Remove("appoinmentPerSlot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("appoinmentPerSlot"); else _explicitNullProperties?.Remove("appoinmentPerSlot"); } }
         private double? _explicitNullValueAppoinmentPerSlot = default!;
-        /// <summary>The autoConfirm property</summary>
+        /// <summary>Daily booking limit: appointments that can be booked per day. Unset = no limit; 0 allows none.</summary>
+        public double? AppointmentPerDay { get => _explicitNullValueAppointmentPerDay; set { _explicitNullValueAppointmentPerDay = value; AdditionalData?.Remove("appointmentPerDay"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("appointmentPerDay"); else _explicitNullProperties?.Remove("appointmentPerDay"); } }
+        private double? _explicitNullValueAppointmentPerDay = default!;
+        /// <summary>Maximum bookings per slot (per user)</summary>
+        public double? AppointmentPerSlot { get => _explicitNullValueAppointmentPerSlot; set { _explicitNullValueAppointmentPerSlot = value; AdditionalData?.Remove("appointmentPerSlot"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("appointmentPerSlot"); else _explicitNullProperties?.Remove("appointmentPerSlot"); } }
+        private double? _explicitNullValueAppointmentPerSlot = default!;
+        /// <summary>Auto-confirm appointments</summary>
         public bool? AutoConfirm { get => _explicitNullValueAutoConfirm; set { _explicitNullValueAutoConfirm = value; AdditionalData?.Remove("autoConfirm"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("autoConfirm"); else _explicitNullProperties?.Remove("autoConfirm"); } }
         private bool? _explicitNullValueAutoConfirm = default!;
-        /// <summary>This is only to set the custom availability. For standard availability, use the openHours property</summary>
+        /// <summary>While we will support this property for backward compatibility, it is recommended to use &apos;Availability&apos; APIs instead.</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAvailability>? Availabilities { get => _explicitNullValueAvailabilities; set { _explicitNullValueAvailabilities = value; AdditionalData?.Remove("availabilities"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("availabilities"); else _explicitNullProperties?.Remove("availabilities"); } }
@@ -170,10 +183,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAvailability> Availabilities { get => _explicitNullValueAvailabilities; set { _explicitNullValueAvailabilities = value; AdditionalData?.Remove("availabilities"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("availabilities"); else _explicitNullProperties?.Remove("availabilities"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAvailability> _explicitNullValueAvailabilities = default!;
 #endif
-        /// <summary>Determines which availability type to consider:- **1**: Only custom availabilities will be used.- **0**: Only open hours will be used.- **null**: Both the custom availabilities and open hours will be considered.</summary>
+        /// <summary>While we will support this property for backward compatibility, it is not required anymore.</summary>
+        [Obsolete("")]
         public double? AvailabilityType { get => _explicitNullValueAvailabilityType; set { _explicitNullValueAvailabilityType = value; AdditionalData?.Remove("availabilityType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("availabilityType"); else _explicitNullProperties?.Remove("availabilityType"); } }
         private double? _explicitNullValueAvailabilityType = default!;
-        /// <summary>The calendarCoverImage property</summary>
+        /// <summary>Calendar cover image URL</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CalendarCoverImage { get => _explicitNullValueCalendarCoverImage; set { _explicitNullValueCalendarCoverImage = value; AdditionalData?.Remove("calendarCoverImage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendarCoverImage"); else _explicitNullProperties?.Remove("calendarCoverImage"); } }
@@ -183,7 +197,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CalendarCoverImage { get => _explicitNullValueCalendarCoverImage; set { _explicitNullValueCalendarCoverImage = value; AdditionalData?.Remove("calendarCoverImage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendarCoverImage"); else _explicitNullProperties?.Remove("calendarCoverImage"); } }
         private string _explicitNullValueCalendarCoverImage = default!;
 #endif
-        /// <summary>The consentLabel property</summary>
+        /// <summary>Consent label text</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ConsentLabel { get => _explicitNullValueConsentLabel; set { _explicitNullValueConsentLabel = value; AdditionalData?.Remove("consentLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("consentLabel"); else _explicitNullProperties?.Remove("consentLabel"); } }
@@ -193,7 +207,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ConsentLabel { get => _explicitNullValueConsentLabel; set { _explicitNullValueConsentLabel = value; AdditionalData?.Remove("consentLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("consentLabel"); else _explicitNullProperties?.Remove("consentLabel"); } }
         private string _explicitNullValueConsentLabel = default!;
 #endif
-        /// <summary>The description property</summary>
+        /// <summary>Calendar description</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
@@ -206,7 +220,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Enable recurring appointments for the calendars. Please note that only one member should be added in the calendar to enable this</summary>
         public bool? EnableRecurring { get => _explicitNullValueEnableRecurring; set { _explicitNullValueEnableRecurring = value; AdditionalData?.Remove("enableRecurring"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enableRecurring"); else _explicitNullProperties?.Remove("enableRecurring"); } }
         private bool? _explicitNullValueEnableRecurring = default!;
-        /// <summary>The eventColor property</summary>
+        /// <summary>Color for calendar events in hex format</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EventColor { get => _explicitNullValueEventColor; set { _explicitNullValueEventColor = value; AdditionalData?.Remove("eventColor"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("eventColor"); else _explicitNullProperties?.Remove("eventColor"); } }
@@ -216,7 +230,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EventColor { get => _explicitNullValueEventColor; set { _explicitNullValueEventColor = value; AdditionalData?.Remove("eventColor"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("eventColor"); else _explicitNullProperties?.Remove("eventColor"); } }
         private string _explicitNullValueEventColor = default!;
 #endif
-        /// <summary>The eventTitle property</summary>
+        /// <summary>Title for calendar events</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EventTitle { get => _explicitNullValueEventTitle; set { _explicitNullValueEventTitle = value; AdditionalData?.Remove("eventTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("eventTitle"); else _explicitNullProperties?.Remove("eventTitle"); } }
@@ -226,10 +240,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EventTitle { get => _explicitNullValueEventTitle; set { _explicitNullValueEventTitle = value; AdditionalData?.Remove("eventTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("eventTitle"); else _explicitNullProperties?.Remove("eventTitle"); } }
         private string _explicitNullValueEventTitle = default!;
 #endif
-        /// <summary>The eventType property</summary>
+        /// <summary>Event type for round robin distribution</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoEventType? EventType { get => _explicitNullValueEventType; set { _explicitNullValueEventType = value; AdditionalData?.Remove("eventType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("eventType"); else _explicitNullProperties?.Remove("eventType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoEventType? _explicitNullValueEventType = default!;
-        /// <summary>The formId property</summary>
+        /// <summary>Form ID to be used for booking</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FormId { get => _explicitNullValueFormId; set { _explicitNullValueFormId = value; AdditionalData?.Remove("formId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formId"); else _explicitNullProperties?.Remove("formId"); } }
@@ -239,7 +253,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FormId { get => _explicitNullValueFormId; set { _explicitNullValueFormId = value; AdditionalData?.Remove("formId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formId"); else _explicitNullProperties?.Remove("formId"); } }
         private string _explicitNullValueFormId = default!;
 #endif
-        /// <summary>The formSubmitRedirectURL property</summary>
+        /// <summary>Redirect URL after form submission</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FormSubmitRedirectURL { get => _explicitNullValueFormSubmitRedirectURL; set { _explicitNullValueFormSubmitRedirectURL = value; AdditionalData?.Remove("formSubmitRedirectURL"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formSubmitRedirectURL"); else _explicitNullProperties?.Remove("formSubmitRedirectURL"); } }
@@ -249,7 +263,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FormSubmitRedirectURL { get => _explicitNullValueFormSubmitRedirectURL; set { _explicitNullValueFormSubmitRedirectURL = value; AdditionalData?.Remove("formSubmitRedirectURL"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formSubmitRedirectURL"); else _explicitNullProperties?.Remove("formSubmitRedirectURL"); } }
         private string _explicitNullValueFormSubmitRedirectURL = default!;
 #endif
-        /// <summary>The formSubmitThanksMessage property</summary>
+        /// <summary>Thank you message displayed after form submission</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FormSubmitThanksMessage { get => _explicitNullValueFormSubmitThanksMessage; set { _explicitNullValueFormSubmitThanksMessage = value; AdditionalData?.Remove("formSubmitThanksMessage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formSubmitThanksMessage"); else _explicitNullProperties?.Remove("formSubmitThanksMessage"); } }
@@ -259,10 +273,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FormSubmitThanksMessage { get => _explicitNullValueFormSubmitThanksMessage; set { _explicitNullValueFormSubmitThanksMessage = value; AdditionalData?.Remove("formSubmitThanksMessage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formSubmitThanksMessage"); else _explicitNullProperties?.Remove("formSubmitThanksMessage"); } }
         private string _explicitNullValueFormSubmitThanksMessage = default!;
 #endif
-        /// <summary>The formSubmitType property</summary>
+        /// <summary>Action after form submission</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoFormSubmitType? FormSubmitType { get => _explicitNullValueFormSubmitType; set { _explicitNullValueFormSubmitType = value; AdditionalData?.Remove("formSubmitType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formSubmitType"); else _explicitNullProperties?.Remove("formSubmitType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoFormSubmitType? _explicitNullValueFormSubmitType = default!;
-        /// <summary>The googleInvitationEmails property</summary>
+        /// <summary>Send Google invitation emails</summary>
         public bool? GoogleInvitationEmails { get => _explicitNullValueGoogleInvitationEmails; set { _explicitNullValueGoogleInvitationEmails = value; AdditionalData?.Remove("googleInvitationEmails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("googleInvitationEmails"); else _explicitNullProperties?.Remove("googleInvitationEmails"); } }
         private bool? _explicitNullValueGoogleInvitationEmails = default!;
         /// <summary>Group Id</summary>
@@ -275,13 +289,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string GroupId { get => _explicitNullValueGroupId; set { _explicitNullValueGroupId = value; AdditionalData?.Remove("groupId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("groupId"); else _explicitNullProperties?.Remove("groupId"); } }
         private string _explicitNullValueGroupId = default!;
 #endif
-        /// <summary>The guestType property</summary>
+        /// <summary>Type of guest allowed</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoGuestType? GuestType { get => _explicitNullValueGuestType; set { _explicitNullValueGuestType = value; AdditionalData?.Remove("guestType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("guestType"); else _explicitNullProperties?.Remove("guestType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoGuestType? _explicitNullValueGuestType = default!;
-        /// <summary>The isActive property</summary>
+        /// <summary>Whether the calendar is active</summary>
         public bool? IsActive { get => _explicitNullValueIsActive; set { _explicitNullValueIsActive = value; AdditionalData?.Remove("isActive"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isActive"); else _explicitNullProperties?.Remove("isActive"); } }
         private bool? _explicitNullValueIsActive = default!;
-        /// <summary>The isLivePaymentMode property</summary>
+        /// <summary>Whether payment mode is live</summary>
         public bool? IsLivePaymentMode { get => _explicitNullValueIsLivePaymentMode; set { _explicitNullValueIsLivePaymentMode = value; AdditionalData?.Remove("isLivePaymentMode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isLivePaymentMode"); else _explicitNullProperties?.Remove("isLivePaymentMode"); } }
         private bool? _explicitNullValueIsLivePaymentMode = default!;
         /// <summary>Meeting location configuration for event calendar</summary>
@@ -313,7 +327,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string MeetingLocation { get; private set; }
 #endif
-        /// <summary>The name property</summary>
+        /// <summary>Calendar name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -323,7 +337,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>The notes property</summary>
+        /// <summary>Notes for the calendar</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Notes { get => _explicitNullValueNotes; set { _explicitNullValueNotes = value; AdditionalData?.Remove("notes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("notes"); else _explicitNullProperties?.Remove("notes"); } }
@@ -344,7 +358,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotification> Notifications { get => _explicitNullValueNotifications; set { _explicitNullValueNotifications = value; AdditionalData?.Remove("notifications"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("notifications"); else _explicitNullProperties?.Remove("notifications"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotification> _explicitNullValueNotifications = default!;
 #endif
-        /// <summary>The openHours property</summary>
+        /// <summary>While we will support this property for backward compatibility, it is recommended to use &apos;Availability&apos; APIs instead.</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpenHour>? OpenHours { get => _explicitNullValueOpenHours; set { _explicitNullValueOpenHours = value; AdditionalData?.Remove("openHours"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("openHours"); else _explicitNullProperties?.Remove("openHours"); } }
@@ -354,7 +369,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpenHour> OpenHours { get => _explicitNullValueOpenHours; set { _explicitNullValueOpenHours = value; AdditionalData?.Remove("openHours"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("openHours"); else _explicitNullProperties?.Remove("openHours"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.OpenHour> _explicitNullValueOpenHours = default!;
 #endif
-        /// <summary>The pixelId property</summary>
+        /// <summary>Facebook Pixel ID for tracking</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PixelId { get => _explicitNullValuePixelId; set { _explicitNullValuePixelId = value; AdditionalData?.Remove("pixelId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pixelId"); else _explicitNullProperties?.Remove("pixelId"); } }
@@ -364,32 +379,32 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string PixelId { get => _explicitNullValuePixelId; set { _explicitNullValuePixelId = value; AdditionalData?.Remove("pixelId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pixelId"); else _explicitNullProperties?.Remove("pixelId"); } }
         private string _explicitNullValuePixelId = default!;
 #endif
-        /// <summary>Pre-Buffer is additional time that can be added before an appointment, allowing for extra time to get ready</summary>
+        /// <summary>Buffer before each meeting: extra time blocked before an appointment, to get ready. Unit: preBufferUnit.</summary>
         public double? PreBuffer { get => _explicitNullValuePreBuffer; set { _explicitNullValuePreBuffer = value; AdditionalData?.Remove("preBuffer"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("preBuffer"); else _explicitNullProperties?.Remove("preBuffer"); } }
         private double? _explicitNullValuePreBuffer = default!;
         /// <summary>Unit for pre-buffer.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoPreBufferUnit? PreBufferUnit { get => _explicitNullValuePreBufferUnit; set { _explicitNullValuePreBufferUnit = value; AdditionalData?.Remove("preBufferUnit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("preBufferUnit"); else _explicitNullProperties?.Remove("preBufferUnit"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoPreBufferUnit? _explicitNullValuePreBufferUnit = default!;
-        /// <summary>The recurring property</summary>
+        /// <summary>Recurring appointment configuration</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.Recurring? Recurring { get => _explicitNullValueRecurring; set { _explicitNullValueRecurring = value; AdditionalData?.Remove("recurring"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recurring"); else _explicitNullProperties?.Remove("recurring"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.Recurring? _explicitNullValueRecurring = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoRecurring? Recurring { get => _explicitNullValueRecurring; set { _explicitNullValueRecurring = value; AdditionalData?.Remove("recurring"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recurring"); else _explicitNullProperties?.Remove("recurring"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoRecurring? _explicitNullValueRecurring = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.Recurring Recurring { get => _explicitNullValueRecurring; set { _explicitNullValueRecurring = value; AdditionalData?.Remove("recurring"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recurring"); else _explicitNullProperties?.Remove("recurring"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.Recurring _explicitNullValueRecurring = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoRecurring Recurring { get => _explicitNullValueRecurring; set { _explicitNullValueRecurring = value; AdditionalData?.Remove("recurring"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recurring"); else _explicitNullProperties?.Remove("recurring"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoRecurring _explicitNullValueRecurring = default!;
 #endif
-        /// <summary>The shouldAssignContactToTeamMember property</summary>
+        /// <summary>Assign contact to team member on booking</summary>
         public bool? ShouldAssignContactToTeamMember { get => _explicitNullValueShouldAssignContactToTeamMember; set { _explicitNullValueShouldAssignContactToTeamMember = value; AdditionalData?.Remove("shouldAssignContactToTeamMember"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shouldAssignContactToTeamMember"); else _explicitNullProperties?.Remove("shouldAssignContactToTeamMember"); } }
         private bool? _explicitNullValueShouldAssignContactToTeamMember = default!;
-        /// <summary>The shouldSendAlertEmailsToAssignedMember property</summary>
+        /// <summary>Send alert emails to assigned team member</summary>
         public bool? ShouldSendAlertEmailsToAssignedMember { get => _explicitNullValueShouldSendAlertEmailsToAssignedMember; set { _explicitNullValueShouldSendAlertEmailsToAssignedMember = value; AdditionalData?.Remove("shouldSendAlertEmailsToAssignedMember"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shouldSendAlertEmailsToAssignedMember"); else _explicitNullProperties?.Remove("shouldSendAlertEmailsToAssignedMember"); } }
         private bool? _explicitNullValueShouldSendAlertEmailsToAssignedMember = default!;
-        /// <summary>The shouldSkipAssigningContactForExisting property</summary>
+        /// <summary>Skip assigning contact if contact already exists</summary>
         public bool? ShouldSkipAssigningContactForExisting { get => _explicitNullValueShouldSkipAssigningContactForExisting; set { _explicitNullValueShouldSkipAssigningContactForExisting = value; AdditionalData?.Remove("shouldSkipAssigningContactForExisting"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shouldSkipAssigningContactForExisting"); else _explicitNullProperties?.Remove("shouldSkipAssigningContactForExisting"); } }
         private bool? _explicitNullValueShouldSkipAssigningContactForExisting = default!;
-        /// <summary>Slot-Buffer is additional time that can be added after an appointment, allowing for extra time to wrap up</summary>
+        /// <summary>Buffer after each meeting: extra time blocked after an appointment, to wrap up. Unit: slotBufferUnit.</summary>
         public double? SlotBuffer { get => _explicitNullValueSlotBuffer; set { _explicitNullValueSlotBuffer = value; AdditionalData?.Remove("slotBuffer"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slotBuffer"); else _explicitNullProperties?.Remove("slotBuffer"); } }
         private double? _explicitNullValueSlotBuffer = default!;
         /// <summary>This controls the duration of the meeting</summary>
@@ -404,7 +419,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Unit for slot interval.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoSlotIntervalUnit? SlotIntervalUnit { get => _explicitNullValueSlotIntervalUnit; set { _explicitNullValueSlotIntervalUnit = value; AdditionalData?.Remove("slotIntervalUnit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slotIntervalUnit"); else _explicitNullProperties?.Remove("slotIntervalUnit"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoSlotIntervalUnit? _explicitNullValueSlotIntervalUnit = default!;
-        /// <summary>The slug property</summary>
+        /// <summary>Legacy calendar slug. The booking page does not read it: set widgetSlug to change the booking link.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Slug { get => _explicitNullValueSlug; set { _explicitNullValueSlug = value; AdditionalData?.Remove("slug"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slug"); else _explicitNullProperties?.Remove("slug"); } }
@@ -414,10 +429,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Slug { get => _explicitNullValueSlug; set { _explicitNullValueSlug = value; AdditionalData?.Remove("slug"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slug"); else _explicitNullProperties?.Remove("slug"); } }
         private string _explicitNullValueSlug = default!;
 #endif
-        /// <summary>The stickyContact property</summary>
+        /// <summary>Enable sticky contact assignment</summary>
         public bool? StickyContact { get => _explicitNullValueStickyContact; set { _explicitNullValueStickyContact = value; AdditionalData?.Remove("stickyContact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stickyContact"); else _explicitNullProperties?.Remove("stickyContact"); } }
         private bool? _explicitNullValueStickyContact = default!;
-        /// <summary>Team members are required for calendars of type: Round Robin, Collective, Class, Service. Personal calendar must have exactly one team member.</summary>
+        /// <summary>Team members are required for calendars of type: Round Robin, Collective, Class, Service. Personal calendar must have exactly one team member. On update this replaces the whole list. Collective calendars: every update must include teamMembers, with at least one host isPrimary: true.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.TeamMember>? TeamMembers { get => _explicitNullValueTeamMembers; set { _explicitNullValueTeamMembers = value; AdditionalData?.Remove("teamMembers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("teamMembers"); else _explicitNullProperties?.Remove("teamMembers"); } }
@@ -427,7 +442,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.TeamMember> TeamMembers { get => _explicitNullValueTeamMembers; set { _explicitNullValueTeamMembers = value; AdditionalData?.Remove("teamMembers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("teamMembers"); else _explicitNullProperties?.Remove("teamMembers"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.TeamMember> _explicitNullValueTeamMembers = default!;
 #endif
-        /// <summary>The widgetSlug property</summary>
+        /// <summary>Booking link slug: the booking page URL ends with /widget/bookings/{widgetSlug}. Must be unique.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? WidgetSlug { get => _explicitNullValueWidgetSlug; set { _explicitNullValueWidgetSlug = value; AdditionalData?.Remove("widgetSlug"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("widgetSlug"); else _explicitNullProperties?.Remove("widgetSlug"); } }
@@ -467,7 +482,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(52)
+            return new Dictionary<string, Action<IParseNode>>(54)
             {
                 { "alertEmail", n => { AlertEmail = n.GetStringValue(); } },
                 { "allowBookingAfter", n => { AllowBookingAfter = n.GetDoubleValue(); } },
@@ -478,6 +493,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "allowReschedule", n => { AllowReschedule = n.GetBoolValue(); } },
                 { "appoinmentPerDay", n => { AppoinmentPerDay = n.GetDoubleValue(); } },
                 { "appoinmentPerSlot", n => { AppoinmentPerSlot = n.GetDoubleValue(); } },
+                { "appointmentPerDay", n => { AppointmentPerDay = n.GetDoubleValue(); } },
+                { "appointmentPerSlot", n => { AppointmentPerSlot = n.GetDoubleValue(); } },
                 { "autoConfirm", n => { AutoConfirm = n.GetBoolValue(); } },
                 { "availabilities", n => { Availabilities = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAvailability>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAvailability.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "availabilityType", n => { AvailabilityType = n.GetDoubleValue(); } },
@@ -507,7 +524,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "pixelId", n => { PixelId = n.GetStringValue(); } },
                 { "preBuffer", n => { PreBuffer = n.GetDoubleValue(); } },
                 { "preBufferUnit", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoPreBufferUnit>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValuePreBufferUnit = default; _explicitNullProperties?.Remove("preBufferUnit"); AdditionalData["preBufferUnit"] = unknown; } else { PreBufferUnit = parsed; AdditionalData.Remove("preBufferUnit"); } } },
-                { "recurring", n => { Recurring = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.Recurring>(global::Soenneker.HighLevel.OpenApiClient.Models.Recurring.CreateFromDiscriminatorValue); } },
+                { "recurring", n => { Recurring = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoRecurring>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoRecurring.CreateFromDiscriminatorValue); } },
                 { "shouldAssignContactToTeamMember", n => { ShouldAssignContactToTeamMember = n.GetBoolValue(); } },
                 { "shouldSendAlertEmailsToAssignedMember", n => { ShouldSendAlertEmailsToAssignedMember = n.GetBoolValue(); } },
                 { "shouldSkipAssigningContactForExisting", n => { ShouldSkipAssigningContactForExisting = n.GetBoolValue(); } },
@@ -539,6 +556,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteBoolValue("allowReschedule", AllowReschedule);
             writer.WriteDoubleValue("appoinmentPerDay", AppoinmentPerDay);
             writer.WriteDoubleValue("appoinmentPerSlot", AppoinmentPerSlot);
+            writer.WriteDoubleValue("appointmentPerDay", AppointmentPerDay);
+            writer.WriteDoubleValue("appointmentPerSlot", AppointmentPerSlot);
             writer.WriteBoolValue("autoConfirm", AutoConfirm);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAvailability>("availabilities", Availabilities);
             writer.WriteDoubleValue("availabilityType", AvailabilityType);
@@ -567,7 +586,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("pixelId", PixelId);
             writer.WriteDoubleValue("preBuffer", PreBuffer);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoPreBufferUnit>("preBufferUnit", PreBufferUnit);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.Recurring>("recurring", Recurring);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarUpdateDtoRecurring>("recurring", Recurring);
             writer.WriteBoolValue("shouldAssignContactToTeamMember", ShouldAssignContactToTeamMember);
             writer.WriteBoolValue("shouldSendAlertEmailsToAssignedMember", ShouldSendAlertEmailsToAssignedMember);
             writer.WriteBoolValue("shouldSkipAssigningContactForExisting", ShouldSkipAssigningContactForExisting);

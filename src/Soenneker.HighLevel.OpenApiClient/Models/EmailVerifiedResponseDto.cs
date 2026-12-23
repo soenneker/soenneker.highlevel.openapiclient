@@ -42,6 +42,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private string _explicitNullValueAddress = default!;
 #endif
         /// <summary>Lead Connector email verification recomendation</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.EmailVerifiedResponseDtoLeadconnectorRecomendation? LeadconnectorRecomendation { get => _explicitNullValueLeadconnectorRecomendation; set { _explicitNullValueLeadconnectorRecomendation = value; AdditionalData?.Remove("leadconnectorRecomendation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("leadconnectorRecomendation"); else _explicitNullProperties?.Remove("leadconnectorRecomendation"); } }

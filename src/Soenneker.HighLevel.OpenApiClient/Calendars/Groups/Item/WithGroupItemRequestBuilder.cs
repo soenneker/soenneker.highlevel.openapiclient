@@ -67,7 +67,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GroupSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GroupSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update Group by group ID
+        /// Update a group by ID: name, description and slug. Fields left out keep their value.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -115,7 +115,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update Group by group ID
+        /// Update a group by ID: name, description and slug. Fields left out keep their value.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

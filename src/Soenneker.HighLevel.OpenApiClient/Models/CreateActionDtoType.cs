@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Type of action to perform</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum CreateActionDtoType
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "triggerWorkflow")]
         #pragma warning disable CS1591
@@ -35,6 +34,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "transferBot")]
         #pragma warning disable CS1591
         TransferBot,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "customApi")]
+        #pragma warning disable CS1591
+        CustomApi,
         #pragma warning restore CS1591
     }
 }

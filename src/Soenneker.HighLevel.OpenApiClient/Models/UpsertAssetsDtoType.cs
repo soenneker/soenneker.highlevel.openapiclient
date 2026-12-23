@@ -15,9 +15,5 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Sitelink,
         #pragma warning restore CS1591
-        [EnumMember(Value = "LEAD_FORM")]
-        #pragma warning disable CS1591
-        LeadForm,
-        #pragma warning restore CS1591
     }
 }

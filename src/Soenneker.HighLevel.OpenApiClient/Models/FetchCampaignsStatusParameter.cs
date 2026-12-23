@@ -36,5 +36,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         ResendScheduled,
         #pragma warning restore CS1591
+        [EnumMember(Value = "processing")]
+        #pragma warning disable CS1591
+        Processing,
+        #pragma warning restore CS1591
     }
 }

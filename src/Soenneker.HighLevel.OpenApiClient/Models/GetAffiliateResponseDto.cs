@@ -25,22 +25,22 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("avatar") is { } nullNodeAvatar && nullNodeAvatar.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Avatar = null;
             if (parseNode.GetChildNode("campaignIds") is null) { _explicitNullValueCampaignIds = default!; _explicitNullProperties?.Remove("campaignIds"); }
             else if (parseNode.GetChildNode("campaignIds") is { } nullNodeCampaignIds && nullNodeCampaignIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CampaignIds = null;
-            if (parseNode.GetChildNode("clickCount") is null) { _explicitNullValueClickCount = default!; _explicitNullProperties?.Remove("clickCount"); }
-            else if (parseNode.GetChildNode("clickCount") is { } nullNodeClickCount && nullNodeClickCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ClickCount = null;
+            if (parseNode.GetChildNode("commissionTier") is null) { _explicitNullValueCommissionTier = default!; _explicitNullProperties?.Remove("commissionTier"); }
+            else if (parseNode.GetChildNode("commissionTier") is { } nullNodeCommissionTier && nullNodeCommissionTier.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CommissionTier = null;
+            if (parseNode.GetChildNode("companyName") is null) { _explicitNullValueCompanyName = default!; _explicitNullProperties?.Remove("companyName"); }
+            else if (parseNode.GetChildNode("companyName") is { } nullNodeCompanyName && nullNodeCompanyName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CompanyName = null;
+            if (parseNode.GetChildNode("companyPhoneNumber") is null) { _explicitNullValueCompanyPhoneNumber = default!; _explicitNullProperties?.Remove("companyPhoneNumber"); }
+            else if (parseNode.GetChildNode("companyPhoneNumber") is { } nullNodeCompanyPhoneNumber && nullNodeCompanyPhoneNumber.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CompanyPhoneNumber = null;
             if (parseNode.GetChildNode("contactId") is null) { _explicitNullValueContactId = default!; _explicitNullProperties?.Remove("contactId"); }
             else if (parseNode.GetChildNode("contactId") is { } nullNodeContactId && nullNodeContactId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContactId = null;
+            if (parseNode.GetChildNode("country") is null) { _explicitNullValueCountry = default!; _explicitNullProperties?.Remove("country"); }
+            else if (parseNode.GetChildNode("country") is { } nullNodeCountry && nullNodeCountry.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Country = null;
             if (parseNode.GetChildNode("createdAt") is null) { _explicitNullValueCreatedAt = default!; _explicitNullProperties?.Remove("createdAt"); }
             else if (parseNode.GetChildNode("createdAt") is { } nullNodeCreatedAt && nullNodeCreatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CreatedAt = null;
             if (parseNode.GetChildNode("createdBy") is null) { _explicitNullValueCreatedBy = default!; _explicitNullProperties?.Remove("createdBy"); }
             else if (parseNode.GetChildNode("createdBy") is { } nullNodeCreatedBy && nullNodeCreatedBy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CreatedBy = null;
-            if (parseNode.GetChildNode("currency") is null) { _explicitNullValueCurrency = default!; _explicitNullProperties?.Remove("currency"); }
-            else if (parseNode.GetChildNode("currency") is { } nullNodeCurrency && nullNodeCurrency.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Currency = null;
-            if (parseNode.GetChildNode("customer") is null) { _explicitNullValueCustomer = default!; _explicitNullProperties?.Remove("customer"); }
-            else if (parseNode.GetChildNode("customer") is { } nullNodeCustomer && nullNodeCustomer.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Customer = null;
             if (parseNode.GetChildNode("deleted") is null) { _explicitNullValueDeleted = default!; _explicitNullProperties?.Remove("deleted"); }
             else if (parseNode.GetChildNode("deleted") is { } nullNodeDeleted && nullNodeDeleted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Deleted = null;
-            if (parseNode.GetChildNode("droppedCustomer") is null) { _explicitNullValueDroppedCustomer = default!; _explicitNullProperties?.Remove("droppedCustomer"); }
-            else if (parseNode.GetChildNode("droppedCustomer") is { } nullNodeDroppedCustomer && nullNodeDroppedCustomer.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DroppedCustomer = null;
             if (parseNode.GetChildNode("email") is null) { _explicitNullValueEmail = default!; _explicitNullProperties?.Remove("email"); }
             else if (parseNode.GetChildNode("email") is { } nullNodeEmail && nullNodeEmail.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Email = null;
             if (parseNode.GetChildNode("facebookUrl") is null) { _explicitNullValueFacebookUrl = default!; _explicitNullProperties?.Remove("facebookUrl"); }
@@ -55,16 +55,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("lastName") is { } nullNodeLastName && nullNodeLastName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastName = null;
             if (parseNode.GetChildNode("lastUpdatedBy") is null) { _explicitNullValueLastUpdatedBy = default!; _explicitNullProperties?.Remove("lastUpdatedBy"); }
             else if (parseNode.GetChildNode("lastUpdatedBy") is { } nullNodeLastUpdatedBy && nullNodeLastUpdatedBy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastUpdatedBy = null;
-            if (parseNode.GetChildNode("lead") is null) { _explicitNullValueLead = default!; _explicitNullProperties?.Remove("lead"); }
-            else if (parseNode.GetChildNode("lead") is { } nullNodeLead && nullNodeLead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Lead = null;
             if (parseNode.GetChildNode("linkedInUrl") is null) { _explicitNullValueLinkedInUrl = default!; _explicitNullProperties?.Remove("linkedInUrl"); }
             else if (parseNode.GetChildNode("linkedInUrl") is { } nullNodeLinkedInUrl && nullNodeLinkedInUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LinkedInUrl = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
-            if (parseNode.GetChildNode("owned") is null) { _explicitNullValueOwned = default!; _explicitNullProperties?.Remove("owned"); }
-            else if (parseNode.GetChildNode("owned") is { } nullNodeOwned && nullNodeOwned.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Owned = null;
-            if (parseNode.GetChildNode("paid") is null) { _explicitNullValuePaid = default!; _explicitNullProperties?.Remove("paid"); }
-            else if (parseNode.GetChildNode("paid") is { } nullNodePaid && nullNodePaid.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Paid = null;
             if (parseNode.GetChildNode("phone") is null) { _explicitNullValuePhone = default!; _explicitNullProperties?.Remove("phone"); }
             else if (parseNode.GetChildNode("phone") is { } nullNodePhone && nullNodePhone.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Phone = null;
             if (parseNode.GetChildNode("revenue") is null) { _explicitNullValueRevenue = default!; _explicitNullProperties?.Remove("revenue"); }
@@ -120,9 +114,29 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> CampaignIds { get => _explicitNullValueCampaignIds; set { _explicitNullValueCampaignIds = value; AdditionalData?.Remove("campaignIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("campaignIds"); else _explicitNullProperties?.Remove("campaignIds"); } }
         private List<string> _explicitNullValueCampaignIds = default!;
 #endif
-        /// <summary>Click count</summary>
-        public double? ClickCount { get => _explicitNullValueClickCount; set { _explicitNullValueClickCount = value; AdditionalData?.Remove("clickCount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("clickCount"); else _explicitNullProperties?.Remove("clickCount"); } }
-        private double? _explicitNullValueClickCount = default!;
+        /// <summary>Commission tier the affiliate sits in</summary>
+        public double? CommissionTier { get => _explicitNullValueCommissionTier; set { _explicitNullValueCommissionTier = value; AdditionalData?.Remove("commissionTier"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("commissionTier"); else _explicitNullProperties?.Remove("commissionTier"); } }
+        private double? _explicitNullValueCommissionTier = default!;
+        /// <summary>Company name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CompanyName { get => _explicitNullValueCompanyName; set { _explicitNullValueCompanyName = value; AdditionalData?.Remove("companyName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyName"); else _explicitNullProperties?.Remove("companyName"); } }
+        private string? _explicitNullValueCompanyName = default!;
+#nullable restore
+#else
+        public string CompanyName { get => _explicitNullValueCompanyName; set { _explicitNullValueCompanyName = value; AdditionalData?.Remove("companyName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyName"); else _explicitNullProperties?.Remove("companyName"); } }
+        private string _explicitNullValueCompanyName = default!;
+#endif
+        /// <summary>Company phone number</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CompanyPhoneNumber { get => _explicitNullValueCompanyPhoneNumber; set { _explicitNullValueCompanyPhoneNumber = value; AdditionalData?.Remove("companyPhoneNumber"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyPhoneNumber"); else _explicitNullProperties?.Remove("companyPhoneNumber"); } }
+        private string? _explicitNullValueCompanyPhoneNumber = default!;
+#nullable restore
+#else
+        public string CompanyPhoneNumber { get => _explicitNullValueCompanyPhoneNumber; set { _explicitNullValueCompanyPhoneNumber = value; AdditionalData?.Remove("companyPhoneNumber"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyPhoneNumber"); else _explicitNullProperties?.Remove("companyPhoneNumber"); } }
+        private string _explicitNullValueCompanyPhoneNumber = default!;
+#endif
         /// <summary>Contact id associated with the affiliate</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -132,6 +146,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
         private string _explicitNullValueContactId = default!;
+#endif
+        /// <summary>Country the affiliate was created with</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Country { get => _explicitNullValueCountry; set { _explicitNullValueCountry = value; AdditionalData?.Remove("country"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country"); else _explicitNullProperties?.Remove("country"); } }
+        private string? _explicitNullValueCountry = default!;
+#nullable restore
+#else
+        public string Country { get => _explicitNullValueCountry; set { _explicitNullValueCountry = value; AdditionalData?.Remove("country"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country"); else _explicitNullProperties?.Remove("country"); } }
+        private string _explicitNullValueCountry = default!;
 #endif
         /// <summary>Created at timestamp</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -143,7 +167,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CreatedAt { get => _explicitNullValueCreatedAt; set { _explicitNullValueCreatedAt = value; AdditionalData?.Remove("createdAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdAt"); else _explicitNullProperties?.Remove("createdAt"); } }
         private string _explicitNullValueCreatedAt = default!;
 #endif
-        /// <summary>Created by audit info</summary>
+        /// <summary>Who created the affiliate</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoCreatedBy? CreatedBy { get => _explicitNullValueCreatedBy; set { _explicitNullValueCreatedBy = value; AdditionalData?.Remove("createdBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdBy"); else _explicitNullProperties?.Remove("createdBy"); } }
@@ -153,25 +177,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoCreatedBy CreatedBy { get => _explicitNullValueCreatedBy; set { _explicitNullValueCreatedBy = value; AdditionalData?.Remove("createdBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdBy"); else _explicitNullProperties?.Remove("createdBy"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoCreatedBy _explicitNullValueCreatedBy = default!;
 #endif
-        /// <summary>Currency code</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Currency { get => _explicitNullValueCurrency; set { _explicitNullValueCurrency = value; AdditionalData?.Remove("currency"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("currency"); else _explicitNullProperties?.Remove("currency"); } }
-        private string? _explicitNullValueCurrency = default!;
-#nullable restore
-#else
-        public string Currency { get => _explicitNullValueCurrency; set { _explicitNullValueCurrency = value; AdditionalData?.Remove("currency"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("currency"); else _explicitNullProperties?.Remove("currency"); } }
-        private string _explicitNullValueCurrency = default!;
-#endif
-        /// <summary>Customer count</summary>
-        public double? Customer { get => _explicitNullValueCustomer; set { _explicitNullValueCustomer = value; AdditionalData?.Remove("customer"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customer"); else _explicitNullProperties?.Remove("customer"); } }
-        private double? _explicitNullValueCustomer = default!;
         /// <summary>Whether the affiliate is deleted</summary>
         public bool? Deleted { get => _explicitNullValueDeleted; set { _explicitNullValueDeleted = value; AdditionalData?.Remove("deleted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("deleted"); else _explicitNullProperties?.Remove("deleted"); } }
         private bool? _explicitNullValueDeleted = default!;
-        /// <summary>Dropped customer count</summary>
-        public double? DroppedCustomer { get => _explicitNullValueDroppedCustomer; set { _explicitNullValueDroppedCustomer = value; AdditionalData?.Remove("droppedCustomer"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("droppedCustomer"); else _explicitNullProperties?.Remove("droppedCustomer"); } }
-        private double? _explicitNullValueDroppedCustomer = default!;
         /// <summary>Affiliate email</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -232,7 +240,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LastName { get => _explicitNullValueLastName; set { _explicitNullValueLastName = value; AdditionalData?.Remove("lastName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastName"); else _explicitNullProperties?.Remove("lastName"); } }
         private string _explicitNullValueLastName = default!;
 #endif
-        /// <summary>Last updated by audit info</summary>
+        /// <summary>Who last updated the affiliate</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoLastUpdatedBy? LastUpdatedBy { get => _explicitNullValueLastUpdatedBy; set { _explicitNullValueLastUpdatedBy = value; AdditionalData?.Remove("lastUpdatedBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastUpdatedBy"); else _explicitNullProperties?.Remove("lastUpdatedBy"); } }
@@ -242,9 +250,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoLastUpdatedBy LastUpdatedBy { get => _explicitNullValueLastUpdatedBy; set { _explicitNullValueLastUpdatedBy = value; AdditionalData?.Remove("lastUpdatedBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastUpdatedBy"); else _explicitNullProperties?.Remove("lastUpdatedBy"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoLastUpdatedBy _explicitNullValueLastUpdatedBy = default!;
 #endif
-        /// <summary>Lead count</summary>
-        public double? Lead { get => _explicitNullValueLead; set { _explicitNullValueLead = value; AdditionalData?.Remove("lead"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lead"); else _explicitNullProperties?.Remove("lead"); } }
-        private double? _explicitNullValueLead = default!;
         /// <summary>LinkedIn URL</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -265,12 +270,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>Owned amount</summary>
-        public double? Owned { get => _explicitNullValueOwned; set { _explicitNullValueOwned = value; AdditionalData?.Remove("owned"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("owned"); else _explicitNullProperties?.Remove("owned"); } }
-        private double? _explicitNullValueOwned = default!;
-        /// <summary>Paid amount</summary>
-        public double? Paid { get => _explicitNullValuePaid; set { _explicitNullValuePaid = value; AdditionalData?.Remove("paid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("paid"); else _explicitNullProperties?.Remove("paid"); } }
-        private double? _explicitNullValuePaid = default!;
         /// <summary>Affiliate phone number</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -314,7 +313,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string VatId { get => _explicitNullValueVatId; set { _explicitNullValueVatId = value; AdditionalData?.Remove("vatId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("vatId"); else _explicitNullProperties?.Remove("vatId"); } }
         private string _explicitNullValueVatId = default!;
 #endif
-        /// <summary>W8 form URL</summary>
+        /// <summary>W-8 form URL</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? W8Form { get => _explicitNullValueW8Form; set { _explicitNullValueW8Form = value; AdditionalData?.Remove("w8Form"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("w8Form"); else _explicitNullProperties?.Remove("w8Form"); } }
@@ -324,7 +323,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string W8Form { get => _explicitNullValueW8Form; set { _explicitNullValueW8Form = value; AdditionalData?.Remove("w8Form"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("w8Form"); else _explicitNullProperties?.Remove("w8Form"); } }
         private string _explicitNullValueW8Form = default!;
 #endif
-        /// <summary>W9 form URL</summary>
+        /// <summary>W-9 form URL</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? W9Form { get => _explicitNullValueW9Form; set { _explicitNullValueW9Form = value; AdditionalData?.Remove("w9Form"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("w9Form"); else _explicitNullProperties?.Remove("w9Form"); } }
@@ -377,20 +376,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(33)
+            return new Dictionary<string, Action<IParseNode>>(30)
             {
                 { "active", n => { Active = n.GetBoolValue(); } },
                 { "address", n => { Address = n.GetStringValue(); } },
                 { "avatar", n => { Avatar = n.GetStringValue(); } },
                 { "campaignIds", n => { CampaignIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "clickCount", n => { ClickCount = n.GetDoubleValue(); } },
+                { "commissionTier", n => { CommissionTier = n.GetDoubleValue(); } },
+                { "companyName", n => { CompanyName = n.GetStringValue(); } },
+                { "companyPhoneNumber", n => { CompanyPhoneNumber = n.GetStringValue(); } },
                 { "contactId", n => { ContactId = n.GetStringValue(); } },
+                { "country", n => { Country = n.GetStringValue(); } },
                 { "createdAt", n => { CreatedAt = n.GetStringValue(); } },
                 { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoCreatedBy>(global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoCreatedBy.CreateFromDiscriminatorValue); } },
-                { "currency", n => { Currency = n.GetStringValue(); } },
-                { "customer", n => { Customer = n.GetDoubleValue(); } },
                 { "deleted", n => { Deleted = n.GetBoolValue(); } },
-                { "droppedCustomer", n => { DroppedCustomer = n.GetDoubleValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
                 { "facebookUrl", n => { FacebookUrl = n.GetStringValue(); } },
                 { "firstName", n => { FirstName = n.GetStringValue(); } },
@@ -398,11 +397,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "instagramUrl", n => { InstagramUrl = n.GetStringValue(); } },
                 { "lastName", n => { LastName = n.GetStringValue(); } },
                 { "lastUpdatedBy", n => { LastUpdatedBy = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoLastUpdatedBy>(global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoLastUpdatedBy.CreateFromDiscriminatorValue); } },
-                { "lead", n => { Lead = n.GetDoubleValue(); } },
                 { "linkedInUrl", n => { LinkedInUrl = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
-                { "owned", n => { Owned = n.GetDoubleValue(); } },
-                { "paid", n => { Paid = n.GetDoubleValue(); } },
                 { "phone", n => { Phone = n.GetStringValue(); } },
                 { "revenue", n => { Revenue = n.GetDoubleValue(); } },
                 { "twitterUrl", n => { TwitterUrl = n.GetStringValue(); } },
@@ -425,14 +421,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("address", Address);
             writer.WriteStringValue("avatar", Avatar);
             writer.WriteCollectionOfPrimitiveValues<string>("campaignIds", CampaignIds);
-            writer.WriteDoubleValue("clickCount", ClickCount);
+            writer.WriteDoubleValue("commissionTier", CommissionTier);
+            writer.WriteStringValue("companyName", CompanyName);
+            writer.WriteStringValue("companyPhoneNumber", CompanyPhoneNumber);
             writer.WriteStringValue("contactId", ContactId);
+            writer.WriteStringValue("country", Country);
             writer.WriteStringValue("createdAt", CreatedAt);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoCreatedBy>("createdBy", CreatedBy);
-            writer.WriteStringValue("currency", Currency);
-            writer.WriteDoubleValue("customer", Customer);
             writer.WriteBoolValue("deleted", Deleted);
-            writer.WriteDoubleValue("droppedCustomer", DroppedCustomer);
             writer.WriteStringValue("email", Email);
             writer.WriteStringValue("facebookUrl", FacebookUrl);
             writer.WriteStringValue("firstName", FirstName);
@@ -440,11 +436,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("instagramUrl", InstagramUrl);
             writer.WriteStringValue("lastName", LastName);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDtoLastUpdatedBy>("lastUpdatedBy", LastUpdatedBy);
-            writer.WriteDoubleValue("lead", Lead);
             writer.WriteStringValue("linkedInUrl", LinkedInUrl);
             writer.WriteStringValue("locationId", LocationId);
-            writer.WriteDoubleValue("owned", Owned);
-            writer.WriteDoubleValue("paid", Paid);
             writer.WriteStringValue("phone", Phone);
             writer.WriteDoubleValue("revenue", Revenue);
             writer.WriteStringValue("twitterUrl", TwitterUrl);

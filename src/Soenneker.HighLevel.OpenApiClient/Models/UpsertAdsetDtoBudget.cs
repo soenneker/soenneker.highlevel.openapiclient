@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Ad set budget config
+    /// Ad set budget config; schedule only under a campaign budget
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class UpsertAdsetDtoBudget : IAdditionalDataHolder, IParsable
@@ -30,12 +30,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Budget amount</summary>
+        /// <summary>Ad set budget in account currency</summary>
         public double? Amount { get => _explicitNullValueAmount; set { _explicitNullValueAmount = value; AdditionalData?.Remove("amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("amount"); else _explicitNullProperties?.Remove("amount"); } }
         private double? _explicitNullValueAmount = default!;
         /// <summary>Budget type</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.BudgetBudgetType? BudgetType { get => _explicitNullValueBudgetType; set { _explicitNullValueBudgetType = value; AdditionalData?.Remove("budgetType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budgetType"); else _explicitNullProperties?.Remove("budgetType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.BudgetBudgetType? _explicitNullValueBudgetType = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.AdSetBudgetDtoBudgetType? BudgetType { get => _explicitNullValueBudgetType; set { _explicitNullValueBudgetType = value; AdditionalData?.Remove("budgetType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budgetType"); else _explicitNullProperties?.Remove("budgetType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.AdSetBudgetDtoBudgetType? _explicitNullValueBudgetType = default!;
         /// <summary>Schedule end date</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -82,7 +82,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "amount", n => { Amount = n.GetDoubleValue(); } },
-                { "budgetType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.BudgetBudgetType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueBudgetType = default; _explicitNullProperties?.Remove("budgetType"); AdditionalData["budgetType"] = unknown; } else { BudgetType = parsed; AdditionalData.Remove("budgetType"); } } },
+                { "budgetType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdSetBudgetDtoBudgetType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueBudgetType = default; _explicitNullProperties?.Remove("budgetType"); AdditionalData["budgetType"] = unknown; } else { BudgetType = parsed; AdditionalData.Remove("budgetType"); } } },
                 { "scheduleEndDate", n => { ScheduleEndDate = n.GetStringValue(); } },
                 { "scheduleStartDate", n => { ScheduleStartDate = n.GetStringValue(); } },
             };
@@ -95,7 +95,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDoubleValue("amount", Amount);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.BudgetBudgetType>("budgetType", BudgetType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdSetBudgetDtoBudgetType>("budgetType", BudgetType);
             writer.WriteStringValue("scheduleEndDate", ScheduleEndDate);
             writer.WriteStringValue("scheduleStartDate", ScheduleStartDate);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

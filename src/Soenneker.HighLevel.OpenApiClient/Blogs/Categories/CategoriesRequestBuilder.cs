@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Categories
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CategoriesRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/categories?limit={limit}&locationId={locationId}&offset={offset}", pathParameters)
+        public CategoriesRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/categories?limit={limit}&locationId={locationId}&offset={offset}{&searchTerm*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,11 +30,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Categories
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CategoriesRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/categories?limit={limit}&locationId={locationId}&offset={offset}", rawUrl)
+        public CategoriesRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/categories?limit={limit}&locationId={locationId}&offset={offset}{&searchTerm*}", rawUrl)
         {
         }
         /// <summary>
-        /// The &quot;Get all categories&quot; Api return the blog categoies for a given location ID. Please use &quot;blogs/category.readonly&quot; 
+        /// The &quot;Get all blog categories&quot; API returns the blog categories for a given location ID.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CategoriesResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Categories
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CategoriesResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CategoriesResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The &quot;Get all categories&quot; Api return the blog categoies for a given location ID. Please use &quot;blogs/category.readonly&quot; 
+        /// The &quot;Get all blog categories&quot; API returns the blog categories for a given location ID.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,30 +91,37 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Categories
             return new global::Soenneker.HighLevel.OpenApiClient.Blogs.Categories.CategoriesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The &quot;Get all categories&quot; Api return the blog categoies for a given location ID. Please use &quot;blogs/category.readonly&quot; 
+        /// The &quot;Get all blog categories&quot; API returns the blog categories for a given location ID.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CategoriesRequestBuilderGetQueryParameters 
         {
-            /// <summary>Number of categories to show in the listing</summary>
+            /// <summary>Maximum number of categories to return (0-50)</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
+            /// <summary>Sub-account (location) identifier the category belongs to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string? LocationId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
-            #pragma warning restore CS1591
 #endif
-            /// <summary>Number of categories to skip in listing</summary>
+            /// <summary>Number of categories to skip before returning results</summary>
             [QueryParameter("offset")]
             public double? Offset { get; set; }
+            /// <summary>Free-text search across category label and description</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("searchTerm")]
+            public string? SearchTerm { get; set; }
+#nullable restore
+#else
+            [QueryParameter("searchTerm")]
+            public string SearchTerm { get; set; }
+#endif
         }
     }
 }

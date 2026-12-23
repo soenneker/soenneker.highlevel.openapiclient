@@ -148,7 +148,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Medias.Files
             [QueryParameter("query")]
             public string Query { get; set; }
 #endif
-            /// <summary>Field to sorting the file listing by</summary>
+            /// <summary>Field to sorting the file listing by (e.g. updatedAt, name)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("sortBy")]

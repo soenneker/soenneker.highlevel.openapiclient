@@ -43,16 +43,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string SelectedUsers { get => _explicitNullValueSelectedUsers; set { _explicitNullValueSelectedUsers = value; AdditionalData?.Remove("selectedUsers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selectedUsers"); else _explicitNullProperties?.Remove("selectedUsers"); } }
         private string _explicitNullValueSelectedUsers = default!;
 #endif
-        /// <summary>The shouldSendToContact property</summary>
+        /// <summary>Send notification to contact</summary>
         public bool? ShouldSendToContact { get => _explicitNullValueShouldSendToContact; set { _explicitNullValueShouldSendToContact = value; AdditionalData?.Remove("shouldSendToContact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shouldSendToContact"); else _explicitNullProperties?.Remove("shouldSendToContact"); } }
         private bool? _explicitNullValueShouldSendToContact = default!;
-        /// <summary>The shouldSendToGuest property</summary>
+        /// <summary>Send notification to guest</summary>
         public bool? ShouldSendToGuest { get => _explicitNullValueShouldSendToGuest; set { _explicitNullValueShouldSendToGuest = value; AdditionalData?.Remove("shouldSendToGuest"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shouldSendToGuest"); else _explicitNullProperties?.Remove("shouldSendToGuest"); } }
         private bool? _explicitNullValueShouldSendToGuest = default!;
-        /// <summary>The shouldSendToSelectedUsers property</summary>
+        /// <summary>Send notification to selected users</summary>
         public bool? ShouldSendToSelectedUsers { get => _explicitNullValueShouldSendToSelectedUsers; set { _explicitNullValueShouldSendToSelectedUsers = value; AdditionalData?.Remove("shouldSendToSelectedUsers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shouldSendToSelectedUsers"); else _explicitNullProperties?.Remove("shouldSendToSelectedUsers"); } }
         private bool? _explicitNullValueShouldSendToSelectedUsers = default!;
-        /// <summary>The shouldSendToUser property</summary>
+        /// <summary>Send notification to user</summary>
         public bool? ShouldSendToUser { get => _explicitNullValueShouldSendToUser; set { _explicitNullValueShouldSendToUser = value; AdditionalData?.Remove("shouldSendToUser"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shouldSendToUser"); else _explicitNullProperties?.Remove("shouldSendToUser"); } }
         private bool? _explicitNullValueShouldSendToUser = default!;
         /// <summary>Calendar Notification</summary>

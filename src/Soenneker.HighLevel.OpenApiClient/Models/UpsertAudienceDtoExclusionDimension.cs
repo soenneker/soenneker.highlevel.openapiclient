@@ -32,15 +32,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Age range filters</summary>
+        /// <summary>Age range filter. Only the first entry is applied. Google accepts fixed buckets, so `minAge` must be one of 18, 25, 35, 45, 55, 65 and `maxAge`, when supplied, one of 24, 34, 44, 54, 64; `minAge` must be less than `maxAge`. Omit `maxAge` for the open-ended 65+ bucket. Values outside these are rejected with 400. Note this is the user-list age shape and differs from the `AGE_RANGE_*` strings used for campaign demographic targeting.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<string>? AgeRanges { get => _explicitNullValueAgeRanges; set { _explicitNullValueAgeRanges = value; AdditionalData?.Remove("ageRanges"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRanges"); else _explicitNullProperties?.Remove("ageRanges"); } }
-        private List<string>? _explicitNullValueAgeRanges = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAgeRangesItem>? AgeRanges { get => _explicitNullValueAgeRanges; set { _explicitNullValueAgeRanges = value; AdditionalData?.Remove("ageRanges"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRanges"); else _explicitNullProperties?.Remove("ageRanges"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAgeRangesItem>? _explicitNullValueAgeRanges = default!;
 #nullable restore
 #else
-        public List<string> AgeRanges { get => _explicitNullValueAgeRanges; set { _explicitNullValueAgeRanges = value; AdditionalData?.Remove("ageRanges"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRanges"); else _explicitNullProperties?.Remove("ageRanges"); } }
-        private List<string> _explicitNullValueAgeRanges = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAgeRangesItem> AgeRanges { get => _explicitNullValueAgeRanges; set { _explicitNullValueAgeRanges = value; AdditionalData?.Remove("ageRanges"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRanges"); else _explicitNullProperties?.Remove("ageRanges"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAgeRangesItem> _explicitNullValueAgeRanges = default!;
 #endif
         /// <summary>Audience segment references used for targeting</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -55,12 +55,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Gender targets</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<string>? Genders { get => _explicitNullValueGenders; set { _explicitNullValueGenders = value; AdditionalData?.Remove("genders"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genders"); else _explicitNullProperties?.Remove("genders"); } }
-        private List<string>? _explicitNullValueGenders = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoGendersItem?>? Genders { get => _explicitNullValueGenders; set { _explicitNullValueGenders = value; AdditionalData?.Remove("genders"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genders"); else _explicitNullProperties?.Remove("genders"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoGendersItem?>? _explicitNullValueGenders = default!;
 #nullable restore
 #else
-        public List<string> Genders { get => _explicitNullValueGenders; set { _explicitNullValueGenders = value; AdditionalData?.Remove("genders"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genders"); else _explicitNullProperties?.Remove("genders"); } }
-        private List<string> _explicitNullValueGenders = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoGendersItem?> Genders { get => _explicitNullValueGenders; set { _explicitNullValueGenders = value; AdditionalData?.Remove("genders"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genders"); else _explicitNullProperties?.Remove("genders"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoGendersItem?> _explicitNullValueGenders = default!;
 #endif
         /// <summary>Include unknown age</summary>
         public bool? IsAgeUnknown { get => _explicitNullValueIsAgeUnknown; set { _explicitNullValueIsAgeUnknown = value; AdditionalData?.Remove("isAgeUnknown"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isAgeUnknown"); else _explicitNullProperties?.Remove("isAgeUnknown"); } }
@@ -68,12 +68,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Parental status targets</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<string>? ParentalStatuses { get => _explicitNullValueParentalStatuses; set { _explicitNullValueParentalStatuses = value; AdditionalData?.Remove("parentalStatuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parentalStatuses"); else _explicitNullProperties?.Remove("parentalStatuses"); } }
-        private List<string>? _explicitNullValueParentalStatuses = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoParentalStatusesItem?>? ParentalStatuses { get => _explicitNullValueParentalStatuses; set { _explicitNullValueParentalStatuses = value; AdditionalData?.Remove("parentalStatuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parentalStatuses"); else _explicitNullProperties?.Remove("parentalStatuses"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoParentalStatusesItem?>? _explicitNullValueParentalStatuses = default!;
 #nullable restore
 #else
-        public List<string> ParentalStatuses { get => _explicitNullValueParentalStatuses; set { _explicitNullValueParentalStatuses = value; AdditionalData?.Remove("parentalStatuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parentalStatuses"); else _explicitNullProperties?.Remove("parentalStatuses"); } }
-        private List<string> _explicitNullValueParentalStatuses = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoParentalStatusesItem?> ParentalStatuses { get => _explicitNullValueParentalStatuses; set { _explicitNullValueParentalStatuses = value; AdditionalData?.Remove("parentalStatuses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parentalStatuses"); else _explicitNullProperties?.Remove("parentalStatuses"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoParentalStatusesItem?> _explicitNullValueParentalStatuses = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAudienceDtoExclusionDimension"/> and sets the default values.
@@ -100,11 +100,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(5)
             {
-                { "ageRanges", n => { AgeRanges = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "ageRanges", n => { AgeRanges = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAgeRangesItem>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAgeRangesItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "audienceSegments", n => { AudienceSegments = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAudienceSegments>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAudienceSegments.CreateFromDiscriminatorValue); } },
-                { "genders", n => { Genders = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "genders", n => { Genders = n.GetCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoGendersItem>()?.AsList(); } },
                 { "isAgeUnknown", n => { IsAgeUnknown = n.GetBoolValue(); } },
-                { "parentalStatuses", n => { ParentalStatuses = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "parentalStatuses", n => { ParentalStatuses = n.GetCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoParentalStatusesItem>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -114,11 +114,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfPrimitiveValues<string>("ageRanges", AgeRanges);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAgeRangesItem>("ageRanges", AgeRanges);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoAudienceSegments>("audienceSegments", AudienceSegments);
-            writer.WriteCollectionOfPrimitiveValues<string>("genders", Genders);
+            writer.WriteCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoGendersItem>("genders", Genders);
             writer.WriteBoolValue("isAgeUnknown", IsAgeUnknown);
-            writer.WriteCollectionOfPrimitiveValues<string>("parentalStatuses", ParentalStatuses);
+            writer.WriteCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDimensionDtoParentalStatusesItem>("parentalStatuses", ParentalStatuses);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

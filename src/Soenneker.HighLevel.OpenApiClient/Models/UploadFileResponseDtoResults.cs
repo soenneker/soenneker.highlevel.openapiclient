@@ -18,17 +18,24 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("csvFileType") is null) { _explicitNullValueCsvFileType = default!; _explicitNullProperties?.Remove("csvFileType"); }
+            else if (parseNode.GetChildNode("csvFileType") is { } nullNodeCsvFileType && nullNodeCsvFileType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CsvFileType = null;
             if (parseNode.GetChildNode("fileName") is null) { _explicitNullValueFileName = default!; _explicitNullProperties?.Remove("fileName"); }
             else if (parseNode.GetChildNode("fileName") is { } nullNodeFileName && nullNodeFileName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FileName = null;
             if (parseNode.GetChildNode("filePath") is null) { _explicitNullValueFilePath = default!; _explicitNullProperties?.Remove("filePath"); }
             else if (parseNode.GetChildNode("filePath") is { } nullNodeFilePath && nullNodeFilePath.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FilePath = null;
+            if (parseNode.GetChildNode("fileSize") is null) { _explicitNullValueFileSize = default!; _explicitNullProperties?.Remove("fileSize"); }
+            else if (parseNode.GetChildNode("fileSize") is { } nullNodeFileSize && nullNodeFileSize.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FileSize = null;
             if (parseNode.GetChildNode("rowsCount") is null) { _explicitNullValueRowsCount = default!; _explicitNullProperties?.Remove("rowsCount"); }
             else if (parseNode.GetChildNode("rowsCount") is { } nullNodeRowsCount && nullNodeRowsCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RowsCount = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The fileName property</summary>
+        /// <summary>CSV file type</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UploadFileResponseSchemaCsvFileType? CsvFileType { get => _explicitNullValueCsvFileType; set { _explicitNullValueCsvFileType = value; AdditionalData?.Remove("csvFileType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csvFileType"); else _explicitNullProperties?.Remove("csvFileType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UploadFileResponseSchemaCsvFileType? _explicitNullValueCsvFileType = default!;
+        /// <summary>Name of the uploaded file</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FileName { get => _explicitNullValueFileName; set { _explicitNullValueFileName = value; AdditionalData?.Remove("fileName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fileName"); else _explicitNullProperties?.Remove("fileName"); } }
@@ -38,7 +45,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FileName { get => _explicitNullValueFileName; set { _explicitNullValueFileName = value; AdditionalData?.Remove("fileName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fileName"); else _explicitNullProperties?.Remove("fileName"); } }
         private string _explicitNullValueFileName = default!;
 #endif
-        /// <summary>The filePath property</summary>
+        /// <summary>File path of uploaded CSV</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FilePath { get => _explicitNullValueFilePath; set { _explicitNullValueFilePath = value; AdditionalData?.Remove("filePath"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filePath"); else _explicitNullProperties?.Remove("filePath"); } }
@@ -48,7 +55,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FilePath { get => _explicitNullValueFilePath; set { _explicitNullValueFilePath = value; AdditionalData?.Remove("filePath"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filePath"); else _explicitNullProperties?.Remove("filePath"); } }
         private string _explicitNullValueFilePath = default!;
 #endif
-        /// <summary>The rowsCount property</summary>
+        /// <summary>Size of the file in bytes</summary>
+        public double? FileSize { get => _explicitNullValueFileSize; set { _explicitNullValueFileSize = value; AdditionalData?.Remove("fileSize"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fileSize"); else _explicitNullProperties?.Remove("fileSize"); } }
+        private double? _explicitNullValueFileSize = default!;
+        /// <summary>Number of rows in the CSV</summary>
         public double? RowsCount { get => _explicitNullValueRowsCount; set { _explicitNullValueRowsCount = value; AdditionalData?.Remove("rowsCount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rowsCount"); else _explicitNullProperties?.Remove("rowsCount"); } }
         private double? _explicitNullValueRowsCount = default!;
         /// <summary>
@@ -74,10 +84,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(5)
             {
+                { "csvFileType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UploadFileResponseSchemaCsvFileType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueCsvFileType = default; _explicitNullProperties?.Remove("csvFileType"); AdditionalData["csvFileType"] = unknown; } else { CsvFileType = parsed; AdditionalData.Remove("csvFileType"); } } },
                 { "fileName", n => { FileName = n.GetStringValue(); } },
                 { "filePath", n => { FilePath = n.GetStringValue(); } },
+                { "fileSize", n => { FileSize = n.GetDoubleValue(); } },
                 { "rowsCount", n => { RowsCount = n.GetDoubleValue(); } },
             };
         }
@@ -88,8 +100,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UploadFileResponseSchemaCsvFileType>("csvFileType", CsvFileType);
             writer.WriteStringValue("fileName", FileName);
             writer.WriteStringValue("filePath", FilePath);
+            writer.WriteDoubleValue("fileSize", FileSize);
             writer.WriteDoubleValue("rowsCount", RowsCount);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

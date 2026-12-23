@@ -4,10 +4,12 @@ using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Accounts;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories;
+using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Community;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Posts;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.SetAccounts;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags;
+using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Watermarks;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -30,6 +32,11 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories.CategoriesRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The community property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Community.CommunityRequestBuilder Community
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Community.CommunityRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The csv property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.CsvRequestBuilder Csv
         {
@@ -49,6 +56,11 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item
         public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags.TagsRequestBuilder Tags
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags.TagsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The watermarks property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Watermarks.WatermarksRequestBuilder Watermarks
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Watermarks.WatermarksRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.WithLocationItemRequestBuilder"/> and sets the default values.

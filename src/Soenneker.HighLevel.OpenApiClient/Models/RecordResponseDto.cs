@@ -45,7 +45,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Date and time when the object was added</summary>
+        /// <summary>Date and time when the record was created</summary>
         public DateTimeOffset? CreatedAt { get => _explicitNullValueCreatedAt; set { _explicitNullValueCreatedAt = value; AdditionalData?.Remove("createdAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdAt"); else _explicitNullProperties?.Remove("createdAt"); } }
         private DateTimeOffset? _explicitNullValueCreatedAt = default!;
         /// <summary>Created By Meta</summary>
@@ -131,14 +131,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Properties of the record</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? Properties { get => _explicitNullValueProperties; set { _explicitNullValueProperties = value; AdditionalData?.Remove("properties"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("properties"); else _explicitNullProperties?.Remove("properties"); } }
-        private string? _explicitNullValueProperties = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.RecordResponseDtoProperties? Properties { get => _explicitNullValueProperties; set { _explicitNullValueProperties = value; AdditionalData?.Remove("properties"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("properties"); else _explicitNullProperties?.Remove("properties"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.RecordResponseDtoProperties? _explicitNullValueProperties = default!;
 #nullable restore
 #else
-        public string Properties { get => _explicitNullValueProperties; set { _explicitNullValueProperties = value; AdditionalData?.Remove("properties"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("properties"); else _explicitNullProperties?.Remove("properties"); } }
-        private string _explicitNullValueProperties = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.RecordResponseDtoProperties Properties { get => _explicitNullValueProperties; set { _explicitNullValueProperties = value; AdditionalData?.Remove("properties"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("properties"); else _explicitNullProperties?.Remove("properties"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.RecordResponseDtoProperties _explicitNullValueProperties = default!;
 #endif
-        /// <summary>The searchAfter property</summary>
+        /// <summary>Cursor for paginating through search results using the last sort value from the previous page</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<double?>? SearchAfter { get => _explicitNullValueSearchAfter; set { _explicitNullValueSearchAfter = value; AdditionalData?.Remove("searchAfter"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("searchAfter"); else _explicitNullProperties?.Remove("searchAfter"); } }
@@ -148,7 +148,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<double?> SearchAfter { get => _explicitNullValueSearchAfter; set { _explicitNullValueSearchAfter = value; AdditionalData?.Remove("searchAfter"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("searchAfter"); else _explicitNullProperties?.Remove("searchAfter"); } }
         private List<double?> _explicitNullValueSearchAfter = default!;
 #endif
-        /// <summary>Date and time when the object was last updated</summary>
+        /// <summary>Date and time when the record was last updated</summary>
         public DateTimeOffset? UpdatedAt { get => _explicitNullValueUpdatedAt; set { _explicitNullValueUpdatedAt = value; AdditionalData?.Remove("updatedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedAt"); else _explicitNullProperties?.Remove("updatedAt"); } }
         private DateTimeOffset? _explicitNullValueUpdatedAt = default!;
         /// <summary>
@@ -185,7 +185,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "objectId", n => { ObjectId = n.GetStringValue(); } },
                 { "objectKey", n => { ObjectKey = n.GetStringValue(); } },
                 { "owner", n => { Owner = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "properties", n => { Properties = n.GetStringValue(); } },
+                { "properties", n => { Properties = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.RecordResponseDtoProperties>(global::Soenneker.HighLevel.OpenApiClient.Models.RecordResponseDtoProperties.CreateFromDiscriminatorValue); } },
                 { "searchAfter", n => { SearchAfter = n.GetCollectionOfPrimitiveValues<double?>()?.AsList(); } },
                 { "updatedAt", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
             };
@@ -206,7 +206,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("objectId", ObjectId);
             writer.WriteStringValue("objectKey", ObjectKey);
             writer.WriteCollectionOfPrimitiveValues<string>("owner", Owner);
-            writer.WriteStringValue("properties", Properties);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.RecordResponseDtoProperties>("properties", Properties);
             writer.WriteCollectionOfPrimitiveValues<double?>("searchAfter", SearchAfter);
             writer.WriteDateTimeOffsetValue("updatedAt", UpdatedAt);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

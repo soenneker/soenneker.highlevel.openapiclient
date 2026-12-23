@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups.ValidateSlug
         {
         }
         /// <summary>
-        /// Validate if group slug is available or not.
+        /// Check whether a group slug is free. Group slugs are unique across all sub-accounts, and creating or updating a group with a taken slug returns 400 &quot;Group slug is already taken&quot;, so check here first.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ValidateGroupSlugSuccessResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups.ValidateSlug
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ValidateGroupSlugSuccessResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ValidateGroupSlugSuccessResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Validate if group slug is available or not.
+        /// Check whether a group slug is free. Group slugs are unique across all sub-accounts, and creating or updating a group with a taken slug returns 400 &quot;Group slug is already taken&quot;, so check here first.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

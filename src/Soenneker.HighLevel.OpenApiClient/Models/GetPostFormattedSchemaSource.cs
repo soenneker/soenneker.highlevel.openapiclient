@@ -27,5 +27,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Rss,
         #pragma warning restore CS1591
+        [EnumMember(Value = "template-library")]
+        #pragma warning disable CS1591
+        TemplateLibrary,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "category-queue")]
+        #pragma warning disable CS1591
+        CategoryQueue,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "native")]
+        #pragma warning disable CS1591
+        Native,
+        #pragma warning restore CS1591
     }
 }

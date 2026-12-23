@@ -16,7 +16,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Business
     public partial class BusinessRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.contacts.business.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Business Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item.WithBusinessItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Business.Item.WithBusinessItemRequestBuilder this[string position]
         {

@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Item.Schedule
         {
         }
         /// <summary>
-        /// Post the messageId for the API to delete a scheduled message. &lt;br /&gt;
+        /// Cancel a scheduled message using its message ID.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CancelScheduledResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Item.Schedule
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CancelScheduledResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CancelScheduledResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Post the messageId for the API to delete a scheduled message. &lt;br /&gt;
+        /// Cancel a scheduled message using its message ID.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

@@ -3,7 +3,6 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
-using Soenneker.HighLevel.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -22,7 +21,7 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AvailableRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}/available?countryCode={countryCode}{&anywhere*,firstPart*,lastPart*,mmsEnabled*,numberTypes*,smsEnabled*,voiceEnabled*}", pathParameters)
+        public AvailableRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}/available?anywhere={anywhere}&countryCode={countryCode}&firstPart={firstPart}&lastPart={lastPart}&mmsEnabled={mmsEnabled}&smsEnabled={smsEnabled}&voiceEnabled={voiceEnabled}{&numberTypes*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,38 +29,29 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AvailableRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}/available?countryCode={countryCode}{&anywhere*,firstPart*,lastPart*,mmsEnabled*,numberTypes*,smsEnabled*,voiceEnabled*}", rawUrl)
+        public AvailableRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}/available?anywhere={anywhere}&countryCode={countryCode}&firstPart={firstPart}&lastPart={lastPart}&mmsEnabled={mmsEnabled}&smsEnabled={smsEnabled}&voiceEnabled={voiceEnabled}{&numberTypes*}", rawUrl)
         {
         }
         /// <summary>
-        /// Search for available phone numbers to purchase for a specific location. Supports filtering by number pattern, type, and capabilities.
+        /// Search Twilio inventory for purchasable phone numbers in a country for the given location.
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.AvailableNumbersResponseDto"/></returns>
+        /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AvailableNumbers400Response">When receiving a 400 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.PhoneSystemCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.AvailableNumbersResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Available.AvailableRequestBuilder.AvailableRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<Stream?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Available.AvailableRequestBuilder.AvailableRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.AvailableNumbersResponseDto> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Available.AvailableRequestBuilder.AvailableRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<Stream> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Available.AvailableRequestBuilder.AvailableRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToGetRequestInformation(requestConfiguration);
-            var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
-            {
-                { "400", global::Soenneker.HighLevel.OpenApiClient.Models.AvailableNumbers400Response.CreateFromDiscriminatorValue },
-                { "401", global::Soenneker.HighLevel.OpenApiClient.Models.PhoneSystemCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
-                { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
-                { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
-            };
-            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.AvailableNumbersResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.AvailableNumbersResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
+            return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Search for available phone numbers to purchase for a specific location. Supports filtering by number pattern, type, and capabilities.
+        /// Search Twilio inventory for purchasable phone numbers in a country for the given location.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -76,7 +66,6 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
 #endif
             var requestInfo = new RequestInformation(Method.GET, UrlTemplate, PathParameters);
             requestInfo.Configure(requestConfiguration);
-            requestInfo.Headers.TryAdd("Accept", "application/json");
             return requestInfo;
         }
         /// <summary>
@@ -89,12 +78,12 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
             return new global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Available.AvailableRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Search for available phone numbers to purchase for a specific location. Supports filtering by number pattern, type, and capabilities.
+        /// Search Twilio inventory for purchasable phone numbers in a country for the given location.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AvailableRequestBuilderGetQueryParameters 
         {
-            /// <summary>Filter numbers that contain this digit pattern anywhere</summary>
+            /// <summary>anywhere are the numbers required anywhere in phone number</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("anywhere")]
@@ -104,7 +93,7 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
             [QueryParameter("anywhere")]
             public string Anywhere { get; set; }
 #endif
-            /// <summary>ISO 3166-1 alpha-2 country code for which to search available numbers</summary>
+            /// <summary>country for which the phone numbers are being requested</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("countryCode")]
@@ -114,7 +103,7 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
             [QueryParameter("countryCode")]
             public string CountryCode { get; set; }
 #endif
-            /// <summary>Filter numbers that begin with this digit pattern</summary>
+            /// <summary>firstPart is the beginning of the phone number</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("firstPart")]
@@ -124,7 +113,7 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
             [QueryParameter("firstPart")]
             public string FirstPart { get; set; }
 #endif
-            /// <summary>Filter numbers that end with this digit pattern</summary>
+            /// <summary>lastPart is the ending of the phone number</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("lastPart")]
@@ -134,23 +123,23 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Av
             [QueryParameter("lastPart")]
             public string LastPart { get; set; }
 #endif
-            /// <summary>Filter for numbers with MMS capability</summary>
+            /// <summary>requested phone numbers should have mms functionality</summary>
             [QueryParameter("mmsEnabled")]
             public bool? MmsEnabled { get; set; }
-            /// <summary>Comma-separated list of phone number types to search for (e.g. local, tollFree, mobile)</summary>
+            /// <summary>comma separated types of phone number required</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("numberTypes")]
-            public string? NumberTypes { get; set; }
+            public string[]? NumberTypes { get; set; }
 #nullable restore
 #else
             [QueryParameter("numberTypes")]
-            public string NumberTypes { get; set; }
+            public string[] NumberTypes { get; set; }
 #endif
-            /// <summary>Filter for numbers with SMS capability</summary>
+            /// <summary>requested phone numbers should have sms functionality</summary>
             [QueryParameter("smsEnabled")]
             public bool? SmsEnabled { get; set; }
-            /// <summary>Filter for numbers with voice capability</summary>
+            /// <summary>requested phone numbers should have voice functionality</summary>
             [QueryParameter("voiceEnabled")]
             public bool? VoiceEnabled { get; set; }
         }

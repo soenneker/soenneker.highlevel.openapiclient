@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups.Item.Status
         {
         }
         /// <summary>
-        /// Disable Group
+        /// Enable or disable a group (isActive). This also enables or disables every calendar in the group. A disabled group is taken off the organic booking pages.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GroupSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups.Item.Status
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GroupSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GroupSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Disable Group
+        /// Enable or disable a group (isActive). This also enables or disables every calendar in the group. A disabled group is taken off the organic booking pages.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

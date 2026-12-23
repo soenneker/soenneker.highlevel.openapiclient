@@ -9,6 +9,7 @@ using Soenneker.HighLevel.OpenApiClient.Calendars.Groups;
 using Soenneker.HighLevel.OpenApiClient.Calendars.Item;
 using Soenneker.HighLevel.OpenApiClient.Calendars.Resources;
 using Soenneker.HighLevel.OpenApiClient.Calendars.Schedules;
+using Soenneker.HighLevel.OpenApiClient.Calendars.Services;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -55,6 +56,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars
         public global::Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.SchedulesRequestBuilder Schedules
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.SchedulesRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The services property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Calendars.Services.ServicesRequestBuilder Services
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Calendars.Services.ServicesRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.calendars.item collection</summary>
         /// <param name="position">Calendar Id</param>

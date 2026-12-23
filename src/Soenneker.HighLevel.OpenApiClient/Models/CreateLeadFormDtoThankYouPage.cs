@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Thank you page config
+    /// Thank you page config. Required when `isDraft` is false or omitted; optional for drafts.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CreateLeadFormDtoThankYouPage : IAdditionalDataHolder, IParsable
@@ -76,16 +76,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ButtonText { get => _explicitNullValueButtonText; set { _explicitNullValueButtonText = value; AdditionalData?.Remove("buttonText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buttonText"); else _explicitNullProperties?.Remove("buttonText"); } }
         private string _explicitNullValueButtonText = default!;
 #endif
-        /// <summary>Button action type</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? ButtonType { get => _explicitNullValueButtonType; set { _explicitNullValueButtonType = value; AdditionalData?.Remove("buttonType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buttonType"); else _explicitNullProperties?.Remove("buttonType"); } }
-        private string? _explicitNullValueButtonType = default!;
-#nullable restore
-#else
-        public string ButtonType { get => _explicitNullValueButtonType; set { _explicitNullValueButtonType = value; AdditionalData?.Remove("buttonType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buttonType"); else _explicitNullProperties?.Remove("buttonType"); } }
-        private string _explicitNullValueButtonType = default!;
-#endif
+        /// <summary>Thank-you-page button action. `VIEW_WEBSITE` and `DOWNLOAD` use `buttonLink`; `CALL_BUSINESS` uses the business phone number.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.ThankYouPageButtonType? ButtonType { get => _explicitNullValueButtonType; set { _explicitNullValueButtonType = value; AdditionalData?.Remove("buttonType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buttonType"); else _explicitNullProperties?.Remove("buttonType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.ThankYouPageButtonType? _explicitNullValueButtonType = default!;
         /// <summary>Phone country code</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -135,7 +128,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "businessPhone", n => { BusinessPhone = n.GetStringValue(); } },
                 { "buttonLink", n => { ButtonLink = n.GetStringValue(); } },
                 { "buttonText", n => { ButtonText = n.GetStringValue(); } },
-                { "buttonType", n => { ButtonType = n.GetStringValue(); } },
+                { "buttonType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ThankYouPageButtonType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueButtonType = default; _explicitNullProperties?.Remove("buttonType"); AdditionalData["buttonType"] = unknown; } else { ButtonType = parsed; AdditionalData.Remove("buttonType"); } } },
                 { "countryCode", n => { CountryCode = n.GetStringValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
@@ -151,7 +144,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("businessPhone", BusinessPhone);
             writer.WriteStringValue("buttonLink", ButtonLink);
             writer.WriteStringValue("buttonText", ButtonText);
-            writer.WriteStringValue("buttonType", ButtonType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ThankYouPageButtonType>("buttonType", ButtonType);
             writer.WriteStringValue("countryCode", CountryCode);
             writer.WriteStringValue("title", Title);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

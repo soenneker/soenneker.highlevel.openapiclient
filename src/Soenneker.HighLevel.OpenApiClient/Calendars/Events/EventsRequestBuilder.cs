@@ -59,7 +59,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Events
         {
         }
         /// <summary>
-        /// Get Calendar Events
+        /// List appointments (calendar events) between startTime and endTime for a calendar, a group or a user (the host). Send calendarId or groupId, not both. The range is widened to whole days in the location&apos;s timezone. Each event&apos;s id is the eventId for the appointment routes.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventsSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -86,7 +86,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Events
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventsSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventsSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Calendar Events
+        /// List appointments (calendar events) between startTime and endTime for a calendar, a group or a user (the host). Send calendarId or groupId, not both. The range is widened to whole days in the location&apos;s timezone. Each event&apos;s id is the eventId for the appointment routes.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Events
             return new global::Soenneker.HighLevel.OpenApiClient.Calendars.Events.EventsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get Calendar Events
+        /// List appointments (calendar events) between startTime and endTime for a calendar, a group or a user (the host). Send calendarId or groupId, not both. The range is widened to whole days in the location&apos;s timezone. Each event&apos;s id is the eventId for the appointment routes.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class EventsRequestBuilderGetQueryParameters 
@@ -129,7 +129,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Events
             [QueryParameter("calendarId")]
             public string CalendarId { get; set; }
 #endif
-            /// <summary>End Time (in millis)</summary>
+            /// <summary>End of the range, epoch milliseconds</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("endTime")]
@@ -159,7 +159,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Events
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
 #endif
-            /// <summary>Start Time (in millis)</summary>
+            /// <summary>Start of the range, epoch milliseconds</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("startTime")]

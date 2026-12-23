@@ -47,7 +47,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories
         {
         }
         /// <summary>
-        /// Get categories by location id
+        /// Retrieve all categories for a specific location with optional search and pagination
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetByLocationIdResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -76,7 +76,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetByLocationIdResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetByLocationIdResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get categories by location id
+        /// Retrieve all categories for a specific location with optional search and pagination
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -104,7 +104,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories
             return new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories.CategoriesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get categories by location id
+        /// Retrieve all categories for a specific location with optional search and pagination
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CategoriesRequestBuilderGetQueryParameters 

@@ -40,7 +40,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags
         {
         }
         /// <summary>
-        /// Get tags by location id
+        /// Retrieve all tags for a specific location with optional search and pagination
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetTagsByLocationIdResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -69,7 +69,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetTagsByLocationIdResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetTagsByLocationIdResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get tags by location id
+        /// Retrieve all tags for a specific location with optional search and pagination
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -97,7 +97,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags
             return new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags.TagsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get tags by location id
+        /// Retrieve all tags for a specific location with optional search and pagination
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TagsRequestBuilderGetQueryParameters 

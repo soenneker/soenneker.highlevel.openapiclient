@@ -4,6 +4,7 @@ using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Crawler;
 using Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Faqs;
+using Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Files;
 using Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Item;
 using System.Collections.Generic;
 using System.IO;
@@ -32,8 +33,13 @@ namespace Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Faqs.FaqsRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The files property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Files.FilesRequestBuilder Files
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Files.FilesRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.knowledgeBase.knowledgeBases.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">The unique identifier of the knowledge base</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Item.WithKnowledgeBaseItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.KnowledgeBase.KnowledgeBases.Item.WithKnowledgeBaseItemRequestBuilder this[string position]
         {

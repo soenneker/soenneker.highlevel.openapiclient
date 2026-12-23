@@ -21,6 +21,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.calendars.resources.item.item collection</summary>
         /// <param name="position">Calendar Resource ID</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.Item.ResourceTypeItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.Item.ResourceTypeItemRequestBuilder this[string position]
         {
             get
@@ -47,13 +48,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item
         {
         }
         /// <summary>
-        /// List calendar resources by resource type and location ID
+        /// List calendar resources by resource type and location ID (Services V1)
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceByIdResponseDto&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<List<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceByIdResponseDto>?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.WithResourceTypeItemRequestBuilder.WithResourceTypeItemRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -75,7 +77,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Create calendar resource by resource type
+        /// Create calendar resource by resource type (Services V1)
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceByIdResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -83,6 +85,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceByIdResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarResourceDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -104,10 +107,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceByIdResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceByIdResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List calendar resources by resource type and location ID
+        /// List calendar resources by resource type and location ID (Services V1)
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.WithResourceTypeItemRequestBuilder.WithResourceTypeItemRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -123,11 +127,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item
             return requestInfo;
         }
         /// <summary>
-        /// Create calendar resource by resource type
+        /// Create calendar resource by resource type (Services V1)
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.CreateCalendarResourceDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -149,37 +154,33 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.WithResourceTypeItemRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.WithResourceTypeItemRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.WithResourceTypeItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List calendar resources by resource type and location ID
+        /// List calendar resources by resource type and location ID (Services V1)
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithResourceTypeItemRequestBuilderGetQueryParameters 
         {
-            #pragma warning disable CS1591
+            /// <summary>Maximum number of results</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
-            #pragma warning restore CS1591
+            /// <summary>Location ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string? LocationId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
-            #pragma warning restore CS1591
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Number of results to skip</summary>
             [QueryParameter("skip")]
             public double? Skip { get; set; }
-            #pragma warning restore CS1591
         }
     }
 }

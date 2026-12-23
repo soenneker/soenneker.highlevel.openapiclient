@@ -26,18 +26,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The count property</summary>
+        /// <summary>Total count of CSV records</summary>
         public double? Count { get => _explicitNullValueCount; set { _explicitNullValueCount = value; AdditionalData?.Remove("count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("count"); else _explicitNullProperties?.Remove("count"); } }
         private double? _explicitNullValueCount = default!;
         /// <summary>CSV Data</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseSchemaCsvs? Csvs { get => _explicitNullValueCsvs; set { _explicitNullValueCsvs = value; AdditionalData?.Remove("csvs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csvs"); else _explicitNullProperties?.Remove("csvs"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseSchemaCsvs? _explicitNullValueCsvs = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CsvImportSchema>? Csvs { get => _explicitNullValueCsvs; set { _explicitNullValueCsvs = value; AdditionalData?.Remove("csvs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csvs"); else _explicitNullProperties?.Remove("csvs"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CsvImportSchema>? _explicitNullValueCsvs = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseSchemaCsvs Csvs { get => _explicitNullValueCsvs; set { _explicitNullValueCsvs = value; AdditionalData?.Remove("csvs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csvs"); else _explicitNullProperties?.Remove("csvs"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseSchemaCsvs _explicitNullValueCsvs = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CsvImportSchema> Csvs { get => _explicitNullValueCsvs; set { _explicitNullValueCsvs = value; AdditionalData?.Remove("csvs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csvs"); else _explicitNullProperties?.Remove("csvs"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CsvImportSchema> _explicitNullValueCsvs = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseDtoResults"/> and sets the default values.
@@ -65,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "count", n => { Count = n.GetDoubleValue(); } },
-                { "csvs", n => { Csvs = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseSchemaCsvs>(global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseSchemaCsvs.CreateFromDiscriminatorValue); } },
+                { "csvs", n => { Csvs = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CsvImportSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.CsvImportSchema.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -76,7 +76,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDoubleValue("count", Count);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetUploadStatusResponseSchemaCsvs>("csvs", Csvs);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CsvImportSchema>("csvs", Csvs);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

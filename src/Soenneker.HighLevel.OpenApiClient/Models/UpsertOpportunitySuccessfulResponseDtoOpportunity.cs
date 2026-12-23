@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Updated / New Opportunity
+    /// The updated or newly created opportunity
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class UpsertOpportunitySuccessfulResponseDtoOpportunity : IAdditionalDataHolder, IParsable
@@ -18,10 +18,383 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("assignedTo") is null) { _explicitNullValueAssignedTo = default!; _explicitNullProperties?.Remove("assignedTo"); }
+            else if (parseNode.GetChildNode("assignedTo") is { } nullNodeAssignedTo && nullNodeAssignedTo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AssignedTo = null;
+            if (parseNode.GetChildNode("attributions") is null) { _explicitNullValueAttributions = default!; _explicitNullProperties?.Remove("attributions"); }
+            else if (parseNode.GetChildNode("attributions") is { } nullNodeAttributions && nullNodeAttributions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Attributions = null;
+            if (parseNode.GetChildNode("calendarEvents") is null) { _explicitNullValueCalendarEvents = default!; _explicitNullProperties?.Remove("calendarEvents"); }
+            else if (parseNode.GetChildNode("calendarEvents") is { } nullNodeCalendarEvents && nullNodeCalendarEvents.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CalendarEvents = null;
+            if (parseNode.GetChildNode("contact") is null) { _explicitNullValueContact = default!; _explicitNullProperties?.Remove("contact"); }
+            else if (parseNode.GetChildNode("contact") is { } nullNodeContact && nullNodeContact.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Contact = null;
+            if (parseNode.GetChildNode("contactId") is null) { _explicitNullValueContactId = default!; _explicitNullProperties?.Remove("contactId"); }
+            else if (parseNode.GetChildNode("contactId") is { } nullNodeContactId && nullNodeContactId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContactId = null;
+            if (parseNode.GetChildNode("createdAt") is null) { _explicitNullValueCreatedAt = default!; _explicitNullProperties?.Remove("createdAt"); }
+            else if (parseNode.GetChildNode("createdAt") is { } nullNodeCreatedAt && nullNodeCreatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CreatedAt = null;
+            if (parseNode.GetChildNode("customFields") is null) { _explicitNullValueCustomFields = default!; _explicitNullProperties?.Remove("customFields"); }
+            else if (parseNode.GetChildNode("customFields") is { } nullNodeCustomFields && nullNodeCustomFields.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomFields = null;
+            if (parseNode.GetChildNode("effectiveProbability") is null) { _explicitNullValueEffectiveProbability = default!; _explicitNullProperties?.Remove("effectiveProbability"); }
+            else if (parseNode.GetChildNode("effectiveProbability") is { } nullNodeEffectiveProbability && nullNodeEffectiveProbability.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EffectiveProbability = null;
+            if (parseNode.GetChildNode("externalObjectId") is null) { _explicitNullValueExternalObjectId = default!; _explicitNullProperties?.Remove("externalObjectId"); }
+            else if (parseNode.GetChildNode("externalObjectId") is { } nullNodeExternalObjectId && nullNodeExternalObjectId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExternalObjectId = null;
+            if (parseNode.GetChildNode("followers") is null) { _explicitNullValueFollowers = default!; _explicitNullProperties?.Remove("followers"); }
+            else if (parseNode.GetChildNode("followers") is { } nullNodeFollowers && nullNodeFollowers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Followers = null;
+            if (parseNode.GetChildNode("forecastDaysSlipped") is null) { _explicitNullValueForecastDaysSlipped = default!; _explicitNullProperties?.Remove("forecastDaysSlipped"); }
+            else if (parseNode.GetChildNode("forecastDaysSlipped") is { } nullNodeForecastDaysSlipped && nullNodeForecastDaysSlipped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastDaysSlipped = null;
+            if (parseNode.GetChildNode("forecastExpectedCloseDate") is null) { _explicitNullValueForecastExpectedCloseDate = default!; _explicitNullProperties?.Remove("forecastExpectedCloseDate"); }
+            else if (parseNode.GetChildNode("forecastExpectedCloseDate") is { } nullNodeForecastExpectedCloseDate && nullNodeForecastExpectedCloseDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastExpectedCloseDate = null;
+            if (parseNode.GetChildNode("forecastLastSlippedAt") is null) { _explicitNullValueForecastLastSlippedAt = default!; _explicitNullProperties?.Remove("forecastLastSlippedAt"); }
+            else if (parseNode.GetChildNode("forecastLastSlippedAt") is { } nullNodeForecastLastSlippedAt && nullNodeForecastLastSlippedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastLastSlippedAt = null;
+            if (parseNode.GetChildNode("forecastOriginalCloseDate") is null) { _explicitNullValueForecastOriginalCloseDate = default!; _explicitNullProperties?.Remove("forecastOriginalCloseDate"); }
+            else if (parseNode.GetChildNode("forecastOriginalCloseDate") is { } nullNodeForecastOriginalCloseDate && nullNodeForecastOriginalCloseDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastOriginalCloseDate = null;
+            if (parseNode.GetChildNode("forecastProbability") is null) { _explicitNullValueForecastProbability = default!; _explicitNullProperties?.Remove("forecastProbability"); }
+            else if (parseNode.GetChildNode("forecastProbability") is { } nullNodeForecastProbability && nullNodeForecastProbability.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastProbability = null;
+            if (parseNode.GetChildNode("forecastSlippageCount") is null) { _explicitNullValueForecastSlippageCount = default!; _explicitNullProperties?.Remove("forecastSlippageCount"); }
+            else if (parseNode.GetChildNode("forecastSlippageCount") is { } nullNodeForecastSlippageCount && nullNodeForecastSlippageCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastSlippageCount = null;
+            if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
+            else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("lastActionDate") is null) { _explicitNullValueLastActionDate = default!; _explicitNullProperties?.Remove("lastActionDate"); }
+            else if (parseNode.GetChildNode("lastActionDate") is { } nullNodeLastActionDate && nullNodeLastActionDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastActionDate = null;
+            if (parseNode.GetChildNode("lastStageChangeAt") is null) { _explicitNullValueLastStageChangeAt = default!; _explicitNullProperties?.Remove("lastStageChangeAt"); }
+            else if (parseNode.GetChildNode("lastStageChangeAt") is { } nullNodeLastStageChangeAt && nullNodeLastStageChangeAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastStageChangeAt = null;
+            if (parseNode.GetChildNode("lastStatusChangeAt") is null) { _explicitNullValueLastStatusChangeAt = default!; _explicitNullProperties?.Remove("lastStatusChangeAt"); }
+            else if (parseNode.GetChildNode("lastStatusChangeAt") is { } nullNodeLastStatusChangeAt && nullNodeLastStatusChangeAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastStatusChangeAt = null;
+            if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
+            else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
+            if (parseNode.GetChildNode("lostReasonId") is null) { _explicitNullValueLostReasonId = default!; _explicitNullProperties?.Remove("lostReasonId"); }
+            else if (parseNode.GetChildNode("lostReasonId") is { } nullNodeLostReasonId && nullNodeLostReasonId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LostReasonId = null;
+            if (parseNode.GetChildNode("monetaryValue") is null) { _explicitNullValueMonetaryValue = default!; _explicitNullProperties?.Remove("monetaryValue"); }
+            else if (parseNode.GetChildNode("monetaryValue") is { } nullNodeMonetaryValue && nullNodeMonetaryValue.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MonetaryValue = null;
+            if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
+            else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
+            if (parseNode.GetChildNode("notes") is null) { _explicitNullValueNotes = default!; _explicitNullProperties?.Remove("notes"); }
+            else if (parseNode.GetChildNode("notes") is { } nullNodeNotes && nullNodeNotes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Notes = null;
+            if (parseNode.GetChildNode("pipelineId") is null) { _explicitNullValuePipelineId = default!; _explicitNullProperties?.Remove("pipelineId"); }
+            else if (parseNode.GetChildNode("pipelineId") is { } nullNodePipelineId && nullNodePipelineId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PipelineId = null;
+            if (parseNode.GetChildNode("pipelineStageId") is null) { _explicitNullValuePipelineStageId = default!; _explicitNullProperties?.Remove("pipelineStageId"); }
+            else if (parseNode.GetChildNode("pipelineStageId") is { } nullNodePipelineStageId && nullNodePipelineStageId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PipelineStageId = null;
+            if (parseNode.GetChildNode("pipelineStageUId") is null) { _explicitNullValuePipelineStageUId = default!; _explicitNullProperties?.Remove("pipelineStageUId"); }
+            else if (parseNode.GetChildNode("pipelineStageUId") is { } nullNodePipelineStageUId && nullNodePipelineStageUId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PipelineStageUId = null;
+            if (parseNode.GetChildNode("relations") is null) { _explicitNullValueRelations = default!; _explicitNullProperties?.Remove("relations"); }
+            else if (parseNode.GetChildNode("relations") is { } nullNodeRelations && nullNodeRelations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Relations = null;
+            if (parseNode.GetChildNode("sort") is null) { _explicitNullValueSort = default!; _explicitNullProperties?.Remove("sort"); }
+            else if (parseNode.GetChildNode("sort") is { } nullNodeSort && nullNodeSort.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Sort = null;
+            if (parseNode.GetChildNode("source") is null) { _explicitNullValueSource = default!; _explicitNullProperties?.Remove("source"); }
+            else if (parseNode.GetChildNode("source") is { } nullNodeSource && nullNodeSource.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Source = null;
+            if (parseNode.GetChildNode("status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("status"); }
+            else if (parseNode.GetChildNode("status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
+            if (parseNode.GetChildNode("tasks") is null) { _explicitNullValueTasks = default!; _explicitNullProperties?.Remove("tasks"); }
+            else if (parseNode.GetChildNode("tasks") is { } nullNodeTasks && nullNodeTasks.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Tasks = null;
+            if (parseNode.GetChildNode("updatedAt") is null) { _explicitNullValueUpdatedAt = default!; _explicitNullProperties?.Remove("updatedAt"); }
+            else if (parseNode.GetChildNode("updatedAt") is { } nullNodeUpdatedAt && nullNodeUpdatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedAt = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Identifier of the user the opportunity is assigned to</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AssignedTo { get => _explicitNullValueAssignedTo; set { _explicitNullValueAssignedTo = value; AdditionalData?.Remove("assignedTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedTo"); else _explicitNullProperties?.Remove("assignedTo"); } }
+        private string? _explicitNullValueAssignedTo = default!;
+#nullable restore
+#else
+        public string AssignedTo { get => _explicitNullValueAssignedTo; set { _explicitNullValueAssignedTo = value; AdditionalData?.Remove("assignedTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedTo"); else _explicitNullProperties?.Remove("assignedTo"); } }
+        private string _explicitNullValueAssignedTo = default!;
+#endif
+        /// <summary>Attribution sessions recorded for the opportunity (first and last touch). Search results only; an empty list when there are none.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityAttributionsItem>? Attributions { get => _explicitNullValueAttributions; set { _explicitNullValueAttributions = value; AdditionalData?.Remove("attributions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attributions"); else _explicitNullProperties?.Remove("attributions"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityAttributionsItem>? _explicitNullValueAttributions = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityAttributionsItem> Attributions { get => _explicitNullValueAttributions; set { _explicitNullValueAttributions = value; AdditionalData?.Remove("attributions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attributions"); else _explicitNullProperties?.Remove("attributions"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityAttributionsItem> _explicitNullValueAttributions = default!;
+#endif
+        /// <summary>Calendar events attached to the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<UntypedNode>? CalendarEvents { get => _explicitNullValueCalendarEvents; set { _explicitNullValueCalendarEvents = value; AdditionalData?.Remove("calendarEvents"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendarEvents"); else _explicitNullProperties?.Remove("calendarEvents"); } }
+        private List<UntypedNode>? _explicitNullValueCalendarEvents = default!;
+#nullable restore
+#else
+        public List<UntypedNode> CalendarEvents { get => _explicitNullValueCalendarEvents; set { _explicitNullValueCalendarEvents = value; AdditionalData?.Remove("calendarEvents"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendarEvents"); else _explicitNullProperties?.Remove("calendarEvents"); } }
+        private List<UntypedNode> _explicitNullValueCalendarEvents = default!;
+#endif
+        /// <summary>Contact details associated with the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchemaContact? Contact { get => _explicitNullValueContact; set { _explicitNullValueContact = value; AdditionalData?.Remove("contact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contact"); else _explicitNullProperties?.Remove("contact"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchemaContact? _explicitNullValueContact = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchemaContact Contact { get => _explicitNullValueContact; set { _explicitNullValueContact = value; AdditionalData?.Remove("contact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contact"); else _explicitNullProperties?.Remove("contact"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchemaContact _explicitNullValueContact = default!;
+#endif
+        /// <summary>Identifier of the contact linked to the opportunity. Absent/null for contactless opportunities.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
+        private string? _explicitNullValueContactId = default!;
+#nullable restore
+#else
+        public string ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
+        private string _explicitNullValueContactId = default!;
+#endif
+        /// <summary>ISO 8601 timestamp when the opportunity was created</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CreatedAt { get => _explicitNullValueCreatedAt; set { _explicitNullValueCreatedAt = value; AdditionalData?.Remove("createdAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdAt"); else _explicitNullProperties?.Remove("createdAt"); } }
+        private string? _explicitNullValueCreatedAt = default!;
+#nullable restore
+#else
+        public string CreatedAt { get => _explicitNullValueCreatedAt; set { _explicitNullValueCreatedAt = value; AdditionalData?.Remove("createdAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdAt"); else _explicitNullProperties?.Remove("createdAt"); } }
+        private string _explicitNullValueCreatedAt = default!;
+#endif
+        /// <summary>Custom fields associated with the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchema>? CustomFields { get => _explicitNullValueCustomFields; set { _explicitNullValueCustomFields = value; AdditionalData?.Remove("customFields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customFields"); else _explicitNullProperties?.Remove("customFields"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchema>? _explicitNullValueCustomFields = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchema> CustomFields { get => _explicitNullValueCustomFields; set { _explicitNullValueCustomFields = value; AdditionalData?.Remove("customFields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customFields"); else _explicitNullProperties?.Remove("customFields"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchema> _explicitNullValueCustomFields = default!;
+#endif
+        /// <summary>Effective win probability after stage and forecast adjustments (0–100)</summary>
+        public double? EffectiveProbability { get => _explicitNullValueEffectiveProbability; set { _explicitNullValueEffectiveProbability = value; AdditionalData?.Remove("effectiveProbability"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("effectiveProbability"); else _explicitNullProperties?.Remove("effectiveProbability"); } }
+        private double? _explicitNullValueEffectiveProbability = default!;
+        /// <summary>External object identifier for integrations</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ExternalObjectId { get => _explicitNullValueExternalObjectId; set { _explicitNullValueExternalObjectId = value; AdditionalData?.Remove("externalObjectId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("externalObjectId"); else _explicitNullProperties?.Remove("externalObjectId"); } }
+        private string? _explicitNullValueExternalObjectId = default!;
+#nullable restore
+#else
+        public string ExternalObjectId { get => _explicitNullValueExternalObjectId; set { _explicitNullValueExternalObjectId = value; AdditionalData?.Remove("externalObjectId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("externalObjectId"); else _explicitNullProperties?.Remove("externalObjectId"); } }
+        private string _explicitNullValueExternalObjectId = default!;
+#endif
+        /// <summary>User IDs following this opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<UntypedNode>? Followers { get => _explicitNullValueFollowers; set { _explicitNullValueFollowers = value; AdditionalData?.Remove("followers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followers"); else _explicitNullProperties?.Remove("followers"); } }
+        private List<UntypedNode>? _explicitNullValueFollowers = default!;
+#nullable restore
+#else
+        public List<UntypedNode> Followers { get => _explicitNullValueFollowers; set { _explicitNullValueFollowers = value; AdditionalData?.Remove("followers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followers"); else _explicitNullProperties?.Remove("followers"); } }
+        private List<UntypedNode> _explicitNullValueFollowers = default!;
+#endif
+        /// <summary>Total days the close date has slipped</summary>
+        public double? ForecastDaysSlipped { get => _explicitNullValueForecastDaysSlipped; set { _explicitNullValueForecastDaysSlipped = value; AdditionalData?.Remove("forecastDaysSlipped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastDaysSlipped"); else _explicitNullProperties?.Remove("forecastDaysSlipped"); } }
+        private double? _explicitNullValueForecastDaysSlipped = default!;
+        /// <summary>Expected close date for the forecast (YYYY-MM-DD)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ForecastExpectedCloseDate { get => _explicitNullValueForecastExpectedCloseDate; set { _explicitNullValueForecastExpectedCloseDate = value; AdditionalData?.Remove("forecastExpectedCloseDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastExpectedCloseDate"); else _explicitNullProperties?.Remove("forecastExpectedCloseDate"); } }
+        private string? _explicitNullValueForecastExpectedCloseDate = default!;
+#nullable restore
+#else
+        public string ForecastExpectedCloseDate { get => _explicitNullValueForecastExpectedCloseDate; set { _explicitNullValueForecastExpectedCloseDate = value; AdditionalData?.Remove("forecastExpectedCloseDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastExpectedCloseDate"); else _explicitNullProperties?.Remove("forecastExpectedCloseDate"); } }
+        private string _explicitNullValueForecastExpectedCloseDate = default!;
+#endif
+        /// <summary>ISO 8601 timestamp of the last close-date slip</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ForecastLastSlippedAt { get => _explicitNullValueForecastLastSlippedAt; set { _explicitNullValueForecastLastSlippedAt = value; AdditionalData?.Remove("forecastLastSlippedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastLastSlippedAt"); else _explicitNullProperties?.Remove("forecastLastSlippedAt"); } }
+        private string? _explicitNullValueForecastLastSlippedAt = default!;
+#nullable restore
+#else
+        public string ForecastLastSlippedAt { get => _explicitNullValueForecastLastSlippedAt; set { _explicitNullValueForecastLastSlippedAt = value; AdditionalData?.Remove("forecastLastSlippedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastLastSlippedAt"); else _explicitNullProperties?.Remove("forecastLastSlippedAt"); } }
+        private string _explicitNullValueForecastLastSlippedAt = default!;
+#endif
+        /// <summary>Original forecast close date before any slippage (YYYY-MM-DD)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ForecastOriginalCloseDate { get => _explicitNullValueForecastOriginalCloseDate; set { _explicitNullValueForecastOriginalCloseDate = value; AdditionalData?.Remove("forecastOriginalCloseDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastOriginalCloseDate"); else _explicitNullProperties?.Remove("forecastOriginalCloseDate"); } }
+        private string? _explicitNullValueForecastOriginalCloseDate = default!;
+#nullable restore
+#else
+        public string ForecastOriginalCloseDate { get => _explicitNullValueForecastOriginalCloseDate; set { _explicitNullValueForecastOriginalCloseDate = value; AdditionalData?.Remove("forecastOriginalCloseDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastOriginalCloseDate"); else _explicitNullProperties?.Remove("forecastOriginalCloseDate"); } }
+        private string _explicitNullValueForecastOriginalCloseDate = default!;
+#endif
+        /// <summary>Forecast win probability percentage (0–100)</summary>
+        public double? ForecastProbability { get => _explicitNullValueForecastProbability; set { _explicitNullValueForecastProbability = value; AdditionalData?.Remove("forecastProbability"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastProbability"); else _explicitNullProperties?.Remove("forecastProbability"); } }
+        private double? _explicitNullValueForecastProbability = default!;
+        /// <summary>Number of times the close date has slipped</summary>
+        public double? ForecastSlippageCount { get => _explicitNullValueForecastSlippageCount; set { _explicitNullValueForecastSlippageCount = value; AdditionalData?.Remove("forecastSlippageCount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastSlippageCount"); else _explicitNullProperties?.Remove("forecastSlippageCount"); } }
+        private double? _explicitNullValueForecastSlippageCount = default!;
+        /// <summary>Unique identifier of the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
+        private string? _explicitNullValueId = default!;
+#nullable restore
+#else
+        public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
+        private string _explicitNullValueId = default!;
+#endif
+        /// <summary>ISO 8601 timestamp of the last action on the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? LastActionDate { get => _explicitNullValueLastActionDate; set { _explicitNullValueLastActionDate = value; AdditionalData?.Remove("lastActionDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastActionDate"); else _explicitNullProperties?.Remove("lastActionDate"); } }
+        private string? _explicitNullValueLastActionDate = default!;
+#nullable restore
+#else
+        public string LastActionDate { get => _explicitNullValueLastActionDate; set { _explicitNullValueLastActionDate = value; AdditionalData?.Remove("lastActionDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastActionDate"); else _explicitNullProperties?.Remove("lastActionDate"); } }
+        private string _explicitNullValueLastActionDate = default!;
+#endif
+        /// <summary>ISO 8601 timestamp of the last stage change</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? LastStageChangeAt { get => _explicitNullValueLastStageChangeAt; set { _explicitNullValueLastStageChangeAt = value; AdditionalData?.Remove("lastStageChangeAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastStageChangeAt"); else _explicitNullProperties?.Remove("lastStageChangeAt"); } }
+        private string? _explicitNullValueLastStageChangeAt = default!;
+#nullable restore
+#else
+        public string LastStageChangeAt { get => _explicitNullValueLastStageChangeAt; set { _explicitNullValueLastStageChangeAt = value; AdditionalData?.Remove("lastStageChangeAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastStageChangeAt"); else _explicitNullProperties?.Remove("lastStageChangeAt"); } }
+        private string _explicitNullValueLastStageChangeAt = default!;
+#endif
+        /// <summary>ISO 8601 timestamp of the last status change</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? LastStatusChangeAt { get => _explicitNullValueLastStatusChangeAt; set { _explicitNullValueLastStatusChangeAt = value; AdditionalData?.Remove("lastStatusChangeAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastStatusChangeAt"); else _explicitNullProperties?.Remove("lastStatusChangeAt"); } }
+        private string? _explicitNullValueLastStatusChangeAt = default!;
+#nullable restore
+#else
+        public string LastStatusChangeAt { get => _explicitNullValueLastStatusChangeAt; set { _explicitNullValueLastStatusChangeAt = value; AdditionalData?.Remove("lastStatusChangeAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastStatusChangeAt"); else _explicitNullProperties?.Remove("lastStatusChangeAt"); } }
+        private string _explicitNullValueLastStatusChangeAt = default!;
+#endif
+        /// <summary>Identifier of the location (sub-account) the opportunity belongs to</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
+        private string? _explicitNullValueLocationId = default!;
+#nullable restore
+#else
+        public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
+        private string _explicitNullValueLocationId = default!;
+#endif
+        /// <summary>Identifier of the lost reason if the opportunity was marked lost</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? LostReasonId { get => _explicitNullValueLostReasonId; set { _explicitNullValueLostReasonId = value; AdditionalData?.Remove("lostReasonId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasonId"); else _explicitNullProperties?.Remove("lostReasonId"); } }
+        private string? _explicitNullValueLostReasonId = default!;
+#nullable restore
+#else
+        public string LostReasonId { get => _explicitNullValueLostReasonId; set { _explicitNullValueLostReasonId = value; AdditionalData?.Remove("lostReasonId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasonId"); else _explicitNullProperties?.Remove("lostReasonId"); } }
+        private string _explicitNullValueLostReasonId = default!;
+#endif
+        /// <summary>Monetary value of the opportunity</summary>
+        public double? MonetaryValue { get => _explicitNullValueMonetaryValue; set { _explicitNullValueMonetaryValue = value; AdditionalData?.Remove("monetaryValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("monetaryValue"); else _explicitNullProperties?.Remove("monetaryValue"); } }
+        private double? _explicitNullValueMonetaryValue = default!;
+        /// <summary>Name of the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
+        private string? _explicitNullValueName = default!;
+#nullable restore
+#else
+        public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
+        private string _explicitNullValueName = default!;
+#endif
+        /// <summary>Notes attached to the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<UntypedNode>? Notes { get => _explicitNullValueNotes; set { _explicitNullValueNotes = value; AdditionalData?.Remove("notes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("notes"); else _explicitNullProperties?.Remove("notes"); } }
+        private List<UntypedNode>? _explicitNullValueNotes = default!;
+#nullable restore
+#else
+        public List<UntypedNode> Notes { get => _explicitNullValueNotes; set { _explicitNullValueNotes = value; AdditionalData?.Remove("notes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("notes"); else _explicitNullProperties?.Remove("notes"); } }
+        private List<UntypedNode> _explicitNullValueNotes = default!;
+#endif
+        /// <summary>Identifier of the pipeline the opportunity belongs to</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PipelineId { get => _explicitNullValuePipelineId; set { _explicitNullValuePipelineId = value; AdditionalData?.Remove("pipelineId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineId"); else _explicitNullProperties?.Remove("pipelineId"); } }
+        private string? _explicitNullValuePipelineId = default!;
+#nullable restore
+#else
+        public string PipelineId { get => _explicitNullValuePipelineId; set { _explicitNullValuePipelineId = value; AdditionalData?.Remove("pipelineId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineId"); else _explicitNullProperties?.Remove("pipelineId"); } }
+        private string _explicitNullValuePipelineId = default!;
+#endif
+        /// <summary>Identifier of the pipeline stage the opportunity is in</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PipelineStageId { get => _explicitNullValuePipelineStageId; set { _explicitNullValuePipelineStageId = value; AdditionalData?.Remove("pipelineStageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineStageId"); else _explicitNullProperties?.Remove("pipelineStageId"); } }
+        private string? _explicitNullValuePipelineStageId = default!;
+#nullable restore
+#else
+        public string PipelineStageId { get => _explicitNullValuePipelineStageId; set { _explicitNullValuePipelineStageId = value; AdditionalData?.Remove("pipelineStageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineStageId"); else _explicitNullProperties?.Remove("pipelineStageId"); } }
+        private string _explicitNullValuePipelineStageId = default!;
+#endif
+        /// <summary>Same value as `pipelineStageId`, kept for older clients. Search results only.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PipelineStageUId { get => _explicitNullValuePipelineStageUId; set { _explicitNullValuePipelineStageUId = value; AdditionalData?.Remove("pipelineStageUId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineStageUId"); else _explicitNullProperties?.Remove("pipelineStageUId"); } }
+        private string? _explicitNullValuePipelineStageUId = default!;
+#nullable restore
+#else
+        public string PipelineStageUId { get => _explicitNullValuePipelineStageUId; set { _explicitNullValuePipelineStageUId = value; AdditionalData?.Remove("pipelineStageUId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineStageUId"); else _explicitNullProperties?.Remove("pipelineStageUId"); } }
+        private string _explicitNullValuePipelineStageUId = default!;
+#endif
+        /// <summary>Records linked to the opportunity through associations. Search results only. When the opportunity has a contact, this always includes the primary contact relation (`associationId` `OPPORTUNITIES_CONTACTS_ASSOCIATION`, `primary: true`, `objectKey` `contact`, `recordId` the contact id).</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityRelationsItem>? Relations { get => _explicitNullValueRelations; set { _explicitNullValueRelations = value; AdditionalData?.Remove("relations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("relations"); else _explicitNullProperties?.Remove("relations"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityRelationsItem>? _explicitNullValueRelations = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityRelationsItem> Relations { get => _explicitNullValueRelations; set { _explicitNullValueRelations = value; AdditionalData?.Remove("relations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("relations"); else _explicitNullProperties?.Remove("relations"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityRelationsItem> _explicitNullValueRelations = default!;
+#endif
+        /// <summary>Sort values of this opportunity in the result set. To get the next page of POST `/opportunities/search`, send the `sort` of the last opportunity as `searchAfter`, unchanged. Search results only.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort>? Sort { get => _explicitNullValueSort; set { _explicitNullValueSort = value; AdditionalData?.Remove("sort"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sort"); else _explicitNullProperties?.Remove("sort"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort>? _explicitNullValueSort = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort> Sort { get => _explicitNullValueSort; set { _explicitNullValueSort = value; AdditionalData?.Remove("sort"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sort"); else _explicitNullProperties?.Remove("sort"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort> _explicitNullValueSort = default!;
+#endif
+        /// <summary>Source of the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Source { get => _explicitNullValueSource; set { _explicitNullValueSource = value; AdditionalData?.Remove("source"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("source"); else _explicitNullProperties?.Remove("source"); } }
+        private string? _explicitNullValueSource = default!;
+#nullable restore
+#else
+        public string Source { get => _explicitNullValueSource; set { _explicitNullValueSource = value; AdditionalData?.Remove("source"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("source"); else _explicitNullProperties?.Remove("source"); } }
+        private string _explicitNullValueSource = default!;
+#endif
+        /// <summary>Current status of the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private string? _explicitNullValueStatus = default!;
+#nullable restore
+#else
+        public string Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private string _explicitNullValueStatus = default!;
+#endif
+        /// <summary>Tasks attached to the opportunity</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<UntypedNode>? Tasks { get => _explicitNullValueTasks; set { _explicitNullValueTasks = value; AdditionalData?.Remove("tasks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tasks"); else _explicitNullProperties?.Remove("tasks"); } }
+        private List<UntypedNode>? _explicitNullValueTasks = default!;
+#nullable restore
+#else
+        public List<UntypedNode> Tasks { get => _explicitNullValueTasks; set { _explicitNullValueTasks = value; AdditionalData?.Remove("tasks"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tasks"); else _explicitNullProperties?.Remove("tasks"); } }
+        private List<UntypedNode> _explicitNullValueTasks = default!;
+#endif
+        /// <summary>ISO 8601 timestamp when the opportunity was last updated</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? UpdatedAt { get => _explicitNullValueUpdatedAt; set { _explicitNullValueUpdatedAt = value; AdditionalData?.Remove("updatedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedAt"); else _explicitNullProperties?.Remove("updatedAt"); } }
+        private string? _explicitNullValueUpdatedAt = default!;
+#nullable restore
+#else
+        public string UpdatedAt { get => _explicitNullValueUpdatedAt; set { _explicitNullValueUpdatedAt = value; AdditionalData?.Remove("updatedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedAt"); else _explicitNullProperties?.Remove("updatedAt"); } }
+        private string _explicitNullValueUpdatedAt = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity"/> and sets the default values.
         /// </summary>
@@ -45,8 +418,42 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(34)
             {
+                { "assignedTo", n => { AssignedTo = n.GetStringValue(); } },
+                { "attributions", n => { Attributions = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityAttributionsItem>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityAttributionsItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "calendarEvents", n => { CalendarEvents = n.GetCollectionOfObjectValues<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contact", n => { Contact = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchemaContact>(global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchemaContact.CreateFromDiscriminatorValue); } },
+                { "contactId", n => { ContactId = n.GetStringValue(); } },
+                { "createdAt", n => { CreatedAt = n.GetStringValue(); } },
+                { "customFields", n => { CustomFields = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "effectiveProbability", n => { EffectiveProbability = n.GetDoubleValue(); } },
+                { "externalObjectId", n => { ExternalObjectId = n.GetStringValue(); } },
+                { "followers", n => { Followers = n.GetCollectionOfObjectValues<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "forecastDaysSlipped", n => { ForecastDaysSlipped = n.GetDoubleValue(); } },
+                { "forecastExpectedCloseDate", n => { ForecastExpectedCloseDate = n.GetStringValue(); } },
+                { "forecastLastSlippedAt", n => { ForecastLastSlippedAt = n.GetStringValue(); } },
+                { "forecastOriginalCloseDate", n => { ForecastOriginalCloseDate = n.GetStringValue(); } },
+                { "forecastProbability", n => { ForecastProbability = n.GetDoubleValue(); } },
+                { "forecastSlippageCount", n => { ForecastSlippageCount = n.GetDoubleValue(); } },
+                { "id", n => { Id = n.GetStringValue(); } },
+                { "lastActionDate", n => { LastActionDate = n.GetStringValue(); } },
+                { "lastStageChangeAt", n => { LastStageChangeAt = n.GetStringValue(); } },
+                { "lastStatusChangeAt", n => { LastStatusChangeAt = n.GetStringValue(); } },
+                { "locationId", n => { LocationId = n.GetStringValue(); } },
+                { "lostReasonId", n => { LostReasonId = n.GetStringValue(); } },
+                { "monetaryValue", n => { MonetaryValue = n.GetDoubleValue(); } },
+                { "name", n => { Name = n.GetStringValue(); } },
+                { "notes", n => { Notes = n.GetCollectionOfObjectValues<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "pipelineId", n => { PipelineId = n.GetStringValue(); } },
+                { "pipelineStageId", n => { PipelineStageId = n.GetStringValue(); } },
+                { "pipelineStageUId", n => { PipelineStageUId = n.GetStringValue(); } },
+                { "relations", n => { Relations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityRelationsItem>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityRelationsItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sort", n => { Sort = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "source", n => { Source = n.GetStringValue(); } },
+                { "status", n => { Status = n.GetStringValue(); } },
+                { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "updatedAt", n => { UpdatedAt = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -56,8 +463,111 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("assignedTo", AssignedTo);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityAttributionsItem>("attributions", Attributions);
+            writer.WriteCollectionOfPrimitiveValues<UntypedNode>("calendarEvents", CalendarEvents);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchemaContact>("contact", Contact);
+            writer.WriteStringValue("contactId", ContactId);
+            writer.WriteStringValue("createdAt", CreatedAt);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchema>("customFields", CustomFields);
+            writer.WriteDoubleValue("effectiveProbability", EffectiveProbability);
+            writer.WriteStringValue("externalObjectId", ExternalObjectId);
+            writer.WriteCollectionOfPrimitiveValues<UntypedNode>("followers", Followers);
+            writer.WriteDoubleValue("forecastDaysSlipped", ForecastDaysSlipped);
+            writer.WriteStringValue("forecastExpectedCloseDate", ForecastExpectedCloseDate);
+            writer.WriteStringValue("forecastLastSlippedAt", ForecastLastSlippedAt);
+            writer.WriteStringValue("forecastOriginalCloseDate", ForecastOriginalCloseDate);
+            writer.WriteDoubleValue("forecastProbability", ForecastProbability);
+            writer.WriteDoubleValue("forecastSlippageCount", ForecastSlippageCount);
+            writer.WriteStringValue("id", Id);
+            writer.WriteStringValue("lastActionDate", LastActionDate);
+            writer.WriteStringValue("lastStageChangeAt", LastStageChangeAt);
+            writer.WriteStringValue("lastStatusChangeAt", LastStatusChangeAt);
+            writer.WriteStringValue("locationId", LocationId);
+            writer.WriteStringValue("lostReasonId", LostReasonId);
+            writer.WriteDoubleValue("monetaryValue", MonetaryValue);
+            writer.WriteStringValue("name", Name);
+            writer.WriteCollectionOfPrimitiveValues<UntypedNode>("notes", Notes);
+            writer.WriteStringValue("pipelineId", PipelineId);
+            writer.WriteStringValue("pipelineStageId", PipelineStageId);
+            writer.WriteStringValue("pipelineStageUId", PipelineStageUId);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunityRelationsItem>("relations", Relations);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort>("sort", Sort);
+            writer.WriteStringValue("source", Source);
+            writer.WriteStringValue("status", Status);
+            writer.WriteCollectionOfPrimitiveValues<UntypedNode>("tasks", Tasks);
+            writer.WriteStringValue("updatedAt", UpdatedAt);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
+        }
+        /// <summary>
+        /// Composed type wrapper for classes <see cref="double"/>, <see cref="string"/>
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+        public partial class UpsertOpportunitySuccessfulResponseDtoOpportunity_sort : IComposedTypeWrapper, IParsable
+        {
+            /// <summary>Composed type representation for type <see cref="double"/></summary>
+            public double? Double { get; set; }
+            /// <summary>Composed type representation for type <see cref="string"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            public string? String { get; set; }
+#nullable restore
+#else
+            public string String { get; set; }
+#endif
+            /// <summary>
+            /// Creates a new instance of the appropriate class based on discriminator value
+            /// </summary>
+            /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort"/></returns>
+            /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
+            public static global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort CreateFromDiscriminatorValue(IParseNode parseNode)
+            {
+            // A null union input must not initialize an object branch.
+            if (global::System.Object.ReferenceEquals(parseNode, null)) throw new global::System.ArgumentNullException(nameof(parseNode));
+            if (parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return new global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort();
+
+                if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
+                var mappingValue = parseNode.GetChildNode("")?.GetStringValue();
+                var result = new global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunitySuccessfulResponseDtoOpportunity.UpsertOpportunitySuccessfulResponseDtoOpportunity_sort();
+                if(parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is (global::Microsoft.Kiota.Abstractions.Serialization.UntypedInteger or global::Microsoft.Kiota.Abstractions.Serialization.UntypedLong or global::Microsoft.Kiota.Abstractions.Serialization.UntypedFloat or global::Microsoft.Kiota.Abstractions.Serialization.UntypedDouble or global::Microsoft.Kiota.Abstractions.Serialization.UntypedDecimal) && parseNode.GetDoubleValue() is double doubleValue)
+                {
+                    result.Double = doubleValue;
+                }
+                else if(parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is global::Microsoft.Kiota.Abstractions.Serialization.UntypedString && parseNode.GetStringValue() is string stringValue)
+                {
+                    result.String = stringValue;
+                }
+                return result;
+            }
+            /// <summary>
+            /// The deserialization information for the current model
+            /// </summary>
+            /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
+            public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
+            {
+                return new Dictionary<string, Action<IParseNode>>();
+            }
+            /// <summary>
+            /// Serializes information the current object
+            /// </summary>
+            /// <param name="writer">Serialization writer to use to serialize this model</param>
+            public virtual void Serialize(ISerializationWriter writer)
+            {
+            // Empty composed wrappers serialize as JSON null.
+            if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
+            if (Double == null && String == null) { writer.WriteNullValue(null); return; }
+
+                if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+                if(Double != null)
+                {
+                    writer.WriteDoubleValue(null, Double);
+                }
+                else if(String != null)
+                {
+                    writer.WriteStringValue(null, String);
+                }
+            }
         }
     }
 }

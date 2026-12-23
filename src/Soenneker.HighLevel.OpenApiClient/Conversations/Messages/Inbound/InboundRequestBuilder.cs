@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Inbound
         {
         }
         /// <summary>
-        /// Post the necessary fields for the API to add a new inbound message. &lt;br /&gt;
+        /// Post the necessary fields for the API to add a new inbound message. &lt;br /&gt;&lt;br /&gt;**Note:** Either `conversationId` or `contactId` is required
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -42,6 +42,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Inbound
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -57,13 +58,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Inbound
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Post the necessary fields for the API to add a new inbound message. &lt;br /&gt;
+        /// Post the necessary fields for the API to add a new inbound message. &lt;br /&gt;&lt;br /&gt;**Note:** Either `conversationId` or `contactId` is required
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

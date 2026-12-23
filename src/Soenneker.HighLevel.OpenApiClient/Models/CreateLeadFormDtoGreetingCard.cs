@@ -39,15 +39,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private List<string> _explicitNullValueContent = default!;
 #endif
         /// <summary>Greeting card style</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; AdditionalData?.Remove("style"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private string? _explicitNullValueStyle = default!;
-#nullable restore
-#else
-        public string Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; AdditionalData?.Remove("style"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
-        private string _explicitNullValueStyle = default!;
-#endif
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GreetingCardStyle? Style { get => _explicitNullValueStyle; set { _explicitNullValueStyle = value; AdditionalData?.Remove("style"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("style"); else _explicitNullProperties?.Remove("style"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GreetingCardStyle? _explicitNullValueStyle = default!;
         /// <summary>Greeting card title</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -84,7 +77,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "content", n => { Content = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "style", n => { Style = n.GetStringValue(); } },
+                { "style", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GreetingCardStyle>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStyle = default; _explicitNullProperties?.Remove("style"); AdditionalData["style"] = unknown; } else { Style = parsed; AdditionalData.Remove("style"); } } },
                 { "title", n => { Title = n.GetStringValue(); } },
             };
         }
@@ -96,7 +89,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("content", Content);
-            writer.WriteStringValue("style", Style);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GreetingCardStyle>("style", Style);
             writer.WriteStringValue("title", Title);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

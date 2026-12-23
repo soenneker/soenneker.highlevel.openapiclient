@@ -2,6 +2,7 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.AffiliateCampaign;
 using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item;
 using System.Collections.Generic;
 using System.IO;
@@ -15,6 +16,11 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AffiliateManagerRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The affiliateCampaign property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.AffiliateCampaign.AffiliateCampaignRequestBuilder AffiliateCampaign
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.AffiliateCampaign.AffiliateCampaignRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.affiliateManager.item collection</summary>
         /// <param name="position">Location Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.WithLocationItemRequestBuilder"/></returns>

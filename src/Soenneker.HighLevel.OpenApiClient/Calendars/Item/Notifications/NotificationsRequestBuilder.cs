@@ -19,7 +19,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications
     public partial class NotificationsRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.calendars.item.notifications.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Notification ID</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications.Item.WithNotificationItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications.Item.WithNotificationItemRequestBuilder this[string position]
         {
@@ -75,7 +75,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Create Calendar notifications, either one or multiple. All notification settings must be for single calendar only
+        /// Create one notification or an array of them for this calendar. A calendar has at most one notification per channel, notificationType and receiverType: if one already exists, it is returned unchanged and nothing is created, so update that one instead. If the matching one was deleted, it is restored with the values sent. Custom subject/body persist with isDefault false unless explicitly set.
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDto&gt;</returns>
         /// <param name="body">The request body</param>
@@ -124,7 +124,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications
             return requestInfo;
         }
         /// <summary>
-        /// Create Calendar notifications, either one or multiple. All notification settings must be for single calendar only
+        /// Create one notification or an array of them for this calendar. A calendar has at most one notification per channel, notificationType and receiverType: if one already exists, it is returned unchanged and nothing is created, so update that one instead. If the matching one was deleted, it is restored with the values sent. Custom subject/body persist with isDefault false unless explicitly set.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -160,14 +160,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class NotificationsRequestBuilderGetQueryParameters 
         {
-            #pragma warning disable CS1591
+            /// <summary>Include deleted notifications</summary>
             [QueryParameter("deleted")]
             public bool? Deleted { get; set; }
-            #pragma warning restore CS1591
-            #pragma warning disable CS1591
+            /// <summary>Filter by active status</summary>
             [QueryParameter("isActive")]
             public bool? IsActive { get; set; }
-            #pragma warning restore CS1591
             /// <summary>Number of records to return</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }

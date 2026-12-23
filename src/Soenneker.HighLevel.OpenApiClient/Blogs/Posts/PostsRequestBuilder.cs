@@ -5,6 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All;
 using Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Item;
+using Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Post;
 using Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists;
 using Soenneker.HighLevel.OpenApiClient.Models;
 using System.Collections.Generic;
@@ -25,13 +26,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.All.AllRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The postPath property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Post.PostRequestBuilder PostPath
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Post.PostRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The urlSlugExists property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists.UrlSlugExistsRequestBuilder UrlSlugExists
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists.UrlSlugExistsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.blogs.posts.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Identifier of the blog post to fetch</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Item.WithPostItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Item.WithPostItemRequestBuilder this[string position]
         {
@@ -59,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts
         {
         }
         /// <summary>
-        /// The &quot;Create Blog Post&quot; API allows you create blog post for any given blog site. Please use blogs/post.write
+        /// The &quot;Create Blog Post&quot; API allows you to create a blog post for any given blog site.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostCreateResponseWrapperDto"/></returns>
         /// <param name="body">The request body</param>
@@ -67,6 +73,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -83,6 +90,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
@@ -90,7 +98,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostCreateResponseWrapperDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostCreateResponseWrapperDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The &quot;Create Blog Post&quot; API allows you create blog post for any given blog site. Please use blogs/post.write
+        /// The &quot;Create Blog Post&quot; API allows you to create a blog post for any given blog site.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -25,19 +25,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The timeOffset property</summary>
+        /// <summary>How long before (reminder) or after (followup) the appointment; at least 1</summary>
         public double? TimeOffset { get => _explicitNullValueTimeOffset; set { _explicitNullValueTimeOffset = value; AdditionalData?.Remove("timeOffset"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeOffset"); else _explicitNullProperties?.Remove("timeOffset"); } }
         private double? _explicitNullValueTimeOffset = default!;
-        /// <summary>The unit property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Unit { get => _explicitNullValueUnit; set { _explicitNullValueUnit = value; AdditionalData?.Remove("unit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unit"); else _explicitNullProperties?.Remove("unit"); } }
-        private string? _explicitNullValueUnit = default!;
-#nullable restore
-#else
-        public string Unit { get => _explicitNullValueUnit; set { _explicitNullValueUnit = value; AdditionalData?.Remove("unit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unit"); else _explicitNullProperties?.Remove("unit"); } }
-        private string _explicitNullValueUnit = default!;
-#endif
+        /// <summary>Unit of timeOffset</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDtoUnit? Unit { get => _explicitNullValueUnit; set { _explicitNullValueUnit = value; AdditionalData?.Remove("unit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("unit"); else _explicitNullProperties?.Remove("unit"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDtoUnit? _explicitNullValueUnit = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto"/> and sets the default values.
         /// </summary>
@@ -64,7 +57,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "timeOffset", n => { TimeOffset = n.GetDoubleValue(); } },
-                { "unit", n => { Unit = n.GetStringValue(); } },
+                { "unit", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDtoUnit>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueUnit = default; _explicitNullProperties?.Remove("unit"); AdditionalData["unit"] = unknown; } else { Unit = parsed; AdditionalData.Remove("unit"); } } },
             };
         }
         /// <summary>
@@ -75,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDoubleValue("timeOffset", TimeOffset);
-            writer.WriteStringValue("unit", Unit);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDtoUnit>("unit", Unit);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

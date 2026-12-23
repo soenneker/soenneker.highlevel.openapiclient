@@ -59,10 +59,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         AutoCompleteAddress,
         #pragma warning restore CS1591
-        [EnumMember(Value = "funnelAI")]
-        #pragma warning disable CS1591
-        FunnelAi,
-        #pragma warning restore CS1591
         [EnumMember(Value = "domainPurchase")]
         #pragma warning disable CS1591
         DomainPurchase,

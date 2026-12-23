@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Notification channel</summary>
+    /// <summary>Channel: email, sms, whatsapp or inApp (in-app notification for users)</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum UpdateCalendarNotificationsDtoChannel
     {

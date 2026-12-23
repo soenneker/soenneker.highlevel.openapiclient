@@ -25,7 +25,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>lost reason Id</summary>
+        /// <summary>Lost reason id (24-character hex) from `GET /opportunities/lost-reason`. Used only when the opportunity&apos;s status is, or is set to, `lost`; any other status clears the stored lost reason, and `null` clears it too. A malformed id returns 400 `LOST_REASON_NOT_FOUND`; an id that is unknown, deleted or from another location is saved as `null`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LostReasonId { get => _explicitNullValueLostReasonId; set { _explicitNullValueLostReasonId = value; AdditionalData?.Remove("lostReasonId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasonId"); else _explicitNullProperties?.Remove("lostReasonId"); } }
@@ -35,7 +35,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LostReasonId { get => _explicitNullValueLostReasonId; set { _explicitNullValueLostReasonId = value; AdditionalData?.Remove("lostReasonId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasonId"); else _explicitNullProperties?.Remove("lostReasonId"); } }
         private string _explicitNullValueLostReasonId = default!;
 #endif
-        /// <summary>The status property</summary>
+        /// <summary>New status for the opportunity</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateStatusDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateStatusDtoStatus? _explicitNullValueStatus = default!;
         /// <summary>

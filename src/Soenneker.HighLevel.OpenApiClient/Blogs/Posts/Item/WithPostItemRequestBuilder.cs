@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Item
         {
         }
         /// <summary>
-        /// The &quot;Update Blog Post&quot; API allows you update blog post for any given blog site. Please use blogs/post-update.write
+        /// The &quot;Update Blog Post&quot; API updates an existing blog post for any given blog site.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDto"/></returns>
         /// <param name="body">The request body</param>
@@ -42,6 +42,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Item
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -58,6 +59,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Item
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
@@ -65,7 +67,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The &quot;Update Blog Post&quot; API allows you update blog post for any given blog site. Please use blogs/post-update.write
+        /// The &quot;Update Blog Post&quot; API updates an existing blog post for any given blog site.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

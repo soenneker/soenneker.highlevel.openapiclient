@@ -23,5 +23,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Months,
         #pragma warning restore CS1591
+        [EnumMember(Value = "mins")]
+        #pragma warning disable CS1591
+        Mins,
+        #pragma warning restore CS1591
     }
 }

@@ -40,19 +40,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("url") is { } nullNodeUrl && nullNodeUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Url = null;
         }
 
-        /// <summary>Action Type must be one of the following values: none, order, book, shop, learn_more, call, sign_up</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetailsActionType? ActionType { get => _explicitNullValueActionType; set { _explicitNullValueActionType = value; AdditionalData?.Remove("actionType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("actionType"); else _explicitNullProperties?.Remove("actionType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetailsActionType? _explicitNullValueActionType = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetailsActionType ActionType { get => _explicitNullValueActionType; set { _explicitNullValueActionType = value; AdditionalData?.Remove("actionType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("actionType"); else _explicitNullProperties?.Remove("actionType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetailsActionType _explicitNullValueActionType = default!;
-#endif
+        /// <summary>Call-to-action button type for the post.**Available Actions:**- `none` - No action button- `order` - Order online- `book` - Book appointment- `shop` - Shop now- `learn_more` - Learn more- `call` - Call now (no URL required)- `sign_up` - Sign up**Note:** All actions except `none` and `call` require a `url`.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaActionType? ActionType { get => _explicitNullValueActionType; set { _explicitNullValueActionType = value; AdditionalData?.Remove("actionType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("actionType"); else _explicitNullProperties?.Remove("actionType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaActionType? _explicitNullValueActionType = default!;
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Coupon Code</summary>
+        /// <summary>Promotional coupon code. Required for OFFER posts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CouponCode { get => _explicitNullValueCouponCode; set { _explicitNullValueCouponCode = value; AdditionalData?.Remove("couponCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("couponCode"); else _explicitNullProperties?.Remove("couponCode"); } }
@@ -62,7 +55,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CouponCode { get => _explicitNullValueCouponCode; set { _explicitNullValueCouponCode = value; AdditionalData?.Remove("couponCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("couponCode"); else _explicitNullProperties?.Remove("couponCode"); } }
         private string _explicitNullValueCouponCode = default!;
 #endif
-        /// <summary>End Date</summary>
+        /// <summary>End date and time for EVENT or OFFER posts.**Required:** When `gmbEventType` is `EVENT` or `OFFER`.**Validation:** Must be after `startDate`.**Structure:**- `endDate`: { year, month, day }- `endTime`: { hours, minutes, seconds }</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaEndDate? EndDate { get => _explicitNullValueEndDate; set { _explicitNullValueEndDate = value; AdditionalData?.Remove("endDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("endDate"); else _explicitNullProperties?.Remove("endDate"); } }
@@ -72,17 +65,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaEndDate EndDate { get => _explicitNullValueEndDate; set { _explicitNullValueEndDate = value; AdditionalData?.Remove("endDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("endDate"); else _explicitNullProperties?.Remove("endDate"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaEndDate _explicitNullValueEndDate = default!;
 #endif
-        /// <summary>gmbEventType must be one of the following values: STANDARD, EVENT, OFFER</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? GmbEventType { get => _explicitNullValueGmbEventType; set { _explicitNullValueGmbEventType = value; AdditionalData?.Remove("gmbEventType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gmbEventType"); else _explicitNullProperties?.Remove("gmbEventType"); } }
-        private string? _explicitNullValueGmbEventType = default!;
-#nullable restore
-#else
-        public string GmbEventType { get => _explicitNullValueGmbEventType; set { _explicitNullValueGmbEventType = value; AdditionalData?.Remove("gmbEventType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gmbEventType"); else _explicitNullProperties?.Remove("gmbEventType"); } }
-        private string _explicitNullValueGmbEventType = default!;
-#endif
-        /// <summary>Offer Title</summary>
+        /// <summary>Google My Business post type.**Available Types:**- `STANDARD` - Regular update post (What&apos;s New)- `EVENT` - Event announcement with dates and title- `OFFER` - Promotional offer with coupon and redemption details**Required fields by type:**- STANDARD: None additional- EVENT: `title`, `startDate`, `endDate`- OFFER: `offerTitle`, `startDate`, `endDate`, `termsConditions`, `couponCode`, `redeemOnlineUrl`</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaGmbEventType? GmbEventType { get => _explicitNullValueGmbEventType; set { _explicitNullValueGmbEventType = value; AdditionalData?.Remove("gmbEventType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gmbEventType"); else _explicitNullProperties?.Remove("gmbEventType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaGmbEventType? _explicitNullValueGmbEventType = default!;
+        /// <summary>Offer title. Required when `gmbEventType` is `OFFER`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? OfferTitle { get => _explicitNullValueOfferTitle; set { _explicitNullValueOfferTitle = value; AdditionalData?.Remove("offerTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("offerTitle"); else _explicitNullProperties?.Remove("offerTitle"); } }
@@ -92,7 +78,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string OfferTitle { get => _explicitNullValueOfferTitle; set { _explicitNullValueOfferTitle = value; AdditionalData?.Remove("offerTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("offerTitle"); else _explicitNullProperties?.Remove("offerTitle"); } }
         private string _explicitNullValueOfferTitle = default!;
 #endif
-        /// <summary>Redeem Online Url</summary>
+        /// <summary>URL where customers can redeem the offer online. Required for OFFER posts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RedeemOnlineUrl { get => _explicitNullValueRedeemOnlineUrl; set { _explicitNullValueRedeemOnlineUrl = value; AdditionalData?.Remove("redeemOnlineUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("redeemOnlineUrl"); else _explicitNullProperties?.Remove("redeemOnlineUrl"); } }
@@ -102,7 +88,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string RedeemOnlineUrl { get => _explicitNullValueRedeemOnlineUrl; set { _explicitNullValueRedeemOnlineUrl = value; AdditionalData?.Remove("redeemOnlineUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("redeemOnlineUrl"); else _explicitNullProperties?.Remove("redeemOnlineUrl"); } }
         private string _explicitNullValueRedeemOnlineUrl = default!;
 #endif
-        /// <summary>Start Date</summary>
+        /// <summary>Start date and time for EVENT or OFFER posts.**Required:** When `gmbEventType` is `EVENT` or `OFFER`.**Structure:**- `startDate`: { year, month, day }- `startTime`: { hours, minutes, seconds }</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaStartDate? StartDate { get => _explicitNullValueStartDate; set { _explicitNullValueStartDate = value; AdditionalData?.Remove("startDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("startDate"); else _explicitNullProperties?.Remove("startDate"); } }
@@ -112,7 +98,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaStartDate StartDate { get => _explicitNullValueStartDate; set { _explicitNullValueStartDate = value; AdditionalData?.Remove("startDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("startDate"); else _explicitNullProperties?.Remove("startDate"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaStartDate _explicitNullValueStartDate = default!;
 #endif
-        /// <summary>Terms Condition Url</summary>
+        /// <summary>URL to terms and conditions page. Required for OFFER posts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TermsConditions { get => _explicitNullValueTermsConditions; set { _explicitNullValueTermsConditions = value; AdditionalData?.Remove("termsConditions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("termsConditions"); else _explicitNullProperties?.Remove("termsConditions"); } }
@@ -122,7 +108,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string TermsConditions { get => _explicitNullValueTermsConditions; set { _explicitNullValueTermsConditions = value; AdditionalData?.Remove("termsConditions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("termsConditions"); else _explicitNullProperties?.Remove("termsConditions"); } }
         private string _explicitNullValueTermsConditions = default!;
 #endif
-        /// <summary>Title</summary>
+        /// <summary>Event title. Required when `gmbEventType` is `EVENT`.**Max length:** 58 characters</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }
@@ -132,7 +118,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }
         private string _explicitNullValueTitle = default!;
 #endif
-        /// <summary>Url</summary>
+        /// <summary>Call-to-action URL. Required when `actionType` is set (except `none` and `call`).**Required for:** STANDARD and EVENT posts with actionType other than `none` or `call`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Url { get => _explicitNullValueUrl; set { _explicitNullValueUrl = value; AdditionalData?.Remove("url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("url"); else _explicitNullProperties?.Remove("url"); } }
@@ -167,10 +153,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(10)
             {
-                { "actionType", n => { ActionType = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetailsActionType>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetailsActionType.CreateFromDiscriminatorValue); } },
+                { "actionType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaActionType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueActionType = default; _explicitNullProperties?.Remove("actionType"); AdditionalData["actionType"] = unknown; } else { ActionType = parsed; AdditionalData.Remove("actionType"); } } },
                 { "couponCode", n => { CouponCode = n.GetStringValue(); } },
                 { "endDate", n => { EndDate = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaEndDate>(global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaEndDate.CreateFromDiscriminatorValue); } },
-                { "gmbEventType", n => { GmbEventType = n.GetStringValue(); } },
+                { "gmbEventType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaGmbEventType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueGmbEventType = default; _explicitNullProperties?.Remove("gmbEventType"); AdditionalData["gmbEventType"] = unknown; } else { GmbEventType = parsed; AdditionalData.Remove("gmbEventType"); } } },
                 { "offerTitle", n => { OfferTitle = n.GetStringValue(); } },
                 { "redeemOnlineUrl", n => { RedeemOnlineUrl = n.GetStringValue(); } },
                 { "startDate", n => { StartDate = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaStartDate>(global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaStartDate.CreateFromDiscriminatorValue); } },
@@ -186,10 +172,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetailsActionType>("actionType", ActionType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaActionType>("actionType", ActionType);
             writer.WriteStringValue("couponCode", CouponCode);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaEndDate>("endDate", EndDate);
-            writer.WriteStringValue("gmbEventType", GmbEventType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaGmbEventType>("gmbEventType", GmbEventType);
             writer.WriteStringValue("offerTitle", OfferTitle);
             writer.WriteStringValue("redeemOnlineUrl", RedeemOnlineUrl);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GmbPostSchemaStartDate>("startDate", StartDate);

@@ -19,6 +19,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("accountIds") is null) { _explicitNullValueAccountIds = default!; _explicitNullProperties?.Remove("accountIds"); }
             else if (parseNode.GetChildNode("accountIds") is { } nullNodeAccountIds && nullNodeAccountIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AccountIds = null;
+            if (parseNode.GetChildNode("applyWatermark") is null) { _explicitNullValueApplyWatermark = default!; _explicitNullProperties?.Remove("applyWatermark"); }
+            else if (parseNode.GetChildNode("applyWatermark") is { } nullNodeApplyWatermark && nullNodeApplyWatermark.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ApplyWatermark = null;
+            if (parseNode.GetChildNode("csvFileType") is null) { _explicitNullValueCsvFileType = default!; _explicitNullProperties?.Remove("csvFileType"); }
+            else if (parseNode.GetChildNode("csvFileType") is { } nullNodeCsvFileType && nullNodeCsvFileType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CsvFileType = null;
             if (parseNode.GetChildNode("errorMessage") is null) { _explicitNullValueErrorMessage = default!; _explicitNullProperties?.Remove("errorMessage"); }
             else if (parseNode.GetChildNode("errorMessage") is { } nullNodeErrorMessage && nullNodeErrorMessage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ErrorMessage = null;
             if (parseNode.GetChildNode("followUpComment") is null) { _explicitNullValueFollowUpComment = default!; _explicitNullProperties?.Remove("followUpComment"); }
@@ -27,16 +31,22 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("gmbPostDetails") is { } nullNodeGmbPostDetails && nullNodeGmbPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GmbPostDetails = null;
             if (parseNode.GetChildNode("link") is null) { _explicitNullValueLink = default!; _explicitNullProperties?.Remove("link"); }
             else if (parseNode.GetChildNode("link") is { } nullNodeLink && nullNodeLink.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Link = null;
+            if (parseNode.GetChildNode("mediaOptimization") is null) { _explicitNullValueMediaOptimization = default!; _explicitNullProperties?.Remove("mediaOptimization"); }
+            else if (parseNode.GetChildNode("mediaOptimization") is { } nullNodeMediaOptimization && nullNodeMediaOptimization.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MediaOptimization = null;
             if (parseNode.GetChildNode("medias") is null) { _explicitNullValueMedias = default!; _explicitNullProperties?.Remove("medias"); }
             else if (parseNode.GetChildNode("medias") is { } nullNodeMedias && nullNodeMedias.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Medias = null;
             if (parseNode.GetChildNode("scheduleDate") is null) { _explicitNullValueScheduleDate = default!; _explicitNullProperties?.Remove("scheduleDate"); }
             else if (parseNode.GetChildNode("scheduleDate") is { } nullNodeScheduleDate && nullNodeScheduleDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ScheduleDate = null;
+            if (parseNode.GetChildNode("status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("status"); }
+            else if (parseNode.GetChildNode("status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
             if (parseNode.GetChildNode("summary") is null) { _explicitNullValueSummary = default!; _explicitNullProperties?.Remove("summary"); }
             else if (parseNode.GetChildNode("summary") is { } nullNodeSummary && nullNodeSummary.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Summary = null;
             if (parseNode.GetChildNode("tiktokPostDetails") is null) { _explicitNullValueTiktokPostDetails = default!; _explicitNullProperties?.Remove("tiktokPostDetails"); }
             else if (parseNode.GetChildNode("tiktokPostDetails") is { } nullNodeTiktokPostDetails && nullNodeTiktokPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TiktokPostDetails = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
+            if (parseNode.GetChildNode("updatedAt") is null) { _explicitNullValueUpdatedAt = default!; _explicitNullProperties?.Remove("updatedAt"); }
+            else if (parseNode.GetChildNode("updatedAt") is { } nullNodeUpdatedAt && nullNodeUpdatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedAt = null;
         }
 
         /// <summary>Account Ids</summary>
@@ -51,6 +61,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Apply watermark flag</summary>
+        public bool? ApplyWatermark { get => _explicitNullValueApplyWatermark; set { _explicitNullValueApplyWatermark = value; AdditionalData?.Remove("applyWatermark"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("applyWatermark"); else _explicitNullProperties?.Remove("applyWatermark"); } }
+        private bool? _explicitNullValueApplyWatermark = default!;
+        /// <summary>CSV file type</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaCsvFileType? CsvFileType { get => _explicitNullValueCsvFileType; set { _explicitNullValueCsvFileType = value; AdditionalData?.Remove("csvFileType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csvFileType"); else _explicitNullProperties?.Remove("csvFileType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaCsvFileType? _explicitNullValueCsvFileType = default!;
         /// <summary>Error Description</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -61,7 +77,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ErrorMessage { get => _explicitNullValueErrorMessage; set { _explicitNullValueErrorMessage = value; AdditionalData?.Remove("errorMessage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("errorMessage"); else _explicitNullProperties?.Remove("errorMessage"); } }
         private string _explicitNullValueErrorMessage = default!;
 #endif
-        /// <summary>The followUpComment property</summary>
+        /// <summary>Follow-up comment to be posted immediately after the main post is published.**Supported Platforms:** Facebook, Instagram, LinkedIn, YouTube, TikTok**NOT Supported:** Google My Business (GMB), Pinterest**Use Case:** Great for adding hashtags, additional context, or engagement prompts without cluttering the main post.- Like `summary`, the follow-up comment is trimmed to the **strictest** limit among the post&apos;s platforms, not to each platform&apos;s own limit — a post that includes Bluesky (300) trims the comment to 300 everywhere. Send one request per platform to keep the full comment on each.- TikTok: the comment is published once the video becomes publicly viewable on TikTok (typically 1-3 minutes after the post goes out), not immediately. Max 1,200 characters.- TikTok: only public videos are supported. Set `privacyLevel` to `PUBLIC_TO_EVERYONE`; friends-only and private videos are not supported.**Reference:** [Platform Limitations Guide](https://help.leadconnectorhq.com/support/solutions/articles/48001240003-social-planner-image-video-content-and-api-limitations)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FollowUpComment { get => _explicitNullValueFollowUpComment; set { _explicitNullValueFollowUpComment = value; AdditionalData?.Remove("followUpComment"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followUpComment"); else _explicitNullProperties?.Remove("followUpComment"); } }
@@ -91,6 +107,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaLink Link { get => _explicitNullValueLink; set { _explicitNullValueLink = value; AdditionalData?.Remove("link"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("link"); else _explicitNullProperties?.Remove("link"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaLink _explicitNullValueLink = default!;
 #endif
+        /// <summary>Media optimization flag</summary>
+        public bool? MediaOptimization { get => _explicitNullValueMediaOptimization; set { _explicitNullValueMediaOptimization = value; AdditionalData?.Remove("mediaOptimization"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mediaOptimization"); else _explicitNullProperties?.Remove("mediaOptimization"); } }
+        private bool? _explicitNullValueMediaOptimization = default!;
         /// <summary>Post Media List</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -101,7 +120,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.CsvMediaResponseSchema> Medias { get => _explicitNullValueMedias; set { _explicitNullValueMedias = value; AdditionalData?.Remove("medias"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("medias"); else _explicitNullProperties?.Remove("medias"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.CsvMediaResponseSchema> _explicitNullValueMedias = default!;
 #endif
-        /// <summary>The scheduleDate property</summary>
+        /// <summary>Schedule date for the post in ISO format</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ScheduleDate { get => _explicitNullValueScheduleDate; set { _explicitNullValueScheduleDate = value; AdditionalData?.Remove("scheduleDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduleDate"); else _explicitNullProperties?.Remove("scheduleDate"); } }
@@ -111,7 +130,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ScheduleDate { get => _explicitNullValueScheduleDate; set { _explicitNullValueScheduleDate = value; AdditionalData?.Remove("scheduleDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduleDate"); else _explicitNullProperties?.Remove("scheduleDate"); } }
         private string _explicitNullValueScheduleDate = default!;
 #endif
-        /// <summary>The summary property</summary>
+        /// <summary>Post status</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaStatus? _explicitNullValueStatus = default!;
+        /// <summary>Post content/summary</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Summary { get => _explicitNullValueSummary; set { _explicitNullValueSummary = value; AdditionalData?.Remove("summary"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("summary"); else _explicitNullProperties?.Remove("summary"); } }
@@ -131,16 +153,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaTiktokPostDetails TiktokPostDetails { get => _explicitNullValueTiktokPostDetails; set { _explicitNullValueTiktokPostDetails = value; AdditionalData?.Remove("tiktokPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tiktokPostDetails"); else _explicitNullProperties?.Remove("tiktokPostDetails"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaTiktokPostDetails _explicitNullValueTiktokPostDetails = default!;
 #endif
-        /// <summary>The type property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
+        /// <summary>Post type - post, story, or reel</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType? _explicitNullValueType = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType _explicitNullValueType = default!;
-#endif
+        /// <summary>Date Updated</summary>
+        public DateTimeOffset? UpdatedAt { get => _explicitNullValueUpdatedAt; set { _explicitNullValueUpdatedAt = value; AdditionalData?.Remove("updatedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedAt"); else _explicitNullProperties?.Remove("updatedAt"); } }
+        private DateTimeOffset? _explicitNullValueUpdatedAt = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchema"/> and sets the default values.
         /// </summary>
@@ -164,18 +182,23 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(10)
+            return new Dictionary<string, Action<IParseNode>>(15)
             {
                 { "accountIds", n => { AccountIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "applyWatermark", n => { ApplyWatermark = n.GetBoolValue(); } },
+                { "csvFileType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaCsvFileType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueCsvFileType = default; _explicitNullProperties?.Remove("csvFileType"); AdditionalData["csvFileType"] = unknown; } else { CsvFileType = parsed; AdditionalData.Remove("csvFileType"); } } },
                 { "errorMessage", n => { ErrorMessage = n.GetStringValue(); } },
                 { "followUpComment", n => { FollowUpComment = n.GetStringValue(); } },
                 { "gmbPostDetails", n => { GmbPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaGmbPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaGmbPostDetails.CreateFromDiscriminatorValue); } },
                 { "link", n => { Link = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaLink>(global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaLink.CreateFromDiscriminatorValue); } },
+                { "mediaOptimization", n => { MediaOptimization = n.GetBoolValue(); } },
                 { "medias", n => { Medias = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CsvMediaResponseSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.CsvMediaResponseSchema.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "scheduleDate", n => { ScheduleDate = n.GetStringValue(); } },
+                { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
                 { "summary", n => { Summary = n.GetStringValue(); } },
                 { "tiktokPostDetails", n => { TiktokPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaTiktokPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaTiktokPostDetails.CreateFromDiscriminatorValue); } },
-                { "type", n => { Type = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType>(global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType.CreateFromDiscriminatorValue); } },
+                { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
+                { "updatedAt", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
             };
         }
         /// <summary>
@@ -186,15 +209,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("accountIds", AccountIds);
+            writer.WriteBoolValue("applyWatermark", ApplyWatermark);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaCsvFileType>("csvFileType", CsvFileType);
             writer.WriteStringValue("errorMessage", ErrorMessage);
             writer.WriteStringValue("followUpComment", FollowUpComment);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaGmbPostDetails>("gmbPostDetails", GmbPostDetails);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaLink>("link", Link);
+            writer.WriteBoolValue("mediaOptimization", MediaOptimization);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CsvMediaResponseSchema>("medias", Medias);
             writer.WriteStringValue("scheduleDate", ScheduleDate);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaStatus>("status", Status);
             writer.WriteStringValue("summary", Summary);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaTiktokPostDetails>("tiktokPostDetails", TiktokPostDetails);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType>("type", Type);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostSchemaType>("type", Type);
+            writer.WriteDateTimeOffsetValue("updatedAt", UpdatedAt);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

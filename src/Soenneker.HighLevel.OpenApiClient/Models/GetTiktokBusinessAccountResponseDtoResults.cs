@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Requested Results
+    /// The TikTok account available to connect for this OAuth account. Used for both the tiktok and tiktok-business platforms — both route through the same TikTok Business API lookup.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetTiktokBusinessAccountResponseDtoResults : IAdditionalDataHolder, IParsable
@@ -24,7 +24,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Tiktok Profile</summary>
+        /// <summary>The TikTok account available to connect. A single-element array — TikTok OAuth authenticates exactly one account per connection, whether it is a personal creator account (tiktok) or a Business Center account (tiktok-business). Empty array when the profile could not be fetched.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.TiktokProfileSchema>? Profile { get => _explicitNullValueProfile; set { _explicitNullValueProfile = value; AdditionalData?.Remove("profile"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profile"); else _explicitNullProperties?.Remove("profile"); } }

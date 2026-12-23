@@ -21,23 +21,29 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("contact") is { } nullNodeContact && nullNodeContact.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Contact = null;
             if (parseNode.GetChildNode("succeded") is null) { _explicitNullValueSucceded = default!; _explicitNullProperties?.Remove("succeded"); }
             else if (parseNode.GetChildNode("succeded") is { } nullNodeSucceded && nullNodeSucceded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Succeded = null;
+            if (parseNode.GetChildNode("succeeded") is null) { _explicitNullValueSucceeded = default!; _explicitNullProperties?.Remove("succeeded"); }
+            else if (parseNode.GetChildNode("succeeded") is { } nullNodeSucceeded && nullNodeSucceeded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Succeeded = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The contact property</summary>
+        /// <summary>The updated contact details</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GetContectByIdSchema? Contact { get => _explicitNullValueContact; set { _explicitNullValueContact = value; AdditionalData?.Remove("contact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contact"); else _explicitNullProperties?.Remove("contact"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GetContectByIdSchema? _explicitNullValueContact = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDtoContact? Contact { get => _explicitNullValueContact; set { _explicitNullValueContact = value; AdditionalData?.Remove("contact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contact"); else _explicitNullProperties?.Remove("contact"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDtoContact? _explicitNullValueContact = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GetContectByIdSchema Contact { get => _explicitNullValueContact; set { _explicitNullValueContact = value; AdditionalData?.Remove("contact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contact"); else _explicitNullProperties?.Remove("contact"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GetContectByIdSchema _explicitNullValueContact = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDtoContact Contact { get => _explicitNullValueContact; set { _explicitNullValueContact = value; AdditionalData?.Remove("contact"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contact"); else _explicitNullProperties?.Remove("contact"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDtoContact _explicitNullValueContact = default!;
 #endif
-        /// <summary>The succeded property</summary>
+        /// <summary>Legacy misspelling of `succeeded`. Deprecated; use `succeeded`.</summary>
+        [Obsolete("")]
         public bool? Succeded { get => _explicitNullValueSucceded; set { _explicitNullValueSucceded = value; AdditionalData?.Remove("succeded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("succeded"); else _explicitNullProperties?.Remove("succeded"); } }
         private bool? _explicitNullValueSucceded = default!;
+        /// <summary>Whether the update operation succeeded</summary>
+        public bool? Succeeded { get => _explicitNullValueSucceeded; set { _explicitNullValueSucceeded = value; AdditionalData?.Remove("succeeded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("succeeded"); else _explicitNullProperties?.Remove("succeeded"); } }
+        private bool? _explicitNullValueSucceeded = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDto"/> and sets the default values.
         /// </summary>
@@ -63,8 +69,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "contact", n => { Contact = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetContectByIdSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.GetContectByIdSchema.CreateFromDiscriminatorValue); } },
+                { "contact", n => { Contact = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDtoContact>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDtoContact.CreateFromDiscriminatorValue); } },
                 { "succeded", n => { Succeded = n.GetBoolValue(); } },
+                { "succeeded", n => { Succeeded = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -74,8 +81,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetContectByIdSchema>("contact", Contact);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDtoContact>("contact", Contact);
             writer.WriteBoolValue("succeded", Succeded);
+            writer.WriteBoolValue("succeeded", Succeeded);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -23,15 +23,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The customValue property</summary>
+        /// <summary>The requested custom value object</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueSchema? CustomValue { get => _explicitNullValueCustomValue; set { _explicitNullValueCustomValue = value; AdditionalData?.Remove("customValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValue"); else _explicitNullProperties?.Remove("customValue"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueSchema? _explicitNullValueCustomValue = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDtoCustomValue? CustomValue { get => _explicitNullValueCustomValue; set { _explicitNullValueCustomValue = value; AdditionalData?.Remove("customValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValue"); else _explicitNullProperties?.Remove("customValue"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDtoCustomValue? _explicitNullValueCustomValue = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueSchema CustomValue { get => _explicitNullValueCustomValue; set { _explicitNullValueCustomValue = value; AdditionalData?.Remove("customValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValue"); else _explicitNullProperties?.Remove("customValue"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueSchema _explicitNullValueCustomValue = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDtoCustomValue CustomValue { get => _explicitNullValueCustomValue; set { _explicitNullValueCustomValue = value; AdditionalData?.Remove("customValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValue"); else _explicitNullProperties?.Remove("customValue"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDtoCustomValue _explicitNullValueCustomValue = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDto"/> and sets the default values.
@@ -58,7 +58,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "customValue", n => { CustomValue = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueSchema.CreateFromDiscriminatorValue); } },
+                { "customValue", n => { CustomValue = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDtoCustomValue>(global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDtoCustomValue.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueSchema>("customValue", CustomValue);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDtoCustomValue>("customValue", CustomValue);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

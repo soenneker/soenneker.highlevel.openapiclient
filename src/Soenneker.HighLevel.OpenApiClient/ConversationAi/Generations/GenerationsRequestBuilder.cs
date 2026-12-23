@@ -106,10 +106,9 @@ namespace Soenneker.HighLevel.OpenApiClient.ConversationAi.Generations
             [QueryParameter("messageId")]
             public string MessageId { get; set; }
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Source of the AI message - conversation or workflow</summary>
             [QueryParameter("source")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.GetGenerationDetailsSourceParameter? Source { get; set; }
-            #pragma warning restore CS1591
         }
     }
 }

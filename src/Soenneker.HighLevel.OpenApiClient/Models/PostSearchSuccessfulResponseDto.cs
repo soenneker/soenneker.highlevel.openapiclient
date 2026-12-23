@@ -21,13 +21,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("aggregations") is { } nullNodeAggregations && nullNodeAggregations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Aggregations = null;
             if (parseNode.GetChildNode("opportunities") is null) { _explicitNullValueOpportunities = default!; _explicitNullProperties?.Remove("opportunities"); }
             else if (parseNode.GetChildNode("opportunities") is { } nullNodeOpportunities && nullNodeOpportunities.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Opportunities = null;
+            if (parseNode.GetChildNode("stageAggregations") is null) { _explicitNullValueStageAggregations = default!; _explicitNullProperties?.Remove("stageAggregations"); }
+            else if (parseNode.GetChildNode("stageAggregations") is { } nullNodeStageAggregations && nullNodeStageAggregations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) StageAggregations = null;
             if (parseNode.GetChildNode("total") is null) { _explicitNullValueTotal = default!; _explicitNullProperties?.Remove("total"); }
             else if (parseNode.GetChildNode("total") is { } nullNodeTotal && nullNodeTotal.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Total = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The aggregations property</summary>
+        /// <summary>Aggregation results keyed by aggregation name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDtoAggregations? Aggregations { get => _explicitNullValueAggregations; set { _explicitNullValueAggregations = value; AdditionalData?.Remove("aggregations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("aggregations"); else _explicitNullProperties?.Remove("aggregations"); } }
@@ -37,7 +39,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDtoAggregations Aggregations { get => _explicitNullValueAggregations; set { _explicitNullValueAggregations = value; AdditionalData?.Remove("aggregations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("aggregations"); else _explicitNullProperties?.Remove("aggregations"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDtoAggregations _explicitNullValueAggregations = default!;
 #endif
-        /// <summary>The opportunities property</summary>
+        /// <summary>List of opportunities matching the search criteria</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchema>? Opportunities { get => _explicitNullValueOpportunities; set { _explicitNullValueOpportunities = value; AdditionalData?.Remove("opportunities"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("opportunities"); else _explicitNullProperties?.Remove("opportunities"); } }
@@ -47,7 +49,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchema> Opportunities { get => _explicitNullValueOpportunities; set { _explicitNullValueOpportunities = value; AdditionalData?.Remove("opportunities"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("opportunities"); else _explicitNullProperties?.Remove("opportunities"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchema> _explicitNullValueOpportunities = default!;
 #endif
-        /// <summary>The total property</summary>
+        /// <summary>Per-stage totals when pipeline filter is present</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.StageAggregationResponseDto>? StageAggregations { get => _explicitNullValueStageAggregations; set { _explicitNullValueStageAggregations = value; AdditionalData?.Remove("stageAggregations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stageAggregations"); else _explicitNullProperties?.Remove("stageAggregations"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.StageAggregationResponseDto>? _explicitNullValueStageAggregations = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.StageAggregationResponseDto> StageAggregations { get => _explicitNullValueStageAggregations; set { _explicitNullValueStageAggregations = value; AdditionalData?.Remove("stageAggregations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stageAggregations"); else _explicitNullProperties?.Remove("stageAggregations"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.StageAggregationResponseDto> _explicitNullValueStageAggregations = default!;
+#endif
+        /// <summary>Total number of opportunities matching the query</summary>
         public double? Total { get => _explicitNullValueTotal; set { _explicitNullValueTotal = value; AdditionalData?.Remove("total"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("total"); else _explicitNullProperties?.Remove("total"); } }
         private double? _explicitNullValueTotal = default!;
         /// <summary>
@@ -73,10 +85,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "aggregations", n => { Aggregations = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDtoAggregations>(global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDtoAggregations.CreateFromDiscriminatorValue); } },
                 { "opportunities", n => { Opportunities = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "stageAggregations", n => { StageAggregations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.StageAggregationResponseDto>(global::Soenneker.HighLevel.OpenApiClient.Models.StageAggregationResponseDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "total", n => { Total = n.GetDoubleValue(); } },
             };
         }
@@ -89,6 +102,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDtoAggregations>("aggregations", Aggregations);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunitiesResponseSchema>("opportunities", Opportunities);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.StageAggregationResponseDto>("stageAggregations", StageAggregations);
             writer.WriteDoubleValue("total", Total);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

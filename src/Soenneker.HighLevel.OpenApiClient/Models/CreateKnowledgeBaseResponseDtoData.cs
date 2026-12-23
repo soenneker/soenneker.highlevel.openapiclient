@@ -24,8 +24,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("deleted") is { } nullNodeDeleted && nullNodeDeleted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Deleted = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
-            if (parseNode.GetChildNode("kbMetadata") is null) { _explicitNullValueKbMetadata = default!; _explicitNullProperties?.Remove("kbMetadata"); }
-            else if (parseNode.GetChildNode("kbMetadata") is { } nullNodeKbMetadata && nullNodeKbMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) KbMetadata = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -64,12 +62,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Knowledge base metadata</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateKnowledgeBaseResponseDtoDataKbMetadataProperty? KbMetadata { get => _explicitNullValueKbMetadata; set { _explicitNullValueKbMetadata = value; AdditionalData?.Remove("kbMetadata"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("kbMetadata"); else _explicitNullProperties?.Remove("kbMetadata"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateKnowledgeBaseResponseDtoDataKbMetadataProperty? _explicitNullValueKbMetadata = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateKnowledgeBaseResponseDtoDataKbMetadataProperty? KbMetadata { get; private set; }
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateKnowledgeBaseResponseDtoDataKbMetadataProperty KbMetadata { get => _explicitNullValueKbMetadata; set { _explicitNullValueKbMetadata = value; AdditionalData?.Remove("kbMetadata"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("kbMetadata"); else _explicitNullProperties?.Remove("kbMetadata"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateKnowledgeBaseResponseDtoDataKbMetadataProperty _explicitNullValueKbMetadata = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateKnowledgeBaseResponseDtoDataKbMetadataProperty KbMetadata { get; private set; }
 #endif
         /// <summary>Location ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -156,7 +152,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("createdAt", CreatedAt);
             writer.WriteBoolValue("deleted", Deleted);
             writer.WriteStringValue("id", Id);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateKnowledgeBaseResponseDtoDataKbMetadataProperty>("kbMetadata", KbMetadata);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("nameLowerCase", NameLowerCase);

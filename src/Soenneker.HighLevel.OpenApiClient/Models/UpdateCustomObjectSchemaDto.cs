@@ -25,6 +25,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("searchableProperties") is null) { _explicitNullValueSearchableProperties = default!; _explicitNullProperties?.Remove("searchableProperties"); }
             else if (parseNode.GetChildNode("searchableProperties") is { } nullNodeSearchableProperties && nullNodeSearchableProperties.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SearchableProperties = null;
+            if (parseNode.GetChildNode("uniqueProperties") is null) { _explicitNullValueUniqueProperties = default!; _explicitNullProperties?.Remove("uniqueProperties"); }
+            else if (parseNode.GetChildNode("uniqueProperties") is { } nullNodeUniqueProperties && nullNodeUniqueProperties.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UniqueProperties = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -69,6 +71,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> SearchableProperties { get => _explicitNullValueSearchableProperties; set { _explicitNullValueSearchableProperties = value; AdditionalData?.Remove("searchableProperties"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("searchableProperties"); else _explicitNullProperties?.Remove("searchableProperties"); } }
         private List<string> _explicitNullValueSearchableProperties = default!;
 #endif
+        /// <summary>Update unique properties. Only removing unique properties is allowed through the API.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoUniqueProperties? UniqueProperties { get => _explicitNullValueUniqueProperties; set { _explicitNullValueUniqueProperties = value; AdditionalData?.Remove("uniqueProperties"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("uniqueProperties"); else _explicitNullProperties?.Remove("uniqueProperties"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoUniqueProperties? _explicitNullValueUniqueProperties = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoUniqueProperties UniqueProperties { get => _explicitNullValueUniqueProperties; set { _explicitNullValueUniqueProperties = value; AdditionalData?.Remove("uniqueProperties"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("uniqueProperties"); else _explicitNullProperties?.Remove("uniqueProperties"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoUniqueProperties _explicitNullValueUniqueProperties = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDto"/> and sets the default values.
         /// </summary>
@@ -92,12 +104,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>(5)
             {
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "labels", n => { Labels = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoLabels>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoLabels.CreateFromDiscriminatorValue); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "searchableProperties", n => { SearchableProperties = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "uniqueProperties", n => { UniqueProperties = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoUniqueProperties>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoUniqueProperties.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -111,6 +124,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoLabels>("labels", Labels);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteCollectionOfPrimitiveValues<string>("searchableProperties", SearchableProperties);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectSchemaDtoUniqueProperties>("uniqueProperties", UniqueProperties);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

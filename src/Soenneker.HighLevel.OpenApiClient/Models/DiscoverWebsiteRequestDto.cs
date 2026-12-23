@@ -17,18 +17,25 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("autoTrain") is null) { _explicitNullValueAutoTrain = default!; _explicitNullProperties?.Remove("autoTrain"); }
+            else if (parseNode.GetChildNode("autoTrain") is { } nullNodeAutoTrain && nullNodeAutoTrain.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AutoTrain = null;
             if (parseNode.GetChildNode("knowledgeBaseId") is null) { _explicitNullValueKnowledgeBaseId = default!; _explicitNullProperties?.Remove("knowledgeBaseId"); }
             else if (parseNode.GetChildNode("knowledgeBaseId") is { } nullNodeKnowledgeBaseId && nullNodeKnowledgeBaseId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) KnowledgeBaseId = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("option") is null) { _explicitNullValueOption = default!; _explicitNullProperties?.Remove("option"); }
             else if (parseNode.GetChildNode("option") is { } nullNodeOption && nullNodeOption.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Option = null;
+            if (parseNode.GetChildNode("preSelectedUrls") is null) { _explicitNullValuePreSelectedUrls = default!; _explicitNullProperties?.Remove("preSelectedUrls"); }
+            else if (parseNode.GetChildNode("preSelectedUrls") is { } nullNodePreSelectedUrls && nullNodePreSelectedUrls.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PreSelectedUrls = null;
             if (parseNode.GetChildNode("url") is null) { _explicitNullValueUrl = default!; _explicitNullProperties?.Remove("url"); }
             else if (parseNode.GetChildNode("url") is { } nullNodeUrl && nullNodeUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Url = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Automatically train the discovered URLs after crawling</summary>
+        public bool? AutoTrain { get => _explicitNullValueAutoTrain; set { _explicitNullValueAutoTrain = value; AdditionalData?.Remove("autoTrain"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("autoTrain"); else _explicitNullProperties?.Remove("autoTrain"); } }
+        private bool? _explicitNullValueAutoTrain = default!;
         /// <summary>knowledge base ID as string</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -52,6 +59,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Mode as string</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.DiscoverWebsiteRequestDtoOption? Option { get => _explicitNullValueOption; set { _explicitNullValueOption = value; AdditionalData?.Remove("option"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("option"); else _explicitNullProperties?.Remove("option"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.DiscoverWebsiteRequestDtoOption? _explicitNullValueOption = default!;
+        /// <summary>Pre-selected URLs from sitemap preview — when provided, only these URLs are crawled</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? PreSelectedUrls { get => _explicitNullValuePreSelectedUrls; set { _explicitNullValuePreSelectedUrls = value; AdditionalData?.Remove("preSelectedUrls"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("preSelectedUrls"); else _explicitNullProperties?.Remove("preSelectedUrls"); } }
+        private List<string>? _explicitNullValuePreSelectedUrls = default!;
+#nullable restore
+#else
+        public List<string> PreSelectedUrls { get => _explicitNullValuePreSelectedUrls; set { _explicitNullValuePreSelectedUrls = value; AdditionalData?.Remove("preSelectedUrls"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("preSelectedUrls"); else _explicitNullProperties?.Remove("preSelectedUrls"); } }
+        private List<string> _explicitNullValuePreSelectedUrls = default!;
+#endif
         /// <summary>Website URL as string</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -85,11 +102,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
+                { "autoTrain", n => { AutoTrain = n.GetBoolValue(); } },
                 { "knowledgeBaseId", n => { KnowledgeBaseId = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "option", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DiscoverWebsiteRequestDtoOption>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueOption = default; _explicitNullProperties?.Remove("option"); AdditionalData["option"] = unknown; } else { Option = parsed; AdditionalData.Remove("option"); } } },
+                { "preSelectedUrls", n => { PreSelectedUrls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
             };
         }
@@ -100,9 +119,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("autoTrain", AutoTrain);
             writer.WriteStringValue("knowledgeBaseId", KnowledgeBaseId);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DiscoverWebsiteRequestDtoOption>("option", Option);
+            writer.WriteCollectionOfPrimitiveValues<string>("preSelectedUrls", PreSelectedUrls);
             writer.WriteStringValue("url", Url);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

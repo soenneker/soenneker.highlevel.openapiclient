@@ -31,10 +31,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("basicCredentials") is { } nullNodeBasicCredentials && nullNodeBasicCredentials.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BasicCredentials = null;
             if (parseNode.GetChildNode("displayName") is null) { _explicitNullValueDisplayName = default!; _explicitNullProperties?.Remove("displayName"); }
             else if (parseNode.GetChildNode("displayName") is { } nullNodeDisplayName && nullNodeDisplayName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DisplayName = null;
+            if (parseNode.GetChildNode("email") is null) { _explicitNullValueEmail = default!; _explicitNullProperties?.Remove("email"); }
+            else if (parseNode.GetChildNode("email") is { } nullNodeEmail && nullNodeEmail.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Email = null;
             if (parseNode.GetChildNode("expiryAt") is null) { _explicitNullValueExpiryAt = default!; _explicitNullProperties?.Remove("expiryAt"); }
             else if (parseNode.GetChildNode("expiryAt") is { } nullNodeExpiryAt && nullNodeExpiryAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExpiryAt = null;
             if (parseNode.GetChildNode("expiryIn") is null) { _explicitNullValueExpiryIn = default!; _explicitNullProperties?.Remove("expiryIn"); }
             else if (parseNode.GetChildNode("expiryIn") is { } nullNodeExpiryIn && nullNodeExpiryIn.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExpiryIn = null;
+            if (parseNode.GetChildNode("identitySource") is null) { _explicitNullValueIdentitySource = default!; _explicitNullProperties?.Remove("identitySource"); }
+            else if (parseNode.GetChildNode("identitySource") is { } nullNodeIdentitySource && nullNodeIdentitySource.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IdentitySource = null;
             if (parseNode.GetChildNode("isDefault") is null) { _explicitNullValueIsDefault = default!; _explicitNullProperties?.Remove("isDefault"); }
             else if (parseNode.GetChildNode("isDefault") is { } nullNodeIsDefault && nullNodeIsDefault.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsDefault = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
@@ -119,12 +123,25 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string DisplayName { get => _explicitNullValueDisplayName; set { _explicitNullValueDisplayName = value; AdditionalData?.Remove("displayName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("displayName"); else _explicitNullProperties?.Remove("displayName"); } }
         private string _explicitNullValueDisplayName = default!;
 #endif
+        /// <summary>Account email metadata for the migrated connection</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Email { get => _explicitNullValueEmail; set { _explicitNullValueEmail = value; AdditionalData?.Remove("email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email"); else _explicitNullProperties?.Remove("email"); } }
+        private string? _explicitNullValueEmail = default!;
+#nullable restore
+#else
+        public string Email { get => _explicitNullValueEmail; set { _explicitNullValueEmail = value; AdditionalData?.Remove("email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email"); else _explicitNullProperties?.Remove("email"); } }
+        private string _explicitNullValueEmail = default!;
+#endif
         /// <summary>Timestamp for access token expiry (optional for oauth2)</summary>
         public double? ExpiryAt { get => _explicitNullValueExpiryAt; set { _explicitNullValueExpiryAt = value; AdditionalData?.Remove("expiryAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("expiryAt"); else _explicitNullProperties?.Remove("expiryAt"); } }
         private double? _explicitNullValueExpiryAt = default!;
         /// <summary>Access token expiry time in milliseconds (optional for oauth2)</summary>
         public double? ExpiryIn { get => _explicitNullValueExpiryIn; set { _explicitNullValueExpiryIn = value; AdditionalData?.Remove("expiryIn"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("expiryIn"); else _explicitNullProperties?.Remove("expiryIn"); } }
         private double? _explicitNullValueExpiryIn = default!;
+        /// <summary>Source of the account identity metadata</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.MigrateConnectionDtoIdentitySource? IdentitySource { get => _explicitNullValueIdentitySource; set { _explicitNullValueIdentitySource = value; AdditionalData?.Remove("identitySource"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("identitySource"); else _explicitNullProperties?.Remove("identitySource"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.MigrateConnectionDtoIdentitySource? _explicitNullValueIdentitySource = default!;
         /// <summary>Whether this is the default connection for the location (optional, defaults to false)</summary>
         public bool? IsDefault { get => _explicitNullValueIsDefault; set { _explicitNullValueIsDefault = value; AdditionalData?.Remove("isDefault"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isDefault"); else _explicitNullProperties?.Remove("isDefault"); } }
         private bool? _explicitNullValueIsDefault = default!;
@@ -138,7 +155,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>Refresh token (required when type is oauth2)</summary>
+        /// <summary>Refresh token. Omit only when the provider issues long-lived, non-refreshable tokens (e.g. TikTok Marketing API, ClickUp) and therefore never returns one. Callers are responsible for supplying it whenever their app has a refresh endpoint configured: the migration stores exactly what it is given and replaces any previously stored secret, so omitting a refresh token the connection needs will leave it unable to refresh once the access token expires. Must be a non-empty string when supplied — null is rejected.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RefreshToken { get => _explicitNullValueRefreshToken; set { _explicitNullValueRefreshToken = value; AdditionalData?.Remove("refreshToken"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("refreshToken"); else _explicitNullProperties?.Remove("refreshToken"); } }
@@ -184,7 +201,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(14)
+            return new Dictionary<string, Action<IParseNode>>(16)
             {
                 { "accessToken", n => { AccessToken = n.GetStringValue(); } },
                 { "accountId", n => { AccountId = n.GetStringValue(); } },
@@ -193,8 +210,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "appVersionId", n => { AppVersionId = n.GetStringValue(); } },
                 { "basicCredentials", n => { BasicCredentials = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.MigrateConnectionDtoBasicCredentials>(global::Soenneker.HighLevel.OpenApiClient.Models.MigrateConnectionDtoBasicCredentials.CreateFromDiscriminatorValue); } },
                 { "displayName", n => { DisplayName = n.GetStringValue(); } },
+                { "email", n => { Email = n.GetStringValue(); } },
                 { "expiryAt", n => { ExpiryAt = n.GetDoubleValue(); } },
                 { "expiryIn", n => { ExpiryIn = n.GetDoubleValue(); } },
+                { "identitySource", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.MigrateConnectionDtoIdentitySource>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueIdentitySource = default; _explicitNullProperties?.Remove("identitySource"); AdditionalData["identitySource"] = unknown; } else { IdentitySource = parsed; AdditionalData.Remove("identitySource"); } } },
                 { "isDefault", n => { IsDefault = n.GetBoolValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "refreshToken", n => { RefreshToken = n.GetStringValue(); } },
@@ -216,8 +235,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("appVersionId", AppVersionId);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.MigrateConnectionDtoBasicCredentials>("basicCredentials", BasicCredentials);
             writer.WriteStringValue("displayName", DisplayName);
+            writer.WriteStringValue("email", Email);
             writer.WriteDoubleValue("expiryAt", ExpiryAt);
             writer.WriteDoubleValue("expiryIn", ExpiryIn);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.MigrateConnectionDtoIdentitySource>("identitySource", IdentitySource);
             writer.WriteBoolValue("isDefault", IsDefault);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("refreshToken", RefreshToken);

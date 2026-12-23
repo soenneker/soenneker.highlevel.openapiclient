@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Question input type — use a prefilled type for standard fields or CUSTOM / SHORT_ANSWER for freeform questions</summary>
+    /// <summary>Question input type — use a prefilled type for standard fields or CUSTOM for freeform questions</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum FormQuestionType
     {
@@ -23,13 +23,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Country,
         #pragma warning restore CS1591
-        [EnumMember(Value = "DATE_OF_BIRTH")]
+        [EnumMember(Value = "DOB")]
         #pragma warning disable CS1591
-        DateOfBirth,
+        Dob,
         #pragma warning restore CS1591
         [EnumMember(Value = "EMAIL")]
         #pragma warning disable CS1591
         Email,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "GENDER")]
+        #pragma warning disable CS1591
+        Gender,
         #pragma warning restore CS1591
         [EnumMember(Value = "FIRST_NAME")]
         #pragma warning disable CS1591
@@ -39,10 +43,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         FullName,
         #pragma warning restore CS1591
-        [EnumMember(Value = "GENDER")]
-        #pragma warning disable CS1591
-        Gender,
-        #pragma warning restore CS1591
         [EnumMember(Value = "JOB_TITLE")]
         #pragma warning disable CS1591
         JobTitle,
@@ -51,21 +51,37 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         LastName,
         #pragma warning restore CS1591
-        [EnumMember(Value = "MARITAL_STATUS")]
+        [EnumMember(Value = "MARITIAL_STATUS")]
         #pragma warning disable CS1591
-        MaritalStatus,
+        MaritialStatus,
         #pragma warning restore CS1591
-        [EnumMember(Value = "MILITARY_STATUS")]
+        [EnumMember(Value = "WHATSAPP_NUMBER")]
         #pragma warning disable CS1591
-        MilitaryStatus,
+        WhatsappNumber,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "EDUCATION_LEVEL")]
+        #pragma warning disable CS1591
+        EducationLevel,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "WEBSITE")]
+        #pragma warning disable CS1591
+        Website,
         #pragma warning restore CS1591
         [EnumMember(Value = "PHONE")]
         #pragma warning disable CS1591
         Phone,
         #pragma warning restore CS1591
+        [EnumMember(Value = "PHONE_OTP")]
+        #pragma warning disable CS1591
+        PhoneOtp,
+        #pragma warning restore CS1591
         [EnumMember(Value = "POST_CODE")]
         #pragma warning disable CS1591
         PostCode,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "PROVINCE")]
+        #pragma warning disable CS1591
+        Province,
         #pragma warning restore CS1591
         [EnumMember(Value = "RELATIONSHIP_STATUS")]
         #pragma warning disable CS1591
@@ -79,17 +95,105 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         StreetAddress,
         #pragma warning restore CS1591
+        [EnumMember(Value = "ZIP")]
+        #pragma warning disable CS1591
+        Zip,
+        #pragma warning restore CS1591
         [EnumMember(Value = "WORK_EMAIL")]
         #pragma warning disable CS1591
         WorkEmail,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MILITARY_STATUS")]
+        #pragma warning disable CS1591
+        MilitaryStatus,
         #pragma warning restore CS1591
         [EnumMember(Value = "WORK_PHONE_NUMBER")]
         #pragma warning disable CS1591
         WorkPhoneNumber,
         #pragma warning restore CS1591
-        [EnumMember(Value = "ZIP")]
+        [EnumMember(Value = "LOCAL_DEALER")]
         #pragma warning disable CS1591
-        Zip,
+        LocalDealer,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "SLIDER")]
+        #pragma warning disable CS1591
+        Slider,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "STORE_LOOKUP")]
+        #pragma warning disable CS1591
+        StoreLookup,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "STORE_LOOKUP_WITH_TYPEAHEAD")]
+        #pragma warning disable CS1591
+        StoreLookupWithTypeahead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "DATE_TIME")]
+        #pragma warning disable CS1591
+        DateTime,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ID_CPF")]
+        #pragma warning disable CS1591
+        IdCpf,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ID_AR_DNI")]
+        #pragma warning disable CS1591
+        IdArDni,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ID_CL_RUT")]
+        #pragma warning disable CS1591
+        IdClRut,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ID_CO_CC")]
+        #pragma warning disable CS1591
+        IdCoCc,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ID_EC_CI")]
+        #pragma warning disable CS1591
+        IdEcCi,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ID_PE_DNI")]
+        #pragma warning disable CS1591
+        IdPeDni,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ID_MX_RFC")]
+        #pragma warning disable CS1591
+        IdMxRfc,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "JOIN_CODE")]
+        #pragma warning disable CS1591
+        JoinCode,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "USER_PROVIDED_PHONE_NUMBER")]
+        #pragma warning disable CS1591
+        UserProvidedPhoneNumber,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "FACEBOOK_LEAD_ID")]
+        #pragma warning disable CS1591
+        FacebookLeadId,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "EMAIL_ALIAS")]
+        #pragma warning disable CS1591
+        EmailAlias,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MESSENGER")]
+        #pragma warning disable CS1591
+        Messenger,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "VIN")]
+        #pragma warning disable CS1591
+        Vin,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "LICENSE_PLATE")]
+        #pragma warning disable CS1591
+        LicensePlate,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "THREAD_LINK")]
+        #pragma warning disable CS1591
+        ThreadLink,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ADDRESS_LINE_TWO")]
+        #pragma warning disable CS1591
+        AddressLineTwo,
         #pragma warning restore CS1591
         [EnumMember(Value = "SHORT_ANSWER")]
         #pragma warning disable CS1591

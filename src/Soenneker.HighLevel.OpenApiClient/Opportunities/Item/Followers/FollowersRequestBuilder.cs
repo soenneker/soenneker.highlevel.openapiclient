@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers
         {
         }
         /// <summary>
-        /// Allows removal of one or all followers from an opportunity.
+        /// Removes followers from an opportunity. Ids that are not followers are ignored; `followersRemoved` lists the ones removed. To remove every follower, set `isRemoveAllFollowers=true`; the request body is then not needed. To read the followers, get the opportunity (`GET /opportunities/{id}`) and use its `followers` field.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesDeleteFollowersSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -42,14 +42,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesResourceNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto">When receiving a 429 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto">When receiving a 500 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesDeleteFollowersSuccessfulResponseDto?> DeleteAsync(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesDeleteFollowersSuccessfulResponseDto?> DeleteAsync(global::Soenneker.HighLevel.OpenApiClient.Models.RemoveFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesDeleteFollowersSuccessfulResponseDto> DeleteAsync(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesDeleteFollowersSuccessfulResponseDto> DeleteAsync(global::Soenneker.HighLevel.OpenApiClient.Models.RemoveFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
@@ -58,14 +61,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesResourceNotFoundDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto.CreateFromDiscriminatorValue },
+                { "500", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesDeleteFollowersSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesDeleteFollowersSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add Followers
+        /// Adds users as followers of an opportunity (max 10 per request). Ids that are not active users of the location, or that cannot see the pipeline, are skipped: `followersAdded` lists only the users actually added. To read the followers, get the opportunity (`GET /opportunities/{id}`) and use its `followers` field.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCreateAddFollowersSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -73,7 +79,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesResourceNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto">When receiving a 429 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto">When receiving a 500 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCreateAddFollowersSuccessfulResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesFollowersDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -89,25 +98,28 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesResourceNotFoundDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto.CreateFromDiscriminatorValue },
+                { "500", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCreateAddFollowersSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCreateAddFollowersSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Allows removal of one or all followers from an opportunity.
+        /// Removes followers from an opportunity. Ids that are not followers are ignored; `followersRemoved` lists the ones removed. To remove every follower, set `isRemoveAllFollowers=true`; the request body is then not needed. To read the followers, get the opportunity (`GET /opportunities/{id}`) and use its `followers` field.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public RequestInformation ToDeleteRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>>? requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.RemoveFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>>? requestConfiguration = default)
         {
 #nullable restore
 #else
-        public RequestInformation ToDeleteRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>> requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.RemoveFollowersDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder.FollowersRequestBuilderDeleteQueryParameters>> requestConfiguration = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
@@ -118,7 +130,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers
             return requestInfo;
         }
         /// <summary>
-        /// Add Followers
+        /// Adds users as followers of an opportunity (max 10 per request). Ids that are not active users of the location, or that cannot see the pipeline, are skipped: `followersAdded` lists only the users actually added. To read the followers, get the opportunity (`GET /opportunities/{id}`) and use its `followers` field.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -149,15 +161,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers
             return new global::Soenneker.HighLevel.OpenApiClient.Opportunities.Item.Followers.FollowersRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Allows removal of one or all followers from an opportunity.
+        /// Removes followers from an opportunity. Ids that are not followers are ignored; `followersRemoved` lists the ones removed. To remove every follower, set `isRemoveAllFollowers=true`; the request body is then not needed. To read the followers, get the opportunity (`GET /opportunities/{id}`) and use its `followers` field.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FollowersRequestBuilderDeleteQueryParameters 
         {
-            #pragma warning disable CS1591
+            /// <summary>Set to true to remove all followers from the opportunity</summary>
             [QueryParameter("isRemoveAllFollowers")]
             public bool? IsRemoveAllFollowers { get; set; }
-            #pragma warning restore CS1591
         }
     }
 }

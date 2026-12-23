@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Bulk.Tags.Update.Item
         {
         }
         /// <summary>
-        /// Allows you to update tags to multiple contacts at once, you can add or remove tags from the contacts
+        /// Allows you to update tags to multiple contacts at once, you can add or remove tags from the contacts.**Action required:** Use this for all bulk tag updates. Other endpoints will no longer support bulk operation in v4; migrate before the release to avoid integration failures
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateTagsResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Bulk.Tags.Update.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateTagsResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.UpdateTagsResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Allows you to update tags to multiple contacts at once, you can add or remove tags from the contacts
+        /// Allows you to update tags to multiple contacts at once, you can add or remove tags from the contacts.**Action required:** Use this for all bulk tag updates. Other endpoints will no longer support bulk operation in v4; migrate before the release to avoid integration failures
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

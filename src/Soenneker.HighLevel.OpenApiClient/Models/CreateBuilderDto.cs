@@ -19,18 +19,28 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("builderVersion") is null) { _explicitNullValueBuilderVersion = default!; _explicitNullProperties?.Remove("builderVersion"); }
             else if (parseNode.GetChildNode("builderVersion") is { } nullNodeBuilderVersion && nullNodeBuilderVersion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BuilderVersion = null;
+            if (parseNode.GetChildNode("fromEmail") is null) { _explicitNullValueFromEmail = default!; _explicitNullProperties?.Remove("fromEmail"); }
+            else if (parseNode.GetChildNode("fromEmail") is { } nullNodeFromEmail && nullNodeFromEmail.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FromEmail = null;
+            if (parseNode.GetChildNode("fromName") is null) { _explicitNullValueFromName = default!; _explicitNullProperties?.Remove("fromName"); }
+            else if (parseNode.GetChildNode("fromName") is { } nullNodeFromName && nullNodeFromName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FromName = null;
             if (parseNode.GetChildNode("importProvider") is null) { _explicitNullValueImportProvider = default!; _explicitNullProperties?.Remove("importProvider"); }
             else if (parseNode.GetChildNode("importProvider") is { } nullNodeImportProvider && nullNodeImportProvider.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ImportProvider = null;
             if (parseNode.GetChildNode("importURL") is null) { _explicitNullValueImportURL = default!; _explicitNullProperties?.Remove("importURL"); }
             else if (parseNode.GetChildNode("importURL") is { } nullNodeImportURL && nullNodeImportURL.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ImportURL = null;
             if (parseNode.GetChildNode("isPlainText") is null) { _explicitNullValueIsPlainText = default!; _explicitNullProperties?.Remove("isPlainText"); }
             else if (parseNode.GetChildNode("isPlainText") is { } nullNodeIsPlainText && nullNodeIsPlainText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPlainText = null;
+            if (parseNode.GetChildNode("language") is null) { _explicitNullValueLanguage = default!; _explicitNullProperties?.Remove("language"); }
+            else if (parseNode.GetChildNode("language") is { } nullNodeLanguage && nullNodeLanguage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Language = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("parentId") is null) { _explicitNullValueParentId = default!; _explicitNullProperties?.Remove("parentId"); }
             else if (parseNode.GetChildNode("parentId") is { } nullNodeParentId && nullNodeParentId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ParentId = null;
+            if (parseNode.GetChildNode("previewText") is null) { _explicitNullValuePreviewText = default!; _explicitNullProperties?.Remove("previewText"); }
+            else if (parseNode.GetChildNode("previewText") is { } nullNodePreviewText && nullNodePreviewText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PreviewText = null;
+            if (parseNode.GetChildNode("subjectLine") is null) { _explicitNullValueSubjectLine = default!; _explicitNullProperties?.Remove("subjectLine"); }
+            else if (parseNode.GetChildNode("subjectLine") is { } nullNodeSubjectLine && nullNodeSubjectLine.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SubjectLine = null;
             if (parseNode.GetChildNode("templateDataUrl") is null) { _explicitNullValueTemplateDataUrl = default!; _explicitNullProperties?.Remove("templateDataUrl"); }
             else if (parseNode.GetChildNode("templateDataUrl") is { } nullNodeTemplateDataUrl && nullNodeTemplateDataUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TemplateDataUrl = null;
             if (parseNode.GetChildNode("templateSource") is null) { _explicitNullValueTemplateSource = default!; _explicitNullProperties?.Remove("templateSource"); }
@@ -41,6 +51,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("updatedBy") is null) { _explicitNullValueUpdatedBy = default!; _explicitNullProperties?.Remove("updatedBy"); }
             else if (parseNode.GetChildNode("updatedBy") is { } nullNodeUpdatedBy && nullNodeUpdatedBy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedBy = null;
+            if (parseNode.GetChildNode("usedEmailAI") is null) { _explicitNullValueUsedEmailAI = default!; _explicitNullProperties?.Remove("usedEmailAI"); }
+            else if (parseNode.GetChildNode("usedEmailAI") is { } nullNodeUsedEmailAI && nullNodeUsedEmailAI.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UsedEmailAI = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -48,6 +60,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>The builderVersion property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoBuilderVersion? BuilderVersion { get => _explicitNullValueBuilderVersion; set { _explicitNullValueBuilderVersion = value; AdditionalData?.Remove("builderVersion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("builderVersion"); else _explicitNullProperties?.Remove("builderVersion"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoBuilderVersion? _explicitNullValueBuilderVersion = default!;
+        /// <summary>The fromEmail property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FromEmail { get => _explicitNullValueFromEmail; set { _explicitNullValueFromEmail = value; AdditionalData?.Remove("fromEmail"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fromEmail"); else _explicitNullProperties?.Remove("fromEmail"); } }
+        private string? _explicitNullValueFromEmail = default!;
+#nullable restore
+#else
+        public string FromEmail { get => _explicitNullValueFromEmail; set { _explicitNullValueFromEmail = value; AdditionalData?.Remove("fromEmail"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fromEmail"); else _explicitNullProperties?.Remove("fromEmail"); } }
+        private string _explicitNullValueFromEmail = default!;
+#endif
+        /// <summary>The fromName property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FromName { get => _explicitNullValueFromName; set { _explicitNullValueFromName = value; AdditionalData?.Remove("fromName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fromName"); else _explicitNullProperties?.Remove("fromName"); } }
+        private string? _explicitNullValueFromName = default!;
+#nullable restore
+#else
+        public string FromName { get => _explicitNullValueFromName; set { _explicitNullValueFromName = value; AdditionalData?.Remove("fromName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fromName"); else _explicitNullProperties?.Remove("fromName"); } }
+        private string _explicitNullValueFromName = default!;
+#endif
         /// <summary>The importProvider property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoImportProvider? ImportProvider { get => _explicitNullValueImportProvider; set { _explicitNullValueImportProvider = value; AdditionalData?.Remove("importProvider"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("importProvider"); else _explicitNullProperties?.Remove("importProvider"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoImportProvider? _explicitNullValueImportProvider = default!;
@@ -64,6 +96,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>The isPlainText property</summary>
         public bool? IsPlainText { get => _explicitNullValueIsPlainText; set { _explicitNullValueIsPlainText = value; AdditionalData?.Remove("isPlainText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isPlainText"); else _explicitNullProperties?.Remove("isPlainText"); } }
         private bool? _explicitNullValueIsPlainText = default!;
+        /// <summary>BCP-47 locale for localized default template content. Any tag is accepted and normalized server-side; unknown tags fall back to en.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Language { get => _explicitNullValueLanguage; set { _explicitNullValueLanguage = value; AdditionalData?.Remove("language"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("language"); else _explicitNullProperties?.Remove("language"); } }
+        private string? _explicitNullValueLanguage = default!;
+#nullable restore
+#else
+        public string Language { get => _explicitNullValueLanguage; set { _explicitNullValueLanguage = value; AdditionalData?.Remove("language"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("language"); else _explicitNullProperties?.Remove("language"); } }
+        private string _explicitNullValueLanguage = default!;
+#endif
         /// <summary>The locationId property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -93,6 +135,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string ParentId { get => _explicitNullValueParentId; set { _explicitNullValueParentId = value; AdditionalData?.Remove("parentId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parentId"); else _explicitNullProperties?.Remove("parentId"); } }
         private string _explicitNullValueParentId = default!;
+#endif
+        /// <summary>The previewText property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PreviewText { get => _explicitNullValuePreviewText; set { _explicitNullValuePreviewText = value; AdditionalData?.Remove("previewText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("previewText"); else _explicitNullProperties?.Remove("previewText"); } }
+        private string? _explicitNullValuePreviewText = default!;
+#nullable restore
+#else
+        public string PreviewText { get => _explicitNullValuePreviewText; set { _explicitNullValuePreviewText = value; AdditionalData?.Remove("previewText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("previewText"); else _explicitNullProperties?.Remove("previewText"); } }
+        private string _explicitNullValuePreviewText = default!;
+#endif
+        /// <summary>The subjectLine property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? SubjectLine { get => _explicitNullValueSubjectLine; set { _explicitNullValueSubjectLine = value; AdditionalData?.Remove("subjectLine"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subjectLine"); else _explicitNullProperties?.Remove("subjectLine"); } }
+        private string? _explicitNullValueSubjectLine = default!;
+#nullable restore
+#else
+        public string SubjectLine { get => _explicitNullValueSubjectLine; set { _explicitNullValueSubjectLine = value; AdditionalData?.Remove("subjectLine"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subjectLine"); else _explicitNullProperties?.Remove("subjectLine"); } }
+        private string _explicitNullValueSubjectLine = default!;
 #endif
         /// <summary>The templateDataUrl property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -137,6 +199,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string UpdatedBy { get => _explicitNullValueUpdatedBy; set { _explicitNullValueUpdatedBy = value; AdditionalData?.Remove("updatedBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedBy"); else _explicitNullProperties?.Remove("updatedBy"); } }
         private string _explicitNullValueUpdatedBy = default!;
 #endif
+        /// <summary>Whether the template was created with Email AI</summary>
+        public bool? UsedEmailAI { get => _explicitNullValueUsedEmailAI; set { _explicitNullValueUsedEmailAI = value; AdditionalData?.Remove("usedEmailAI"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("usedEmailAI"); else _explicitNullProperties?.Remove("usedEmailAI"); } }
+        private bool? _explicitNullValueUsedEmailAI = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDto"/> and sets the default values.
         /// </summary>
@@ -160,20 +225,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(12)
+            return new Dictionary<string, Action<IParseNode>>(18)
             {
                 { "builderVersion", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoBuilderVersion>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueBuilderVersion = default; _explicitNullProperties?.Remove("builderVersion"); AdditionalData["builderVersion"] = unknown; } else { BuilderVersion = parsed; AdditionalData.Remove("builderVersion"); } } },
+                { "fromEmail", n => { FromEmail = n.GetStringValue(); } },
+                { "fromName", n => { FromName = n.GetStringValue(); } },
                 { "importProvider", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoImportProvider>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueImportProvider = default; _explicitNullProperties?.Remove("importProvider"); AdditionalData["importProvider"] = unknown; } else { ImportProvider = parsed; AdditionalData.Remove("importProvider"); } } },
                 { "importURL", n => { ImportURL = n.GetStringValue(); } },
                 { "isPlainText", n => { IsPlainText = n.GetBoolValue(); } },
+                { "language", n => { Language = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "parentId", n => { ParentId = n.GetStringValue(); } },
+                { "previewText", n => { PreviewText = n.GetStringValue(); } },
+                { "subjectLine", n => { SubjectLine = n.GetStringValue(); } },
                 { "templateDataUrl", n => { TemplateDataUrl = n.GetStringValue(); } },
                 { "templateSource", n => { TemplateSource = n.GetStringValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "updatedBy", n => { UpdatedBy = n.GetStringValue(); } },
+                { "usedEmailAI", n => { UsedEmailAI = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -184,17 +255,23 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoBuilderVersion>("builderVersion", BuilderVersion);
+            writer.WriteStringValue("fromEmail", FromEmail);
+            writer.WriteStringValue("fromName", FromName);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoImportProvider>("importProvider", ImportProvider);
             writer.WriteStringValue("importURL", ImportURL);
             writer.WriteBoolValue("isPlainText", IsPlainText);
+            writer.WriteStringValue("language", Language);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("parentId", ParentId);
+            writer.WriteStringValue("previewText", PreviewText);
+            writer.WriteStringValue("subjectLine", SubjectLine);
             writer.WriteStringValue("templateDataUrl", TemplateDataUrl);
             writer.WriteStringValue("templateSource", TemplateSource);
             writer.WriteStringValue("title", Title);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDtoType>("type", Type);
             writer.WriteStringValue("updatedBy", UpdatedBy);
+            writer.WriteBoolValue("usedEmailAI", UsedEmailAI);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

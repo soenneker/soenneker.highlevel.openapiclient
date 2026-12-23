@@ -21,6 +21,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.contacts.item.notes.item collection</summary>
         /// <param name="position">Note Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes.Item.NotesItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes.Item.NotesItemRequestBuilder this[string position]
         {
             get
@@ -54,6 +55,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsGetNotesListSuccessfulResponseDto?> GetAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -74,7 +76,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsGetNotesListSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ContactsGetNotesListSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create Note
+        /// Create Note`Idempotency-Key` is not supported. Retrying a request that timed out can create a second note.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsGetCreateUpdateNoteSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -83,6 +85,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsGetCreateUpdateNoteSuccessfulResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.ContactsNotesDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -109,6 +112,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -124,11 +128,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes
             return requestInfo;
         }
         /// <summary>
-        /// Create Note
+        /// Create Note`Idempotency-Key` is not supported. Retrying a request that timed out can create a second note.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.ContactsNotesDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -150,6 +155,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes.NotesRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes.NotesRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes.NotesRequestBuilder(rawUrl, RequestAdapter);

@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Meta data not related to User
+    /// Google-controlled attributes for this location as returned by the Business Profile API — e.g. `placeId` once Google has mapped the listing (used to compute `isVerified` below). Not editable by the caller.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetGoogleLocationSchemaLocationMetadataProperty : IAdditionalDataHolder, IParsable

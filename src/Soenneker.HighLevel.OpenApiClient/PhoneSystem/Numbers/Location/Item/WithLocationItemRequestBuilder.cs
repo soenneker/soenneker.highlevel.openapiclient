@@ -3,7 +3,6 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
-using Soenneker.HighLevel.OpenApiClient.Models;
 using Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Available;
 using Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Purchase;
 using System.Collections.Generic;
@@ -25,6 +24,7 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item
             get => new global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Available.AvailableRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The purchase property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Purchase.PurchaseRequestBuilder Purchase
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.Purchase.PurchaseRequestBuilder(PathParameters, RequestAdapter);
@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithLocationItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}{?page*,pageSize*,searchFilter*,skipNumberPool*}", pathParameters)
+        public WithLocationItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}{?includeRcsSenderIds*,searchFilter*,skipNumberPool*}", pathParameters)
         {
         }
         /// <summary>
@@ -42,45 +42,34 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithLocationItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}{?page*,pageSize*,searchFilter*,skipNumberPool*}", rawUrl)
+        public WithLocationItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/phone-system/numbers/location/{locationId}{?includeRcsSenderIds*,searchFilter*,skipNumberPool*}", rawUrl)
         {
         }
         /// <summary>
-        /// Retrieve a paginated list of active phone numbers for a specific location. Supports filtering, pagination, and optional exclusion of number pool assignments.
+        /// List active numbers.
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers200Response"/></returns>
+        /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers400Response">When receiving a 400 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.PhoneSystemCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers404Response">When receiving a 404 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers500Response">When receiving a 500 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers200Response?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder.WithLocationItemRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<Stream?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder.WithLocationItemRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers200Response> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder.WithLocationItemRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<Stream> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder.WithLocationItemRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToGetRequestInformation(requestConfiguration);
-            var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
-            {
-                { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers400Response.CreateFromDiscriminatorValue },
-                { "401", global::Soenneker.HighLevel.OpenApiClient.Models.PhoneSystemCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
-                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers404Response.CreateFromDiscriminatorValue },
-                { "500", global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers500Response.CreateFromDiscriminatorValue },
-                { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
-                { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
-            };
-            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers200Response>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ActiveNumbers200Response.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
+            return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieve a paginated list of active phone numbers for a specific location. Supports filtering, pagination, and optional exclusion of number pool assignments.
+        /// List active numbers.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder.WithLocationItemRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -92,7 +81,6 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item
 #endif
             var requestInfo = new RequestInformation(Method.GET, UrlTemplate, PathParameters);
             requestInfo.Configure(requestConfiguration);
-            requestInfo.Headers.TryAdd("Accept", "application/json");
             return requestInfo;
         }
         /// <summary>
@@ -100,23 +88,21 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Retrieve a paginated list of active phone numbers for a specific location. Supports filtering, pagination, and optional exclusion of number pool assignments.
+        /// List active numbers.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithLocationItemRequestBuilderGetQueryParameters 
         {
-            /// <summary>The page index for pagination. The default is 0.</summary>
-            [QueryParameter("page")]
-            public double? Page { get; set; }
-            /// <summary>How many resources to return in each list page. The default is 50, and the maximum is 1000.</summary>
-            [QueryParameter("pageSize")]
-            public double? PageSize { get; set; }
-            /// <summary>Filter numbers by phone number pattern. Supports partial matching (e.g., &quot;+91&quot; to find all Indian numbers).</summary>
+            /// <summary>Include RCS Sender IDs</summary>
+            [QueryParameter("includeRcsSenderIds")]
+            public bool? IncludeRcsSenderIds { get; set; }
+            /// <summary>Number search Filter</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("searchFilter")]
@@ -126,7 +112,7 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item
             [QueryParameter("searchFilter")]
             public string SearchFilter { get; set; }
 #endif
-            /// <summary>Whether to exclude numbers that are assigned to number pools. Default is true.</summary>
+            /// <summary>When true, exclude numbers assigned to number pools from the list.</summary>
             [QueryParameter("skipNumberPool")]
             public bool? SkipNumberPool { get; set; }
         }

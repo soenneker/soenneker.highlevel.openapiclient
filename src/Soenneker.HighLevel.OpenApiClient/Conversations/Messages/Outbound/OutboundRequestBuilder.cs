@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Outbound
         {
         }
         /// <summary>
-        /// Post the necessary fields for the API to add a new outbound call.
+        /// Record an outbound call. Provide `conversationId` or `contactId` together with `conversationProviderId`. OAuth apps must also provide the `call` object. If the contact has no conversation yet, `call.to` must match one of the contact’s phone numbers.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -42,6 +42,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Outbound
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasNotFoundDto">When receiving a 404 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.ProcessOutboundMessageBodyDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -57,13 +59,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Outbound
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasNotFoundDto.CreateFromDiscriminatorValue },
+                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Post the necessary fields for the API to add a new outbound call.
+        /// Record an outbound call. Provide `conversationId` or `contactId` together with `conversationProviderId`. OAuth apps must also provide the `call` object. If the contact has no conversation yet, `call.to` must match one of the contact’s phone numbers.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

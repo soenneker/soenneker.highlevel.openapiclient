@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Medias.UploadFile
         {
         }
         /// <summary>
-        /// If hosted is set to true then fileUrl is required. Else file is required. If adding a file, maximum allowed is 25 MB
+        /// If hosted is set to true then fileUrl is required. Else file is required. If adding a file, maximum allowed is 25 MB. For video files, the maximum allowed size is 500 MB.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.MediasUploadFileResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -54,7 +54,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Medias.UploadFile
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.MediasUploadFileResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.MediasUploadFileResponseDto.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// If hosted is set to true then fileUrl is required. Else file is required. If adding a file, maximum allowed is 25 MB
+        /// If hosted is set to true then fileUrl is required. Else file is required. If adding a file, maximum allowed is 25 MB. For video files, the maximum allowed size is 500 MB.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

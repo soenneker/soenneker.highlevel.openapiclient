@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public ScheduleRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/schedule?locationId={locationId}{&archived*,campaignsOnly*,emailStatus*,limit*,limitedFields*,name*,offset*,parentId*,showStats*,status*}", pathParameters)
+        public ScheduleRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/schedule?locationId={locationId}{&archived*,campaignType*,campaignsOnly*,emailStatus*,executionDateFrom*,executionDateTo*,lastUpdatedFrom*,lastUpdatedTo*,limit*,limitedFields*,name*,offset*,parentArchived*,parentId*,showStats*,sortBy*,sortOrder*,status*,statusMatch*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public ScheduleRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/schedule?locationId={locationId}{&archived*,campaignsOnly*,emailStatus*,limit*,limitedFields*,name*,offset*,parentId*,showStats*,status*}", rawUrl)
+        public ScheduleRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/schedule?locationId={locationId}{&archived*,campaignType*,campaignsOnly*,emailStatus*,executionDateFrom*,executionDateTo*,lastUpdatedFrom*,lastUpdatedTo*,limit*,limitedFields*,name*,offset*,parentArchived*,parentId*,showStats*,sortBy*,sortOrder*,status*,statusMatch*}", rawUrl)
         {
         }
         /// <summary>
@@ -44,6 +44,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsInvalidLocationDto">When receiving a 403 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleFetchSuccessfulDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Emails.Schedule.ScheduleRequestBuilder.ScheduleRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -71,6 +72,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Emails.Schedule.ScheduleRequestBuilder.ScheduleRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -90,6 +92,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Emails.Schedule.ScheduleRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Emails.Schedule.ScheduleRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Emails.Schedule.ScheduleRequestBuilder(rawUrl, RequestAdapter);
@@ -106,9 +109,52 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
             /// <summary>Return only campaigns, excluding folders</summary>
             [QueryParameter("campaignsOnly")]
             public bool? CampaignsOnly { get; set; }
+            /// <summary>Filter by campaign type</summary>
+            [QueryParameter("campaignType")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchCampaignsCampaignTypeParameter? CampaignType { get; set; }
             /// <summary>Filter by email delivery status</summary>
             [QueryParameter("emailStatus")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.FetchCampaignsEmailStatusParameter? EmailStatus { get; set; }
+            /// <summary>Filter execution timestamps from this ISO-8601 instant</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("executionDateFrom")]
+            public string? ExecutionDateFrom { get; set; }
+#nullable restore
+#else
+            [QueryParameter("executionDateFrom")]
+            public string ExecutionDateFrom { get; set; }
+#endif
+            /// <summary>Filter execution timestamps through this ISO-8601 instant</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("executionDateTo")]
+            public string? ExecutionDateTo { get; set; }
+#nullable restore
+#else
+            [QueryParameter("executionDateTo")]
+            public string ExecutionDateTo { get; set; }
+#endif
+            /// <summary>Filter last-updated timestamps from this ISO-8601 instant</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("lastUpdatedFrom")]
+            public string? LastUpdatedFrom { get; set; }
+#nullable restore
+#else
+            [QueryParameter("lastUpdatedFrom")]
+            public string LastUpdatedFrom { get; set; }
+#endif
+            /// <summary>Filter last-updated timestamps through this ISO-8601 instant</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("lastUpdatedTo")]
+            public string? LastUpdatedTo { get; set; }
+#nullable restore
+#else
+            [QueryParameter("lastUpdatedTo")]
+            public string LastUpdatedTo { get; set; }
+#endif
             /// <summary>Maximum number of campaigns to return. Defaults to 10, maximum is 100</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
@@ -138,6 +184,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
             /// <summary>Number of campaigns to skip for pagination</summary>
             [QueryParameter("offset")]
             public double? Offset { get; set; }
+            /// <summary>Keep only campaigns whose folder carries this archived state</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("parentArchived")]
+            public string? ParentArchived { get; set; }
+#nullable restore
+#else
+            [QueryParameter("parentArchived")]
+            public string ParentArchived { get; set; }
+#endif
             /// <summary>Filter campaigns by parent folder ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -151,9 +207,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Schedule
             /// <summary>When true, returns campaign statistics including delivered count, opened count, clicked count and revenue if available for the campaign. When false, returns campaign data without statistics.</summary>
             [QueryParameter("showStats")]
             public bool? ShowStats { get; set; }
+            #pragma warning disable CS1591
+            [QueryParameter("sortBy")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchCampaignsSortByParameter? SortBy { get; set; }
+            #pragma warning restore CS1591
+            #pragma warning disable CS1591
+            [QueryParameter("sortOrder")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchCampaignsSortOrderParameter? SortOrder { get; set; }
+            #pragma warning restore CS1591
             /// <summary>Filter by schedule status</summary>
             [QueryParameter("status")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.FetchCampaignsStatusParameter? Status { get; set; }
+            /// <summary>How the emailStatus filter is matched. &quot;badge&quot; matches the status the list row shows; omitted keeps the legacy matching.</summary>
+            [QueryParameter("statusMatch")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.BadgeStatusMatch? StatusMatch { get; set; }
         }
     }
 }

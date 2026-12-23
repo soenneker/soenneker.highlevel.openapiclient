@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tags
         {
         }
         /// <summary>
-        /// Remove Tags
+        /// Removes tags from a contact. Tags are lower-cased before they are matched against the contact. Tags the contact does not have are ignored.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CreateDeleteTagSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -65,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tags
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CreateDeleteTagSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CreateDeleteTagSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add Tags
+        /// Adds tags to a contact. Tags are trimmed, lower-cased and de-duplicated before they are saved. A tag that does not exist on the location yet is also created on the location. Tags the contact already has are ignored.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CreateAddTagSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -96,7 +96,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tags
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CreateAddTagSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CreateAddTagSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Remove Tags
+        /// Removes tags from a contact. Tags are lower-cased before they are matched against the contact. Tags the contact does not have are ignored.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -118,7 +118,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tags
             return requestInfo;
         }
         /// <summary>
-        /// Add Tags
+        /// Adds tags to a contact. Tags are trimmed, lower-cased and de-duplicated before they are saved. A tag that does not exist on the location yet is also created on the location. Tags the contact already has are ignored.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

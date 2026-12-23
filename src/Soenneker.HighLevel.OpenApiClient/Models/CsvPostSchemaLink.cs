@@ -56,7 +56,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string OgDescription { get => _explicitNullValueOgDescription; set { _explicitNullValueOgDescription = value; AdditionalData?.Remove("ogDescription"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ogDescription"); else _explicitNullProperties?.Remove("ogDescription"); } }
         private string _explicitNullValueOgDescription = default!;
 #endif
-        /// <summary>Tag description</summary>
+        /// <summary>OG Image data</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.IOgTagsSchemaOgImage? OgImage { get => _explicitNullValueOgImage; set { _explicitNullValueOgImage = value; AdditionalData?.Remove("ogImage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ogImage"); else _explicitNullProperties?.Remove("ogImage"); } }

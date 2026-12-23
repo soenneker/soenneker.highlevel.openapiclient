@@ -30,7 +30,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Is the response served from cache</summary>
         public bool? Cache { get => _explicitNullValueCache; set { _explicitNullValueCache = value; AdditionalData?.Remove("cache"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("cache"); else _explicitNullProperties?.Remove("cache"); } }
         private bool? _explicitNullValueCache = default!;
-        /// <summary>The fields property</summary>
+        /// <summary>Custom fields associated with the object schema</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsICustomField>? Fields { get => _explicitNullValueFields; set { _explicitNullValueFields = value; AdditionalData?.Remove("fields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fields"); else _explicitNullProperties?.Remove("fields"); } }
@@ -40,15 +40,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsICustomField> Fields { get => _explicitNullValueFields; set { _explicitNullValueFields = value; AdditionalData?.Remove("fields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fields"); else _explicitNullProperties?.Remove("fields"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsICustomField> _explicitNullValueFields = default!;
 #endif
-        /// <summary>The object property</summary>
+        /// <summary>The custom or standard object schema</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema? Object { get => _explicitNullValueObject; set { _explicitNullValueObject = value; AdditionalData?.Remove("object"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("object"); else _explicitNullProperties?.Remove("object"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema? _explicitNullValueObject = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDtoObject? Object { get => _explicitNullValueObject; set { _explicitNullValueObject = value; AdditionalData?.Remove("object"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("object"); else _explicitNullProperties?.Remove("object"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDtoObject? _explicitNullValueObject = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema Object { get => _explicitNullValueObject; set { _explicitNullValueObject = value; AdditionalData?.Remove("object"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("object"); else _explicitNullProperties?.Remove("object"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema _explicitNullValueObject = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDtoObject Object { get => _explicitNullValueObject; set { _explicitNullValueObject = value; AdditionalData?.Remove("object"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("object"); else _explicitNullProperties?.Remove("object"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDtoObject _explicitNullValueObject = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDto"/> and sets the default values.
@@ -77,7 +77,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             {
                 { "cache", n => { Cache = n.GetBoolValue(); } },
                 { "fields", n => { Fields = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsICustomField>(global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsICustomField.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "object", n => { Object = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema.CreateFromDiscriminatorValue); } },
+                { "object", n => { Object = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDtoObject>(global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDtoObject.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -89,7 +89,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("cache", Cache);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsICustomField>("fields", Fields);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema>("object", Object);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomObjectByIdResponseDtoObject>("object", Object);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

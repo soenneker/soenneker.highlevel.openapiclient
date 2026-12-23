@@ -18,8 +18,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("geo_locations") is null) { _explicitNullValueGeoLocations = default!; _explicitNullProperties?.Remove("geo_locations"); }
-            else if (parseNode.GetChildNode("geo_locations") is { } nullNodeGeoLocations && nullNodeGeoLocations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GeoLocations = null;
+            if (parseNode.GetChildNode("geoLocations") is null) { _explicitNullValueGeoLocations = default!; _explicitNullProperties?.Remove("geoLocations"); }
+            else if (parseNode.GetChildNode("geoLocations") is { } nullNodeGeoLocations && nullNodeGeoLocations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GeoLocations = null;
             if (parseNode.GetChildNode("targetAudience") is null) { _explicitNullValueTargetAudience = default!; _explicitNullProperties?.Remove("targetAudience"); }
             else if (parseNode.GetChildNode("targetAudience") is { } nullNodeTargetAudience && nullNodeTargetAudience.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TargetAudience = null;
         }
@@ -29,11 +29,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Geographic location targets</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto>? GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geo_locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geo_locations"); else _explicitNullProperties?.Remove("geo_locations"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto>? GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geoLocations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geoLocations"); else _explicitNullProperties?.Remove("geoLocations"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto>? _explicitNullValueGeoLocations = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto> GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geo_locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geo_locations"); else _explicitNullProperties?.Remove("geo_locations"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto> GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geoLocations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geoLocations"); else _explicitNullProperties?.Remove("geoLocations"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto> _explicitNullValueGeoLocations = default!;
 #endif
         /// <summary>Target audience attribute selections</summary>
@@ -71,7 +71,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "geo_locations", n => { GeoLocations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "geoLocations", n => { GeoLocations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "targetAudience", n => { TargetAudience = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDtoTargetAudience>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDtoTargetAudience.CreateFromDiscriminatorValue); } },
             };
         }
@@ -82,7 +82,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto>("geo_locations", GeoLocations);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoLocationDto>("geoLocations", GeoLocations);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceDtoTargetAudience>("targetAudience", TargetAudience);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

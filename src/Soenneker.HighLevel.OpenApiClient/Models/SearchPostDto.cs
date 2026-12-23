@@ -35,7 +35,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
         }
 
-        /// <summary>List of account Ids seperated by comma as a string</summary>
+        /// <summary>List of account Ids separated by comma as a string</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Accounts { get => _explicitNullValueAccounts; set { _explicitNullValueAccounts = value; AdditionalData?.Remove("accounts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accounts"); else _explicitNullProperties?.Remove("accounts"); } }
@@ -67,7 +67,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string IncludeUsers { get => _explicitNullValueIncludeUsers; set { _explicitNullValueIncludeUsers = value; AdditionalData?.Remove("includeUsers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("includeUsers"); else _explicitNullProperties?.Remove("includeUsers"); } }
         private string _explicitNullValueIncludeUsers = default!;
 #endif
-        /// <summary>The limit property</summary>
+        /// <summary>Maximum number of records to return. Send as a numeric string — a JSON number is rejected.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Limit { get => _explicitNullValueLimit; set { _explicitNullValueLimit = value; AdditionalData?.Remove("limit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("limit"); else _explicitNullProperties?.Remove("limit"); } }
@@ -77,17 +77,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Limit { get => _explicitNullValueLimit; set { _explicitNullValueLimit = value; AdditionalData?.Remove("limit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("limit"); else _explicitNullProperties?.Remove("limit"); } }
         private string _explicitNullValueLimit = default!;
 #endif
-        /// <summary>Post Type must be one of the following values: - post, story, reel</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType? PostType { get => _explicitNullValuePostType; set { _explicitNullValuePostType = value; AdditionalData?.Remove("postType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postType"); else _explicitNullProperties?.Remove("postType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType? _explicitNullValuePostType = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType PostType { get => _explicitNullValuePostType; set { _explicitNullValuePostType = value; AdditionalData?.Remove("postType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postType"); else _explicitNullProperties?.Remove("postType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType _explicitNullValuePostType = default!;
-#endif
-        /// <summary>The skip property</summary>
+        /// <summary>Post Type must be one of the following values: post, story, reel, shortMatches the top-level `type` a post was created with (see the `type` field on Create Post), so only these three values can ever match a post.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SearchPostDtoPostType? PostType { get => _explicitNullValuePostType; set { _explicitNullValuePostType = value; AdditionalData?.Remove("postType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postType"); else _explicitNullProperties?.Remove("postType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SearchPostDtoPostType? _explicitNullValuePostType = default!;
+        /// <summary>Number of records to skip for pagination. Send as a numeric string — a JSON number is rejected.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Skip { get => _explicitNullValueSkip; set { _explicitNullValueSkip = value; AdditionalData?.Remove("skip"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skip"); else _explicitNullProperties?.Remove("skip"); } }
@@ -107,7 +100,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ToDate { get => _explicitNullValueToDate; set { _explicitNullValueToDate = value; AdditionalData?.Remove("toDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("toDate"); else _explicitNullProperties?.Remove("toDate"); } }
         private string _explicitNullValueToDate = default!;
 #endif
-        /// <summary>type must be one of the following values: recent, all, scheduled, draft, failed, in_review, published, in_progress and deleted</summary>
+        /// <summary>type must be one of the following values: recent, all, scheduled, draft, failed, in_review, published, in_progress, pending and deleted</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
@@ -149,7 +142,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "fromDate", n => { FromDate = n.GetStringValue(); } },
                 { "includeUsers", n => { IncludeUsers = n.GetStringValue(); } },
                 { "limit", n => { Limit = n.GetStringValue(); } },
-                { "postType", n => { PostType = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType.CreateFromDiscriminatorValue); } },
+                { "postType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SearchPostDtoPostType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValuePostType = default; _explicitNullProperties?.Remove("postType"); AdditionalData["postType"] = unknown; } else { PostType = parsed; AdditionalData.Remove("postType"); } } },
                 { "skip", n => { Skip = n.GetStringValue(); } },
                 { "toDate", n => { ToDate = n.GetStringValue(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
@@ -166,7 +159,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("fromDate", FromDate);
             writer.WriteStringValue("includeUsers", IncludeUsers);
             writer.WriteStringValue("limit", Limit);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType>("postType", PostType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SearchPostDtoPostType>("postType", PostType);
             writer.WriteStringValue("skip", Skip);
             writer.WriteStringValue("toDate", ToDate);
             writer.WriteStringValue("type", Type);

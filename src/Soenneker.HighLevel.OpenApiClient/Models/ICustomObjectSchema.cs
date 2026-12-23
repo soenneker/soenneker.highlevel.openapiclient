@@ -110,16 +110,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>false in case of custom objects and true in case of standard objects like contacts and opportunities </summary>
         public bool? Standard { get => _explicitNullValueStandard; set { _explicitNullValueStandard = value; AdditionalData?.Remove("standard"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("standard"); else _explicitNullProperties?.Remove("standard"); } }
         private bool? _explicitNullValueStandard = default!;
-        /// <summary>Object`s Type</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
+        /// <summary>Object`s Type — USER_DEFINED for custom objects, SYSTEM_DEFINED for standard objects</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType? _explicitNullValueType = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType _explicitNullValueType = default!;
-#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchema"/> and sets the default values.
         /// </summary>
@@ -154,7 +147,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "primaryDisplayProperty", n => { PrimaryDisplayProperty = n.GetStringValue(); } },
                 { "standard", n => { Standard = n.GetBoolValue(); } },
-                { "type", n => { Type = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType>(global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType.CreateFromDiscriminatorValue); } },
+                { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
             };
         }
         /// <summary>
@@ -173,7 +166,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("primaryDisplayProperty", PrimaryDisplayProperty);
             writer.WriteBoolValue("standard", Standard);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType>("type", Type);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ICustomObjectSchemaType>("type", Type);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

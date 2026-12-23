@@ -23,6 +23,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("responses") is { } nullNodeResponses && nullNodeResponses.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Responses = null;
             if (parseNode.GetChildNode("succeded") is null) { _explicitNullValueSucceded = default!; _explicitNullProperties?.Remove("succeded"); }
             else if (parseNode.GetChildNode("succeded") is { } nullNodeSucceded && nullNodeSucceded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Succeded = null;
+            if (parseNode.GetChildNode("succeeded") is null) { _explicitNullValueSucceeded = default!; _explicitNullProperties?.Remove("succeeded"); }
+            else if (parseNode.GetChildNode("succeeded") is { } nullNodeSucceeded && nullNodeSucceeded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Succeeded = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -40,9 +42,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Responses { get => _explicitNullValueResponses; set { _explicitNullValueResponses = value; AdditionalData?.Remove("responses"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("responses"); else _explicitNullProperties?.Remove("responses"); } }
         private List<string> _explicitNullValueResponses = default!;
 #endif
-        /// <summary>Indicates if the operation was successful</summary>
+        /// <summary>Legacy misspelling of `succeeded`. Deprecated; use `succeeded`.</summary>
+        [Obsolete("")]
         public bool? Succeded { get => _explicitNullValueSucceded; set { _explicitNullValueSucceded = value; AdditionalData?.Remove("succeded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("succeded"); else _explicitNullProperties?.Remove("succeded"); } }
         private bool? _explicitNullValueSucceded = default!;
+        /// <summary>Indicates if the operation was successful</summary>
+        public bool? Succeeded { get => _explicitNullValueSucceeded; set { _explicitNullValueSucceeded = value; AdditionalData?.Remove("succeeded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("succeeded"); else _explicitNullProperties?.Remove("succeeded"); } }
+        private bool? _explicitNullValueSucceeded = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateTagsResponseDto"/> and sets the default values.
         /// </summary>
@@ -66,11 +72,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "errorCount", n => { ErrorCount = n.GetDoubleValue(); } },
                 { "responses", n => { Responses = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "succeded", n => { Succeded = n.GetBoolValue(); } },
+                { "succeeded", n => { Succeeded = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -83,6 +90,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteDoubleValue("errorCount", ErrorCount);
             writer.WriteCollectionOfPrimitiveValues<string>("responses", Responses);
             writer.WriteBoolValue("succeded", Succeded);
+            writer.WriteBoolValue("succeeded", Succeeded);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

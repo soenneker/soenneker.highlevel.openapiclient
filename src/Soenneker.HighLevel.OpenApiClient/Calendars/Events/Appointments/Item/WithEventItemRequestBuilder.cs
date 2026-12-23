@@ -61,7 +61,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Events.Appointments.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update appointment
+        /// Update an appointment: send only the fields to change (reschedule, status, host, calendar, title, description). Sending startTime without a status resets the status to the calendar default (confirmed with auto-confirm, otherwise new).
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.AppointmentSchemaResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -109,7 +109,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Events.Appointments.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update appointment
+        /// Update an appointment: send only the fields to change (reschedule, status, host, calendar, title, description). Sending startTime without a status resets the status to the calendar default (confirmed with auto-confirm, otherwise new).
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

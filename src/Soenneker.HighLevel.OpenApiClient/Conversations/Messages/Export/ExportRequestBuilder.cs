@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public ExportRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/messages/export?locationId={locationId}{&channel*,contactId*,conversationId*,cursor*,endDate*,limit*,sortBy*,sortOrder*,startDate*}", pathParameters)
+        public ExportRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/messages/export?locationId={locationId}{&channel*,contactId*,conversationId*,cursor*,endDate*,limit*,sortBy*,sortOrder*,startDate*,userIds*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,17 +30,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public ExportRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/messages/export?locationId={locationId}{&channel*,contactId*,conversationId*,cursor*,endDate*,limit*,sortBy*,sortOrder*,startDate*}", rawUrl)
+        public ExportRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/messages/export?locationId={locationId}{&channel*,contactId*,conversationId*,cursor*,endDate*,limit*,sortBy*,sortOrder*,startDate*,userIds*}", rawUrl)
         {
         }
         /// <summary>
-        /// Export messages for a specific location with cursor-based pagination support. Response includes messageType (string), source, and subType fields. The channel parameter is optional - if not provided, all non-email message types will be returned including activity messages (opportunity updates, appointments, etc.).
+        /// Export messages for a location using cursor-based pagination.Omit `channel` to export supported non-email messages. Set `channel=Email` to export emails. For conversation activity, use `GET /conversations/{conversationId}/messages`. Other channel filters return only messages from the selected channel.Group Chat and SMS Review Request messages are unsupported. Each cursor expires two minutes after it is issued.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ExportMessagesResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ExportMessagesResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export.ExportRequestBuilder.ExportRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -55,13 +56,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ExportMessagesResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ExportMessagesResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Export messages for a specific location with cursor-based pagination support. Response includes messageType (string), source, and subType fields. The channel parameter is optional - if not provided, all non-email message types will be returned including activity messages (opportunity updates, appointments, etc.).
+        /// Export messages for a location using cursor-based pagination.Omit `channel` to export supported non-email messages. Set `channel=Email` to export emails. For conversation activity, use `GET /conversations/{conversationId}/messages`. Other channel filters return only messages from the selected channel.Group Chat and SMS Review Request messages are unsupported. Each cursor expires two minutes after it is issued.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,12 +91,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export
             return new global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export.ExportRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Export messages for a specific location with cursor-based pagination support. Response includes messageType (string), source, and subType fields. The channel parameter is optional - if not provided, all non-email message types will be returned including activity messages (opportunity updates, appointments, etc.).
+        /// Export messages for a location using cursor-based pagination.Omit `channel` to export supported non-email messages. Set `channel=Email` to export emails. For conversation activity, use `GET /conversations/{conversationId}/messages`. Other channel filters return only messages from the selected channel.Group Chat and SMS Review Request messages are unsupported. Each cursor expires two minutes after it is issued.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ExportRequestBuilderGetQueryParameters 
         {
-            /// <summary>Filter by message channel. If not provided, all non-email message types will be returned including activity messages (opportunity updates, appointments, etc.)</summary>
+            /// <summary>Omit `channel` to export supported non-email messages. Set `channel=Email` to export emails. For conversation activity, use `GET /conversations/{conversationId}/messages`.</summary>
             [QueryParameter("channel")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.ExportMessagesByLocationChannelParameter? Channel { get; set; }
             /// <summary>Filter messages by contact ID</summary>
@@ -165,6 +167,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export
 #else
             [QueryParameter("startDate")]
             public string StartDate { get; set; }
+#endif
+            /// <summary>Filter messages by one or more user IDs</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("userIds")]
+            public string[]? UserIds { get; set; }
+#nullable restore
+#else
+            [QueryParameter("userIds")]
+            public string[] UserIds { get; set; }
 #endif
         }
     }

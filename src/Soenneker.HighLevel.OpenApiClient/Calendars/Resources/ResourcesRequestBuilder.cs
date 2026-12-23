@@ -18,6 +18,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Resources
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.calendars.resources.item collection</summary>
         /// <param name="position">Calendar Resource Type</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.WithResourceTypeItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Calendars.Resources.Item.WithResourceTypeItemRequestBuilder this[string position]
         {
             get

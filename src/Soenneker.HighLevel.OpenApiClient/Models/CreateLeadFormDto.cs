@@ -19,8 +19,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("customDisclaimer") is null) { _explicitNullValueCustomDisclaimer = default!; _explicitNullProperties?.Remove("customDisclaimer"); }
             else if (parseNode.GetChildNode("customDisclaimer") is { } nullNodeCustomDisclaimer && nullNodeCustomDisclaimer.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomDisclaimer = null;
+            if (parseNode.GetChildNode("draftFormId") is null) { _explicitNullValueDraftFormId = default!; _explicitNullProperties?.Remove("draftFormId"); }
+            else if (parseNode.GetChildNode("draftFormId") is { } nullNodeDraftFormId && nullNodeDraftFormId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DraftFormId = null;
             if (parseNode.GetChildNode("greetingCard") is null) { _explicitNullValueGreetingCard = default!; _explicitNullProperties?.Remove("greetingCard"); }
             else if (parseNode.GetChildNode("greetingCard") is { } nullNodeGreetingCard && nullNodeGreetingCard.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GreetingCard = null;
+            if (parseNode.GetChildNode("isDraft") is null) { _explicitNullValueIsDraft = default!; _explicitNullProperties?.Remove("isDraft"); }
+            else if (parseNode.GetChildNode("isDraft") is { } nullNodeIsDraft && nullNodeIsDraft.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsDraft = null;
+            if (parseNode.GetChildNode("locale") is null) { _explicitNullValueLocale = default!; _explicitNullProperties?.Remove("locale"); }
+            else if (parseNode.GetChildNode("locale") is { } nullNodeLocale && nullNodeLocale.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Locale = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -51,6 +57,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoCustomDisclaimer CustomDisclaimer { get => _explicitNullValueCustomDisclaimer; set { _explicitNullValueCustomDisclaimer = value; AdditionalData?.Remove("customDisclaimer"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customDisclaimer"); else _explicitNullProperties?.Remove("customDisclaimer"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoCustomDisclaimer _explicitNullValueCustomDisclaimer = default!;
 #endif
+        /// <summary>Draft form ID</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? DraftFormId { get => _explicitNullValueDraftFormId; set { _explicitNullValueDraftFormId = value; AdditionalData?.Remove("draftFormId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("draftFormId"); else _explicitNullProperties?.Remove("draftFormId"); } }
+        private string? _explicitNullValueDraftFormId = default!;
+#nullable restore
+#else
+        public string DraftFormId { get => _explicitNullValueDraftFormId; set { _explicitNullValueDraftFormId = value; AdditionalData?.Remove("draftFormId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("draftFormId"); else _explicitNullProperties?.Remove("draftFormId"); } }
+        private string _explicitNullValueDraftFormId = default!;
+#endif
         /// <summary>Greeting card config</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -60,6 +76,19 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoGreetingCard GreetingCard { get => _explicitNullValueGreetingCard; set { _explicitNullValueGreetingCard = value; AdditionalData?.Remove("greetingCard"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("greetingCard"); else _explicitNullProperties?.Remove("greetingCard"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoGreetingCard _explicitNullValueGreetingCard = default!;
+#endif
+        /// <summary>If the form is a draft, set to true</summary>
+        public bool? IsDraft { get => _explicitNullValueIsDraft; set { _explicitNullValueIsDraft = value; AdditionalData?.Remove("isDraft"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isDraft"); else _explicitNullProperties?.Remove("isDraft"); } }
+        private bool? _explicitNullValueIsDraft = default!;
+        /// <summary>Locale</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Locale { get => _explicitNullValueLocale; set { _explicitNullValueLocale = value; AdditionalData?.Remove("locale"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locale"); else _explicitNullProperties?.Remove("locale"); } }
+        private string? _explicitNullValueLocale = default!;
+#nullable restore
+#else
+        public string Locale { get => _explicitNullValueLocale; set { _explicitNullValueLocale = value; AdditionalData?.Remove("locale"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locale"); else _explicitNullProperties?.Remove("locale"); } }
+        private string _explicitNullValueLocale = default!;
 #endif
         /// <summary>Location identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -81,7 +110,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>Privacy policy URL</summary>
+        /// <summary>Privacy policy URL. Required when `isDraft` is false or omitted; optional for drafts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PrivacyPolicyLink { get => _explicitNullValuePrivacyPolicyLink; set { _explicitNullValuePrivacyPolicyLink = value; AdditionalData?.Remove("privacyPolicyLink"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("privacyPolicyLink"); else _explicitNullProperties?.Remove("privacyPolicyLink"); } }
@@ -111,7 +140,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string QuestionPageHeadline { get => _explicitNullValueQuestionPageHeadline; set { _explicitNullValueQuestionPageHeadline = value; AdditionalData?.Remove("questionPageHeadline"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("questionPageHeadline"); else _explicitNullProperties?.Remove("questionPageHeadline"); } }
         private string _explicitNullValueQuestionPageHeadline = default!;
 #endif
-        /// <summary>List of questions displayed on the lead form</summary>
+        /// <summary>List of questions displayed on the lead form. Required (non-empty) when `isDraft` is false or omitted; optional for drafts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.FormQuestion>? Questions { get => _explicitNullValueQuestions; set { _explicitNullValueQuestions = value; AdditionalData?.Remove("questions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("questions"); else _explicitNullProperties?.Remove("questions"); } }
@@ -121,7 +150,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.FormQuestion> Questions { get => _explicitNullValueQuestions; set { _explicitNullValueQuestions = value; AdditionalData?.Remove("questions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("questions"); else _explicitNullProperties?.Remove("questions"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.FormQuestion> _explicitNullValueQuestions = default!;
 #endif
-        /// <summary>Thank you page config</summary>
+        /// <summary>Thank you page config. Required when `isDraft` is false or omitted; optional for drafts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoThankYouPage? ThankYouPage { get => _explicitNullValueThankYouPage; set { _explicitNullValueThankYouPage = value; AdditionalData?.Remove("thankYouPage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("thankYouPage"); else _explicitNullProperties?.Remove("thankYouPage"); } }
@@ -157,10 +186,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(10)
+            return new Dictionary<string, Action<IParseNode>>(13)
             {
                 { "customDisclaimer", n => { CustomDisclaimer = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoCustomDisclaimer>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoCustomDisclaimer.CreateFromDiscriminatorValue); } },
+                { "draftFormId", n => { DraftFormId = n.GetStringValue(); } },
                 { "greetingCard", n => { GreetingCard = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoGreetingCard>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoGreetingCard.CreateFromDiscriminatorValue); } },
+                { "isDraft", n => { IsDraft = n.GetBoolValue(); } },
+                { "locale", n => { Locale = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "privacyPolicyLink", n => { PrivacyPolicyLink = n.GetStringValue(); } },
@@ -179,7 +211,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoCustomDisclaimer>("customDisclaimer", CustomDisclaimer);
+            writer.WriteStringValue("draftFormId", DraftFormId);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateLeadFormDtoGreetingCard>("greetingCard", GreetingCard);
+            writer.WriteBoolValue("isDraft", IsDraft);
+            writer.WriteStringValue("locale", Locale);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("privacyPolicyLink", PrivacyPolicyLink);

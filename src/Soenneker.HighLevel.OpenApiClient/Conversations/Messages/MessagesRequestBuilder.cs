@@ -8,7 +8,6 @@ using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Export;
 using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Inbound;
 using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Item;
 using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Outbound;
-using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.ReviewReply;
 using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload;
 using Soenneker.HighLevel.OpenApiClient.Models;
 using System.Collections.Generic;
@@ -44,18 +43,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Outbound.OutboundRequestBuilder(PathParameters, RequestAdapter);
         }
-        /// <summary>The reviewReply property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.ReviewReply.ReviewReplyRequestBuilder ReviewReply
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.ReviewReply.ReviewReplyRequestBuilder(PathParameters, RequestAdapter);
-        }
         /// <summary>The upload property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.UploadRequestBuilder Upload
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.UploadRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.conversations.messages.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Message Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Item.MessagesItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Item.MessagesItemRequestBuilder this[string position]
         {
@@ -91,6 +85,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasNotFoundDto">When receiving a 404 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationUnprocessableEntityDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.SendMessageBodyDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -106,6 +102,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasNotFoundDto.CreateFromDiscriminatorValue },
+                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationUnprocessableEntityDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };

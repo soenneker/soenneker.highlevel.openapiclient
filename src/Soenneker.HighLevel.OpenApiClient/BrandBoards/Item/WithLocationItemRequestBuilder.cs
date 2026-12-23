@@ -21,6 +21,7 @@ namespace Soenneker.HighLevel.OpenApiClient.BrandBoards.Item
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.brandBoards.item.item collection</summary>
         /// <param name="position">Brand board ID to update, retrieve, or delete</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.Item.LocationIdItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.Item.LocationIdItemRequestBuilder this[string position]
         {
             get
@@ -47,15 +48,16 @@ namespace Soenneker.HighLevel.OpenApiClient.BrandBoards.Item
         {
         }
         /// <summary>
-        /// Retrieves all Brand Boards for a specific location
+        /// Retrieves all brand boards for a specific location. Use the v3 design-kit endpoints instead.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardsByLocationSuccessDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.InvalidLocationDto">When receiving a 403 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsInvalidLocationDto">When receiving a 403 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardsByLocationSuccessDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.WithLocationItemRequestBuilder.WithLocationItemRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -70,7 +72,7 @@ namespace Soenneker.HighLevel.OpenApiClient.BrandBoards.Item
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
-                { "403", global::Soenneker.HighLevel.OpenApiClient.Models.InvalidLocationDto.CreateFromDiscriminatorValue },
+                { "403", global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsInvalidLocationDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.BrandBoardsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
@@ -78,10 +80,11 @@ namespace Soenneker.HighLevel.OpenApiClient.BrandBoards.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardsByLocationSuccessDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardsByLocationSuccessDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieves all Brand Boards for a specific location
+        /// Retrieves all brand boards for a specific location. Use the v3 design-kit endpoints instead.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.WithLocationItemRequestBuilder.WithLocationItemRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -101,12 +104,13 @@ namespace Soenneker.HighLevel.OpenApiClient.BrandBoards.Item
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.WithLocationItemRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.WithLocationItemRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.WithLocationItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Retrieves all Brand Boards for a specific location
+        /// Retrieves all brand boards for a specific location. Use the v3 design-kit endpoints instead.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithLocationItemRequestBuilderGetQueryParameters 

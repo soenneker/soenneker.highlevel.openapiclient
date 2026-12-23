@@ -20,5 +20,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Kajabi,
         #pragma warning restore CS1591
+        [EnumMember(Value = "other")]
+        #pragma warning disable CS1591
+        Other,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "import_with_email_ai")]
+        #pragma warning disable CS1591
+        ImportWithEmailAi,
+        #pragma warning restore CS1591
     }
 }

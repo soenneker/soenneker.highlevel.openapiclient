@@ -19,6 +19,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("audience") is null) { _explicitNullValueAudience = default!; _explicitNullProperties?.Remove("audience"); }
             else if (parseNode.GetChildNode("audience") is { } nullNodeAudience && nullNodeAudience.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Audience = null;
+            if (parseNode.GetChildNode("bidAmount") is null) { _explicitNullValueBidAmount = default!; _explicitNullProperties?.Remove("bidAmount"); }
+            else if (parseNode.GetChildNode("bidAmount") is { } nullNodeBidAmount && nullNodeBidAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BidAmount = null;
             if (parseNode.GetChildNode("budget") is null) { _explicitNullValueBudget = default!; _explicitNullProperties?.Remove("budget"); }
             else if (parseNode.GetChildNode("budget") is { } nullNodeBudget && nullNodeBudget.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Budget = null;
             if (parseNode.GetChildNode("campaignId") is null) { _explicitNullValueCampaignId = default!; _explicitNullProperties?.Remove("campaignId"); }
@@ -57,7 +59,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoAudience Audience { get => _explicitNullValueAudience; set { _explicitNullValueAudience = value; AdditionalData?.Remove("audience"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audience"); else _explicitNullProperties?.Remove("audience"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoAudience _explicitNullValueAudience = default!;
 #endif
-        /// <summary>Ad set budget config</summary>
+        /// <summary>Bid cap or cost-per-result goal in account currency. Required when the campaign bid strategy is LOWEST_COST_WITH_BID_CAP or COST_CAP.</summary>
+        public double? BidAmount { get => _explicitNullValueBidAmount; set { _explicitNullValueBidAmount = value; AdditionalData?.Remove("bidAmount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bidAmount"); else _explicitNullProperties?.Remove("bidAmount"); } }
+        private double? _explicitNullValueBidAmount = default!;
+        /// <summary>Ad set budget config; schedule only under a campaign budget</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoBudget? Budget { get => _explicitNullValueBudget; set { _explicitNullValueBudget = value; AdditionalData?.Remove("budget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budget"); else _explicitNullProperties?.Remove("budget"); } }
@@ -77,7 +82,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CampaignId { get => _explicitNullValueCampaignId; set { _explicitNullValueCampaignId = value; AdditionalData?.Remove("campaignId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("campaignId"); else _explicitNullProperties?.Remove("campaignId"); } }
         private string _explicitNullValueCampaignId = default!;
 #endif
-        /// <summary>Conversion location</summary>
+        /// <summary>Where the conversion happens. Valid values depend on the parent campaign objective — OUTCOME_LEADS: `on_ad` (instant form), `website`, `website_and_lead_form`; OUTCOME_SALES: `website` (pixel), `messaging`. Not validated server-side, so values outside this set are forwarded to Facebook and may be rejected there.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ConversionLocation { get => _explicitNullValueConversionLocation; set { _explicitNullValueConversionLocation = value; AdditionalData?.Remove("conversionLocation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversionLocation"); else _explicitNullProperties?.Remove("conversionLocation"); } }
@@ -87,7 +92,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ConversionLocation { get => _explicitNullValueConversionLocation; set { _explicitNullValueConversionLocation = value; AdditionalData?.Remove("conversionLocation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversionLocation"); else _explicitNullProperties?.Remove("conversionLocation"); } }
         private string _explicitNullValueConversionLocation = default!;
 #endif
-        /// <summary>Custom event type</summary>
+        /// <summary>Facebook standard event optimised for. Only meaningful when `conversionLocation` is `website` (requires `pixelId`). Valid values depend on the parent campaign objective — OUTCOME_LEADS: `COMPLETE_REGISTRATION`, `CONTACT`, `CONTENT_VIEW`, `FIND_LOCATION`, `LEAD`, `SCHEDULE`, `SEARCH`, `START_TRIAL`, `SUBMIT_APPLICATION`, `SUBSCRIBE`; OUTCOME_SALES: `ADD_PAYMENT_INFO`, `ADD_TO_CART`, `ADD_TO_WISHLIST`, `COMPLETE_REGISTRATION`, `CONTENT_VIEW`, `DONATE`, `INITIATED_CHECKOUT`, `PURCHASE`, `SEARCH`, `START_TRIAL`, `SUBSCRIBE`. Not validated server-side, so values outside this set are forwarded to Facebook and may be rejected there.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CustomEventType { get => _explicitNullValueCustomEventType; set { _explicitNullValueCustomEventType = value; AdditionalData?.Remove("customEventType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customEventType"); else _explicitNullProperties?.Remove("customEventType"); } }
@@ -128,8 +133,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private string _explicitNullValueLocationId = default!;
 #endif
         /// <summary>Messaging platforms</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatforms? MessagingPlatforms { get => _explicitNullValueMessagingPlatforms; set { _explicitNullValueMessagingPlatforms = value; AdditionalData?.Remove("messagingPlatforms"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messagingPlatforms"); else _explicitNullProperties?.Remove("messagingPlatforms"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatforms? _explicitNullValueMessagingPlatforms = default!;
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatformsItem?>? MessagingPlatforms { get => _explicitNullValueMessagingPlatforms; set { _explicitNullValueMessagingPlatforms = value; AdditionalData?.Remove("messagingPlatforms"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messagingPlatforms"); else _explicitNullProperties?.Remove("messagingPlatforms"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatformsItem?>? _explicitNullValueMessagingPlatforms = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatformsItem?> MessagingPlatforms { get => _explicitNullValueMessagingPlatforms; set { _explicitNullValueMessagingPlatforms = value; AdditionalData?.Remove("messagingPlatforms"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("messagingPlatforms"); else _explicitNullProperties?.Remove("messagingPlatforms"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatformsItem?> _explicitNullValueMessagingPlatforms = default!;
+#endif
         /// <summary>Ad set name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -193,9 +205,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(13)
+            return new Dictionary<string, Action<IParseNode>>(14)
             {
                 { "audience", n => { Audience = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoAudience>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoAudience.CreateFromDiscriminatorValue); } },
+                { "bidAmount", n => { BidAmount = n.GetDoubleValue(); } },
                 { "budget", n => { Budget = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoBudget>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoBudget.CreateFromDiscriminatorValue); } },
                 { "campaignId", n => { CampaignId = n.GetStringValue(); } },
                 { "conversionLocation", n => { ConversionLocation = n.GetStringValue(); } },
@@ -203,7 +216,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "instagramActorId", n => { InstagramActorId = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
-                { "messagingPlatforms", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatforms>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMessagingPlatforms = default; _explicitNullProperties?.Remove("messagingPlatforms"); AdditionalData["messagingPlatforms"] = unknown; } else { MessagingPlatforms = parsed; AdditionalData.Remove("messagingPlatforms"); } } },
+                { "messagingPlatforms", n => { MessagingPlatforms = n.GetCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatformsItem>()?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "pageId", n => { PageId = n.GetStringValue(); } },
                 { "pixelId", n => { PixelId = n.GetStringValue(); } },
@@ -218,6 +231,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoAudience>("audience", Audience);
+            writer.WriteDoubleValue("bidAmount", BidAmount);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoBudget>("budget", Budget);
             writer.WriteStringValue("campaignId", CampaignId);
             writer.WriteStringValue("conversionLocation", ConversionLocation);
@@ -225,7 +239,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("instagramActorId", InstagramActorId);
             writer.WriteStringValue("locationId", LocationId);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatforms>("messagingPlatforms", MessagingPlatforms);
+            writer.WriteCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdsetDtoMessagingPlatformsItem>("messagingPlatforms", MessagingPlatforms);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("pageId", PageId);
             writer.WriteStringValue("pixelId", PixelId);

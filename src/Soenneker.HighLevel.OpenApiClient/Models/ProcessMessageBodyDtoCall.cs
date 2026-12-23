@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Phone call dialer and receiver information
+    /// Call details. Required for OAuth apps submitting a `Call` message. Use the outbound message endpoint for outbound calls.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ProcessMessageBodyDtoCall : IAdditionalDataHolder, IParsable

@@ -17,10 +17,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("long_name") is null) { _explicitNullValueLongName = default!; _explicitNullProperties?.Remove("long_name"); }
-            else if (parseNode.GetChildNode("long_name") is { } nullNodeLongName && nullNodeLongName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LongName = null;
-            if (parseNode.GetChildNode("short_name") is null) { _explicitNullValueShortName = default!; _explicitNullProperties?.Remove("short_name"); }
-            else if (parseNode.GetChildNode("short_name") is { } nullNodeShortName && nullNodeShortName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShortName = null;
+            if (parseNode.GetChildNode("longName") is null) { _explicitNullValueLongName = default!; _explicitNullProperties?.Remove("longName"); }
+            else if (parseNode.GetChildNode("longName") is { } nullNodeLongName && nullNodeLongName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LongName = null;
+            if (parseNode.GetChildNode("shortName") is null) { _explicitNullValueShortName = default!; _explicitNullProperties?.Remove("shortName"); }
+            else if (parseNode.GetChildNode("shortName") is { } nullNodeShortName && nullNodeShortName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShortName = null;
             if (parseNode.GetChildNode("types") is null) { _explicitNullValueTypes = default!; _explicitNullProperties?.Remove("types"); }
             else if (parseNode.GetChildNode("types") is { } nullNodeTypes && nullNodeTypes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Types = null;
         }
@@ -30,21 +30,21 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Full name of the address component</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? LongName { get => _explicitNullValueLongName; set { _explicitNullValueLongName = value; AdditionalData?.Remove("long_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("long_name"); else _explicitNullProperties?.Remove("long_name"); } }
+        public string? LongName { get => _explicitNullValueLongName; set { _explicitNullValueLongName = value; AdditionalData?.Remove("longName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("longName"); else _explicitNullProperties?.Remove("longName"); } }
         private string? _explicitNullValueLongName = default!;
 #nullable restore
 #else
-        public string LongName { get => _explicitNullValueLongName; set { _explicitNullValueLongName = value; AdditionalData?.Remove("long_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("long_name"); else _explicitNullProperties?.Remove("long_name"); } }
+        public string LongName { get => _explicitNullValueLongName; set { _explicitNullValueLongName = value; AdditionalData?.Remove("longName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("longName"); else _explicitNullProperties?.Remove("longName"); } }
         private string _explicitNullValueLongName = default!;
 #endif
         /// <summary>Abbreviated name of the address component</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? ShortName { get => _explicitNullValueShortName; set { _explicitNullValueShortName = value; AdditionalData?.Remove("short_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("short_name"); else _explicitNullProperties?.Remove("short_name"); } }
+        public string? ShortName { get => _explicitNullValueShortName; set { _explicitNullValueShortName = value; AdditionalData?.Remove("shortName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shortName"); else _explicitNullProperties?.Remove("shortName"); } }
         private string? _explicitNullValueShortName = default!;
 #nullable restore
 #else
-        public string ShortName { get => _explicitNullValueShortName; set { _explicitNullValueShortName = value; AdditionalData?.Remove("short_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("short_name"); else _explicitNullProperties?.Remove("short_name"); } }
+        public string ShortName { get => _explicitNullValueShortName; set { _explicitNullValueShortName = value; AdditionalData?.Remove("shortName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("shortName"); else _explicitNullProperties?.Remove("shortName"); } }
         private string _explicitNullValueShortName = default!;
 #endif
         /// <summary>Address component types</summary>
@@ -82,8 +82,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "long_name", n => { LongName = n.GetStringValue(); } },
-                { "short_name", n => { ShortName = n.GetStringValue(); } },
+                { "longName", n => { LongName = n.GetStringValue(); } },
+                { "shortName", n => { ShortName = n.GetStringValue(); } },
                 { "types", n => { Types = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -94,8 +94,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteStringValue("long_name", LongName);
-            writer.WriteStringValue("short_name", ShortName);
+            writer.WriteStringValue("longName", LongName);
+            writer.WriteStringValue("shortName", ShortName);
             writer.WriteCollectionOfPrimitiveValues<string>("types", Types);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

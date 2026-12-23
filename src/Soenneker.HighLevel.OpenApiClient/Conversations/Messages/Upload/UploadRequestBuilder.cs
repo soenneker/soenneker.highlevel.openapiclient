@@ -3,8 +3,6 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
-using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.Complete;
-using Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.Initiate;
 using Soenneker.HighLevel.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -19,16 +17,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class UploadRequestBuilder : BaseRequestBuilder
     {
-        /// <summary>The complete property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.Complete.CompleteRequestBuilder Complete
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.Complete.CompleteRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The initiate property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.Initiate.InitiateRequestBuilder Initiate
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.Initiate.InitiateRequestBuilder(PathParameters, RequestAdapter);
-        }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload.UploadRequestBuilder"/> and sets the default values.
         /// </summary>
@@ -46,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload
         {
         }
         /// <summary>
-        /// Post the necessary fields for the API to upload files. The files need to be a buffer with the key &quot;fileAttachment&quot;. &lt;br /&gt;&lt;br /&gt; The allowed file types are: &lt;br/&gt; &lt;ul&gt;&lt;li&gt;JPG&lt;/li&gt;&lt;li&gt;JPEG&lt;/li&gt;&lt;li&gt;PNG&lt;/li&gt;&lt;li&gt;MP4&lt;/li&gt;&lt;li&gt;MPEG&lt;/li&gt;&lt;li&gt;ZIP&lt;/li&gt;&lt;li&gt;RAR&lt;/li&gt;&lt;li&gt;PDF&lt;/li&gt;&lt;li&gt;DOC&lt;/li&gt;&lt;li&gt;DOCX&lt;/li&gt;&lt;li&gt;TXT&lt;/li&gt;&lt;li&gt;MP3&lt;/li&gt;&lt;li&gt;WAV&lt;/li&gt;&lt;/ul&gt; &lt;br /&gt;&lt;br /&gt; The API will return an object with the URLs
+        /// Upload multipart files in `fileAttachment` or provide `attachmentUrls`. Supply `conversationId` or `contactId`. For supported workflow or campaign uploads, you can instead supply `workflowId` or `campaignId` together with `locationId`.&lt;b&gt;File Size Limits:&lt;/b&gt;&lt;ul&gt;&lt;li&gt;Maximum file size: 5 MB&lt;/li&gt;&lt;li&gt;Maximum files per upload: 5&lt;/li&gt;&lt;/ul&gt; &lt;br /&gt; &lt;b&gt;Allowed file types:&lt;/b&gt; &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Images:&lt;/b&gt; JPG, JPEG, PNG, GIF, SVG, HEIC, AI &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Videos:&lt;/b&gt; MP4, MPEG, 3GP &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Audio:&lt;/b&gt; MP3, WAV, WAVE, AIFF, AIF, AIFC, GSM, ULAW, OGG, AAC, M4A, AMR &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Documents:&lt;/b&gt; PDF, DOC, DOCX, TXT, CSV, XLS, XLSX, PPT, PPTX, ODT &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Archives:&lt;/b&gt; ZIP, RAR &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Other:&lt;/b&gt; VCF, VCARD (contact files), ICS (calendar files) &lt;br /&gt;&lt;br /&gt;For email attachments, set `isSecureAttachment` to `true` to request secure storage. Before 20 January 2027, uploads without secure storage return permanently accessible URLs. From that date all uploads use secure storage and the flag is ignored. In production, anyone with a secure attachment link can access it for one hour after upload. After that, use the slug from `/files/d/{slug}` to call [`GET /files/d/{slug}`](https://marketplace.gohighlevel.com/docs/ghl/files/get-file-by-slug) with a bearer token carrying the `files.readonly` scope. The Files API returns a short-lived signed download URL.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -54,8 +42,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesErrorResponseDto">When receiving a 413 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesErrorResponseDto">When receiving a 415 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDto?> PostAsync(global::Microsoft.Kiota.Abstractions.MultipartBody body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -71,15 +61,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Upload
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasNotFoundDto.CreateFromDiscriminatorValue },
                 { "413", global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesErrorResponseDto.CreateFromDiscriminatorValue },
                 { "415", global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesErrorResponseDto.CreateFromDiscriminatorValue },
+                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Post the necessary fields for the API to upload files. The files need to be a buffer with the key &quot;fileAttachment&quot;. &lt;br /&gt;&lt;br /&gt; The allowed file types are: &lt;br/&gt; &lt;ul&gt;&lt;li&gt;JPG&lt;/li&gt;&lt;li&gt;JPEG&lt;/li&gt;&lt;li&gt;PNG&lt;/li&gt;&lt;li&gt;MP4&lt;/li&gt;&lt;li&gt;MPEG&lt;/li&gt;&lt;li&gt;ZIP&lt;/li&gt;&lt;li&gt;RAR&lt;/li&gt;&lt;li&gt;PDF&lt;/li&gt;&lt;li&gt;DOC&lt;/li&gt;&lt;li&gt;DOCX&lt;/li&gt;&lt;li&gt;TXT&lt;/li&gt;&lt;li&gt;MP3&lt;/li&gt;&lt;li&gt;WAV&lt;/li&gt;&lt;/ul&gt; &lt;br /&gt;&lt;br /&gt; The API will return an object with the URLs
+        /// Upload multipart files in `fileAttachment` or provide `attachmentUrls`. Supply `conversationId` or `contactId`. For supported workflow or campaign uploads, you can instead supply `workflowId` or `campaignId` together with `locationId`.&lt;b&gt;File Size Limits:&lt;/b&gt;&lt;ul&gt;&lt;li&gt;Maximum file size: 5 MB&lt;/li&gt;&lt;li&gt;Maximum files per upload: 5&lt;/li&gt;&lt;/ul&gt; &lt;br /&gt; &lt;b&gt;Allowed file types:&lt;/b&gt; &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Images:&lt;/b&gt; JPG, JPEG, PNG, GIF, SVG, HEIC, AI &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Videos:&lt;/b&gt; MP4, MPEG, 3GP &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Audio:&lt;/b&gt; MP3, WAV, WAVE, AIFF, AIF, AIFC, GSM, ULAW, OGG, AAC, M4A, AMR &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Documents:&lt;/b&gt; PDF, DOC, DOCX, TXT, CSV, XLS, XLSX, PPT, PPTX, ODT &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Archives:&lt;/b&gt; ZIP, RAR &lt;br /&gt;&lt;br /&gt; &lt;b&gt;Other:&lt;/b&gt; VCF, VCARD (contact files), ICS (calendar files) &lt;br /&gt;&lt;br /&gt;For email attachments, set `isSecureAttachment` to `true` to request secure storage. Before 20 January 2027, uploads without secure storage return permanently accessible URLs. From that date all uploads use secure storage and the flag is ignored. In production, anyone with a secure attachment link can access it for one hour after upload. After that, use the slug from `/files/d/{slug}` to call [`GET /files/d/{slug}`](https://marketplace.gohighlevel.com/docs/ghl/files/get-file-by-slug) with a bearer token carrying the `files.readonly` scope. The Files API returns a short-lived signed download URL.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

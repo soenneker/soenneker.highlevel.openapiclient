@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Direction of the message</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum GetMessageResponseDtoDirection
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "inbound")]
         #pragma warning disable CS1591

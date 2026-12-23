@@ -28,7 +28,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithTaskItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/{contactId}/tasks/{taskId}", pathParameters)
+        public WithTaskItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/{contactId}/tasks/{taskId}{?deleteTask*}", pathParameters)
         {
         }
         /// <summary>
@@ -36,11 +36,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithTaskItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/{contactId}/tasks/{taskId}", rawUrl)
+        public WithTaskItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/contacts/{contactId}/tasks/{taskId}{?deleteTask*}", rawUrl)
         {
         }
         /// <summary>
-        /// Delete Task
+        /// Removes the task&apos;s association with this contact; the task itself is kept. Pass `deleteTask=true` to delete the task entirely.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.DeleteTaskSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -49,11 +49,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.DeleteTaskSuccessfulResponseDto?> DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.DeleteTaskSuccessfulResponseDto?> DeleteAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item.WithTaskItemRequestBuilder.WithTaskItemRequestBuilderDeleteQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.DeleteTaskSuccessfulResponseDto> DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.DeleteTaskSuccessfulResponseDto> DeleteAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item.WithTaskItemRequestBuilder.WithTaskItemRequestBuilderDeleteQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToDeleteRequestInformation(requestConfiguration);
@@ -125,17 +125,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete Task
+        /// Removes the task&apos;s association with this contact; the task itself is kept. Pass `deleteTask=true` to delete the task entirely.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item.WithTaskItemRequestBuilder.WithTaskItemRequestBuilderDeleteQueryParameters>>? requestConfiguration = default)
         {
 #nullable restore
 #else
-        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item.WithTaskItemRequestBuilder.WithTaskItemRequestBuilderDeleteQueryParameters>> requestConfiguration = default)
         {
 #endif
             var requestInfo = new RequestInformation(Method.DELETE, UrlTemplate, PathParameters);
@@ -192,6 +192,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item.WithTaskItemRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Tasks.Item.WithTaskItemRequestBuilder(rawUrl, RequestAdapter);
+        }
+        /// <summary>
+        /// Removes the task&apos;s association with this contact; the task itself is kept. Pass `deleteTask=true` to delete the task entirely.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+        public partial class WithTaskItemRequestBuilderDeleteQueryParameters 
+        {
+            /// <summary>When `true`, deletes the task entirely. When `false` or omitted, only removes the task&apos;s association with this contact and keeps the task.</summary>
+            [QueryParameter("deleteTask")]
+            public bool? DeleteTask { get; set; }
         }
     }
 }

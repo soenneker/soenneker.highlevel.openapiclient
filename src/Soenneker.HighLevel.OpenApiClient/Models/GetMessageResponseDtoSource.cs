@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Message source</summary>
+    /// <summary>How an outbound message was created: `workflow`, `campaign` or `bulk_actions` for automations, `api` for messages sent through a custom conversation provider, and `app` for all other outbound messages, including messages sent via POST /conversations/messages on the default provider. Not returned for inbound messages. Do not use this field to tell API-sent messages from messages sent by users.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum GetMessageResponseDtoSource
     {
@@ -26,6 +26,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "app")]
         #pragma warning disable CS1591
         App,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "mobile")]
+        #pragma warning disable CS1591
+        Mobile,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ai")]
+        #pragma warning disable CS1591
+        Ai,
         #pragma warning restore CS1591
     }
 }

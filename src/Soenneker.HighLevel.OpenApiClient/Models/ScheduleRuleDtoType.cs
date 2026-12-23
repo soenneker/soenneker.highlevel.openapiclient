@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Type of schedule rule - weekday (recurring) or date (specific date)</summary>
+    /// <summary>wday: weekly hours for one day of the week (set day). date: hours for one date (set date); they replace that weekday&apos;s hours on that date.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum ScheduleRuleDtoType
     {

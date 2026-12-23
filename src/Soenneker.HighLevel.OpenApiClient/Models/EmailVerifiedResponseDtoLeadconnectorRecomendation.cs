@@ -10,6 +10,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
     /// <summary>
     /// Lead Connector email verification recomendation
     /// </summary>
+    [Obsolete("")]
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class EmailVerifiedResponseDtoLeadconnectorRecomendation : IAdditionalDataHolder, IParsable
     , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
@@ -25,6 +26,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Email verification status</summary>
+        [Obsolete("")]
         public bool? IsEmailValid { get => _explicitNullValueIsEmailValid; set { _explicitNullValueIsEmailValid = value; AdditionalData?.Remove("isEmailValid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isEmailValid"); else _explicitNullProperties?.Remove("isEmailValid"); } }
         private bool? _explicitNullValueIsEmailValid = default!;
         /// <summary>

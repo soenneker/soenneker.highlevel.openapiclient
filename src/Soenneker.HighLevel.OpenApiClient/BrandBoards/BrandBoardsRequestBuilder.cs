@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.BrandBoards.Item;
+using Soenneker.HighLevel.OpenApiClient.BrandBoards.Public;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -16,13 +17,20 @@ namespace Soenneker.HighLevel.OpenApiClient.BrandBoards
     public partial class BrandBoardsRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The EmptyPathSegment property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.BrandBoards.EmptyPathSegmentRequestBuilder EmptyPathSegment
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.BrandBoards.EmptyPathSegmentRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The public property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Public.PublicRequestBuilder Public
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Public.PublicRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.brandBoards.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Location ID where the brand boards exist</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.WithLocationItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.BrandBoards.Item.WithLocationItemRequestBuilder this[string position]
         {
             get

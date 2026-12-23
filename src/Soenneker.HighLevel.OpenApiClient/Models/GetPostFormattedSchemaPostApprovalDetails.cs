@@ -32,17 +32,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Approval Status must be one of the following values: pending, approved, rejected, not_required</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetailsApprovalStatus? ApprovalStatus { get => _explicitNullValueApprovalStatus; set { _explicitNullValueApprovalStatus = value; AdditionalData?.Remove("approvalStatus"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approvalStatus"); else _explicitNullProperties?.Remove("approvalStatus"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetailsApprovalStatus? _explicitNullValueApprovalStatus = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetailsApprovalStatus ApprovalStatus { get => _explicitNullValueApprovalStatus; set { _explicitNullValueApprovalStatus = value; AdditionalData?.Remove("approvalStatus"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approvalStatus"); else _explicitNullProperties?.Remove("approvalStatus"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetailsApprovalStatus _explicitNullValueApprovalStatus = default!;
-#endif
-        /// <summary>Approver</summary>
+        /// <summary>Current approval status of the post.**Available Values:**- `pending` - Awaiting approver review- `approved` - Approved and ready for publishing- `rejected` - Rejected by approver (needs revision)- `not_required` - No approval workflow needed</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApprovalStatus? ApprovalStatus { get => _explicitNullValueApprovalStatus; set { _explicitNullValueApprovalStatus = value; AdditionalData?.Remove("approvalStatus"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approvalStatus"); else _explicitNullProperties?.Remove("approvalStatus"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApprovalStatus? _explicitNullValueApprovalStatus = default!;
+        /// <summary>User ID of the designated approver.**Note:** The approver will receive a notification when a post is submitted for review.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Approver { get => _explicitNullValueApprover; set { _explicitNullValueApprover = value; AdditionalData?.Remove("approver"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approver"); else _explicitNullProperties?.Remove("approver"); } }
@@ -52,7 +45,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Approver { get => _explicitNullValueApprover; set { _explicitNullValueApprover = value; AdditionalData?.Remove("approver"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approver"); else _explicitNullProperties?.Remove("approver"); } }
         private string _explicitNullValueApprover = default!;
 #endif
-        /// <summary>Approver Notes</summary>
+        /// <summary>Note from the approver to the post creator with feedback or approval comments.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ApproverNote { get => _explicitNullValueApproverNote; set { _explicitNullValueApproverNote = value; AdditionalData?.Remove("approverNote"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approverNote"); else _explicitNullProperties?.Remove("approverNote"); } }
@@ -72,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApproverUser ApproverUser { get => _explicitNullValueApproverUser; set { _explicitNullValueApproverUser = value; AdditionalData?.Remove("approverUser"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approverUser"); else _explicitNullProperties?.Remove("approverUser"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApproverUser _explicitNullValueApproverUser = default!;
 #endif
-        /// <summary>Requester Notes</summary>
+        /// <summary>Note from the post creator to the approver explaining the post or requesting specific feedback.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RequesterNote { get => _explicitNullValueRequesterNote; set { _explicitNullValueRequesterNote = value; AdditionalData?.Remove("requesterNote"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("requesterNote"); else _explicitNullProperties?.Remove("requesterNote"); } }
@@ -107,7 +100,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(5)
             {
-                { "approvalStatus", n => { ApprovalStatus = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetailsApprovalStatus>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetailsApprovalStatus.CreateFromDiscriminatorValue); } },
+                { "approvalStatus", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApprovalStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueApprovalStatus = default; _explicitNullProperties?.Remove("approvalStatus"); AdditionalData["approvalStatus"] = unknown; } else { ApprovalStatus = parsed; AdditionalData.Remove("approvalStatus"); } } },
                 { "approver", n => { Approver = n.GetStringValue(); } },
                 { "approverNote", n => { ApproverNote = n.GetStringValue(); } },
                 { "approverUser", n => { ApproverUser = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApproverUser>(global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApproverUser.CreateFromDiscriminatorValue); } },
@@ -121,7 +114,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetailsApprovalStatus>("approvalStatus", ApprovalStatus);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApprovalStatus>("approvalStatus", ApprovalStatus);
             writer.WriteStringValue("approver", Approver);
             writer.WriteStringValue("approverNote", ApproverNote);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FormatedApprovalDetailsApproverUser>("approverUser", ApproverUser);

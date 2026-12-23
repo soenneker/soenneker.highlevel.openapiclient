@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Error object from the conversation provider
+    /// Error details from the conversation provider. Required when `status` is `failed`. The object may include `code`, `type` and `message`.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class UpdateMessageStatusDtoError : IAdditionalDataHolder, IParsable

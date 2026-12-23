@@ -25,6 +25,7 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Repo
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Reporting.CampaignGroup.CampaignGroupRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The list property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Reporting.List.ListRequestBuilder List
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Reporting.List.ListRequestBuilder(PathParameters, RequestAdapter);
@@ -48,19 +49,20 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Repo
         /// <summary>
         /// Retrieve LinkedIn Ads analytics data with configurable pivot and time grouping
         /// </summary>
-        /// <returns>A <see cref="Stream"/></returns>
+        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInReportingResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerInternalServerErrorDto">When receiving a 500 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<Stream?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Reporting.ReportingRequestBuilder.ReportingRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInReportingResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Reporting.ReportingRequestBuilder.ReportingRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<Stream> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Reporting.ReportingRequestBuilder.ReportingRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInReportingResponseDto> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Reporting.ReportingRequestBuilder.ReportingRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToGetRequestInformation(requestConfiguration);
@@ -69,10 +71,11 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Repo
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "500", global::Soenneker.HighLevel.OpenApiClient.Models.AdManagerInternalServerErrorDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
-            return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
+            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInReportingResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInReportingResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
         /// Retrieve LinkedIn Ads analytics data with configurable pivot and time grouping
@@ -128,15 +131,15 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Repo
             [QueryParameter("entityUrns")]
             public string EntityUrns { get; set; }
 #endif
-            /// <summary>Comma-separated list of fields to retrieve</summary>
+            /// <summary>Reporting fields. Pass as comma-separated values on the wire (e.g. ?fields=impressions,clicks).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("fields")]
-            public string[]? Fields { get; set; }
+            public global::Soenneker.HighLevel.OpenApiClient.Models.LiGetAdAnalyticsFieldsParameterItem[]? Fields { get; set; }
 #nullable restore
 #else
             [QueryParameter("fields")]
-            public string[] Fields { get; set; }
+            public global::Soenneker.HighLevel.OpenApiClient.Models.LiGetAdAnalyticsFieldsParameterItem[] Fields { get; set; }
 #endif
             /// <summary>Time granularity for analytics</summary>
             [QueryParameter("groupBy")]

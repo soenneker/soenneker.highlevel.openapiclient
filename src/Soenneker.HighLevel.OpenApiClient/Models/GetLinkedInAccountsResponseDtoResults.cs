@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Requested Results
+    /// LinkedIn pages and member profile available to connect for this OAuth account.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetLinkedInAccountsResponseDtoResults : IAdditionalDataHolder, IParsable
@@ -18,15 +18,29 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("accountId") is null) { _explicitNullValueAccountId = default!; _explicitNullProperties?.Remove("accountId"); }
+            else if (parseNode.GetChildNode("accountId") is { } nullNodeAccountId && nullNodeAccountId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AccountId = null;
             if (parseNode.GetChildNode("pages") is null) { _explicitNullValuePages = default!; _explicitNullProperties?.Remove("pages"); }
             else if (parseNode.GetChildNode("pages") is { } nullNodePages && nullNodePages.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Pages = null;
             if (parseNode.GetChildNode("profile") is null) { _explicitNullValueProfile = default!; _explicitNullProperties?.Remove("profile"); }
             else if (parseNode.GetChildNode("profile") is { } nullNodeProfile && nullNodeProfile.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Profile = null;
+            if (parseNode.GetChildNode("reconnectDetails") is null) { _explicitNullValueReconnectDetails = default!; _explicitNullProperties?.Remove("reconnectDetails"); }
+            else if (parseNode.GetChildNode("reconnectDetails") is { } nullNodeReconnectDetails && nullNodeReconnectDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReconnectDetails = null;
         }
 
+        /// <summary>Local OAuth record ID for the connection that was just completed or reconnected. Only populated by the request-id polling endpoint (GET /oauth/linkedin/accounts), never by the Get Accounts step.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AccountId { get => _explicitNullValueAccountId; set { _explicitNullValueAccountId = value; AdditionalData?.Remove("accountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountId"); else _explicitNullProperties?.Remove("accountId"); } }
+        private string? _explicitNullValueAccountId = default!;
+#nullable restore
+#else
+        public string AccountId { get => _explicitNullValueAccountId; set { _explicitNullValueAccountId = value; AdditionalData?.Remove("accountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountId"); else _explicitNullProperties?.Remove("accountId"); } }
+        private string _explicitNullValueAccountId = default!;
+#endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>LinkedIn Pages</summary>
+        /// <summary>LinkedIn Pages the authenticated user administers. Always an array — empty when the user has no admin-level page access.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInPageSchema>? Pages { get => _explicitNullValuePages; set { _explicitNullValuePages = value; AdditionalData?.Remove("pages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pages"); else _explicitNullProperties?.Remove("pages"); } }
@@ -36,7 +50,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInPageSchema> Pages { get => _explicitNullValuePages; set { _explicitNullValuePages = value; AdditionalData?.Remove("pages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pages"); else _explicitNullProperties?.Remove("pages"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInPageSchema> _explicitNullValuePages = default!;
 #endif
-        /// <summary>LinkedIn Profile Details</summary>
+        /// <summary>The authenticated LinkedIn member. Always a single-element array — LinkedIn OAuth authenticates exactly one member per connection, and there is no way to list other members.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInProfileSchema>? Profile { get => _explicitNullValueProfile; set { _explicitNullValueProfile = value; AdditionalData?.Remove("profile"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profile"); else _explicitNullProperties?.Remove("profile"); } }
@@ -45,6 +59,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInProfileSchema> Profile { get => _explicitNullValueProfile; set { _explicitNullValueProfile = value; AdditionalData?.Remove("profile"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profile"); else _explicitNullProperties?.Remove("profile"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInProfileSchema> _explicitNullValueProfile = default!;
+#endif
+        /// <summary>Only populated when this schema is returned by the request-id polling endpoint (GET /oauth/linkedin/accounts) during a reconnect, never by the Get Accounts step. Lists the location&apos;s previously-connected pages/profiles: an entry with isConnected: true was reactivated under the freshly-authenticated user&apos;s token, while an entry carrying error/helpMessage belongs to a different LinkedIn user and still needs its original owner to reconnect.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? ReconnectDetails { get => _explicitNullValueReconnectDetails; set { _explicitNullValueReconnectDetails = value; AdditionalData?.Remove("reconnectDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reconnectDetails"); else _explicitNullProperties?.Remove("reconnectDetails"); } }
+        private List<string>? _explicitNullValueReconnectDetails = default!;
+#nullable restore
+#else
+        public List<string> ReconnectDetails { get => _explicitNullValueReconnectDetails; set { _explicitNullValueReconnectDetails = value; AdditionalData?.Remove("reconnectDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reconnectDetails"); else _explicitNullProperties?.Remove("reconnectDetails"); } }
+        private List<string> _explicitNullValueReconnectDetails = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetLinkedInAccountsResponseDtoResults"/> and sets the default values.
@@ -69,10 +93,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
+                { "accountId", n => { AccountId = n.GetStringValue(); } },
                 { "pages", n => { Pages = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInPageSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInPageSchema.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "profile", n => { Profile = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInProfileSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInProfileSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reconnectDetails", n => { ReconnectDetails = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -82,8 +108,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("accountId", AccountId);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInPageSchema>("pages", Pages);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.LinkedInProfileSchema>("profile", Profile);
+            writer.WriteCollectionOfPrimitiveValues<string>("reconnectDetails", ReconnectDetails);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

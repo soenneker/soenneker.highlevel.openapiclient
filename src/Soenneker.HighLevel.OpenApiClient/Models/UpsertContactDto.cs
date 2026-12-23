@@ -63,13 +63,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("tags") is { } nullNodeTags && nullNodeTags.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Tags = null;
             if (parseNode.GetChildNode("timezone") is null) { _explicitNullValueTimezone = default!; _explicitNullProperties?.Remove("timezone"); }
             else if (parseNode.GetChildNode("timezone") is { } nullNodeTimezone && nullNodeTimezone.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Timezone = null;
+            if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
+            else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("website") is null) { _explicitNullValueWebsite = default!; _explicitNullProperties?.Remove("website"); }
             else if (parseNode.GetChildNode("website") is { } nullNodeWebsite && nullNodeWebsite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Website = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The address1 property</summary>
+        /// <summary>Street address of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Address1 { get => _explicitNullValueAddress1; set { _explicitNullValueAddress1 = value; AdditionalData?.Remove("address1"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("address1"); else _explicitNullProperties?.Remove("address1"); } }
@@ -89,7 +91,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string AssignedTo { get => _explicitNullValueAssignedTo; set { _explicitNullValueAssignedTo = value; AdditionalData?.Remove("assignedTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedTo"); else _explicitNullProperties?.Remove("assignedTo"); } }
         private string _explicitNullValueAssignedTo = default!;
 #endif
-        /// <summary>The city property</summary>
+        /// <summary>City of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? City { get => _explicitNullValueCity; set { _explicitNullValueCity = value; AdditionalData?.Remove("city"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("city"); else _explicitNullProperties?.Remove("city"); } }
@@ -99,7 +101,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string City { get => _explicitNullValueCity; set { _explicitNullValueCity = value; AdditionalData?.Remove("city"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("city"); else _explicitNullProperties?.Remove("city"); } }
         private string _explicitNullValueCity = default!;
 #endif
-        /// <summary>The companyName property</summary>
+        /// <summary>Company name of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CompanyName { get => _explicitNullValueCompanyName; set { _explicitNullValueCompanyName = value; AdditionalData?.Remove("companyName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyName"); else _explicitNullProperties?.Remove("companyName"); } }
@@ -109,7 +111,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CompanyName { get => _explicitNullValueCompanyName; set { _explicitNullValueCompanyName = value; AdditionalData?.Remove("companyName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyName"); else _explicitNullProperties?.Remove("companyName"); } }
         private string _explicitNullValueCompanyName = default!;
 #endif
-        /// <summary>The country property</summary>
+        /// <summary>Country of the contact, as an ISO 3166-1 alpha-2 code, for example `US` or `GB`. The code is not case-sensitive, and the English country name (or `UK`) is also accepted. Either way, the upper-case code is saved. An empty string, or any other value, is rejected with 422. A phone number sent without a country code is read as a number in this country. When a contact is created without a country, the location&apos;s country is saved, or the agency&apos;s country if the location has none.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Country { get => _explicitNullValueCountry; set { _explicitNullValueCountry = value; AdditionalData?.Remove("country"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country"); else _explicitNullProperties?.Remove("country"); } }
@@ -119,10 +121,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Country { get => _explicitNullValueCountry; set { _explicitNullValueCountry = value; AdditionalData?.Remove("country"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country"); else _explicitNullProperties?.Remove("country"); } }
         private string _explicitNullValueCountry = default!;
 #endif
-        /// <summary>Controls whether to create a new contact or update an existing duplicate. **Scenario 1:** If this value is `true` and the location allows duplicate contacts, a new contact will be created immediately without checking for duplicates. **Scenario 2:** If this value is `true` but the location does not allow duplicate contacts, this field is ignored and the normal upsert behavior applies: the API will search for an existing duplicate contact, update it if found, or create a new contact if not found. **Scenario 3:** If this value is `false` or not provided, the normal upsert behavior applies regardless of the location&apos;s duplicate contact setting.</summary>
+        /// <summary>Set to `true` to always create a new contact, without looking for an existing one. This works only at a location that allows duplicate contacts (the &quot;Allow Duplicate Contact&quot; setting).- `true`, and the location allows duplicate contacts: Upsert creates a new contact. It does not look for a matching contact.- `true`, and the location does not allow duplicate contacts: this field is ignored. Upsert looks for a matching contact, updates it if found, and creates a new contact if not.- `false` or not sent: Upsert looks for a matching contact, updates it if found, and creates a new contact if not. This is the same whether or not the location allows duplicate contacts.See the Upsert Contact description for how a matching contact is found.</summary>
         public bool? CreateNewIfDuplicateAllowed { get => _explicitNullValueCreateNewIfDuplicateAllowed; set { _explicitNullValueCreateNewIfDuplicateAllowed = value; AdditionalData?.Remove("createNewIfDuplicateAllowed"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createNewIfDuplicateAllowed"); else _explicitNullProperties?.Remove("createNewIfDuplicateAllowed"); } }
         private bool? _explicitNullValueCreateNewIfDuplicateAllowed = default!;
-        /// <summary>The customFields property</summary>
+        /// <summary>List of custom field values to assign to the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.CreateContactDtoCustomFieldsItem>? CustomFields { get => _explicitNullValueCustomFields; set { _explicitNullValueCustomFields = value; AdditionalData?.Remove("customFields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customFields"); else _explicitNullProperties?.Remove("customFields"); } }
@@ -135,27 +137,27 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>The birth date of the contact. Supported formats: YYYY/MM/DD, MM/DD/YYYY, YYYY-MM-DD, MM-DD-YYYY, YYYY.MM.DD, MM.DD.YYYY, YYYY_MM_DD, MM_DD_YYYY</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDateOfBirth? DateOfBirth { get => _explicitNullValueDateOfBirth; set { _explicitNullValueDateOfBirth = value; AdditionalData?.Remove("dateOfBirth"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateOfBirth"); else _explicitNullProperties?.Remove("dateOfBirth"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDateOfBirth? _explicitNullValueDateOfBirth = default!;
+        public string? DateOfBirth { get => _explicitNullValueDateOfBirth; set { _explicitNullValueDateOfBirth = value; AdditionalData?.Remove("dateOfBirth"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateOfBirth"); else _explicitNullProperties?.Remove("dateOfBirth"); } }
+        private string? _explicitNullValueDateOfBirth = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDateOfBirth DateOfBirth { get => _explicitNullValueDateOfBirth; set { _explicitNullValueDateOfBirth = value; AdditionalData?.Remove("dateOfBirth"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateOfBirth"); else _explicitNullProperties?.Remove("dateOfBirth"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDateOfBirth _explicitNullValueDateOfBirth = default!;
+        public string DateOfBirth { get => _explicitNullValueDateOfBirth; set { _explicitNullValueDateOfBirth = value; AdditionalData?.Remove("dateOfBirth"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateOfBirth"); else _explicitNullProperties?.Remove("dateOfBirth"); } }
+        private string _explicitNullValueDateOfBirth = default!;
 #endif
-        /// <summary>The dnd property</summary>
+        /// <summary>Global Do Not Disturb switch for all channels; `true` blocks every channel irrespective of current `dndSettings`, and it does not add or change any `dndSettings` entry</summary>
         public bool? Dnd { get => _explicitNullValueDnd; set { _explicitNullValueDnd = value; AdditionalData?.Remove("dnd"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dnd"); else _explicitNullProperties?.Remove("dnd"); } }
         private bool? _explicitNullValueDnd = default!;
-        /// <summary>The dndSettings property</summary>
+        /// <summary>Per-channel DND settings, independent of the global `dnd` switch; channel keys are `Call`, `Email`, `SMS`, `WhatsApp`, `GMB` and `FB` on this Version, and lowercase keys are rejected with 422.Channels you leave out keep their current status. The `permanent` status is normally set by the platform, for example after an SMS opt-out. Through this API:- Create Contact, and Upsert when it creates a contact, reject `permanent` on any channel with 401.- Update Contact, and Upsert when it updates a contact, can set `Email` to `permanent` and can change a `permanent` `Email` back to `active` or `inactive`.- Changing `SMS` or `WhatsApp` to or from `permanent` returns 401. Changing `Call`, `GMB` or `FB` to or from `permanent` returns 400.- Sending `permanent` for a channel that is already `permanent` is accepted. The status stays `permanent`, and the `message` and `code` of the channel are replaced with the values you send.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.DndSettingsSchema? DndSettings { get => _explicitNullValueDndSettings; set { _explicitNullValueDndSettings = value; AdditionalData?.Remove("dndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dndSettings"); else _explicitNullProperties?.Remove("dndSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.DndSettingsSchema? _explicitNullValueDndSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDndSettings? DndSettings { get => _explicitNullValueDndSettings; set { _explicitNullValueDndSettings = value; AdditionalData?.Remove("dndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dndSettings"); else _explicitNullProperties?.Remove("dndSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDndSettings? _explicitNullValueDndSettings = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.DndSettingsSchema DndSettings { get => _explicitNullValueDndSettings; set { _explicitNullValueDndSettings = value; AdditionalData?.Remove("dndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dndSettings"); else _explicitNullProperties?.Remove("dndSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.DndSettingsSchema _explicitNullValueDndSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDndSettings DndSettings { get => _explicitNullValueDndSettings; set { _explicitNullValueDndSettings = value; AdditionalData?.Remove("dndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dndSettings"); else _explicitNullProperties?.Remove("dndSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDndSettings _explicitNullValueDndSettings = default!;
 #endif
-        /// <summary>The email property</summary>
+        /// <summary>Email address of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Email { get => _explicitNullValueEmail; set { _explicitNullValueEmail = value; AdditionalData?.Remove("email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email"); else _explicitNullProperties?.Remove("email"); } }
@@ -165,7 +167,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Email { get => _explicitNullValueEmail; set { _explicitNullValueEmail = value; AdditionalData?.Remove("email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email"); else _explicitNullProperties?.Remove("email"); } }
         private string _explicitNullValueEmail = default!;
 #endif
-        /// <summary>The firstName property</summary>
+        /// <summary>First name of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FirstName { get => _explicitNullValueFirstName; set { _explicitNullValueFirstName = value; AdditionalData?.Remove("firstName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstName"); else _explicitNullProperties?.Remove("firstName"); } }
@@ -175,7 +177,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FirstName { get => _explicitNullValueFirstName; set { _explicitNullValueFirstName = value; AdditionalData?.Remove("firstName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstName"); else _explicitNullProperties?.Remove("firstName"); } }
         private string _explicitNullValueFirstName = default!;
 #endif
-        /// <summary>The gender property</summary>
+        /// <summary>Gender of the contact. Before v4, Create, Update and Upsert accept it, and the contact returned by Get, lookup, duplicate search and the write responses includes it; Search results do not. Deprecated: from v4 on it is neither accepted nor returned, so store gender in a contact custom field instead.</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Gender { get => _explicitNullValueGender; set { _explicitNullValueGender = value; AdditionalData?.Remove("gender"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gender"); else _explicitNullProperties?.Remove("gender"); } }
@@ -185,17 +188,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Gender { get => _explicitNullValueGender; set { _explicitNullValueGender = value; AdditionalData?.Remove("gender"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gender"); else _explicitNullProperties?.Remove("gender"); } }
         private string _explicitNullValueGender = default!;
 #endif
-        /// <summary>The inboundDndSettings property</summary>
+        /// <summary>Do Not Disturb for inbound communication from the contact, independent of `dnd` and `dndSettings`; only the `all` key is accepted, with status `active` or `inactive`, and any other key is rejected with 422</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.InboundDndSettingsSchema? InboundDndSettings { get => _explicitNullValueInboundDndSettings; set { _explicitNullValueInboundDndSettings = value; AdditionalData?.Remove("inboundDndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("inboundDndSettings"); else _explicitNullProperties?.Remove("inboundDndSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.InboundDndSettingsSchema? _explicitNullValueInboundDndSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoInboundDndSettings? InboundDndSettings { get => _explicitNullValueInboundDndSettings; set { _explicitNullValueInboundDndSettings = value; AdditionalData?.Remove("inboundDndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("inboundDndSettings"); else _explicitNullProperties?.Remove("inboundDndSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoInboundDndSettings? _explicitNullValueInboundDndSettings = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.InboundDndSettingsSchema InboundDndSettings { get => _explicitNullValueInboundDndSettings; set { _explicitNullValueInboundDndSettings = value; AdditionalData?.Remove("inboundDndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("inboundDndSettings"); else _explicitNullProperties?.Remove("inboundDndSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.InboundDndSettingsSchema _explicitNullValueInboundDndSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoInboundDndSettings InboundDndSettings { get => _explicitNullValueInboundDndSettings; set { _explicitNullValueInboundDndSettings = value; AdditionalData?.Remove("inboundDndSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("inboundDndSettings"); else _explicitNullProperties?.Remove("inboundDndSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoInboundDndSettings _explicitNullValueInboundDndSettings = default!;
 #endif
-        /// <summary>The lastName property</summary>
+        /// <summary>Last name of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LastName { get => _explicitNullValueLastName; set { _explicitNullValueLastName = value; AdditionalData?.Remove("lastName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastName"); else _explicitNullProperties?.Remove("lastName"); } }
@@ -205,7 +208,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LastName { get => _explicitNullValueLastName; set { _explicitNullValueLastName = value; AdditionalData?.Remove("lastName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastName"); else _explicitNullProperties?.Remove("lastName"); } }
         private string _explicitNullValueLastName = default!;
 #endif
-        /// <summary>The locationId property</summary>
+        /// <summary>Location Id the contact should be created under</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
@@ -215,7 +218,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>The name property</summary>
+        /// <summary>Full name of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -225,7 +228,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>The phone property</summary>
+        /// <summary>Phone number of the contact.Phone numbers in `phone` and `additionalPhones` are saved in E.164 format, for example `+14155550123`. Send E.164 when you can. A number without a country code is read as a number in the `country` you send. If you do not send `country`, the contact&apos;s saved country is used on update, then the location&apos;s country, then US. Spaces, dashes and brackets are removed.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Phone { get => _explicitNullValuePhone; set { _explicitNullValuePhone = value; AdditionalData?.Remove("phone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("phone"); else _explicitNullProperties?.Remove("phone"); } }
@@ -235,7 +238,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Phone { get => _explicitNullValuePhone; set { _explicitNullValuePhone = value; AdditionalData?.Remove("phone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("phone"); else _explicitNullProperties?.Remove("phone"); } }
         private string _explicitNullValuePhone = default!;
 #endif
-        /// <summary>The postalCode property</summary>
+        /// <summary>Postal code of the contact. A number is saved as a string. On update, send `null` to remove it. An empty string leaves it unchanged.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PostalCode { get => _explicitNullValuePostalCode; set { _explicitNullValuePostalCode = value; AdditionalData?.Remove("postalCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postalCode"); else _explicitNullProperties?.Remove("postalCode"); } }
@@ -245,7 +248,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string PostalCode { get => _explicitNullValuePostalCode; set { _explicitNullValuePostalCode = value; AdditionalData?.Remove("postalCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postalCode"); else _explicitNullProperties?.Remove("postalCode"); } }
         private string _explicitNullValuePostalCode = default!;
 #endif
-        /// <summary>The source property</summary>
+        /// <summary>Source from which the contact was created</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Source { get => _explicitNullValueSource; set { _explicitNullValueSource = value; AdditionalData?.Remove("source"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("source"); else _explicitNullProperties?.Remove("source"); } }
@@ -255,7 +258,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Source { get => _explicitNullValueSource; set { _explicitNullValueSource = value; AdditionalData?.Remove("source"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("source"); else _explicitNullProperties?.Remove("source"); } }
         private string _explicitNullValueSource = default!;
 #endif
-        /// <summary>The state property</summary>
+        /// <summary>State of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? State { get => _explicitNullValueState; set { _explicitNullValueState = value; AdditionalData?.Remove("state"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("state"); else _explicitNullProperties?.Remove("state"); } }
@@ -265,7 +268,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string State { get => _explicitNullValueState; set { _explicitNullValueState = value; AdditionalData?.Remove("state"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("state"); else _explicitNullProperties?.Remove("state"); } }
         private string _explicitNullValueState = default!;
 #endif
-        /// <summary>This field will overwrite all current tags associated with the contact. To update a tags, it is recommended to use the Add Tag or Remove Tag API instead.</summary>
+        /// <summary>Tags for the contact. When Upsert creates a contact, the contact gets these tags. When Upsert updates an existing contact, this list replaces all of the contact&apos;s tags: tags that are not in the list are removed, and an empty array removes every tag. Leave this field out to keep the current tags. Tag names are saved in lowercase, and a tag that does not exist in the location yet is created.To add or remove tags without replacing the others, use Add Tags (`POST /contacts/{contactId}/tags`) or Remove Tags (`DELETE /contacts/{contactId}/tags`).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
@@ -275,7 +278,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
         private List<string> _explicitNullValueTags = default!;
 #endif
-        /// <summary>The timezone property</summary>
+        /// <summary>Timezone of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Timezone { get => _explicitNullValueTimezone; set { _explicitNullValueTimezone = value; AdditionalData?.Remove("timezone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timezone"); else _explicitNullProperties?.Remove("timezone"); } }
@@ -285,7 +288,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Timezone { get => _explicitNullValueTimezone; set { _explicitNullValueTimezone = value; AdditionalData?.Remove("timezone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timezone"); else _explicitNullProperties?.Remove("timezone"); } }
         private string _explicitNullValueTimezone = default!;
 #endif
-        /// <summary>The website property</summary>
+        /// <summary>Contact type. One of the options of the location&apos;s Contact Type field (`lead` and `customer` by default), matched by option value or option name, ignoring case. When Upsert creates the contact, a value that is not sent or matches no option gives the contact the first option. When Upsert updates a contact, a value that matches no option does not change the contact&apos;s type.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
+        private string? _explicitNullValueType = default!;
+#nullable restore
+#else
+        public string Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
+        private string _explicitNullValueType = default!;
+#endif
+        /// <summary>Website URL of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Website { get => _explicitNullValueWebsite; set { _explicitNullValueWebsite = value; AdditionalData?.Remove("website"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("website"); else _explicitNullProperties?.Remove("website"); } }
@@ -319,7 +332,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(24)
+            return new Dictionary<string, Action<IParseNode>>(25)
             {
                 { "address1", n => { Address1 = n.GetStringValue(); } },
                 { "assignedTo", n => { AssignedTo = n.GetStringValue(); } },
@@ -328,13 +341,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "country", n => { Country = n.GetStringValue(); } },
                 { "createNewIfDuplicateAllowed", n => { CreateNewIfDuplicateAllowed = n.GetBoolValue(); } },
                 { "customFields", n => { CustomFields = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CreateContactDtoCustomFieldsItem>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateContactDtoCustomFieldsItem.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "dateOfBirth", n => { DateOfBirth = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDateOfBirth>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDateOfBirth.CreateFromDiscriminatorValue); } },
+                { "dateOfBirth", n => { DateOfBirth = n.GetStringValue(); } },
                 { "dnd", n => { Dnd = n.GetBoolValue(); } },
-                { "dndSettings", n => { DndSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.DndSettingsSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.DndSettingsSchema.CreateFromDiscriminatorValue); } },
+                { "dndSettings", n => { DndSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDndSettings>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDndSettings.CreateFromDiscriminatorValue); } },
                 { "email", n => { Email = n.GetStringValue(); } },
                 { "firstName", n => { FirstName = n.GetStringValue(); } },
                 { "gender", n => { Gender = n.GetStringValue(); } },
-                { "inboundDndSettings", n => { InboundDndSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.InboundDndSettingsSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.InboundDndSettingsSchema.CreateFromDiscriminatorValue); } },
+                { "inboundDndSettings", n => { InboundDndSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoInboundDndSettings>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoInboundDndSettings.CreateFromDiscriminatorValue); } },
                 { "lastName", n => { LastName = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
@@ -344,6 +357,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "state", n => { State = n.GetStringValue(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "timezone", n => { Timezone = n.GetStringValue(); } },
+                { "type", n => { Type = n.GetStringValue(); } },
                 { "website", n => { Website = n.GetStringValue(); } },
             };
         }
@@ -361,13 +375,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("country", Country);
             writer.WriteBoolValue("createNewIfDuplicateAllowed", CreateNewIfDuplicateAllowed);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CreateContactDtoCustomFieldsItem>("customFields", CustomFields);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDateOfBirth>("dateOfBirth", DateOfBirth);
+            writer.WriteStringValue("dateOfBirth", DateOfBirth);
             writer.WriteBoolValue("dnd", Dnd);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.DndSettingsSchema>("dndSettings", DndSettings);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoDndSettings>("dndSettings", DndSettings);
             writer.WriteStringValue("email", Email);
             writer.WriteStringValue("firstName", FirstName);
             writer.WriteStringValue("gender", Gender);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.InboundDndSettingsSchema>("inboundDndSettings", InboundDndSettings);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertContactDtoInboundDndSettings>("inboundDndSettings", InboundDndSettings);
             writer.WriteStringValue("lastName", LastName);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("name", Name);
@@ -377,6 +391,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("state", State);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteStringValue("timezone", Timezone);
+            writer.WriteStringValue("type", Type);
             writer.WriteStringValue("website", Website);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

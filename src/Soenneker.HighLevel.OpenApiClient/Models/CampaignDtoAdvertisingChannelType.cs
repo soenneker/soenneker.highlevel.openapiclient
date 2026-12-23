@@ -3,37 +3,13 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Advertising channel</summary>
+    /// <summary>Advertising channel. Only `SEARCH` and `DEMAND_GEN` campaigns can be built and published by this product; the other Google channels are readable on existing campaigns but cannot be created here.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum CampaignDtoAdvertisingChannelType
     {
         [EnumMember(Value = "SEARCH")]
         #pragma warning disable CS1591
         Search,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "DISCOVERY")]
-        #pragma warning disable CS1591
-        Discovery,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "DISPLAY")]
-        #pragma warning disable CS1591
-        Display,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "HOTEL")]
-        #pragma warning disable CS1591
-        Hotel,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "LOCAL")]
-        #pragma warning disable CS1591
-        Local,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "MULTI_CHANNEL")]
-        #pragma warning disable CS1591
-        MultiChannel,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "PERFORMANCE_MAX")]
-        #pragma warning disable CS1591
-        PerformanceMax,
         #pragma warning restore CS1591
         [EnumMember(Value = "DEMAND_GEN")]
         #pragma warning disable CS1591

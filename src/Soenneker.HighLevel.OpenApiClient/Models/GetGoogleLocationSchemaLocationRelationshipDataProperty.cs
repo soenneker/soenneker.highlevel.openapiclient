@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// All locations and chain related to this one
+    /// Google-reported relationships for this location, including `childrenLocations` when it is the parent of a multi-location chain. `maxLocation` below is derived from this.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetGoogleLocationSchemaLocationRelationshipDataProperty : IAdditionalDataHolder, IParsable

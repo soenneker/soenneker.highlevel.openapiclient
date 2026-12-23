@@ -32,5 +32,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         LiveChat,
         #pragma warning restore CS1591
+        [EnumMember(Value = "Email")]
+        #pragma warning disable CS1591
+        Email,
+        #pragma warning restore CS1591
     }
 }

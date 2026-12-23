@@ -19,5 +19,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Snapshot,
         #pragma warning restore CS1591
+        [EnumMember(Value = "url")]
+        #pragma warning disable CS1591
+        Url,
+        #pragma warning restore CS1591
     }
 }

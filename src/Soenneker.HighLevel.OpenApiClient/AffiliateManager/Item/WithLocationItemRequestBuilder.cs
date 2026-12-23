@@ -2,8 +2,13 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliate;
 using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Campaigns;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commission;
 using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commissions;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.CountryBankMapping;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Media;
 using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Payouts;
 using System.Collections.Generic;
 using System.IO;
@@ -17,15 +22,40 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WithLocationItemRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The affiliate property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliate.AffiliateRequestBuilder Affiliate
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliate.AffiliateRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The affiliates property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.AffiliatesRequestBuilder Affiliates
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.AffiliatesRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The campaigns property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Campaigns.CampaignsRequestBuilder Campaigns
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Campaigns.CampaignsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The commission property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commission.CommissionRequestBuilder Commission
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commission.CommissionRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The commissions property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commissions.CommissionsRequestBuilder Commissions
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commissions.CommissionsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The countryBankMapping property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.CountryBankMapping.CountryBankMappingRequestBuilder CountryBankMapping
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.CountryBankMapping.CountryBankMappingRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The media property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Media.MediaRequestBuilder Media
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Media.MediaRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The payouts property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Payouts.PayoutsRequestBuilder Payouts

@@ -34,13 +34,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists
         {
         }
         /// <summary>
-        /// The &quot;Check url slug&quot; API allows check the blog slug validation which is needed before publishing any blog post. Please use blogs/check-slug.readonly. you can find the POST ID from the post edit url.
+        /// The &quot;Check url slug&quot; API checks whether a blog post url slug is already in use for the location. Call it before publishing a blog post.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UrlSlugCheckResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -56,6 +57,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsNotFoundDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.BlogsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
@@ -63,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.UrlSlugCheckResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.UrlSlugCheckResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The &quot;Check url slug&quot; API allows check the blog slug validation which is needed before publishing any blog post. Please use blogs/check-slug.readonly. you can find the POST ID from the post edit url.
+        /// The &quot;Check url slug&quot; API checks whether a blog post url slug is already in use for the location. Call it before publishing a blog post.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,49 +93,40 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists
             return new global::Soenneker.HighLevel.OpenApiClient.Blogs.Posts.UrlSlugExists.UrlSlugExistsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The &quot;Check url slug&quot; API allows check the blog slug validation which is needed before publishing any blog post. Please use blogs/check-slug.readonly. you can find the POST ID from the post edit url.
+        /// The &quot;Check url slug&quot; API checks whether a blog post url slug is already in use for the location. Call it before publishing a blog post.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class UrlSlugExistsRequestBuilderGetQueryParameters 
         {
+            /// <summary>Sub-account (location) identifier the slug is being checked under</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string? LocationId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
-            #pragma warning restore CS1591
 #endif
+            /// <summary>Identifier of the existing post to exclude from the uniqueness check</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("postId")]
             public string? PostId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("postId")]
             public string PostId { get; set; }
-            #pragma warning restore CS1591
 #endif
+            /// <summary>URL slug to check for uniqueness</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("urlSlug")]
             public string? UrlSlug { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("urlSlug")]
             public string UrlSlug { get; set; }
-            #pragma warning restore CS1591
 #endif
         }
     }

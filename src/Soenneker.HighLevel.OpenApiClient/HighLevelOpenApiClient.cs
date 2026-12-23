@@ -15,6 +15,7 @@ using Soenneker.HighLevel.OpenApiClient.BrandBoards;
 using Soenneker.HighLevel.OpenApiClient.Businesses;
 using Soenneker.HighLevel.OpenApiClient.Calendars;
 using Soenneker.HighLevel.OpenApiClient.Campaigns;
+using Soenneker.HighLevel.OpenApiClient.ChatWidget;
 using Soenneker.HighLevel.OpenApiClient.Companies;
 using Soenneker.HighLevel.OpenApiClient.Contacts;
 using Soenneker.HighLevel.OpenApiClient.ConversationAi;
@@ -24,6 +25,7 @@ using Soenneker.HighLevel.OpenApiClient.CustomFields;
 using Soenneker.HighLevel.OpenApiClient.CustomMenus;
 using Soenneker.HighLevel.OpenApiClient.EmailIsv;
 using Soenneker.HighLevel.OpenApiClient.Emails;
+using Soenneker.HighLevel.OpenApiClient.Files;
 using Soenneker.HighLevel.OpenApiClient.Forms;
 using Soenneker.HighLevel.OpenApiClient.Funnels;
 using Soenneker.HighLevel.OpenApiClient.Invoices;
@@ -32,12 +34,14 @@ using Soenneker.HighLevel.OpenApiClient.Links;
 using Soenneker.HighLevel.OpenApiClient.Locations;
 using Soenneker.HighLevel.OpenApiClient.Marketplace;
 using Soenneker.HighLevel.OpenApiClient.Medias;
+using Soenneker.HighLevel.OpenApiClient.Notes;
 using Soenneker.HighLevel.OpenApiClient.Oauth;
 using Soenneker.HighLevel.OpenApiClient.Objects;
 using Soenneker.HighLevel.OpenApiClient.Opportunities;
 using Soenneker.HighLevel.OpenApiClient.Payments;
 using Soenneker.HighLevel.OpenApiClient.PhoneSystem;
 using Soenneker.HighLevel.OpenApiClient.Products;
+using Soenneker.HighLevel.OpenApiClient.Projects;
 using Soenneker.HighLevel.OpenApiClient.Proposals;
 using Soenneker.HighLevel.OpenApiClient.SaasApi;
 using Soenneker.HighLevel.OpenApiClient.Snapshots;
@@ -104,6 +108,11 @@ namespace Soenneker.HighLevel.OpenApiClient
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Campaigns.CampaignsRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The chatWidget property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.ChatWidget.ChatWidgetRequestBuilder ChatWidget
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.ChatWidget.ChatWidgetRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The companies property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Companies.CompaniesRequestBuilder Companies
         {
@@ -149,6 +158,11 @@ namespace Soenneker.HighLevel.OpenApiClient
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Emails.EmailsRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The files property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Files.FilesRequestBuilder Files
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Files.FilesRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The forms property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Forms.FormsRequestBuilder Forms
         {
@@ -189,6 +203,11 @@ namespace Soenneker.HighLevel.OpenApiClient
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Medias.MediasRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The notes property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Notes.NotesRequestBuilder Notes
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Notes.NotesRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The oauth property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Oauth.OauthRequestBuilder Oauth
         {
@@ -218,6 +237,11 @@ namespace Soenneker.HighLevel.OpenApiClient
         public global::Soenneker.HighLevel.OpenApiClient.Products.ProductsRequestBuilder Products
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Products.ProductsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The projects property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Projects.ProjectsRequestBuilder Projects
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Projects.ProjectsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The proposals property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Proposals.ProposalsRequestBuilder Proposals

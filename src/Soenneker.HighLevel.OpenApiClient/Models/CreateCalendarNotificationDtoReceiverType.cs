@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>notification recipient type</summary>
+    /// <summary>Who receives it. contact: the booked contact. guest: the appointment&apos;s guests. assignedUser: the appointment&apos;s host. emails: the addresses in additionalEmailIds. phoneNumbers: the numbers in additionalPhoneNumbers (SMS or WhatsApp). business: service and rental notifications only. In-app notifications go to selectedUsers.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum CreateCalendarNotificationDtoReceiverType
     {

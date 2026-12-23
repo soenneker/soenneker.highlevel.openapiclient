@@ -17,12 +17,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("altText") is null) { _explicitNullValueAltText = default!; _explicitNullProperties?.Remove("altText"); }
+            else if (parseNode.GetChildNode("altText") is { } nullNodeAltText && nullNodeAltText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AltText = null;
             if (parseNode.GetChildNode("aspectRatio") is null) { _explicitNullValueAspectRatio = default!; _explicitNullProperties?.Remove("aspectRatio"); }
             else if (parseNode.GetChildNode("aspectRatio") is { } nullNodeAspectRatio && nullNodeAspectRatio.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AspectRatio = null;
             if (parseNode.GetChildNode("audioChannels") is null) { _explicitNullValueAudioChannels = default!; _explicitNullProperties?.Remove("audioChannels"); }
             else if (parseNode.GetChildNode("audioChannels") is { } nullNodeAudioChannels && nullNodeAudioChannels.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AudioChannels = null;
             if (parseNode.GetChildNode("audioCodecName") is null) { _explicitNullValueAudioCodecName = default!; _explicitNullProperties?.Remove("audioCodecName"); }
             else if (parseNode.GetChildNode("audioCodecName") is { } nullNodeAudioCodecName && nullNodeAudioCodecName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AudioCodecName = null;
+            if (parseNode.GetChildNode("communityError") is null) { _explicitNullValueCommunityError = default!; _explicitNullProperties?.Remove("communityError"); }
+            else if (parseNode.GetChildNode("communityError") is { } nullNodeCommunityError && nullNodeCommunityError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CommunityError = null;
             if (parseNode.GetChildNode("displayAspectRatio") is null) { _explicitNullValueDisplayAspectRatio = default!; _explicitNullProperties?.Remove("displayAspectRatio"); }
             else if (parseNode.GetChildNode("displayAspectRatio") is { } nullNodeDisplayAspectRatio && nullNodeDisplayAspectRatio.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DisplayAspectRatio = null;
             if (parseNode.GetChildNode("duration") is null) { _explicitNullValueDuration = default!; _explicitNullProperties?.Remove("duration"); }
@@ -47,6 +51,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("invalidError") is { } nullNodeInvalidError && nullNodeInvalidError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InvalidError = null;
             if (parseNode.GetChildNode("linkedinError") is null) { _explicitNullValueLinkedinError = default!; _explicitNullProperties?.Remove("linkedinError"); }
             else if (parseNode.GetChildNode("linkedinError") is { } nullNodeLinkedinError && nullNodeLinkedinError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LinkedinError = null;
+            if (parseNode.GetChildNode("pinterestError") is null) { _explicitNullValuePinterestError = default!; _explicitNullProperties?.Remove("pinterestError"); }
+            else if (parseNode.GetChildNode("pinterestError") is { } nullNodePinterestError && nullNodePinterestError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PinterestError = null;
+            if (parseNode.GetChildNode("rotation") is null) { _explicitNullValueRotation = default!; _explicitNullProperties?.Remove("rotation"); }
+            else if (parseNode.GetChildNode("rotation") is { } nullNodeRotation && nullNodeRotation.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Rotation = null;
             if (parseNode.GetChildNode("selectedPoster") is null) { _explicitNullValueSelectedPoster = default!; _explicitNullProperties?.Remove("selectedPoster"); }
             else if (parseNode.GetChildNode("selectedPoster") is { } nullNodeSelectedPoster && nullNodeSelectedPoster.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SelectedPoster = null;
             if (parseNode.GetChildNode("size") is null) { _explicitNullValueSize = default!; _explicitNullProperties?.Remove("size"); }
@@ -55,8 +63,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("tiktokBusinessError") is { } nullNodeTiktokBusinessError && nullNodeTiktokBusinessError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TiktokBusinessError = null;
             if (parseNode.GetChildNode("tiktokError") is null) { _explicitNullValueTiktokError = default!; _explicitNullProperties?.Remove("tiktokError"); }
             else if (parseNode.GetChildNode("tiktokError") is { } nullNodeTiktokError && nullNodeTiktokError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TiktokError = null;
-            if (parseNode.GetChildNode("twitterError") is null) { _explicitNullValueTwitterError = default!; _explicitNullProperties?.Remove("twitterError"); }
-            else if (parseNode.GetChildNode("twitterError") is { } nullNodeTwitterError && nullNodeTwitterError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TwitterError = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("url") is null) { _explicitNullValueUrl = default!; _explicitNullProperties?.Remove("url"); }
@@ -69,6 +75,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Alt text for accessibility. Supported on Instagram (1000), Threads (1000), Pinterest (500), Bluesky (2000), LinkedIn (4086). Limit varies by platform.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AltText { get => _explicitNullValueAltText; set { _explicitNullValueAltText = value; AdditionalData?.Remove("altText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("altText"); else _explicitNullProperties?.Remove("altText"); } }
+        private string? _explicitNullValueAltText = default!;
+#nullable restore
+#else
+        public string AltText { get => _explicitNullValueAltText; set { _explicitNullValueAltText = value; AdditionalData?.Remove("altText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("altText"); else _explicitNullProperties?.Remove("altText"); } }
+        private string _explicitNullValueAltText = default!;
+#endif
         /// <summary>Media Aspect Ratio</summary>
         public double? AspectRatio { get => _explicitNullValueAspectRatio; set { _explicitNullValueAspectRatio = value; AdditionalData?.Remove("aspectRatio"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("aspectRatio"); else _explicitNullProperties?.Remove("aspectRatio"); } }
         private double? _explicitNullValueAspectRatio = default!;
@@ -84,6 +100,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string AudioCodecName { get => _explicitNullValueAudioCodecName; set { _explicitNullValueAudioCodecName = value; AdditionalData?.Remove("audioCodecName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioCodecName"); else _explicitNullProperties?.Remove("audioCodecName"); } }
         private string _explicitNullValueAudioCodecName = default!;
+#endif
+        /// <summary>Community media error. It can be one of the following errors: imageType, imageSize, videoType, videoDuration, videoSize</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CommunityError { get => _explicitNullValueCommunityError; set { _explicitNullValueCommunityError = value; AdditionalData?.Remove("communityError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("communityError"); else _explicitNullProperties?.Remove("communityError"); } }
+        private string? _explicitNullValueCommunityError = default!;
+#nullable restore
+#else
+        public string CommunityError { get => _explicitNullValueCommunityError; set { _explicitNullValueCommunityError = value; AdditionalData?.Remove("communityError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("communityError"); else _explicitNullProperties?.Remove("communityError"); } }
+        private string _explicitNullValueCommunityError = default!;
 #endif
         /// <summary>Display Aspect Ratio</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -154,7 +180,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Media Height</summary>
         public double? Height { get => _explicitNullValueHeight; set { _explicitNullValueHeight = value; AdditionalData?.Remove("height"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("height"); else _explicitNullProperties?.Remove("height"); } }
         private double? _explicitNullValueHeight = default!;
-        /// <summary>Instagram media error. It can we one of the following errors: imageSize, imageType, imageAspectRatio, videoType, videoDuration, videoSize, videoAspectRatio, videoWidthHeight, audioCodec, audioCodecChannels, videoCodec, videoFrameRate</summary>
+        /// <summary>Instagram media error. It can be one of the following errors: imageSize, imageType, videoType, videoDuration, videoSize, videoAspectRatio, videoWidthHeight, audioCodec, audioCodecChannels, videoCodec, videoFrameRate</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? InstagramError { get => _explicitNullValueInstagramError; set { _explicitNullValueInstagramError = value; AdditionalData?.Remove("instagramError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("instagramError"); else _explicitNullProperties?.Remove("instagramError"); } }
@@ -184,6 +210,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LinkedinError { get => _explicitNullValueLinkedinError; set { _explicitNullValueLinkedinError = value; AdditionalData?.Remove("linkedinError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("linkedinError"); else _explicitNullProperties?.Remove("linkedinError"); } }
         private string _explicitNullValueLinkedinError = default!;
 #endif
+        /// <summary>Pinterest media error. It can be one of the following errors: imageType, imageSize, videoType, videoDuration, videoSize, videoCodec, videoAspectRatio</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PinterestError { get => _explicitNullValuePinterestError; set { _explicitNullValuePinterestError = value; AdditionalData?.Remove("pinterestError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pinterestError"); else _explicitNullProperties?.Remove("pinterestError"); } }
+        private string? _explicitNullValuePinterestError = default!;
+#nullable restore
+#else
+        public string PinterestError { get => _explicitNullValuePinterestError; set { _explicitNullValuePinterestError = value; AdditionalData?.Remove("pinterestError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pinterestError"); else _explicitNullProperties?.Remove("pinterestError"); } }
+        private string _explicitNullValuePinterestError = default!;
+#endif
+        /// <summary>Rotation</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Rotation { get => _explicitNullValueRotation; set { _explicitNullValueRotation = value; AdditionalData?.Remove("rotation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rotation"); else _explicitNullProperties?.Remove("rotation"); } }
+        private string? _explicitNullValueRotation = default!;
+#nullable restore
+#else
+        public string Rotation { get => _explicitNullValueRotation; set { _explicitNullValueRotation = value; AdditionalData?.Remove("rotation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rotation"); else _explicitNullProperties?.Remove("rotation"); } }
+        private string _explicitNullValueRotation = default!;
+#endif
         /// <summary>Selected Poster</summary>
         public double? SelectedPoster { get => _explicitNullValueSelectedPoster; set { _explicitNullValueSelectedPoster = value; AdditionalData?.Remove("selectedPoster"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selectedPoster"); else _explicitNullProperties?.Remove("selectedPoster"); } }
         private double? _explicitNullValueSelectedPoster = default!;
@@ -209,16 +255,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string TiktokError { get => _explicitNullValueTiktokError; set { _explicitNullValueTiktokError = value; AdditionalData?.Remove("tiktokError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tiktokError"); else _explicitNullProperties?.Remove("tiktokError"); } }
         private string _explicitNullValueTiktokError = default!;
-#endif
-        /// <summary>Twitter media error. It can be one of the following errors: imageSize, videoType, videoDuration, videoSize</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? TwitterError { get => _explicitNullValueTwitterError; set { _explicitNullValueTwitterError = value; AdditionalData?.Remove("twitterError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("twitterError"); else _explicitNullProperties?.Remove("twitterError"); } }
-        private string? _explicitNullValueTwitterError = default!;
-#nullable restore
-#else
-        public string TwitterError { get => _explicitNullValueTwitterError; set { _explicitNullValueTwitterError = value; AdditionalData?.Remove("twitterError"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("twitterError"); else _explicitNullProperties?.Remove("twitterError"); } }
-        private string _explicitNullValueTwitterError = default!;
 #endif
         /// <summary>Media Type</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -276,11 +312,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(24)
+            return new Dictionary<string, Action<IParseNode>>(27)
             {
+                { "altText", n => { AltText = n.GetStringValue(); } },
                 { "aspectRatio", n => { AspectRatio = n.GetDoubleValue(); } },
                 { "audioChannels", n => { AudioChannels = n.GetDoubleValue(); } },
                 { "audioCodecName", n => { AudioCodecName = n.GetStringValue(); } },
+                { "communityError", n => { CommunityError = n.GetStringValue(); } },
                 { "displayAspectRatio", n => { DisplayAspectRatio = n.GetStringValue(); } },
                 { "duration", n => { Duration = n.GetDoubleValue(); } },
                 { "error", n => { Error = n.GetStringValue(); } },
@@ -293,11 +331,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "instagramError", n => { InstagramError = n.GetStringValue(); } },
                 { "invalidError", n => { InvalidError = n.GetStringValue(); } },
                 { "linkedinError", n => { LinkedinError = n.GetStringValue(); } },
+                { "pinterestError", n => { PinterestError = n.GetStringValue(); } },
+                { "rotation", n => { Rotation = n.GetStringValue(); } },
                 { "selectedPoster", n => { SelectedPoster = n.GetDoubleValue(); } },
                 { "size", n => { Size = n.GetDoubleValue(); } },
                 { "tiktokBusinessError", n => { TiktokBusinessError = n.GetStringValue(); } },
                 { "tiktokError", n => { TiktokError = n.GetStringValue(); } },
-                { "twitterError", n => { TwitterError = n.GetStringValue(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
                 { "videoCodecName", n => { VideoCodecName = n.GetStringValue(); } },
@@ -311,9 +350,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("altText", AltText);
             writer.WriteDoubleValue("aspectRatio", AspectRatio);
             writer.WriteDoubleValue("audioChannels", AudioChannels);
             writer.WriteStringValue("audioCodecName", AudioCodecName);
+            writer.WriteStringValue("communityError", CommunityError);
             writer.WriteStringValue("displayAspectRatio", DisplayAspectRatio);
             writer.WriteDoubleValue("duration", Duration);
             writer.WriteStringValue("error", Error);
@@ -326,11 +367,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("instagramError", InstagramError);
             writer.WriteStringValue("invalidError", InvalidError);
             writer.WriteStringValue("linkedinError", LinkedinError);
+            writer.WriteStringValue("pinterestError", PinterestError);
+            writer.WriteStringValue("rotation", Rotation);
             writer.WriteDoubleValue("selectedPoster", SelectedPoster);
             writer.WriteDoubleValue("size", Size);
             writer.WriteStringValue("tiktokBusinessError", TiktokBusinessError);
             writer.WriteStringValue("tiktokError", TiktokError);
-            writer.WriteStringValue("twitterError", TwitterError);
             writer.WriteStringValue("type", Type);
             writer.WriteStringValue("url", Url);
             writer.WriteStringValue("videoCodecName", VideoCodecName);

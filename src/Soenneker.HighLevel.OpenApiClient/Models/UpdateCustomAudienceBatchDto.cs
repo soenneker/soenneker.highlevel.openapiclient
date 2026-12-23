@@ -62,15 +62,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private string _explicitNullValueLocationId = default!;
 #endif
         /// <summary>Batch operation type</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? OperationType { get => _explicitNullValueOperationType; set { _explicitNullValueOperationType = value; AdditionalData?.Remove("operationType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("operationType"); else _explicitNullProperties?.Remove("operationType"); } }
-        private string? _explicitNullValueOperationType = default!;
-#nullable restore
-#else
-        public string OperationType { get => _explicitNullValueOperationType; set { _explicitNullValueOperationType = value; AdditionalData?.Remove("operationType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("operationType"); else _explicitNullProperties?.Remove("operationType"); } }
-        private string _explicitNullValueOperationType = default!;
-#endif
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomAudienceBatchDtoOperationType? OperationType { get => _explicitNullValueOperationType; set { _explicitNullValueOperationType = value; AdditionalData?.Remove("operationType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("operationType"); else _explicitNullProperties?.Remove("operationType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomAudienceBatchDtoOperationType? _explicitNullValueOperationType = default!;
         /// <summary>Smartlist IDs array</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -109,7 +102,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "csvPath", n => { CsvPath = n.GetStringValue(); } },
                 { "dynamicAudience", n => { DynamicAudience = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
-                { "operationType", n => { OperationType = n.GetStringValue(); } },
+                { "operationType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomAudienceBatchDtoOperationType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueOperationType = default; _explicitNullProperties?.Remove("operationType"); AdditionalData["operationType"] = unknown; } else { OperationType = parsed; AdditionalData.Remove("operationType"); } } },
                 { "smartlistIds", n => { SmartlistIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
@@ -123,7 +116,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("csvPath", CsvPath);
             writer.WriteStringValue("dynamicAudience", DynamicAudience);
             writer.WriteStringValue("locationId", LocationId);
-            writer.WriteStringValue("operationType", OperationType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomAudienceBatchDtoOperationType>("operationType", OperationType);
             writer.WriteCollectionOfPrimitiveValues<string>("smartlistIds", SmartlistIds);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

@@ -18,12 +18,24 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("csv") is null) { _explicitNullValueCsv = default!; _explicitNullProperties?.Remove("csv"); }
+            else if (parseNode.GetChildNode("csv") is { } nullNodeCsv && nullNodeCsv.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Csv = null;
             if (parseNode.GetChildNode("postId") is null) { _explicitNullValuePostId = default!; _explicitNullProperties?.Remove("postId"); }
             else if (parseNode.GetChildNode("postId") is { } nullNodePostId && nullNodePostId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PostId = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>CSV Data</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.DeletePostResponseSchemaCsv? Csv { get => _explicitNullValueCsv; set { _explicitNullValueCsv = value; AdditionalData?.Remove("csv"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csv"); else _explicitNullProperties?.Remove("csv"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.DeletePostResponseSchemaCsv? _explicitNullValueCsv = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.DeletePostResponseSchemaCsv Csv { get => _explicitNullValueCsv; set { _explicitNullValueCsv = value; AdditionalData?.Remove("csv"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csv"); else _explicitNullProperties?.Remove("csv"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.DeletePostResponseSchemaCsv _explicitNullValueCsv = default!;
+#endif
         /// <summary>Post Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -59,6 +71,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
+                { "csv", n => { Csv = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.DeletePostResponseSchemaCsv>(global::Soenneker.HighLevel.OpenApiClient.Models.DeletePostResponseSchemaCsv.CreateFromDiscriminatorValue); } },
                 { "postId", n => { PostId = n.GetStringValue(); } },
             };
         }
@@ -69,6 +82,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.DeletePostResponseSchemaCsv>("csv", Csv);
             writer.WriteStringValue("postId", PostId);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

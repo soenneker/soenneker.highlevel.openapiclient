@@ -21,6 +21,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("accountIds") is { } nullNodeAccountIds && nullNodeAccountIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AccountIds = null;
             if (parseNode.GetChildNode("approver") is null) { _explicitNullValueApprover = default!; _explicitNullProperties?.Remove("approver"); }
             else if (parseNode.GetChildNode("approver") is { } nullNodeApprover && nullNodeApprover.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Approver = null;
+            if (parseNode.GetChildNode("csvFileType") is null) { _explicitNullValueCsvFileType = default!; _explicitNullProperties?.Remove("csvFileType"); }
+            else if (parseNode.GetChildNode("csvFileType") is { } nullNodeCsvFileType && nullNodeCsvFileType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CsvFileType = null;
             if (parseNode.GetChildNode("fileName") is null) { _explicitNullValueFileName = default!; _explicitNullProperties?.Remove("fileName"); }
             else if (parseNode.GetChildNode("fileName") is { } nullNodeFileName && nullNodeFileName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FileName = null;
             if (parseNode.GetChildNode("filePath") is null) { _explicitNullValueFilePath = default!; _explicitNullProperties?.Remove("filePath"); }
@@ -43,7 +45,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The approver property</summary>
+        /// <summary>Approver User Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Approver { get => _explicitNullValueApprover; set { _explicitNullValueApprover = value; AdditionalData?.Remove("approver"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approver"); else _explicitNullProperties?.Remove("approver"); } }
@@ -53,6 +55,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Approver { get => _explicitNullValueApprover; set { _explicitNullValueApprover = value; AdditionalData?.Remove("approver"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("approver"); else _explicitNullProperties?.Remove("approver"); } }
         private string _explicitNullValueApprover = default!;
 #endif
+        /// <summary>CSV file type - determines the format of the CSV file being imported</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SetAccountsDtoCsvFileType? CsvFileType { get => _explicitNullValueCsvFileType; set { _explicitNullValueCsvFileType = value; AdditionalData?.Remove("csvFileType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("csvFileType"); else _explicitNullProperties?.Remove("csvFileType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SetAccountsDtoCsvFileType? _explicitNullValueCsvFileType = default!;
         /// <summary>Name of file</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -73,7 +78,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FilePath { get => _explicitNullValueFilePath; set { _explicitNullValueFilePath = value; AdditionalData?.Remove("filePath"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filePath"); else _explicitNullProperties?.Remove("filePath"); } }
         private string _explicitNullValueFilePath = default!;
 #endif
-        /// <summary>Entires Count. rowcCount must be between 1 and number of posts in CSV</summary>
+        /// <summary>Entries Count. rowsCount must be between 1 and number of posts in CSV</summary>
         public double? RowsCount { get => _explicitNullValueRowsCount; set { _explicitNullValueRowsCount = value; AdditionalData?.Remove("rowsCount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rowsCount"); else _explicitNullProperties?.Remove("rowsCount"); } }
         private double? _explicitNullValueRowsCount = default!;
         /// <summary>User ID</summary>
@@ -109,10 +114,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(6)
+            return new Dictionary<string, Action<IParseNode>>(7)
             {
                 { "accountIds", n => { AccountIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "approver", n => { Approver = n.GetStringValue(); } },
+                { "csvFileType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SetAccountsDtoCsvFileType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueCsvFileType = default; _explicitNullProperties?.Remove("csvFileType"); AdditionalData["csvFileType"] = unknown; } else { CsvFileType = parsed; AdditionalData.Remove("csvFileType"); } } },
                 { "fileName", n => { FileName = n.GetStringValue(); } },
                 { "filePath", n => { FilePath = n.GetStringValue(); } },
                 { "rowsCount", n => { RowsCount = n.GetDoubleValue(); } },
@@ -128,6 +134,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("accountIds", AccountIds);
             writer.WriteStringValue("approver", Approver);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SetAccountsDtoCsvFileType>("csvFileType", CsvFileType);
             writer.WriteStringValue("fileName", FileName);
             writer.WriteStringValue("filePath", FilePath);
             writer.WriteDoubleValue("rowsCount", RowsCount);

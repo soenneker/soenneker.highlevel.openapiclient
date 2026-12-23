@@ -23,15 +23,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The record property</summary>
+        /// <summary>The record matching the requested id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.IRecordSchema? Record { get => _explicitNullValueRecord; set { _explicitNullValueRecord = value; AdditionalData?.Remove("record"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("record"); else _explicitNullProperties?.Remove("record"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.IRecordSchema? _explicitNullValueRecord = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDtoRecord? Record { get => _explicitNullValueRecord; set { _explicitNullValueRecord = value; AdditionalData?.Remove("record"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("record"); else _explicitNullProperties?.Remove("record"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDtoRecord? _explicitNullValueRecord = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.IRecordSchema Record { get => _explicitNullValueRecord; set { _explicitNullValueRecord = value; AdditionalData?.Remove("record"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("record"); else _explicitNullProperties?.Remove("record"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.IRecordSchema _explicitNullValueRecord = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDtoRecord Record { get => _explicitNullValueRecord; set { _explicitNullValueRecord = value; AdditionalData?.Remove("record"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("record"); else _explicitNullProperties?.Remove("record"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDtoRecord _explicitNullValueRecord = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDto"/> and sets the default values.
@@ -58,7 +58,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "record", n => { Record = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.IRecordSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.IRecordSchema.CreateFromDiscriminatorValue); } },
+                { "record", n => { Record = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDtoRecord>(global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDtoRecord.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.IRecordSchema>("record", Record);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDtoRecord>("record", Record);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

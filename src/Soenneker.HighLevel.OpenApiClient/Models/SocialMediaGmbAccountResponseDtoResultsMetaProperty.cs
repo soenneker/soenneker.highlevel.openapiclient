@@ -7,10 +7,11 @@ using System.IO;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>
+    /// The Google location and account names submitted in the Attach Account request body, plus the store code, verification flag and address that were on the chosen location — set once at attach time and not refreshed afterwards.
+    /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public partial class SocialMediaGmbAccountResponseDtoResultsMetaProperty : IAdditionalDataHolder, IParsable
-    #pragma warning restore CS1591
     , global::Soenneker.OpenApi.Generated.IOpenApiExplicitNulls {
         // Track explicitly assigned nulls separately from absent properties.
         private global::System.Collections.Generic.HashSet<string> _explicitNullProperties = null!;

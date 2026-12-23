@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.AgencyPlans;
+using Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.AllowAttachRebilling;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.BulkDisableSaas;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.BulkEnableSaas;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.EnableSaas;
@@ -29,6 +30,11 @@ namespace Soenneker.HighLevel.OpenApiClient.SaasApi.Saas
         public global::Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.AgencyPlans.AgencyPlansRequestBuilder AgencyPlans
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.AgencyPlans.AgencyPlansRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The allowAttachRebilling property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.AllowAttachRebilling.AllowAttachRebillingRequestBuilder AllowAttachRebilling
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.AllowAttachRebilling.AllowAttachRebillingRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The bulkDisableSaas property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.SaasApi.Saas.BulkDisableSaas.BulkDisableSaasRequestBuilder BulkDisableSaas

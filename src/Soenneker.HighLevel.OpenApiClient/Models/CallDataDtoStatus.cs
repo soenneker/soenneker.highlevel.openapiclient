@@ -11,6 +11,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Pending,
         #pragma warning restore CS1591
+        [EnumMember(Value = "initiated")]
+        #pragma warning disable CS1591
+        Initiated,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ringing")]
+        #pragma warning disable CS1591
+        Ringing,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "in-progress")]
+        #pragma warning disable CS1591
+        InProgress,
+        #pragma warning restore CS1591
         [EnumMember(Value = "completed")]
         #pragma warning disable CS1591
         Completed,

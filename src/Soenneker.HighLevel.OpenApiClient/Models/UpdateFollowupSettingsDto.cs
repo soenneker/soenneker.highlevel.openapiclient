@@ -23,7 +23,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("followupSettings") is { } nullNodeFollowupSettings && nullNodeFollowupSettings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FollowupSettings = null;
         }
 
-        /// <summary>The actionIds property</summary>
+        /// <summary>Array of action IDs to update followup settings for</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? ActionIds { get => _explicitNullValueActionIds; set { _explicitNullValueActionIds = value; AdditionalData?.Remove("actionIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("actionIds"); else _explicitNullProperties?.Remove("actionIds"); } }
@@ -35,15 +35,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The followupSettings property</summary>
+        /// <summary>Followup settings configuration to apply to the specified actions</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.FollowupSettings? FollowupSettings { get => _explicitNullValueFollowupSettings; set { _explicitNullValueFollowupSettings = value; AdditionalData?.Remove("followupSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followupSettings"); else _explicitNullProperties?.Remove("followupSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.FollowupSettings? _explicitNullValueFollowupSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDtoFollowupSettings? FollowupSettings { get => _explicitNullValueFollowupSettings; set { _explicitNullValueFollowupSettings = value; AdditionalData?.Remove("followupSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followupSettings"); else _explicitNullProperties?.Remove("followupSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDtoFollowupSettings? _explicitNullValueFollowupSettings = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.FollowupSettings FollowupSettings { get => _explicitNullValueFollowupSettings; set { _explicitNullValueFollowupSettings = value; AdditionalData?.Remove("followupSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followupSettings"); else _explicitNullProperties?.Remove("followupSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.FollowupSettings _explicitNullValueFollowupSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDtoFollowupSettings FollowupSettings { get => _explicitNullValueFollowupSettings; set { _explicitNullValueFollowupSettings = value; AdditionalData?.Remove("followupSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followupSettings"); else _explicitNullProperties?.Remove("followupSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDtoFollowupSettings _explicitNullValueFollowupSettings = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDto"/> and sets the default values.
@@ -71,7 +71,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "actionIds", n => { ActionIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "followupSettings", n => { FollowupSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FollowupSettings>(global::Soenneker.HighLevel.OpenApiClient.Models.FollowupSettings.CreateFromDiscriminatorValue); } },
+                { "followupSettings", n => { FollowupSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDtoFollowupSettings>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDtoFollowupSettings.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -82,7 +82,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("actionIds", ActionIds);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FollowupSettings>("followupSettings", FollowupSettings);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateFollowupSettingsDtoFollowupSettings>("followupSettings", FollowupSettings);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

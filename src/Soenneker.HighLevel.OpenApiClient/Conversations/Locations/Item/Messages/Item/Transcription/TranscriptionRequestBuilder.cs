@@ -28,7 +28,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Message
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public TranscriptionRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/locations/{locationId}/messages/{messageId}/transcription", pathParameters)
+        public TranscriptionRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/locations/{locationId}/messages/{messageId}/transcription{?index*}", pathParameters)
         {
         }
         /// <summary>
@@ -36,24 +36,24 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Message
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public TranscriptionRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/locations/{locationId}/messages/{messageId}/transcription", rawUrl)
+        public TranscriptionRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/locations/{locationId}/messages/{messageId}/transcription{?index*}", rawUrl)
         {
         }
         /// <summary>
         /// Get the recording transcription for a message by passing the message id
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto"/></returns>
+        /// <returns>A List&lt;global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto?> GetAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<List<global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto>?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Messages.Item.Transcription.TranscriptionRequestBuilder.TranscriptionRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto> GetAsync(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<List<global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto>> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Messages.Item.Transcription.TranscriptionRequestBuilder.TranscriptionRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToGetRequestInformation(requestConfiguration);
@@ -64,7 +64,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Message
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
-            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
+            var collectionResult = await RequestAdapter.SendCollectionAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetMessageTranscriptionResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
+            return collectionResult?.AsList();
         }
         /// <summary>
         /// Get the recording transcription for a message by passing the message id
@@ -73,11 +74,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Message
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
+        public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Messages.Item.Transcription.TranscriptionRequestBuilder.TranscriptionRequestBuilderGetQueryParameters>>? requestConfiguration = default)
         {
 #nullable restore
 #else
-        public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default)
+        public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Messages.Item.Transcription.TranscriptionRequestBuilder.TranscriptionRequestBuilderGetQueryParameters>> requestConfiguration = default)
         {
 #endif
             var requestInfo = new RequestInformation(Method.GET, UrlTemplate, PathParameters);
@@ -93,6 +94,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Message
         public global::Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Messages.Item.Transcription.TranscriptionRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Conversations.Locations.Item.Messages.Item.Transcription.TranscriptionRequestBuilder(rawUrl, RequestAdapter);
+        }
+        /// <summary>
+        /// Get the recording transcription for a message by passing the message id
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+        public partial class TranscriptionRequestBuilderGetQueryParameters 
+        {
+            /// <summary>Zero-based position of the recording associated with the message. Defaults to the first recording.</summary>
+            [QueryParameter("index")]
+            public int? Index { get; set; }
         }
     }
 }

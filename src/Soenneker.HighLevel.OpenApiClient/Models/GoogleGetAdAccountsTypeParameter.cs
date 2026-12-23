@@ -16,5 +16,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         AdManager,
         #pragma warning restore CS1591
+        [EnumMember(Value = "EMAIL")]
+        #pragma warning disable CS1591
+        Email,
+        #pragma warning restore CS1591
     }
 }

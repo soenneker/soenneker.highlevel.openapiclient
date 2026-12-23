@@ -37,6 +37,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("budget") is { } nullNodeBudget && nullNodeBudget.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Budget = null;
             if (parseNode.GetChildNode("campaignGoal") is null) { _explicitNullValueCampaignGoal = default!; _explicitNullProperties?.Remove("campaignGoal"); }
             else if (parseNode.GetChildNode("campaignGoal") is { } nullNodeCampaignGoal && nullNodeCampaignGoal.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CampaignGoal = null;
+            if (parseNode.GetChildNode("customValueMappings") is null) { _explicitNullValueCustomValueMappings = default!; _explicitNullProperties?.Remove("customValueMappings"); }
+            else if (parseNode.GetChildNode("customValueMappings") is { } nullNodeCustomValueMappings && nullNodeCustomValueMappings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomValueMappings = null;
             if (parseNode.GetChildNode("goalType") is null) { _explicitNullValueGoalType = default!; _explicitNullProperties?.Remove("goalType"); }
             else if (parseNode.GetChildNode("goalType") is { } nullNodeGoalType && nullNodeGoalType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GoalType = null;
             if (parseNode.GetChildNode("googleAdAccountId") is null) { _explicitNullValueGoogleAdAccountId = default!; _explicitNullProperties?.Remove("googleAdAccountId"); }
@@ -98,7 +100,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Channel sub type</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.DemandGenAdvertisingChannelSubType? AdvertisingChannelSubType { get => _explicitNullValueAdvertisingChannelSubType; set { _explicitNullValueAdvertisingChannelSubType = value; AdditionalData?.Remove("advertisingChannelSubType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("advertisingChannelSubType"); else _explicitNullProperties?.Remove("advertisingChannelSubType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.DemandGenAdvertisingChannelSubType? _explicitNullValueAdvertisingChannelSubType = default!;
-        /// <summary>Advertising channel</summary>
+        /// <summary>Advertising channel. Only `SEARCH` and `DEMAND_GEN` campaigns can be built and published by this product; the other Google channels are readable on existing campaigns but cannot be created here.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoAdvertisingChannelType? AdvertisingChannelType { get => _explicitNullValueAdvertisingChannelType; set { _explicitNullValueAdvertisingChannelType = value; AdditionalData?.Remove("advertisingChannelType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("advertisingChannelType"); else _explicitNullProperties?.Remove("advertisingChannelType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoAdvertisingChannelType? _explicitNullValueAdvertisingChannelType = default!;
         /// <summary>Campaign assets</summary>
@@ -150,6 +152,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCampaignGoal CampaignGoal { get => _explicitNullValueCampaignGoal; set { _explicitNullValueCampaignGoal = value; AdditionalData?.Remove("campaignGoal"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("campaignGoal"); else _explicitNullProperties?.Remove("campaignGoal"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCampaignGoal _explicitNullValueCampaignGoal = default!;
+#endif
+        /// <summary>User-provided overrides for custom_values merge tags used in ad copy</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCustomValueMappings? CustomValueMappings { get => _explicitNullValueCustomValueMappings; set { _explicitNullValueCustomValueMappings = value; AdditionalData?.Remove("customValueMappings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValueMappings"); else _explicitNullProperties?.Remove("customValueMappings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCustomValueMappings? _explicitNullValueCustomValueMappings = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCustomValueMappings CustomValueMappings { get => _explicitNullValueCustomValueMappings; set { _explicitNullValueCustomValueMappings = value; AdditionalData?.Remove("customValueMappings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValueMappings"); else _explicitNullProperties?.Remove("customValueMappings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCustomValueMappings _explicitNullValueCustomValueMappings = default!;
 #endif
         /// <summary>Goal type</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoGoalType? GoalType { get => _explicitNullValueGoalType; set { _explicitNullValueGoalType = value; AdditionalData?.Remove("goalType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("goalType"); else _explicitNullProperties?.Remove("goalType"); } }
@@ -259,7 +271,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(22)
+            return new Dictionary<string, Action<IParseNode>>(23)
             {
                 { "adGroups", n => { AdGroups = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAdGroupDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAdGroupDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "adSchedule", n => { AdSchedule = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAdScheduleDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAdScheduleDto.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -271,6 +283,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "biddingStrategy", n => { BiddingStrategy = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoBiddingStrategy>(global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoBiddingStrategy.CreateFromDiscriminatorValue); } },
                 { "budget", n => { Budget = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoBudget>(global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoBudget.CreateFromDiscriminatorValue); } },
                 { "campaignGoal", n => { CampaignGoal = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCampaignGoal>(global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCampaignGoal.CreateFromDiscriminatorValue); } },
+                { "customValueMappings", n => { CustomValueMappings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCustomValueMappings>(global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCustomValueMappings.CreateFromDiscriminatorValue); } },
                 { "goalType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoGoalType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueGoalType = default; _explicitNullProperties?.Remove("goalType"); AdditionalData["goalType"] = unknown; } else { GoalType = parsed; AdditionalData.Remove("goalType"); } } },
                 { "googleAdAccountId", n => { GoogleAdAccountId = n.GetStringValue(); } },
                 { "googleCampaignId", n => { GoogleCampaignId = n.GetStringValue(); } },
@@ -302,6 +315,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoBiddingStrategy>("biddingStrategy", BiddingStrategy);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoBudget>("budget", Budget);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCampaignGoal>("campaignGoal", CampaignGoal);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoCustomValueMappings>("customValueMappings", CustomValueMappings);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CampaignDtoGoalType>("goalType", GoalType);
             writer.WriteStringValue("googleAdAccountId", GoogleAdAccountId);
             writer.WriteStringValue("googleCampaignId", GoogleCampaignId);

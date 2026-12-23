@@ -29,16 +29,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The closeHour property</summary>
+        /// <summary>Closing hour (0-23)</summary>
         public double? CloseHour { get => _explicitNullValueCloseHour; set { _explicitNullValueCloseHour = value; AdditionalData?.Remove("closeHour"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("closeHour"); else _explicitNullProperties?.Remove("closeHour"); } }
         private double? _explicitNullValueCloseHour = default!;
-        /// <summary>The closeMinute property</summary>
+        /// <summary>Closing minute (0-59)</summary>
         public double? CloseMinute { get => _explicitNullValueCloseMinute; set { _explicitNullValueCloseMinute = value; AdditionalData?.Remove("closeMinute"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("closeMinute"); else _explicitNullProperties?.Remove("closeMinute"); } }
         private double? _explicitNullValueCloseMinute = default!;
-        /// <summary>The openHour property</summary>
+        /// <summary>Opening hour (0-23)</summary>
         public double? OpenHour { get => _explicitNullValueOpenHour; set { _explicitNullValueOpenHour = value; AdditionalData?.Remove("openHour"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("openHour"); else _explicitNullProperties?.Remove("openHour"); } }
         private double? _explicitNullValueOpenHour = default!;
-        /// <summary>The openMinute property</summary>
+        /// <summary>Opening minute (0-59)</summary>
         public double? OpenMinute { get => _explicitNullValueOpenMinute; set { _explicitNullValueOpenMinute = value; AdditionalData?.Remove("openMinute"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("openMinute"); else _explicitNullProperties?.Remove("openMinute"); } }
         private double? _explicitNullValueOpenMinute = default!;
         /// <summary>

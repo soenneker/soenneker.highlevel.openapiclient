@@ -23,15 +23,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The calendar property</summary>
+        /// <summary>Calendar details</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDto? Calendar { get => _explicitNullValueCalendar; set { _explicitNullValueCalendar = value; AdditionalData?.Remove("calendar"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendar"); else _explicitNullProperties?.Remove("calendar"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDto? _explicitNullValueCalendar = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDtoCalendar? Calendar { get => _explicitNullValueCalendar; set { _explicitNullValueCalendar = value; AdditionalData?.Remove("calendar"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendar"); else _explicitNullProperties?.Remove("calendar"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDtoCalendar? _explicitNullValueCalendar = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDto Calendar { get => _explicitNullValueCalendar; set { _explicitNullValueCalendar = value; AdditionalData?.Remove("calendar"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendar"); else _explicitNullProperties?.Remove("calendar"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDto _explicitNullValueCalendar = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDtoCalendar Calendar { get => _explicitNullValueCalendar; set { _explicitNullValueCalendar = value; AdditionalData?.Remove("calendar"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("calendar"); else _explicitNullProperties?.Remove("calendar"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDtoCalendar _explicitNullValueCalendar = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDto"/> and sets the default values.
@@ -58,7 +58,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "calendar", n => { Calendar = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDto>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDto.CreateFromDiscriminatorValue); } },
+                { "calendar", n => { Calendar = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDtoCalendar>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDtoCalendar.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDto>("calendar", Calendar);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarByIdSuccessfulResponseDtoCalendar>("calendar", Calendar);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

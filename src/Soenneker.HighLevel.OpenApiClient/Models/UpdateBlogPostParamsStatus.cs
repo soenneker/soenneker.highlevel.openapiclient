@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Publication status of the blog post</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum UpdateBlogPostParamsStatus
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "DRAFT")]
         #pragma warning disable CS1591
@@ -23,6 +22,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "ARCHIVED")]
         #pragma warning disable CS1591
         Archived,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "DELETED")]
+        #pragma warning disable CS1591
+        Deleted,
         #pragma warning restore CS1591
     }
 }

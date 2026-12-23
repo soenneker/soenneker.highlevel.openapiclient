@@ -39,7 +39,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EmailMessageId { get => _explicitNullValueEmailMessageId; set { _explicitNullValueEmailMessageId = value; AdditionalData?.Remove("emailMessageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailMessageId"); else _explicitNullProperties?.Remove("emailMessageId"); } }
         private string _explicitNullValueEmailMessageId = default!;
 #endif
-        /// <summary>Error object from the conversation provider</summary>
+        /// <summary>Error details from the conversation provider. Required when `status` is `failed`. The object may include `code`, `type` and `message`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoError? Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
@@ -49,19 +49,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoError Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoError _explicitNullValueError = default!;
 #endif
-        /// <summary>Email delivery status for additional email recipients.</summary>
+        /// <summary>Email delivery status for additional email recipients. Applied only together with an `emailMessageId` that belongs to this message; otherwise ignored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<string>? Recipients { get => _explicitNullValueRecipients; set { _explicitNullValueRecipients = value; AdditionalData?.Remove("recipients"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipients"); else _explicitNullProperties?.Remove("recipients"); } }
-        private List<string>? _explicitNullValueRecipients = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageRecipientStatusDto>? Recipients { get => _explicitNullValueRecipients; set { _explicitNullValueRecipients = value; AdditionalData?.Remove("recipients"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipients"); else _explicitNullProperties?.Remove("recipients"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageRecipientStatusDto>? _explicitNullValueRecipients = default!;
 #nullable restore
 #else
-        public List<string> Recipients { get => _explicitNullValueRecipients; set { _explicitNullValueRecipients = value; AdditionalData?.Remove("recipients"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipients"); else _explicitNullProperties?.Remove("recipients"); } }
-        private List<string> _explicitNullValueRecipients = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageRecipientStatusDto> Recipients { get => _explicitNullValueRecipients; set { _explicitNullValueRecipients = value; AdditionalData?.Remove("recipients"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("recipients"); else _explicitNullProperties?.Remove("recipients"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageRecipientStatusDto> _explicitNullValueRecipients = default!;
 #endif
-        /// <summary>Message status</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoStatus? _explicitNullValueStatus = default!;
+        /// <summary>Message or call status. Examples include `delivered`, `failed`, `pending`, `read`.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private string? _explicitNullValueStatus = default!;
+#nullable restore
+#else
+        public string Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private string _explicitNullValueStatus = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDto"/> and sets the default values.
         /// </summary>
@@ -89,8 +96,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             {
                 { "emailMessageId", n => { EmailMessageId = n.GetStringValue(); } },
                 { "error", n => { Error = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoError>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoError.CreateFromDiscriminatorValue); } },
-                { "recipients", n => { Recipients = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
+                { "recipients", n => { Recipients = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageRecipientStatusDto>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageRecipientStatusDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "status", n => { Status = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -102,8 +109,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("emailMessageId", EmailMessageId);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoError>("error", Error);
-            writer.WriteCollectionOfPrimitiveValues<string>("recipients", Recipients);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageStatusDtoStatus>("status", Status);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateMessageRecipientStatusDto>("recipients", Recipients);
+            writer.WriteStringValue("status", Status);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.CustomFields.Folder.Item
         {
         }
         /// <summary>
-        /// &lt;div&gt;    &lt;p&gt; Create Custom Field Folder &lt;/p&gt;     &lt;div&gt;      &lt;span style= &quot;display: inline-block;                  width: 25px; height: 25px;                  background-color: yellow;                  color: black;                  font-weight: bold;                  font-size: 24px;                  text-align: center;                  line-height: 22px;                  border: 2px solid black;                  border-radius: 10%;                  margin-right: 10px;&quot;&gt;                  !        &lt;/span&gt;        &lt;span&gt;          &lt;strong&gt;          Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future.          &lt;/strong&gt;        &lt;/span&gt;    &lt;/div&gt;  &lt;/div&gt;
+        /// &lt;div&gt;&lt;p&gt; Create Custom Field Folder &lt;/p&gt;  &lt;/div&gt;  :::info Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future. :::
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CustomFolderDeleteResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.HighLevel.OpenApiClient.CustomFields.Folder.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFolderDeleteResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CustomFolderDeleteResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// &lt;div&gt;    &lt;p&gt; Create Custom Field Folder &lt;/p&gt;     &lt;div&gt;      &lt;span style= &quot;display: inline-block;                  width: 25px; height: 25px;                  background-color: yellow;                  color: black;                  font-weight: bold;                  font-size: 24px;                  text-align: center;                  line-height: 22px;                  border: 2px solid black;                  border-radius: 10%;                  margin-right: 10px;&quot;&gt;                  !        &lt;/span&gt;        &lt;span&gt;          &lt;strong&gt;          Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future.          &lt;/strong&gt;        &lt;/span&gt;    &lt;/div&gt;  &lt;/div&gt;
+        /// &lt;div&gt; &lt;p&gt; Create Custom Field Folder &lt;/p&gt;  &lt;/div&gt;  :::info Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future. :::
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ICustomFieldFolder"/></returns>
         /// <param name="body">The request body</param>
@@ -90,7 +90,7 @@ namespace Soenneker.HighLevel.OpenApiClient.CustomFields.Folder.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ICustomFieldFolder>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ICustomFieldFolder.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// &lt;div&gt;    &lt;p&gt; Create Custom Field Folder &lt;/p&gt;     &lt;div&gt;      &lt;span style= &quot;display: inline-block;                  width: 25px; height: 25px;                  background-color: yellow;                  color: black;                  font-weight: bold;                  font-size: 24px;                  text-align: center;                  line-height: 22px;                  border: 2px solid black;                  border-radius: 10%;                  margin-right: 10px;&quot;&gt;                  !        &lt;/span&gt;        &lt;span&gt;          &lt;strong&gt;          Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future.          &lt;/strong&gt;        &lt;/span&gt;    &lt;/div&gt;  &lt;/div&gt;
+        /// &lt;div&gt;&lt;p&gt; Create Custom Field Folder &lt;/p&gt;  &lt;/div&gt;  :::info Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future. :::
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -109,7 +109,7 @@ namespace Soenneker.HighLevel.OpenApiClient.CustomFields.Folder.Item
             return requestInfo;
         }
         /// <summary>
-        /// &lt;div&gt;    &lt;p&gt; Create Custom Field Folder &lt;/p&gt;     &lt;div&gt;      &lt;span style= &quot;display: inline-block;                  width: 25px; height: 25px;                  background-color: yellow;                  color: black;                  font-weight: bold;                  font-size: 24px;                  text-align: center;                  line-height: 22px;                  border: 2px solid black;                  border-radius: 10%;                  margin-right: 10px;&quot;&gt;                  !        &lt;/span&gt;        &lt;span&gt;          &lt;strong&gt;          Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future.          &lt;/strong&gt;        &lt;/span&gt;    &lt;/div&gt;  &lt;/div&gt;
+        /// &lt;div&gt; &lt;p&gt; Create Custom Field Folder &lt;/p&gt;  &lt;/div&gt;  :::info Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future. :::
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -140,7 +140,7 @@ namespace Soenneker.HighLevel.OpenApiClient.CustomFields.Folder.Item
             return new global::Soenneker.HighLevel.OpenApiClient.CustomFields.Folder.Item.FolderItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// &lt;div&gt;    &lt;p&gt; Create Custom Field Folder &lt;/p&gt;     &lt;div&gt;      &lt;span style= &quot;display: inline-block;                  width: 25px; height: 25px;                  background-color: yellow;                  color: black;                  font-weight: bold;                  font-size: 24px;                  text-align: center;                  line-height: 22px;                  border: 2px solid black;                  border-radius: 10%;                  margin-right: 10px;&quot;&gt;                  !        &lt;/span&gt;        &lt;span&gt;          &lt;strong&gt;          Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future.          &lt;/strong&gt;        &lt;/span&gt;    &lt;/div&gt;  &lt;/div&gt;
+        /// &lt;div&gt;&lt;p&gt; Create Custom Field Folder &lt;/p&gt;  &lt;/div&gt;  :::info Only supports Custom Objects and Company (Business) today. Will be extended to other Standard Objects in the future. :::
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FolderItemRequestBuilderDeleteQueryParameters 

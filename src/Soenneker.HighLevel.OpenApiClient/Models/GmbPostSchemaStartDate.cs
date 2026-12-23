@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Start Date
+    /// Start date and time for EVENT or OFFER posts.**Required:** When `gmbEventType` is `EVENT` or `OFFER`.**Structure:**- `startDate`: { year, month, day }- `startTime`: { hours, minutes, seconds }
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GmbPostSchemaStartDate : IAdditionalDataHolder, IParsable

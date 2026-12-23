@@ -21,6 +21,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("acceptedFormat") is { } nullNodeAcceptedFormat && nullNodeAcceptedFormat.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AcceptedFormat = null;
             if (parseNode.GetChildNode("dataType") is null) { _explicitNullValueDataType = default!; _explicitNullProperties?.Remove("dataType"); }
             else if (parseNode.GetChildNode("dataType") is { } nullNodeDataType && nullNodeDataType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DataType = null;
+            if (parseNode.GetChildNode("dateTimeValidation") is null) { _explicitNullValueDateTimeValidation = default!; _explicitNullProperties?.Remove("dateTimeValidation"); }
+            else if (parseNode.GetChildNode("dateTimeValidation") is { } nullNodeDateTimeValidation && nullNodeDateTimeValidation.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateTimeValidation = null;
             if (parseNode.GetChildNode("isMultipleFile") is null) { _explicitNullValueIsMultipleFile = default!; _explicitNullProperties?.Remove("isMultipleFile"); }
             else if (parseNode.GetChildNode("isMultipleFile") is { } nullNodeIsMultipleFile && nullNodeIsMultipleFile.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsMultipleFile = null;
             if (parseNode.GetChildNode("maxNumberOfFiles") is null) { _explicitNullValueMaxNumberOfFiles = default!; _explicitNullProperties?.Remove("maxNumberOfFiles"); }
@@ -29,12 +31,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("model") is { } nullNodeModel && nullNodeModel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Model = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
+            if (parseNode.GetChildNode("optionDisplayType") is null) { _explicitNullValueOptionDisplayType = default!; _explicitNullProperties?.Remove("optionDisplayType"); }
+            else if (parseNode.GetChildNode("optionDisplayType") is { } nullNodeOptionDisplayType && nullNodeOptionDisplayType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OptionDisplayType = null;
             if (parseNode.GetChildNode("placeholder") is null) { _explicitNullValuePlaceholder = default!; _explicitNullProperties?.Remove("placeholder"); }
             else if (parseNode.GetChildNode("placeholder") is { } nullNodePlaceholder && nullNodePlaceholder.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Placeholder = null;
             if (parseNode.GetChildNode("position") is null) { _explicitNullValuePosition = default!; _explicitNullProperties?.Remove("position"); }
             else if (parseNode.GetChildNode("position") is { } nullNodePosition && nullNodePosition.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Position = null;
             if (parseNode.GetChildNode("textBoxListOptions") is null) { _explicitNullValueTextBoxListOptions = default!; _explicitNullProperties?.Remove("textBoxListOptions"); }
             else if (parseNode.GetChildNode("textBoxListOptions") is { } nullNodeTextBoxListOptions && nullNodeTextBoxListOptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TextBoxListOptions = null;
+            if (parseNode.GetChildNode("urlValidation") is null) { _explicitNullValueUrlValidation = default!; _explicitNullProperties?.Remove("urlValidation"); }
+            else if (parseNode.GetChildNode("urlValidation") is { } nullNodeUrlValidation && nullNodeUrlValidation.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UrlValidation = null;
+            if (parseNode.GetChildNode("userFieldConfig") is null) { _explicitNullValueUserFieldConfig = default!; _explicitNullProperties?.Remove("userFieldConfig"); }
+            else if (parseNode.GetChildNode("userFieldConfig") is { } nullNodeUserFieldConfig && nullNodeUserFieldConfig.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UserFieldConfig = null;
         }
 
         /// <summary>The acceptedFormat property</summary>
@@ -49,15 +57,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The dataType property</summary>
+        /// <summary>Data type of the custom field.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType? DataType { get => _explicitNullValueDataType; set { _explicitNullValueDataType = value; AdditionalData?.Remove("dataType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dataType"); else _explicitNullProperties?.Remove("dataType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType? _explicitNullValueDataType = default!;
+        /// <summary>Date/time validation. Required for TIME and DATE_TIME; optional for DATE when using validation rules.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? DataType { get => _explicitNullValueDataType; set { _explicitNullValueDataType = value; AdditionalData?.Remove("dataType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dataType"); else _explicitNullProperties?.Remove("dataType"); } }
-        private string? _explicitNullValueDataType = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDateTimeValidation? DateTimeValidation { get => _explicitNullValueDateTimeValidation; set { _explicitNullValueDateTimeValidation = value; AdditionalData?.Remove("dateTimeValidation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateTimeValidation"); else _explicitNullProperties?.Remove("dateTimeValidation"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDateTimeValidation? _explicitNullValueDateTimeValidation = default!;
 #nullable restore
 #else
-        public string DataType { get => _explicitNullValueDataType; set { _explicitNullValueDataType = value; AdditionalData?.Remove("dataType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dataType"); else _explicitNullProperties?.Remove("dataType"); } }
-        private string _explicitNullValueDataType = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDateTimeValidation DateTimeValidation { get => _explicitNullValueDateTimeValidation; set { _explicitNullValueDateTimeValidation = value; AdditionalData?.Remove("dateTimeValidation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateTimeValidation"); else _explicitNullProperties?.Remove("dateTimeValidation"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDateTimeValidation _explicitNullValueDateTimeValidation = default!;
 #endif
         /// <summary>The isMultipleFile property</summary>
         public bool? IsMultipleFile { get => _explicitNullValueIsMultipleFile; set { _explicitNullValueIsMultipleFile = value; AdditionalData?.Remove("isMultipleFile"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isMultipleFile"); else _explicitNullProperties?.Remove("isMultipleFile"); } }
@@ -78,6 +89,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
+        /// <summary>Option rendering mode for RADIO / CHECKBOX. One of TEXT_ONLY, TEXT_WITH_ICON, TEXT_WITH_IMAGE. Defaults to TEXT_ONLY.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoOptionDisplayType? OptionDisplayType { get => _explicitNullValueOptionDisplayType; set { _explicitNullValueOptionDisplayType = value; AdditionalData?.Remove("optionDisplayType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("optionDisplayType"); else _explicitNullProperties?.Remove("optionDisplayType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoOptionDisplayType? _explicitNullValueOptionDisplayType = default!;
         /// <summary>The placeholder property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -100,6 +114,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoTextBoxListOptionsItem> TextBoxListOptions { get => _explicitNullValueTextBoxListOptions; set { _explicitNullValueTextBoxListOptions = value; AdditionalData?.Remove("textBoxListOptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("textBoxListOptions"); else _explicitNullProperties?.Remove("textBoxListOptions"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoTextBoxListOptionsItem> _explicitNullValueTextBoxListOptions = default!;
+#endif
+        /// <summary>URL validation rules. Required when dataType is URL.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation? UrlValidation { get => _explicitNullValueUrlValidation; set { _explicitNullValueUrlValidation = value; AdditionalData?.Remove("urlValidation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("urlValidation"); else _explicitNullProperties?.Remove("urlValidation"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation? _explicitNullValueUrlValidation = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation UrlValidation { get => _explicitNullValueUrlValidation; set { _explicitNullValueUrlValidation = value; AdditionalData?.Remove("urlValidation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("urlValidation"); else _explicitNullProperties?.Remove("urlValidation"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation _explicitNullValueUrlValidation = default!;
+#endif
+        /// <summary>User field options. Required when dataType is USER. multiSelect cannot be changed after create.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUserFieldConfig? UserFieldConfig { get => _explicitNullValueUserFieldConfig; set { _explicitNullValueUserFieldConfig = value; AdditionalData?.Remove("userFieldConfig"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("userFieldConfig"); else _explicitNullProperties?.Remove("userFieldConfig"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUserFieldConfig? _explicitNullValueUserFieldConfig = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUserFieldConfig UserFieldConfig { get => _explicitNullValueUserFieldConfig; set { _explicitNullValueUserFieldConfig = value; AdditionalData?.Remove("userFieldConfig"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("userFieldConfig"); else _explicitNullProperties?.Remove("userFieldConfig"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUserFieldConfig _explicitNullValueUserFieldConfig = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDto"/> and sets the default values.
@@ -125,17 +159,21 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(9)
+            return new Dictionary<string, Action<IParseNode>>(13)
             {
                 { "acceptedFormat", n => { AcceptedFormat = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "dataType", n => { DataType = n.GetStringValue(); } },
+                { "dataType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDataType = default; _explicitNullProperties?.Remove("dataType"); AdditionalData["dataType"] = unknown; } else { DataType = parsed; AdditionalData.Remove("dataType"); } } },
+                { "dateTimeValidation", n => { DateTimeValidation = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDateTimeValidation>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDateTimeValidation.CreateFromDiscriminatorValue); } },
                 { "isMultipleFile", n => { IsMultipleFile = n.GetBoolValue(); } },
                 { "maxNumberOfFiles", n => { MaxNumberOfFiles = n.GetDoubleValue(); } },
                 { "model", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoModel>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueModel = default; _explicitNullProperties?.Remove("model"); AdditionalData["model"] = unknown; } else { Model = parsed; AdditionalData.Remove("model"); } } },
                 { "name", n => { Name = n.GetStringValue(); } },
+                { "optionDisplayType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoOptionDisplayType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueOptionDisplayType = default; _explicitNullProperties?.Remove("optionDisplayType"); AdditionalData["optionDisplayType"] = unknown; } else { OptionDisplayType = parsed; AdditionalData.Remove("optionDisplayType"); } } },
                 { "placeholder", n => { Placeholder = n.GetStringValue(); } },
                 { "position", n => { Position = n.GetDoubleValue(); } },
                 { "textBoxListOptions", n => { TextBoxListOptions = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoTextBoxListOptionsItem>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoTextBoxListOptionsItem.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "urlValidation", n => { UrlValidation = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation.CreateFromDiscriminatorValue); } },
+                { "userFieldConfig", n => { UserFieldConfig = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUserFieldConfig>(global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUserFieldConfig.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -146,14 +184,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("acceptedFormat", AcceptedFormat);
-            writer.WriteStringValue("dataType", DataType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType>("dataType", DataType);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDateTimeValidation>("dateTimeValidation", DateTimeValidation);
             writer.WriteBoolValue("isMultipleFile", IsMultipleFile);
             writer.WriteDoubleValue("maxNumberOfFiles", MaxNumberOfFiles);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoModel>("model", Model);
             writer.WriteStringValue("name", Name);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoOptionDisplayType>("optionDisplayType", OptionDisplayType);
             writer.WriteStringValue("placeholder", Placeholder);
             writer.WriteDoubleValue("position", Position);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoTextBoxListOptionsItem>("textBoxListOptions", TextBoxListOptions);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation>("urlValidation", UrlValidation);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUserFieldConfig>("userFieldConfig", UserFieldConfig);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

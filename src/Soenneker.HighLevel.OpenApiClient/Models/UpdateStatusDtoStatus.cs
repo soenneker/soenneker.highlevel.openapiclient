@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>New status for the opportunity</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum UpdateStatusDtoStatus
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "open")]
         #pragma warning disable CS1591
@@ -23,10 +22,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "abandoned")]
         #pragma warning disable CS1591
         Abandoned,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "all")]
-        #pragma warning disable CS1591
-        All,
         #pragma warning restore CS1591
     }
 }

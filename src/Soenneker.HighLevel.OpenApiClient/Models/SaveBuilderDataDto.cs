@@ -33,6 +33,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("templateId") is { } nullNodeTemplateId && nullNodeTemplateId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TemplateId = null;
             if (parseNode.GetChildNode("updatedBy") is null) { _explicitNullValueUpdatedBy = default!; _explicitNullProperties?.Remove("updatedBy"); }
             else if (parseNode.GetChildNode("updatedBy") is { } nullNodeUpdatedBy && nullNodeUpdatedBy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedBy = null;
+            if (parseNode.GetChildNode("usedEmailAI") is null) { _explicitNullValueUsedEmailAI = default!; _explicitNullProperties?.Remove("usedEmailAI"); }
+            else if (parseNode.GetChildNode("usedEmailAI") is { } nullNodeUsedEmailAI && nullNodeUsedEmailAI.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UsedEmailAI = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -103,6 +105,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string UpdatedBy { get => _explicitNullValueUpdatedBy; set { _explicitNullValueUpdatedBy = value; AdditionalData?.Remove("updatedBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedBy"); else _explicitNullProperties?.Remove("updatedBy"); } }
         private string _explicitNullValueUpdatedBy = default!;
 #endif
+        /// <summary>Whether Email AI was used</summary>
+        public bool? UsedEmailAI { get => _explicitNullValueUsedEmailAI; set { _explicitNullValueUsedEmailAI = value; AdditionalData?.Remove("usedEmailAI"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("usedEmailAI"); else _explicitNullProperties?.Remove("usedEmailAI"); } }
+        private bool? _explicitNullValueUsedEmailAI = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDto"/> and sets the default values.
         /// </summary>
@@ -126,7 +131,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(8)
+            return new Dictionary<string, Action<IParseNode>>(9)
             {
                 { "dnd", n => { Dnd = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDnd>(global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDnd.CreateFromDiscriminatorValue); } },
                 { "editorType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoEditorType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEditorType = default; _explicitNullProperties?.Remove("editorType"); AdditionalData["editorType"] = unknown; } else { EditorType = parsed; AdditionalData.Remove("editorType"); } } },
@@ -136,6 +141,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "previewText", n => { PreviewText = n.GetStringValue(); } },
                 { "templateId", n => { TemplateId = n.GetStringValue(); } },
                 { "updatedBy", n => { UpdatedBy = n.GetStringValue(); } },
+                { "usedEmailAI", n => { UsedEmailAI = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -153,6 +159,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("previewText", PreviewText);
             writer.WriteStringValue("templateId", TemplateId);
             writer.WriteStringValue("updatedBy", UpdatedBy);
+            writer.WriteBoolValue("usedEmailAI", UsedEmailAI);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

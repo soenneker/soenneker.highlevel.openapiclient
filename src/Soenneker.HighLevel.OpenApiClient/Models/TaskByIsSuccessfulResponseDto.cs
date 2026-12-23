@@ -23,15 +23,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The task property</summary>
+        /// <summary>Task details</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.TaskSchema? Task { get => _explicitNullValueTask; set { _explicitNullValueTask = value; AdditionalData?.Remove("task"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("task"); else _explicitNullProperties?.Remove("task"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.TaskSchema? _explicitNullValueTask = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDtoTask? Task { get => _explicitNullValueTask; set { _explicitNullValueTask = value; AdditionalData?.Remove("task"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("task"); else _explicitNullProperties?.Remove("task"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDtoTask? _explicitNullValueTask = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.TaskSchema Task { get => _explicitNullValueTask; set { _explicitNullValueTask = value; AdditionalData?.Remove("task"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("task"); else _explicitNullProperties?.Remove("task"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.TaskSchema _explicitNullValueTask = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDtoTask Task { get => _explicitNullValueTask; set { _explicitNullValueTask = value; AdditionalData?.Remove("task"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("task"); else _explicitNullProperties?.Remove("task"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDtoTask _explicitNullValueTask = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDto"/> and sets the default values.
@@ -58,7 +58,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "task", n => { Task = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.TaskSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.TaskSchema.CreateFromDiscriminatorValue); } },
+                { "task", n => { Task = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDtoTask>(global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDtoTask.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.TaskSchema>("task", Task);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.TaskByIsSuccessfulResponseDtoTask>("task", Task);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

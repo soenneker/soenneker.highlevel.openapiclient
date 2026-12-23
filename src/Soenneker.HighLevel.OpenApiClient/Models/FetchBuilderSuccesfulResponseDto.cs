@@ -19,6 +19,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("dateAdded") is null) { _explicitNullValueDateAdded = default!; _explicitNullProperties?.Remove("dateAdded"); }
             else if (parseNode.GetChildNode("dateAdded") is { } nullNodeDateAdded && nullNodeDateAdded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateAdded = null;
+            if (parseNode.GetChildNode("dependentAssets") is null) { _explicitNullValueDependentAssets = default!; _explicitNullProperties?.Remove("dependentAssets"); }
+            else if (parseNode.GetChildNode("dependentAssets") is { } nullNodeDependentAssets && nullNodeDependentAssets.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DependentAssets = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("isPlainText") is null) { _explicitNullValueIsPlainText = default!; _explicitNullProperties?.Remove("isPlainText"); }
@@ -48,6 +50,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string DateAdded { get => _explicitNullValueDateAdded; set { _explicitNullValueDateAdded = value; AdditionalData?.Remove("dateAdded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateAdded"); else _explicitNullProperties?.Remove("dateAdded"); } }
         private string _explicitNullValueDateAdded = default!;
+#endif
+        /// <summary>Snapshots dependency map (opt-in via `includeDependentAssets=true`). Canonical-asset-type-key -&gt; referenced identifiers. Omitted when the template references nothing.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDtoDependentAssets? DependentAssets { get => _explicitNullValueDependentAssets; set { _explicitNullValueDependentAssets = value; AdditionalData?.Remove("dependentAssets"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dependentAssets"); else _explicitNullProperties?.Remove("dependentAssets"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDtoDependentAssets? _explicitNullValueDependentAssets = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDtoDependentAssets DependentAssets { get => _explicitNullValueDependentAssets; set { _explicitNullValueDependentAssets = value; AdditionalData?.Remove("dependentAssets"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dependentAssets"); else _explicitNullProperties?.Remove("dependentAssets"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDtoDependentAssets _explicitNullValueDependentAssets = default!;
 #endif
         /// <summary>id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -145,9 +157,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(9)
+            return new Dictionary<string, Action<IParseNode>>(10)
             {
                 { "dateAdded", n => { DateAdded = n.GetStringValue(); } },
+                { "dependentAssets", n => { DependentAssets = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDtoDependentAssets>(global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDtoDependentAssets.CreateFromDiscriminatorValue); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "isPlainText", n => { IsPlainText = n.GetBoolValue(); } },
                 { "lastUpdated", n => { LastUpdated = n.GetStringValue(); } },
@@ -166,6 +179,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("dateAdded", DateAdded);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDtoDependentAssets>("dependentAssets", DependentAssets);
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("isPlainText", IsPlainText);
             writer.WriteStringValue("lastUpdated", LastUpdated);

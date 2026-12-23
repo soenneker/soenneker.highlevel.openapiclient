@@ -18,14 +18,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("age_max") is null) { _explicitNullValueAgeMax = default!; _explicitNullProperties?.Remove("age_max"); }
-            else if (parseNode.GetChildNode("age_max") is { } nullNodeAgeMax && nullNodeAgeMax.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgeMax = null;
-            if (parseNode.GetChildNode("age_min") is null) { _explicitNullValueAgeMin = default!; _explicitNullProperties?.Remove("age_min"); }
-            else if (parseNode.GetChildNode("age_min") is { } nullNodeAgeMin && nullNodeAgeMin.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgeMin = null;
+            if (parseNode.GetChildNode("ageMax") is null) { _explicitNullValueAgeMax = default!; _explicitNullProperties?.Remove("ageMax"); }
+            else if (parseNode.GetChildNode("ageMax") is { } nullNodeAgeMax && nullNodeAgeMax.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgeMax = null;
+            if (parseNode.GetChildNode("ageMin") is null) { _explicitNullValueAgeMin = default!; _explicitNullProperties?.Remove("ageMin"); }
+            else if (parseNode.GetChildNode("ageMin") is { } nullNodeAgeMin && nullNodeAgeMin.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgeMin = null;
             if (parseNode.GetChildNode("genders") is null) { _explicitNullValueGenders = default!; _explicitNullProperties?.Remove("genders"); }
             else if (parseNode.GetChildNode("genders") is { } nullNodeGenders && nullNodeGenders.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Genders = null;
-            if (parseNode.GetChildNode("geo_locations") is null) { _explicitNullValueGeoLocations = default!; _explicitNullProperties?.Remove("geo_locations"); }
-            else if (parseNode.GetChildNode("geo_locations") is { } nullNodeGeoLocations && nullNodeGeoLocations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GeoLocations = null;
+            if (parseNode.GetChildNode("geoLocations") is null) { _explicitNullValueGeoLocations = default!; _explicitNullProperties?.Remove("geoLocations"); }
+            else if (parseNode.GetChildNode("geoLocations") is { } nullNodeGeoLocations && nullNodeGeoLocations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GeoLocations = null;
             if (parseNode.GetChildNode("interests") is null) { _explicitNullValueInterests = default!; _explicitNullProperties?.Remove("interests"); }
             else if (parseNode.GetChildNode("interests") is { } nullNodeInterests && nullNodeInterests.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Interests = null;
             if (parseNode.GetChildNode("locales") is null) { _explicitNullValueLocales = default!; _explicitNullProperties?.Remove("locales"); }
@@ -43,10 +43,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Maximum age for targeting</summary>
-        public double? AgeMax { get => _explicitNullValueAgeMax; set { _explicitNullValueAgeMax = value; AdditionalData?.Remove("age_max"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("age_max"); else _explicitNullProperties?.Remove("age_max"); } }
+        public double? AgeMax { get => _explicitNullValueAgeMax; set { _explicitNullValueAgeMax = value; AdditionalData?.Remove("ageMax"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageMax"); else _explicitNullProperties?.Remove("ageMax"); } }
         private double? _explicitNullValueAgeMax = default!;
         /// <summary>Minimum age for targeting</summary>
-        public double? AgeMin { get => _explicitNullValueAgeMin; set { _explicitNullValueAgeMin = value; AdditionalData?.Remove("age_min"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("age_min"); else _explicitNullProperties?.Remove("age_min"); } }
+        public double? AgeMin { get => _explicitNullValueAgeMin; set { _explicitNullValueAgeMin = value; AdditionalData?.Remove("ageMin"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageMin"); else _explicitNullProperties?.Remove("ageMin"); } }
         private double? _explicitNullValueAgeMin = default!;
         /// <summary>Gender targeting (1 = male, 2 = female)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -61,11 +61,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Geographic locations to target or exclude</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto>? GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geo_locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geo_locations"); else _explicitNullProperties?.Remove("geo_locations"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto>? GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geoLocations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geoLocations"); else _explicitNullProperties?.Remove("geoLocations"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto>? _explicitNullValueGeoLocations = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto> GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geo_locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geo_locations"); else _explicitNullProperties?.Remove("geo_locations"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto> GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geoLocations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geoLocations"); else _explicitNullProperties?.Remove("geoLocations"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto> _explicitNullValueGeoLocations = default!;
 #endif
         /// <summary>Interest-based targeting criteria</summary>
@@ -146,10 +146,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(10)
             {
-                { "age_max", n => { AgeMax = n.GetDoubleValue(); } },
-                { "age_min", n => { AgeMin = n.GetDoubleValue(); } },
+                { "ageMax", n => { AgeMax = n.GetDoubleValue(); } },
+                { "ageMin", n => { AgeMin = n.GetDoubleValue(); } },
                 { "genders", n => { Genders = n.GetCollectionOfPrimitiveValues<double?>()?.AsList(); } },
-                { "geo_locations", n => { GeoLocations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "geoLocations", n => { GeoLocations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "interests", n => { Interests = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceInterestDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceInterestDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "locales", n => { Locales = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocaleDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocaleDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "lookalike", n => { Lookalike = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceCustomAudienceItemDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AudienceCustomAudienceItemDto.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -165,10 +165,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteDoubleValue("age_max", AgeMax);
-            writer.WriteDoubleValue("age_min", AgeMin);
+            writer.WriteDoubleValue("ageMax", AgeMax);
+            writer.WriteDoubleValue("ageMin", AgeMin);
             writer.WriteCollectionOfPrimitiveValues<double?>("genders", Genders);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto>("geo_locations", GeoLocations);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocationDto>("geoLocations", GeoLocations);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceInterestDto>("interests", Interests);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceLocaleDto>("locales", Locales);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AudienceCustomAudienceItemDto>("lookalike", Lookalike);

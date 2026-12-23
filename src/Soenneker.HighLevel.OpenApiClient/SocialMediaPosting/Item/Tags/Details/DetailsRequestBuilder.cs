@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags.Details
         {
         }
         /// <summary>
-        /// Get tags by ids
+        /// Retrieve specific tags by their IDs
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetTagsByIdResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -65,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Tags.Details
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetTagsByIdResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetTagsByIdResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get tags by ids
+        /// Retrieve specific tags by their IDs
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

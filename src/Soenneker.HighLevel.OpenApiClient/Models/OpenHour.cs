@@ -25,7 +25,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The daysOfTheWeek property</summary>
+        /// <summary>Days of the week (0=Sun, 6=Sat)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<double?>? DaysOfTheWeek { get => _explicitNullValueDaysOfTheWeek; set { _explicitNullValueDaysOfTheWeek = value; AdditionalData?.Remove("daysOfTheWeek"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("daysOfTheWeek"); else _explicitNullProperties?.Remove("daysOfTheWeek"); } }
@@ -35,7 +35,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<double?> DaysOfTheWeek { get => _explicitNullValueDaysOfTheWeek; set { _explicitNullValueDaysOfTheWeek = value; AdditionalData?.Remove("daysOfTheWeek"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("daysOfTheWeek"); else _explicitNullProperties?.Remove("daysOfTheWeek"); } }
         private List<double?> _explicitNullValueDaysOfTheWeek = default!;
 #endif
-        /// <summary>The hours property</summary>
+        /// <summary>Open hours for the specified days</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.Hour>? Hours { get => _explicitNullValueHours; set { _explicitNullValueHours = value; AdditionalData?.Remove("hours"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hours"); else _explicitNullProperties?.Remove("hours"); } }

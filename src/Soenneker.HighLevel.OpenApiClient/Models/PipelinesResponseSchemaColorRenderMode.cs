@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>How pipeline/stage colors are rendered</summary>
+    /// <summary>How stage colors are shown: `dot` shows a colored dot next to each stage, `bg-tint` tints the stage background and `none` shows no color, whatever the stage `color` values are.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum PipelinesResponseSchemaColorRenderMode
     {

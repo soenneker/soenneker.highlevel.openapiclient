@@ -17,12 +17,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("address_components") is null) { _explicitNullValueAddressComponents = default!; _explicitNullProperties?.Remove("address_components"); }
-            else if (parseNode.GetChildNode("address_components") is { } nullNodeAddressComponents && nullNodeAddressComponents.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AddressComponents = null;
-            if (parseNode.GetChildNode("country_name") is null) { _explicitNullValueCountryName = default!; _explicitNullProperties?.Remove("country_name"); }
-            else if (parseNode.GetChildNode("country_name") is { } nullNodeCountryName && nullNodeCountryName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CountryName = null;
-            if (parseNode.GetChildNode("formatted_address") is null) { _explicitNullValueFormattedAddress = default!; _explicitNullProperties?.Remove("formatted_address"); }
-            else if (parseNode.GetChildNode("formatted_address") is { } nullNodeFormattedAddress && nullNodeFormattedAddress.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FormattedAddress = null;
+            if (parseNode.GetChildNode("addressComponents") is null) { _explicitNullValueAddressComponents = default!; _explicitNullProperties?.Remove("addressComponents"); }
+            else if (parseNode.GetChildNode("addressComponents") is { } nullNodeAddressComponents && nullNodeAddressComponents.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AddressComponents = null;
+            if (parseNode.GetChildNode("countryName") is null) { _explicitNullValueCountryName = default!; _explicitNullProperties?.Remove("countryName"); }
+            else if (parseNode.GetChildNode("countryName") is { } nullNodeCountryName && nullNodeCountryName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CountryName = null;
+            if (parseNode.GetChildNode("formattedAddress") is null) { _explicitNullValueFormattedAddress = default!; _explicitNullProperties?.Remove("formattedAddress"); }
+            else if (parseNode.GetChildNode("formattedAddress") is { } nullNodeFormattedAddress && nullNodeFormattedAddress.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FormattedAddress = null;
             if (parseNode.GetChildNode("geometry") is null) { _explicitNullValueGeometry = default!; _explicitNullProperties?.Remove("geometry"); }
             else if (parseNode.GetChildNode("geometry") is { } nullNodeGeometry && nullNodeGeometry.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Geometry = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
@@ -31,8 +31,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("key") is { } nullNodeKey && nullNodeKey.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Key = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
-            if (parseNode.GetChildNode("place_id") is null) { _explicitNullValuePlaceId = default!; _explicitNullProperties?.Remove("place_id"); }
-            else if (parseNode.GetChildNode("place_id") is { } nullNodePlaceId && nullNodePlaceId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PlaceId = null;
+            if (parseNode.GetChildNode("placeId") is null) { _explicitNullValuePlaceId = default!; _explicitNullProperties?.Remove("placeId"); }
+            else if (parseNode.GetChildNode("placeId") is { } nullNodePlaceId && nullNodePlaceId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PlaceId = null;
             if (parseNode.GetChildNode("radius") is null) { _explicitNullValueRadius = default!; _explicitNullProperties?.Remove("radius"); }
             else if (parseNode.GetChildNode("radius") is { } nullNodeRadius && nullNodeRadius.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Radius = null;
             if (parseNode.GetChildNode("radiusUnit") is null) { _explicitNullValueRadiusUnit = default!; _explicitNullProperties?.Remove("radiusUnit"); }
@@ -50,31 +50,31 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Address components from Google Geocoding API</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto>? AddressComponents { get => _explicitNullValueAddressComponents; set { _explicitNullValueAddressComponents = value; AdditionalData?.Remove("address_components"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("address_components"); else _explicitNullProperties?.Remove("address_components"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto>? AddressComponents { get => _explicitNullValueAddressComponents; set { _explicitNullValueAddressComponents = value; AdditionalData?.Remove("addressComponents"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("addressComponents"); else _explicitNullProperties?.Remove("addressComponents"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto>? _explicitNullValueAddressComponents = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto> AddressComponents { get => _explicitNullValueAddressComponents; set { _explicitNullValueAddressComponents = value; AdditionalData?.Remove("address_components"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("address_components"); else _explicitNullProperties?.Remove("address_components"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto> AddressComponents { get => _explicitNullValueAddressComponents; set { _explicitNullValueAddressComponents = value; AdditionalData?.Remove("addressComponents"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("addressComponents"); else _explicitNullProperties?.Remove("addressComponents"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto> _explicitNullValueAddressComponents = default!;
 #endif
         /// <summary>Country name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? CountryName { get => _explicitNullValueCountryName; set { _explicitNullValueCountryName = value; AdditionalData?.Remove("country_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country_name"); else _explicitNullProperties?.Remove("country_name"); } }
+        public string? CountryName { get => _explicitNullValueCountryName; set { _explicitNullValueCountryName = value; AdditionalData?.Remove("countryName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("countryName"); else _explicitNullProperties?.Remove("countryName"); } }
         private string? _explicitNullValueCountryName = default!;
 #nullable restore
 #else
-        public string CountryName { get => _explicitNullValueCountryName; set { _explicitNullValueCountryName = value; AdditionalData?.Remove("country_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country_name"); else _explicitNullProperties?.Remove("country_name"); } }
+        public string CountryName { get => _explicitNullValueCountryName; set { _explicitNullValueCountryName = value; AdditionalData?.Remove("countryName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("countryName"); else _explicitNullProperties?.Remove("countryName"); } }
         private string _explicitNullValueCountryName = default!;
 #endif
         /// <summary>Full formatted address string</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? FormattedAddress { get => _explicitNullValueFormattedAddress; set { _explicitNullValueFormattedAddress = value; AdditionalData?.Remove("formatted_address"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formatted_address"); else _explicitNullProperties?.Remove("formatted_address"); } }
+        public string? FormattedAddress { get => _explicitNullValueFormattedAddress; set { _explicitNullValueFormattedAddress = value; AdditionalData?.Remove("formattedAddress"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formattedAddress"); else _explicitNullProperties?.Remove("formattedAddress"); } }
         private string? _explicitNullValueFormattedAddress = default!;
 #nullable restore
 #else
-        public string FormattedAddress { get => _explicitNullValueFormattedAddress; set { _explicitNullValueFormattedAddress = value; AdditionalData?.Remove("formatted_address"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formatted_address"); else _explicitNullProperties?.Remove("formatted_address"); } }
+        public string FormattedAddress { get => _explicitNullValueFormattedAddress; set { _explicitNullValueFormattedAddress = value; AdditionalData?.Remove("formattedAddress"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("formattedAddress"); else _explicitNullProperties?.Remove("formattedAddress"); } }
         private string _explicitNullValueFormattedAddress = default!;
 #endif
         /// <summary>Geometry data from Google Geocoding API</summary>
@@ -120,11 +120,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Google place ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public string? PlaceId { get => _explicitNullValuePlaceId; set { _explicitNullValuePlaceId = value; AdditionalData?.Remove("place_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("place_id"); else _explicitNullProperties?.Remove("place_id"); } }
+        public string? PlaceId { get => _explicitNullValuePlaceId; set { _explicitNullValuePlaceId = value; AdditionalData?.Remove("placeId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("placeId"); else _explicitNullProperties?.Remove("placeId"); } }
         private string? _explicitNullValuePlaceId = default!;
 #nullable restore
 #else
-        public string PlaceId { get => _explicitNullValuePlaceId; set { _explicitNullValuePlaceId = value; AdditionalData?.Remove("place_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("place_id"); else _explicitNullProperties?.Remove("place_id"); } }
+        public string PlaceId { get => _explicitNullValuePlaceId; set { _explicitNullValuePlaceId = value; AdditionalData?.Remove("placeId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("placeId"); else _explicitNullProperties?.Remove("placeId"); } }
         private string _explicitNullValuePlaceId = default!;
 #endif
         /// <summary>Radius for proximity targeting</summary>
@@ -181,14 +181,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(13)
             {
-                { "address_components", n => { AddressComponents = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "country_name", n => { CountryName = n.GetStringValue(); } },
-                { "formatted_address", n => { FormattedAddress = n.GetStringValue(); } },
+                { "addressComponents", n => { AddressComponents = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "countryName", n => { CountryName = n.GetStringValue(); } },
+                { "formattedAddress", n => { FormattedAddress = n.GetStringValue(); } },
                 { "geometry", n => { Geometry = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDtoGeometry>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDtoGeometry.CreateFromDiscriminatorValue); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "key", n => { Key = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "place_id", n => { PlaceId = n.GetStringValue(); } },
+                { "placeId", n => { PlaceId = n.GetStringValue(); } },
                 { "radius", n => { Radius = n.GetDoubleValue(); } },
                 { "radiusUnit", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDtoRadiusUnit>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueRadiusUnit = default; _explicitNullProperties?.Remove("radiusUnit"); AdditionalData["radiusUnit"] = unknown; } else { RadiusUnit = parsed; AdditionalData.Remove("radiusUnit"); } } },
                 { "resourceName", n => { ResourceName = n.GetStringValue(); } },
@@ -203,14 +203,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto>("address_components", AddressComponents);
-            writer.WriteStringValue("country_name", CountryName);
-            writer.WriteStringValue("formatted_address", FormattedAddress);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GeoAddressComponentDto>("addressComponents", AddressComponents);
+            writer.WriteStringValue("countryName", CountryName);
+            writer.WriteStringValue("formattedAddress", FormattedAddress);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDtoGeometry>("geometry", Geometry);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("key", Key);
             writer.WriteStringValue("name", Name);
-            writer.WriteStringValue("place_id", PlaceId);
+            writer.WriteStringValue("placeId", PlaceId);
             writer.WriteDoubleValue("radius", Radius);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDtoRadiusUnit>("radiusUnit", RadiusUnit);
             writer.WriteStringValue("resourceName", ResourceName);

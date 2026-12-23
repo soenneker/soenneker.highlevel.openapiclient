@@ -16,10 +16,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         TypeSms,
         #pragma warning restore CS1591
-        [EnumMember(Value = "TYPE_RCS")]
-        #pragma warning disable CS1591
-        TypeRcs,
-        #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_EMAIL")]
         #pragma warning disable CS1591
         TypeEmail,
@@ -156,6 +152,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         TypeActivityEmployeeActionLog,
         #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_EXTERNAL_HUBSPOT_EMAIL")]
+        #pragma warning disable CS1591
+        TypeExternalHubspotEmail,
+        #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_TIKTOK")]
         #pragma warning disable CS1591
         TypeTiktok,
@@ -164,17 +164,33 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         TypeTiktokComment,
         #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_RCS")]
+        #pragma warning disable CS1591
+        TypeRcs,
+        #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_ACTIVITY_WHATSAPP")]
         #pragma warning disable CS1591
         TypeActivityWhatsapp,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_FACEBOOK_MARKETING_MESSAGE")]
+        #pragma warning disable CS1591
+        TypeFacebookMarketingMessage,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_FACEBOOK_INFO_MESSAGE")]
+        #pragma warning disable CS1591
+        TypeFacebookInfoMessage,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TYPE_SMS_REACTION")]
+        #pragma warning disable CS1591
+        TypeSmsReaction,
         #pragma warning restore CS1591
         [EnumMember(Value = "TYPE_FORM_SUBMISSION")]
         #pragma warning disable CS1591
         TypeFormSubmission,
         #pragma warning restore CS1591
-        [EnumMember(Value = "TYPE_SMS_REACTION")]
+        [EnumMember(Value = "TYPE_ACTIVITY_SLA")]
         #pragma warning disable CS1591
-        TypeSmsReaction,
+        TypeActivitySla,
         #pragma warning restore CS1591
     }
 }

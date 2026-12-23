@@ -27,5 +27,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         App,
         #pragma warning restore CS1591
+        [EnumMember(Value = "mobile")]
+        #pragma warning disable CS1591
+        Mobile,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ai")]
+        #pragma warning disable CS1591
+        Ai,
+        #pragma warning restore CS1591
     }
 }

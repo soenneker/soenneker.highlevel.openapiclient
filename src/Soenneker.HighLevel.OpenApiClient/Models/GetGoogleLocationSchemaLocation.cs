@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Google Location Details
+    /// The Business Profile location for this entry in the `locations` array.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetGoogleLocationSchemaLocation : IAdditionalDataHolder, IParsable
@@ -40,16 +40,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The isConnected property</summary>
+        /// <summary>True when this location is already connected to the location making the request, determined by matching this location&apos;s ID against already-connected accounts — not a value Google returns.</summary>
         public bool? IsConnected { get => _explicitNullValueIsConnected; set { _explicitNullValueIsConnected = value; AdditionalData?.Remove("isConnected"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isConnected"); else _explicitNullProperties?.Remove("isConnected"); } }
         private bool? _explicitNullValueIsConnected = default!;
-        /// <summary>The isVerified property</summary>
+        /// <summary>True when Google has assigned this location a Place ID (`metadata.placeId`), meaning the listing is mapped and verified on Google Maps; false if unverified.</summary>
         public bool? IsVerified { get => _explicitNullValueIsVerified; set { _explicitNullValueIsVerified = value; AdditionalData?.Remove("isVerified"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isVerified"); else _explicitNullProperties?.Remove("isVerified"); } }
         private bool? _explicitNullValueIsVerified = default!;
-        /// <summary>The maxLocation property</summary>
+        /// <summary>True when this location has 10 or more child locations listed in `relationshipData` (i.e. it heads a large chain). Computed from `relationshipData.childrenLocations.length`; Google does not return this flag directly.</summary>
         public bool? MaxLocation { get => _explicitNullValueMaxLocation; set { _explicitNullValueMaxLocation = value; AdditionalData?.Remove("maxLocation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("maxLocation"); else _explicitNullProperties?.Remove("maxLocation"); } }
         private bool? _explicitNullValueMaxLocation = default!;
-        /// <summary>Meta data not related to User</summary>
+        /// <summary>Google-controlled attributes for this location as returned by the Business Profile API — e.g. `placeId` once Google has mapped the listing (used to compute `isVerified` below). Not editable by the caller.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationMetadataProperty? Metadata { get => _explicitNullValueMetadata; set { _explicitNullValueMetadata = value; AdditionalData?.Remove("metadata"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metadata"); else _explicitNullProperties?.Remove("metadata"); } }
@@ -59,7 +59,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationMetadataProperty Metadata { get => _explicitNullValueMetadata; set { _explicitNullValueMetadata = value; AdditionalData?.Remove("metadata"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metadata"); else _explicitNullProperties?.Remove("metadata"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationMetadataProperty _explicitNullValueMetadata = default!;
 #endif
-        /// <summary>The name property</summary>
+        /// <summary>Business Profile location resource name, in the form `locations/{locationId}`. Pass it back as `location.name` in the Attach Account (Step 3) request body to connect this location.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -69,7 +69,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>All locations and chain related to this one</summary>
+        /// <summary>Google-reported relationships for this location, including `childrenLocations` when it is the parent of a multi-location chain. `maxLocation` below is derived from this.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationRelationshipDataProperty? RelationshipData { get => _explicitNullValueRelationshipData; set { _explicitNullValueRelationshipData = value; AdditionalData?.Remove("relationshipData"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("relationshipData"); else _explicitNullProperties?.Remove("relationshipData"); } }
@@ -79,7 +79,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationRelationshipDataProperty RelationshipData { get => _explicitNullValueRelationshipData; set { _explicitNullValueRelationshipData = value; AdditionalData?.Remove("relationshipData"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("relationshipData"); else _explicitNullProperties?.Remove("relationshipData"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationRelationshipDataProperty _explicitNullValueRelationshipData = default!;
 #endif
-        /// <summary>The storeCode property</summary>
+        /// <summary>Merchant-assigned store code for this location, if one was set on Google Business Profile.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? StoreCode { get => _explicitNullValueStoreCode; set { _explicitNullValueStoreCode = value; AdditionalData?.Remove("storeCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("storeCode"); else _explicitNullProperties?.Remove("storeCode"); } }
@@ -89,7 +89,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string StoreCode { get => _explicitNullValueStoreCode; set { _explicitNullValueStoreCode = value; AdditionalData?.Remove("storeCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("storeCode"); else _explicitNullProperties?.Remove("storeCode"); } }
         private string _explicitNullValueStoreCode = default!;
 #endif
-        /// <summary>Store front address</summary>
+        /// <summary>Postal address of the location as returned by Google (address lines, locality, region code, etc.).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationStorefrontAddressProperty? StorefrontAddress { get => _explicitNullValueStorefrontAddress; set { _explicitNullValueStorefrontAddress = value; AdditionalData?.Remove("storefrontAddress"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("storefrontAddress"); else _explicitNullProperties?.Remove("storefrontAddress"); } }
@@ -99,7 +99,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationStorefrontAddressProperty StorefrontAddress { get => _explicitNullValueStorefrontAddress; set { _explicitNullValueStorefrontAddress = value; AdditionalData?.Remove("storefrontAddress"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("storefrontAddress"); else _explicitNullProperties?.Remove("storefrontAddress"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchemaLocationStorefrontAddressProperty _explicitNullValueStorefrontAddress = default!;
 #endif
-        /// <summary>The title property</summary>
+        /// <summary>Business location title or name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }

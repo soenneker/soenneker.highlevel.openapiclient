@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Requested Results
+    /// The Business Profile locations available to connect, plus reconnect/error context when applicable. See `GetGoogleLocationAccountSchema` for the full field breakdown.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetGoogleLocationResponseDtoResults : IAdditionalDataHolder, IParsable
@@ -18,22 +18,75 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("account") is null) { _explicitNullValueAccount = default!; _explicitNullProperties?.Remove("account"); }
+            else if (parseNode.GetChildNode("account") is { } nullNodeAccount && nullNodeAccount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Account = null;
+            if (parseNode.GetChildNode("accountId") is null) { _explicitNullValueAccountId = default!; _explicitNullProperties?.Remove("accountId"); }
+            else if (parseNode.GetChildNode("accountId") is { } nullNodeAccountId && nullNodeAccountId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AccountId = null;
+            if (parseNode.GetChildNode("error") is null) { _explicitNullValueError = default!; _explicitNullProperties?.Remove("error"); }
+            else if (parseNode.GetChildNode("error") is { } nullNodeError && nullNodeError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Error = null;
             if (parseNode.GetChildNode("locations") is null) { _explicitNullValueLocations = default!; _explicitNullProperties?.Remove("locations"); }
             else if (parseNode.GetChildNode("locations") is { } nullNodeLocations && nullNodeLocations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Locations = null;
+            if (parseNode.GetChildNode("reconnectDetails") is null) { _explicitNullValueReconnectDetails = default!; _explicitNullProperties?.Remove("reconnectDetails"); }
+            else if (parseNode.GetChildNode("reconnectDetails") is { } nullNodeReconnectDetails && nullNodeReconnectDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReconnectDetails = null;
+            if (parseNode.GetChildNode("success") is null) { _explicitNullValueSuccess = default!; _explicitNullProperties?.Remove("success"); }
+            else if (parseNode.GetChildNode("success") is { } nullNodeSuccess && nullNodeSuccess.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Success = null;
         }
 
-        /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
-        public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Locations</summary>
+        /// <summary>Always null. Present only when the Business Profile lookup failed (see `success`/`error` below); kept so the response shape stays consistent for callers even on failure.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationAccountSchemaLocations? Locations { get => _explicitNullValueLocations; set { _explicitNullValueLocations = value; AdditionalData?.Remove("locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locations"); else _explicitNullProperties?.Remove("locations"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationAccountSchemaLocations? _explicitNullValueLocations = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsAccountProperty? Account { get => _explicitNullValueAccount; set { _explicitNullValueAccount = value; AdditionalData?.Remove("account"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("account"); else _explicitNullProperties?.Remove("account"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsAccountProperty? _explicitNullValueAccount = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationAccountSchemaLocations Locations { get => _explicitNullValueLocations; set { _explicitNullValueLocations = value; AdditionalData?.Remove("locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locations"); else _explicitNullProperties?.Remove("locations"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationAccountSchemaLocations _explicitNullValueLocations = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsAccountProperty Account { get => _explicitNullValueAccount; set { _explicitNullValueAccount = value; AdditionalData?.Remove("account"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("account"); else _explicitNullProperties?.Remove("account"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsAccountProperty _explicitNullValueAccount = default!;
 #endif
+        /// <summary>24-character hex identifier of the OAuth connection record this poll is for. Only present when this response came from the &quot;get locations by request id&quot; flow; echoes the `accountId` delivered by Start OAuth.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AccountId { get => _explicitNullValueAccountId; set { _explicitNullValueAccountId = value; AdditionalData?.Remove("accountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountId"); else _explicitNullProperties?.Remove("accountId"); } }
+        private string? _explicitNullValueAccountId = default!;
+#nullable restore
+#else
+        public string AccountId { get => _explicitNullValueAccountId; set { _explicitNullValueAccountId = value; AdditionalData?.Remove("accountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountId"); else _explicitNullProperties?.Remove("accountId"); } }
+        private string _explicitNullValueAccountId = default!;
+#endif
+        /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
+        public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Populated only when `success` is false — a generic, retry-safe error summary (never the raw upstream Google error). `code` is always `GOOGLE_API_ERROR`.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsErrorProperty? Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsErrorProperty? _explicitNullValueError = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsErrorProperty Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsErrorProperty _explicitNullValueError = default!;
+#endif
+        /// <summary>Every Business Profile location the authenticated Google user can manage, each paired with the account that owns it. Always an array — empty when the user has no locations, or when the lookup failed (see `success`/`error` below). Pick one entry and send its `location`/`account` pair as the Attach Account (Step 3) request body.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchema>? Locations { get => _explicitNullValueLocations; set { _explicitNullValueLocations = value; AdditionalData?.Remove("locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locations"); else _explicitNullProperties?.Remove("locations"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchema>? _explicitNullValueLocations = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchema> Locations { get => _explicitNullValueLocations; set { _explicitNullValueLocations = value; AdditionalData?.Remove("locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locations"); else _explicitNullProperties?.Remove("locations"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchema> _explicitNullValueLocations = default!;
+#endif
+        /// <summary>Only present when this response came from the &quot;get locations by request id&quot; polling flow (not the direct Get Accounts call). One entry per previously-connected location that needed re-authentication during the OAuth callback: `isConnected: true` if this login restored access automatically, or `error`/`helpMessage`/`helpUrl` if the user still lacks permission to that location and must pick a different one. Each entry also carries the location&apos;s native Google `originId`, which this shared reconnect schema does not list; note `error` is set as the literal boolean `true` on this platform, not a message string.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? ReconnectDetails { get => _explicitNullValueReconnectDetails; set { _explicitNullValueReconnectDetails = value; AdditionalData?.Remove("reconnectDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reconnectDetails"); else _explicitNullProperties?.Remove("reconnectDetails"); } }
+        private List<string>? _explicitNullValueReconnectDetails = default!;
+#nullable restore
+#else
+        public List<string> ReconnectDetails { get => _explicitNullValueReconnectDetails; set { _explicitNullValueReconnectDetails = value; AdditionalData?.Remove("reconnectDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reconnectDetails"); else _explicitNullProperties?.Remove("reconnectDetails"); } }
+        private List<string> _explicitNullValueReconnectDetails = default!;
+#endif
+        /// <summary>False when the Google Business Profile lookup failed; omitted entirely on a successful call. The response envelope&apos;s top-level `success` is also set to false in that case.</summary>
+        public bool? Success { get => _explicitNullValueSuccess; set { _explicitNullValueSuccess = value; AdditionalData?.Remove("success"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("success"); else _explicitNullProperties?.Remove("success"); } }
+        private bool? _explicitNullValueSuccess = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResults"/> and sets the default values.
         /// </summary>
@@ -57,9 +110,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
-                { "locations", n => { Locations = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationAccountSchemaLocations>(global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationAccountSchemaLocations.CreateFromDiscriminatorValue); } },
+                { "account", n => { Account = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsAccountProperty>(global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsAccountProperty.CreateFromDiscriminatorValue); } },
+                { "accountId", n => { AccountId = n.GetStringValue(); } },
+                { "error", n => { Error = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsErrorProperty>(global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsErrorProperty.CreateFromDiscriminatorValue); } },
+                { "locations", n => { Locations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "reconnectDetails", n => { ReconnectDetails = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "success", n => { Success = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -69,7 +127,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationAccountSchemaLocations>("locations", Locations);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsAccountProperty>("account", Account);
+            writer.WriteStringValue("accountId", AccountId);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationResponseDtoResultsErrorProperty>("error", Error);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GetGoogleLocationSchema>("locations", Locations);
+            writer.WriteCollectionOfPrimitiveValues<string>("reconnectDetails", ReconnectDetails);
+            writer.WriteBoolValue("success", Success);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

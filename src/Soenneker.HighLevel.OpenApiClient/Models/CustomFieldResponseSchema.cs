@@ -35,7 +35,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchemaFieldValue FieldValue { get => _explicitNullValueFieldValue; set { _explicitNullValueFieldValue = value; AdditionalData?.Remove("fieldValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fieldValue"); else _explicitNullProperties?.Remove("fieldValue"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldResponseSchemaFieldValue _explicitNullValueFieldValue = default!;
 #endif
-        /// <summary>The id property</summary>
+        /// <summary>Unique identifier of the custom field</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }

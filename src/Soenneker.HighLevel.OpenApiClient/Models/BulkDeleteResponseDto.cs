@@ -42,12 +42,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Message and deleted count</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public UntypedNode? Results { get => _explicitNullValueResults; set { _explicitNullValueResults = value; AdditionalData?.Remove("results"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("results"); else _explicitNullProperties?.Remove("results"); } }
-        private UntypedNode? _explicitNullValueResults = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.BulkDeleteResponseDtoResults? Results { get => _explicitNullValueResults; set { _explicitNullValueResults = value; AdditionalData?.Remove("results"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("results"); else _explicitNullProperties?.Remove("results"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.BulkDeleteResponseDtoResults? _explicitNullValueResults = default!;
 #nullable restore
 #else
-        public UntypedNode Results { get => _explicitNullValueResults; set { _explicitNullValueResults = value; AdditionalData?.Remove("results"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("results"); else _explicitNullProperties?.Remove("results"); } }
-        private UntypedNode _explicitNullValueResults = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.BulkDeleteResponseDtoResults Results { get => _explicitNullValueResults; set { _explicitNullValueResults = value; AdditionalData?.Remove("results"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("results"); else _explicitNullProperties?.Remove("results"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.BulkDeleteResponseDtoResults _explicitNullValueResults = default!;
 #endif
         /// <summary>Status Code</summary>
         public double? StatusCode { get => _explicitNullValueStatusCode; set { _explicitNullValueStatusCode = value; AdditionalData?.Remove("statusCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("statusCode"); else _explicitNullProperties?.Remove("statusCode"); } }
@@ -81,7 +81,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "message", n => { Message = n.GetStringValue(); } },
-                { "results", n => { Results = n.GetObjectValue<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue); } },
+                { "results", n => { Results = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.BulkDeleteResponseDtoResults>(global::Soenneker.HighLevel.OpenApiClient.Models.BulkDeleteResponseDtoResults.CreateFromDiscriminatorValue); } },
                 { "statusCode", n => { StatusCode = n.GetDoubleValue(); } },
                 { "success", n => { Success = n.GetBoolValue(); } },
             };
@@ -94,7 +94,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("message", Message);
-            writer.WriteObjectValue<UntypedNode>("results", Results);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.BulkDeleteResponseDtoResults>("results", Results);
             writer.WriteDoubleValue("statusCode", StatusCode);
             writer.WriteBoolValue("success", Success);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

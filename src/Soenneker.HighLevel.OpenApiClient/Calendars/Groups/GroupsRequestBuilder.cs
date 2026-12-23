@@ -80,7 +80,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.AllGroupsSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.AllGroupsSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create Calendar Group
+        /// Create a calendar group: a set of calendars shown on one booking page under the group slug. Add calendars to it afterwards by moving them into the group.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -128,7 +128,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Groups
             return requestInfo;
         }
         /// <summary>
-        /// Create Calendar Group
+        /// Create a calendar group: a set of calendars shown on one booking page under the group slug. Add calendars to it afterwards by moving them into the group.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

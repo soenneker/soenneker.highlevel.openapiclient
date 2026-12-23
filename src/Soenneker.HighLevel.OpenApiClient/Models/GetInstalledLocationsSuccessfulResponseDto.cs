@@ -33,7 +33,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Boolean to control if user wants app to be automatically installed to future locations</summary>
         public bool? InstallToFutureLocations { get => _explicitNullValueInstallToFutureLocations; set { _explicitNullValueInstallToFutureLocations = value; AdditionalData?.Remove("installToFutureLocations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("installToFutureLocations"); else _explicitNullProperties?.Remove("installToFutureLocations"); } }
         private bool? _explicitNullValueInstallToFutureLocations = default!;
-        /// <summary>The locations property</summary>
+        /// <summary>List of locations with their installation status for the requested app</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.InstalledLocationSchema>? Locations { get => _explicitNullValueLocations; set { _explicitNullValueLocations = value; AdditionalData?.Remove("locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locations"); else _explicitNullProperties?.Remove("locations"); } }

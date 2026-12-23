@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Interest-based targeting
+    /// Affinity and in-market interests
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GoogleCampaignAudienceDtoTargetInterests : IAdditionalDataHolder, IParsable
@@ -26,7 +26,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Affinity audience IDs</summary>
+        /// <summary>Affinity audience resource names</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Affinity { get => _explicitNullValueAffinity; set { _explicitNullValueAffinity = value; AdditionalData?.Remove("affinity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affinity"); else _explicitNullProperties?.Remove("affinity"); } }
@@ -36,7 +36,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Affinity { get => _explicitNullValueAffinity; set { _explicitNullValueAffinity = value; AdditionalData?.Remove("affinity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affinity"); else _explicitNullProperties?.Remove("affinity"); } }
         private List<string> _explicitNullValueAffinity = default!;
 #endif
-        /// <summary>In-market audience IDs</summary>
+        /// <summary>In-market audience resource names</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? InMarket { get => _explicitNullValueInMarket; set { _explicitNullValueInMarket = value; AdditionalData?.Remove("inMarket"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("inMarket"); else _explicitNullProperties?.Remove("inMarket"); } }

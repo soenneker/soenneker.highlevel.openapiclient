@@ -19,24 +19,38 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("accountIds") is null) { _explicitNullValueAccountIds = default!; _explicitNullProperties?.Remove("accountIds"); }
             else if (parseNode.GetChildNode("accountIds") is { } nullNodeAccountIds && nullNodeAccountIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AccountIds = null;
+            if (parseNode.GetChildNode("applyWatermark") is null) { _explicitNullValueApplyWatermark = default!; _explicitNullProperties?.Remove("applyWatermark"); }
+            else if (parseNode.GetChildNode("applyWatermark") is { } nullNodeApplyWatermark && nullNodeApplyWatermark.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ApplyWatermark = null;
             if (parseNode.GetChildNode("categoryId") is null) { _explicitNullValueCategoryId = default!; _explicitNullProperties?.Remove("categoryId"); }
             else if (parseNode.GetChildNode("categoryId") is { } nullNodeCategoryId && nullNodeCategoryId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CategoryId = null;
+            if (parseNode.GetChildNode("communityPostDetails") is null) { _explicitNullValueCommunityPostDetails = default!; _explicitNullProperties?.Remove("communityPostDetails"); }
+            else if (parseNode.GetChildNode("communityPostDetails") is { } nullNodeCommunityPostDetails && nullNodeCommunityPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CommunityPostDetails = null;
             if (parseNode.GetChildNode("createdBy") is null) { _explicitNullValueCreatedBy = default!; _explicitNullProperties?.Remove("createdBy"); }
             else if (parseNode.GetChildNode("createdBy") is { } nullNodeCreatedBy && nullNodeCreatedBy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CreatedBy = null;
+            if (parseNode.GetChildNode("facebookPostDetails") is null) { _explicitNullValueFacebookPostDetails = default!; _explicitNullProperties?.Remove("facebookPostDetails"); }
+            else if (parseNode.GetChildNode("facebookPostDetails") is { } nullNodeFacebookPostDetails && nullNodeFacebookPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FacebookPostDetails = null;
             if (parseNode.GetChildNode("followUpComment") is null) { _explicitNullValueFollowUpComment = default!; _explicitNullProperties?.Remove("followUpComment"); }
             else if (parseNode.GetChildNode("followUpComment") is { } nullNodeFollowUpComment && nullNodeFollowUpComment.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FollowUpComment = null;
             if (parseNode.GetChildNode("gmbPostDetails") is null) { _explicitNullValueGmbPostDetails = default!; _explicitNullProperties?.Remove("gmbPostDetails"); }
             else if (parseNode.GetChildNode("gmbPostDetails") is { } nullNodeGmbPostDetails && nullNodeGmbPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GmbPostDetails = null;
+            if (parseNode.GetChildNode("instagramPostDetails") is null) { _explicitNullValueInstagramPostDetails = default!; _explicitNullProperties?.Remove("instagramPostDetails"); }
+            else if (parseNode.GetChildNode("instagramPostDetails") is { } nullNodeInstagramPostDetails && nullNodeInstagramPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InstagramPostDetails = null;
+            if (parseNode.GetChildNode("linkedinPostDetails") is null) { _explicitNullValueLinkedinPostDetails = default!; _explicitNullProperties?.Remove("linkedinPostDetails"); }
+            else if (parseNode.GetChildNode("linkedinPostDetails") is { } nullNodeLinkedinPostDetails && nullNodeLinkedinPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LinkedinPostDetails = null;
             if (parseNode.GetChildNode("media") is null) { _explicitNullValueMedia = default!; _explicitNullProperties?.Remove("media"); }
             else if (parseNode.GetChildNode("media") is { } nullNodeMedia && nullNodeMedia.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Media = null;
             if (parseNode.GetChildNode("ogTagsDetails") is null) { _explicitNullValueOgTagsDetails = default!; _explicitNullProperties?.Remove("ogTagsDetails"); }
             else if (parseNode.GetChildNode("ogTagsDetails") is { } nullNodeOgTagsDetails && nullNodeOgTagsDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OgTagsDetails = null;
+            if (parseNode.GetChildNode("pinterestPostDetails") is null) { _explicitNullValuePinterestPostDetails = default!; _explicitNullProperties?.Remove("pinterestPostDetails"); }
+            else if (parseNode.GetChildNode("pinterestPostDetails") is { } nullNodePinterestPostDetails && nullNodePinterestPostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PinterestPostDetails = null;
             if (parseNode.GetChildNode("postApprovalDetails") is null) { _explicitNullValuePostApprovalDetails = default!; _explicitNullProperties?.Remove("postApprovalDetails"); }
             else if (parseNode.GetChildNode("postApprovalDetails") is { } nullNodePostApprovalDetails && nullNodePostApprovalDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PostApprovalDetails = null;
             if (parseNode.GetChildNode("scheduleDate") is null) { _explicitNullValueScheduleDate = default!; _explicitNullProperties?.Remove("scheduleDate"); }
             else if (parseNode.GetChildNode("scheduleDate") is { } nullNodeScheduleDate && nullNodeScheduleDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ScheduleDate = null;
             if (parseNode.GetChildNode("scheduleTimeUpdated") is null) { _explicitNullValueScheduleTimeUpdated = default!; _explicitNullProperties?.Remove("scheduleTimeUpdated"); }
             else if (parseNode.GetChildNode("scheduleTimeUpdated") is { } nullNodeScheduleTimeUpdated && nullNodeScheduleTimeUpdated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ScheduleTimeUpdated = null;
+            if (parseNode.GetChildNode("selectedBestTime") is null) { _explicitNullValueSelectedBestTime = default!; _explicitNullProperties?.Remove("selectedBestTime"); }
+            else if (parseNode.GetChildNode("selectedBestTime") is { } nullNodeSelectedBestTime && nullNodeSelectedBestTime.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SelectedBestTime = null;
             if (parseNode.GetChildNode("status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("status"); }
             else if (parseNode.GetChildNode("status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
             if (parseNode.GetChildNode("summary") is null) { _explicitNullValueSummary = default!; _explicitNullProperties?.Remove("summary"); }
@@ -49,9 +63,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("userId") is null) { _explicitNullValueUserId = default!; _explicitNullProperties?.Remove("userId"); }
             else if (parseNode.GetChildNode("userId") is { } nullNodeUserId && nullNodeUserId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UserId = null;
+            if (parseNode.GetChildNode("youtubePostDetails") is null) { _explicitNullValueYoutubePostDetails = default!; _explicitNullProperties?.Remove("youtubePostDetails"); }
+            else if (parseNode.GetChildNode("youtubePostDetails") is { } nullNodeYoutubePostDetails && nullNodeYoutubePostDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) YoutubePostDetails = null;
         }
 
-        /// <summary>Account Ids</summary>
+        /// <summary>Account IDs for the post. Each account ID identifies a connected social media account.**Get IDs from:** [Get Accounts API](/social-media-posting/oauth/{locationId}/accounts) — use the `id` field from each account.**One request = one post, shared across every account in this list.**- All accounts share the same `summary` and the same `media` array.- `summary` is trimmed to the **strictest** character limit among the selected platforms. Adding a Bluesky account (300 chars) therefore trims the caption to 300 for Facebook, Instagram and LinkedIn in that same request.- `media` is capped to each platform&apos;s own maximum at publish time (e.g. Bluesky publishes the first 4 items, Instagram the first 20).- **To keep full-length, platform-specific captions, send one request per platform** - one post per platform, each with only that platform&apos;s account IDs.**Validations:**- Required for non-draft posts- Must be a non-empty array- All account IDs must be valid connected accounts for the location</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? AccountIds { get => _explicitNullValueAccountIds; set { _explicitNullValueAccountIds = value; AdditionalData?.Remove("accountIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountIds"); else _explicitNullProperties?.Remove("accountIds"); } }
@@ -63,7 +79,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Category Id</summary>
+        /// <summary>Apply watermark to media in this post.**Note:** Watermarks are applied to images only. Videos are not watermarked.</summary>
+        public bool? ApplyWatermark { get => _explicitNullValueApplyWatermark; set { _explicitNullValueApplyWatermark = value; AdditionalData?.Remove("applyWatermark"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("applyWatermark"); else _explicitNullProperties?.Remove("applyWatermark"); } }
+        private bool? _explicitNullValueApplyWatermark = default!;
+        /// <summary>Category ID to organize the post. Categories help group related posts.**Get Category IDs from:** [Get Categories API](/social-media-posting/{locationId}/categories) — use the `_id` field.**Validation:** Must be a valid 24-character hex ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CategoryId { get => _explicitNullValueCategoryId; set { _explicitNullValueCategoryId = value; AdditionalData?.Remove("categoryId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categoryId"); else _explicitNullProperties?.Remove("categoryId"); } }
@@ -73,7 +92,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CategoryId { get => _explicitNullValueCategoryId; set { _explicitNullValueCategoryId = value; AdditionalData?.Remove("categoryId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categoryId"); else _explicitNullProperties?.Remove("categoryId"); } }
         private string _explicitNullValueCategoryId = default!;
 #endif
-        /// <summary>Created By</summary>
+        /// <summary>Community-specific post configuration for Communities.**Required Fields:**- `title`: Post title (max 1,000 characters)- `postAsUser`: the member to publish as, keyed by Community account ID**Optional Fields:**- `notifyAllGroupMembers`: notify all group members (`@everyone` broadcast)**Limits:**- Max 4 media items- Caption max 100,000 characters**Required when** `accountIds` contains a Community account and the post is not a draft.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoCommunityPostDetails? CommunityPostDetails { get => _explicitNullValueCommunityPostDetails; set { _explicitNullValueCommunityPostDetails = value; AdditionalData?.Remove("communityPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("communityPostDetails"); else _explicitNullProperties?.Remove("communityPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoCommunityPostDetails? _explicitNullValueCommunityPostDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoCommunityPostDetails CommunityPostDetails { get => _explicitNullValueCommunityPostDetails; set { _explicitNullValueCommunityPostDetails = value; AdditionalData?.Remove("communityPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("communityPostDetails"); else _explicitNullProperties?.Remove("communityPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoCommunityPostDetails _explicitNullValueCommunityPostDetails = default!;
+#endif
+        /// <summary>User ID of the creator who is creating/managing the post. Must be a valid 24-character hex ID.**Get User IDs from:** [Get User API](/users/{userId}) — use the `id` field from the user object.**Validation:** Must be a valid 24-character hex ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CreatedBy { get => _explicitNullValueCreatedBy; set { _explicitNullValueCreatedBy = value; AdditionalData?.Remove("createdBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdBy"); else _explicitNullProperties?.Remove("createdBy"); } }
@@ -83,7 +112,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CreatedBy { get => _explicitNullValueCreatedBy; set { _explicitNullValueCreatedBy = value; AdditionalData?.Remove("createdBy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("createdBy"); else _explicitNullProperties?.Remove("createdBy"); } }
         private string _explicitNullValueCreatedBy = default!;
 #endif
-        /// <summary>Follow Up Comment on platform. It is not allowed on Tiktok and GMB accounts and there is a limit of 280 charecters for twitter account</summary>
+        /// <summary>Facebook-specific post configuration.**Key Fields:**- `type`: Post type (`post`, `story`, `reel`)**Restrictions:**- Facebook Groups do NOT support Reels- Reels require exactly 1 video- Stories do not support captions**Reference:** [Platform Limitations Guide](https://help.leadconnectorhq.com/support/solutions/articles/48001240003-social-planner-image-video-content-and-api-limitations)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoFacebookPostDetails? FacebookPostDetails { get => _explicitNullValueFacebookPostDetails; set { _explicitNullValueFacebookPostDetails = value; AdditionalData?.Remove("facebookPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("facebookPostDetails"); else _explicitNullProperties?.Remove("facebookPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoFacebookPostDetails? _explicitNullValueFacebookPostDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoFacebookPostDetails FacebookPostDetails { get => _explicitNullValueFacebookPostDetails; set { _explicitNullValueFacebookPostDetails = value; AdditionalData?.Remove("facebookPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("facebookPostDetails"); else _explicitNullProperties?.Remove("facebookPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoFacebookPostDetails _explicitNullValueFacebookPostDetails = default!;
+#endif
+        /// <summary>Follow-up comment to be posted immediately after the main post is published.**Supported Platforms:** Facebook, Instagram, LinkedIn, Community, Threads, Bluesky, YouTube, TikTok**NOT Supported:** GBP (Google Business Profile), Pinterest- TikTok: posted once the video becomes publicly viewable (~1-3 min), not instantly- TikTok: only public videos support a follow-up comment. Set `privacyLevel` to `PUBLIC_TO_EVERYONE` — friends-only and private videos are not supported**Use Case:** Great for adding hashtags, additional context, or engagement prompts without cluttering the main post.- Like `summary`, the follow-up comment is trimmed to the **strictest** limit among the post&apos;s platforms, not to each platform&apos;s own limit — a post that includes Bluesky (300) trims the comment to 300 everywhere. Send one request per platform to keep the full comment on each.**Reference:** [Platform Limitations Guide](https://help.leadconnectorhq.com/support/solutions/articles/48001240003-social-planner-image-video-content-and-api-limitations)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FollowUpComment { get => _explicitNullValueFollowUpComment; set { _explicitNullValueFollowUpComment = value; AdditionalData?.Remove("followUpComment"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followUpComment"); else _explicitNullProperties?.Remove("followUpComment"); } }
@@ -103,7 +142,27 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetails GmbPostDetails { get => _explicitNullValueGmbPostDetails; set { _explicitNullValueGmbPostDetails = value; AdditionalData?.Remove("gmbPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gmbPostDetails"); else _explicitNullProperties?.Remove("gmbPostDetails"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetails _explicitNullValueGmbPostDetails = default!;
 #endif
-        /// <summary>Post Media Data  The limitations of media as per the platforms is provided through the reference link in API description</summary>
+        /// <summary>Instagram-specific post configuration.**Key Fields:**- `type`: Post type (`post`, `story`, `reel`)- `collaborators`: Map of account IDs to Instagram usernames for collaboration invites (max 5 per account)- `showOnFeed`: Show reel on profile feed (for reels)- `trialReel`: Publish the reel as a Trial Reel, shown to non-followers first (`{ enabled, graduationStrategy: MANUAL | SS_PERFORMANCE }`)**Collaborators Structure:**```json{ &quot;accountId&quot;: [&quot;username1&quot;, &quot;username2&quot;] }```Where `accountId` is from [Get Accounts API](/social-media-posting/oauth/{locationId}/accounts) and usernames are Instagram handles without @.**Restrictions:**- Media is REQUIRED for all Instagram posts- Max 30 hashtags allowed in caption- Stories do not support captions- Collaborators: Posts/Reels only (NOT Stories)- Reels require exactly 1 video- Trial Reels: Reels only (`reel`, or a `post` with a single video). `graduationStrategy` is required when `enabled` is true**Reference:** [Platform Limitations Guide](https://help.leadconnectorhq.com/support/solutions/articles/48001240003-social-planner-image-video-content-and-api-limitations)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoInstagramPostDetails? InstagramPostDetails { get => _explicitNullValueInstagramPostDetails; set { _explicitNullValueInstagramPostDetails = value; AdditionalData?.Remove("instagramPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("instagramPostDetails"); else _explicitNullProperties?.Remove("instagramPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoInstagramPostDetails? _explicitNullValueInstagramPostDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoInstagramPostDetails InstagramPostDetails { get => _explicitNullValueInstagramPostDetails; set { _explicitNullValueInstagramPostDetails = value; AdditionalData?.Remove("instagramPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("instagramPostDetails"); else _explicitNullProperties?.Remove("instagramPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoInstagramPostDetails _explicitNullValueInstagramPostDetails = default!;
+#endif
+        /// <summary>LinkedIn-specific post configuration.**Key Fields:**- `postAsPdf`: Set to `true` to post images as a PDF carousel document- `pdfTitle`: Title for the PDF document (max 100 characters)**Limits:**- Max 20 images, or 1 video, for regular posts- Max 300 pages for PDF carousel- Max PDF size: 100 MB**Reference:** [Platform Limitations Guide](https://help.leadconnectorhq.com/support/solutions/articles/48001240003-social-planner-image-video-content-and-api-limitations)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoLinkedinPostDetails? LinkedinPostDetails { get => _explicitNullValueLinkedinPostDetails; set { _explicitNullValueLinkedinPostDetails = value; AdditionalData?.Remove("linkedinPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("linkedinPostDetails"); else _explicitNullProperties?.Remove("linkedinPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoLinkedinPostDetails? _explicitNullValueLinkedinPostDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoLinkedinPostDetails LinkedinPostDetails { get => _explicitNullValueLinkedinPostDetails; set { _explicitNullValueLinkedinPostDetails = value; AdditionalData?.Remove("linkedinPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("linkedinPostDetails"); else _explicitNullProperties?.Remove("linkedinPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoLinkedinPostDetails _explicitNullValueLinkedinPostDetails = default!;
+#endif
+        /// <summary>Post Media Data. Per-platform media limits are listed in the reference link in the API description.**Across multiple platforms:** the same media array is sent to every account in `accountIds` and capped to each platform&apos;s own maximum at publish time — the array is NOT reduced to the strictest limit the way `summary` is. An 8-item array publishes 8 items to Facebook and the first 4 to Bluesky.Send one request per platform if a platform needs a different set of media.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchema>? Media { get => _explicitNullValueMedia; set { _explicitNullValueMedia = value; AdditionalData?.Remove("media"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("media"); else _explicitNullProperties?.Remove("media"); } }
@@ -123,6 +182,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoOgTagsDetails OgTagsDetails { get => _explicitNullValueOgTagsDetails; set { _explicitNullValueOgTagsDetails = value; AdditionalData?.Remove("ogTagsDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ogTagsDetails"); else _explicitNullProperties?.Remove("ogTagsDetails"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoOgTagsDetails _explicitNullValueOgTagsDetails = default!;
 #endif
+        /// <summary>Pinterest-specific post configuration. Required when posting to Pinterest accounts.**Required Fields:**- `boardIds`: Object mapping account OAuth IDs to Pinterest board IDs**Optional Fields:**- `title`: Pin title (max 100 characters)- `link`: Destination URL for the pin (max 2048 characters)**Get Board IDs:** Use the Pinterest boards API or retrieve from connected account details.**Limits:**- Max 1 image/video per pin- Caption max 800 characters**Reference:** [Platform Limitations Guide](https://help.leadconnectorhq.com/support/solutions/articles/48001240003-social-planner-image-video-content-and-api-limitations)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPinterestPostDetails? PinterestPostDetails { get => _explicitNullValuePinterestPostDetails; set { _explicitNullValuePinterestPostDetails = value; AdditionalData?.Remove("pinterestPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pinterestPostDetails"); else _explicitNullProperties?.Remove("pinterestPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPinterestPostDetails? _explicitNullValuePinterestPostDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPinterestPostDetails PinterestPostDetails { get => _explicitNullValuePinterestPostDetails; set { _explicitNullValuePinterestPostDetails = value; AdditionalData?.Remove("pinterestPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pinterestPostDetails"); else _explicitNullProperties?.Remove("pinterestPostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPinterestPostDetails _explicitNullValuePinterestPostDetails = default!;
+#endif
         /// <summary>Post Approval Details</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -133,7 +202,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetails PostApprovalDetails { get => _explicitNullValuePostApprovalDetails; set { _explicitNullValuePostApprovalDetails = value; AdditionalData?.Remove("postApprovalDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postApprovalDetails"); else _explicitNullProperties?.Remove("postApprovalDetails"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetails _explicitNullValuePostApprovalDetails = default!;
 #endif
-        /// <summary>Schedule Date</summary>
+        /// <summary>Schedule Date in ISO format. Required when `status` is `scheduled` or `in_review`. Must be at least 1 minute after the current time when creating a post, or when editing a post with `status` `scheduled`; past dates are rejected with a 422.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ScheduleDate { get => _explicitNullValueScheduleDate; set { _explicitNullValueScheduleDate = value; AdditionalData?.Remove("scheduleDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduleDate"); else _explicitNullProperties?.Remove("scheduleDate"); } }
@@ -143,20 +212,23 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ScheduleDate { get => _explicitNullValueScheduleDate; set { _explicitNullValueScheduleDate = value; AdditionalData?.Remove("scheduleDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduleDate"); else _explicitNullProperties?.Remove("scheduleDate"); } }
         private string _explicitNullValueScheduleDate = default!;
 #endif
-        /// <summary>if schedule datetime is updated</summary>
+        /// <summary>Flag indicating if the schedule datetime was manually updated. Used for tracking rescheduled posts.</summary>
         public bool? ScheduleTimeUpdated { get => _explicitNullValueScheduleTimeUpdated; set { _explicitNullValueScheduleTimeUpdated = value; AdditionalData?.Remove("scheduleTimeUpdated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduleTimeUpdated"); else _explicitNullProperties?.Remove("scheduleTimeUpdated"); } }
         private bool? _explicitNullValueScheduleTimeUpdated = default!;
-        /// <summary>Status must be one of the following values: null, in_progress, draft, failed, published, scheduled, in_review, notification_sent, deleted</summary>
+        /// <summary>Selected Best Time slot for scheduling</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus? _explicitNullValueStatus = default!;
+        public string? SelectedBestTime { get => _explicitNullValueSelectedBestTime; set { _explicitNullValueSelectedBestTime = value; AdditionalData?.Remove("selectedBestTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selectedBestTime"); else _explicitNullProperties?.Remove("selectedBestTime"); } }
+        private string? _explicitNullValueSelectedBestTime = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus _explicitNullValueStatus = default!;
+        public string SelectedBestTime { get => _explicitNullValueSelectedBestTime; set { _explicitNullValueSelectedBestTime = value; AdditionalData?.Remove("selectedBestTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selectedBestTime"); else _explicitNullProperties?.Remove("selectedBestTime"); } }
+        private string _explicitNullValueSelectedBestTime = default!;
 #endif
-        /// <summary>Post Content  The limitations of content as per the platforms is provided through the reference link in API description. The summary will be trimmed based on the limit</summary>
+        /// <summary>Post status indicating the current state of the post.**Available Status Values:**- `draft` - Post saved as draft, not yet ready for publishing- `scheduled` - Post scheduled for future publishing (requires `scheduleDate`)- `in_review` - Post pending approval (requires `scheduleDate` and `postApprovalDetails`)- `published` - Post has been published- `in_progress` - Post is currently being processed- `pending` - Post is awaiting platform processing for Instagram media container creation- `failed` - Post publishing failed- `notification_sent` - Story notification sent (for manual story posting)- `deleted` - Post has been deleted**Validations:**- `scheduled` or `in_review` status requires `scheduleDate` to be set- Submitting for review (`in_review`) requires `postApprovalDetails.approver`; approve/reject actions reuse the stored approver- Draft posts skip most validations (accountIds, media requirements)</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus? _explicitNullValueStatus = default!;
+        /// <summary>Post content/caption text. Character limits vary by platform.**Custom Values &amp; Hashtags:**- You can include custom values/variables in the content (e.g., `{{contact.name}}`)- Hashtags: Use `#hashtag` format. Instagram allows max 30 hashtags.- Mentions: Use platform-specific mention format (see `mentions` field for structured mentions)**Validations:**- Instagram/Facebook Story: Caption NOT supported for direct publishing- Facebook, LinkedIn, GMB: Content OR media is required (at least one)**Trimming across multiple platforms:**One post carries ONE caption for every account in `accountIds`, so the caption is silently trimmed to the **strictest** limit among the selected platforms — not to each platform&apos;s own limit.- Facebook 63,206 · LinkedIn 3,000 · Instagram / TikTok 2,200 · Google 1,500 · Pinterest 800 · Threads 500 · **Bluesky 300**- Example: `accountIds` covering Facebook + Instagram + Bluesky trims the caption to **300 characters on all three**.- Instagram/Facebook Stories without push-notification publishing force the limit to 0, dropping the caption entirely.- **To keep the full caption on each platform, send one request per platform** instead of one request mixing platforms.**Reference:** [Platform Limitations Guide](https://help.leadconnectorhq.com/support/solutions/articles/48001240003-social-planner-image-video-content-and-api-limitations)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Summary { get => _explicitNullValueSummary; set { _explicitNullValueSummary = value; AdditionalData?.Remove("summary"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("summary"); else _explicitNullProperties?.Remove("summary"); } }
@@ -166,7 +238,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Summary { get => _explicitNullValueSummary; set { _explicitNullValueSummary = value; AdditionalData?.Remove("summary"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("summary"); else _explicitNullProperties?.Remove("summary"); } }
         private string _explicitNullValueSummary = default!;
 #endif
-        /// <summary>Array of Tag Value</summary>
+        /// <summary>Array of Tag IDs to associate with the post for organization and filtering.**Get Tag IDs from:** [Get Tags API](/social-media-posting/{locationId}/tags) — use the `_id` field from each tag.**Validation:** All IDs must be valid 24-character hex IDs.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
@@ -186,17 +258,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetails TiktokPostDetails { get => _explicitNullValueTiktokPostDetails; set { _explicitNullValueTiktokPostDetails = value; AdditionalData?.Remove("tiktokPostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tiktokPostDetails"); else _explicitNullProperties?.Remove("tiktokPostDetails"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetails _explicitNullValueTiktokPostDetails = default!;
 #endif
-        /// <summary>Post Type must be one of the following values: - post, story, reel</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
+        /// <summary>Type of post to create. Determines the format and platform requirements.**Available Types:**- `post` - Standard feed post (all platforms)- `story` - Temporary 24-hour story (Instagram, Facebook)- `reel` - Short-form video content (Instagram, Facebook, TikTok, YouTube)**Customize Per Platform:**You can specify different content/types per platform using `facebookPostDetails.type`, `instagramPostDetails.type`, etc.**Validations:**- Reels require exactly 1 video- Stories: Caption not supported for Instagram/Facebook- Facebook Groups do not support Reels</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType? _explicitNullValueType = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType _explicitNullValueType = default!;
-#endif
-        /// <summary>User ID</summary>
+        /// <summary>User ID of the user creating/managing the post. Required for OAuth channel posts (non-draft).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UserId { get => _explicitNullValueUserId; set { _explicitNullValueUserId = value; AdditionalData?.Remove("userId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("userId"); else _explicitNullProperties?.Remove("userId"); } }
@@ -205,6 +270,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string UserId { get => _explicitNullValueUserId; set { _explicitNullValueUserId = value; AdditionalData?.Remove("userId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("userId"); else _explicitNullProperties?.Remove("userId"); } }
         private string _explicitNullValueUserId = default!;
+#endif
+        /// <summary>YouTube-specific post configuration.**Key Fields:**- `title`: Video title (max 100 characters)- `type`: Video type (`video` for regular videos, `short` for YouTube Shorts)- `privacyLevel`: Video visibility (`private`, `public`, `unlisted`)**Limits:**- Max 1 video per post- Caption (description) max 5,000 characters**Requirements:**- Video is REQUIRED for YouTube posts- `type` field is required</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoYoutubePostDetails? YoutubePostDetails { get => _explicitNullValueYoutubePostDetails; set { _explicitNullValueYoutubePostDetails = value; AdditionalData?.Remove("youtubePostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("youtubePostDetails"); else _explicitNullProperties?.Remove("youtubePostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoYoutubePostDetails? _explicitNullValueYoutubePostDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoYoutubePostDetails YoutubePostDetails { get => _explicitNullValueYoutubePostDetails; set { _explicitNullValueYoutubePostDetails = value; AdditionalData?.Remove("youtubePostDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("youtubePostDetails"); else _explicitNullProperties?.Remove("youtubePostDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoYoutubePostDetails _explicitNullValueYoutubePostDetails = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDto"/> and sets the default values.
@@ -229,24 +304,32 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(16)
+            return new Dictionary<string, Action<IParseNode>>(24)
             {
                 { "accountIds", n => { AccountIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "applyWatermark", n => { ApplyWatermark = n.GetBoolValue(); } },
                 { "categoryId", n => { CategoryId = n.GetStringValue(); } },
+                { "communityPostDetails", n => { CommunityPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoCommunityPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoCommunityPostDetails.CreateFromDiscriminatorValue); } },
                 { "createdBy", n => { CreatedBy = n.GetStringValue(); } },
+                { "facebookPostDetails", n => { FacebookPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoFacebookPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoFacebookPostDetails.CreateFromDiscriminatorValue); } },
                 { "followUpComment", n => { FollowUpComment = n.GetStringValue(); } },
                 { "gmbPostDetails", n => { GmbPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetails.CreateFromDiscriminatorValue); } },
+                { "instagramPostDetails", n => { InstagramPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoInstagramPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoInstagramPostDetails.CreateFromDiscriminatorValue); } },
+                { "linkedinPostDetails", n => { LinkedinPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoLinkedinPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoLinkedinPostDetails.CreateFromDiscriminatorValue); } },
                 { "media", n => { Media = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchema.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "ogTagsDetails", n => { OgTagsDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoOgTagsDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoOgTagsDetails.CreateFromDiscriminatorValue); } },
+                { "pinterestPostDetails", n => { PinterestPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPinterestPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPinterestPostDetails.CreateFromDiscriminatorValue); } },
                 { "postApprovalDetails", n => { PostApprovalDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetails.CreateFromDiscriminatorValue); } },
                 { "scheduleDate", n => { ScheduleDate = n.GetStringValue(); } },
                 { "scheduleTimeUpdated", n => { ScheduleTimeUpdated = n.GetBoolValue(); } },
-                { "status", n => { Status = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus.CreateFromDiscriminatorValue); } },
+                { "selectedBestTime", n => { SelectedBestTime = n.GetStringValue(); } },
+                { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
                 { "summary", n => { Summary = n.GetStringValue(); } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "tiktokPostDetails", n => { TiktokPostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetails.CreateFromDiscriminatorValue); } },
-                { "type", n => { Type = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType.CreateFromDiscriminatorValue); } },
+                { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
+                { "youtubePostDetails", n => { YoutubePostDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoYoutubePostDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoYoutubePostDetails.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -257,21 +340,29 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("accountIds", AccountIds);
+            writer.WriteBoolValue("applyWatermark", ApplyWatermark);
             writer.WriteStringValue("categoryId", CategoryId);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoCommunityPostDetails>("communityPostDetails", CommunityPostDetails);
             writer.WriteStringValue("createdBy", CreatedBy);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoFacebookPostDetails>("facebookPostDetails", FacebookPostDetails);
             writer.WriteStringValue("followUpComment", FollowUpComment);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoGmbPostDetails>("gmbPostDetails", GmbPostDetails);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoInstagramPostDetails>("instagramPostDetails", InstagramPostDetails);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoLinkedinPostDetails>("linkedinPostDetails", LinkedinPostDetails);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchema>("media", Media);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoOgTagsDetails>("ogTagsDetails", OgTagsDetails);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPinterestPostDetails>("pinterestPostDetails", PinterestPostDetails);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoPostApprovalDetails>("postApprovalDetails", PostApprovalDetails);
             writer.WriteStringValue("scheduleDate", ScheduleDate);
             writer.WriteBoolValue("scheduleTimeUpdated", ScheduleTimeUpdated);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus>("status", Status);
+            writer.WriteStringValue("selectedBestTime", SelectedBestTime);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoStatus>("status", Status);
             writer.WriteStringValue("summary", Summary);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetails>("tiktokPostDetails", TiktokPostDetails);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType>("type", Type);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoType>("type", Type);
             writer.WriteStringValue("userId", UserId);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoYoutubePostDetails>("youtubePostDetails", YoutubePostDetails);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

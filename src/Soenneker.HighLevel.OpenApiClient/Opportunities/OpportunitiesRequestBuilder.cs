@@ -6,6 +6,7 @@ using Soenneker.HighLevel.OpenApiClient.Opportunities.Item;
 using Soenneker.HighLevel.OpenApiClient.Opportunities.LostReason;
 using Soenneker.HighLevel.OpenApiClient.Opportunities.Pipelines;
 using Soenneker.HighLevel.OpenApiClient.Opportunities.Search;
+using Soenneker.HighLevel.OpenApiClient.Opportunities.SmartFilters;
 using Soenneker.HighLevel.OpenApiClient.Opportunities.Upsert;
 using System.Collections.Generic;
 using System.IO;
@@ -20,6 +21,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities
     public partial class OpportunitiesRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The EmptyPathSegment property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Opportunities.EmptyPathSegmentRequestBuilder EmptyPathSegment
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Opportunities.EmptyPathSegmentRequestBuilder(PathParameters, RequestAdapter);
@@ -38,6 +40,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities
         public global::Soenneker.HighLevel.OpenApiClient.Opportunities.Search.SearchRequestBuilder Search
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Opportunities.Search.SearchRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The smartFilters property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Opportunities.SmartFilters.SmartFiltersRequestBuilder SmartFilters
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Opportunities.SmartFilters.SmartFiltersRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The upsert property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Opportunities.Upsert.UpsertRequestBuilder Upsert

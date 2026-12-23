@@ -94,7 +94,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Modify an existing schedule by updating its rules, timezone, and name All fields are optional - only provided fields will be updated.
+        /// Modify an existing schedule by updating its rules, timezone, and name. All fields are optional - only provided fields will be updated. rules replaces the whole list, and the change applies to every calendar in calendarIds.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ScheduleResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -163,7 +163,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Item
             return requestInfo;
         }
         /// <summary>
-        /// Modify an existing schedule by updating its rules, timezone, and name All fields are optional - only provided fields will be updated.
+        /// Modify an existing schedule by updating its rules, timezone, and name. All fields are optional - only provided fields will be updated. rules replaces the whole list, and the change applies to every calendar in calendarIds.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -16,7 +16,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Bulk.Tags.Update
     public partial class UpdateRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.contacts.bulk.tags.update.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Whether to add the tags to or remove them from the contacts</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Contacts.Bulk.Tags.Update.Item.WithTypeItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Bulk.Tags.Update.Item.WithTypeItemRequestBuilder this[string position]
         {

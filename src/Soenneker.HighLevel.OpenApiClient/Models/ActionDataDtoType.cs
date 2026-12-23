@@ -35,5 +35,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         TransferBot,
         #pragma warning restore CS1591
+        [EnumMember(Value = "customApi")]
+        #pragma warning disable CS1591
+        CustomApi,
+        #pragma warning restore CS1591
     }
 }

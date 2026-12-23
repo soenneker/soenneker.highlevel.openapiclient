@@ -29,17 +29,23 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("locality") is { } nullNodeLocality && nullNodeLocality.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Locality = null;
             if (parseNode.GetChildNode("numberType") is null) { _explicitNullValueNumberType = default!; _explicitNullProperties?.Remove("numberType"); }
             else if (parseNode.GetChildNode("numberType") is { } nullNodeNumberType && nullNodeNumberType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) NumberType = null;
+            if (parseNode.GetChildNode("paymentIntentId") is null) { _explicitNullValuePaymentIntentId = default!; _explicitNullProperties?.Remove("paymentIntentId"); }
+            else if (parseNode.GetChildNode("paymentIntentId") is { } nullNodePaymentIntentId && nullNodePaymentIntentId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PaymentIntentId = null;
+            if (parseNode.GetChildNode("paymentMethodId") is null) { _explicitNullValuePaymentMethodId = default!; _explicitNullProperties?.Remove("paymentMethodId"); }
+            else if (parseNode.GetChildNode("paymentMethodId") is { } nullNodePaymentMethodId && nullNodePaymentMethodId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PaymentMethodId = null;
             if (parseNode.GetChildNode("phoneNumber") is null) { _explicitNullValuePhoneNumber = default!; _explicitNullProperties?.Remove("phoneNumber"); }
             else if (parseNode.GetChildNode("phoneNumber") is { } nullNodePhoneNumber && nullNodePhoneNumber.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PhoneNumber = null;
             if (parseNode.GetChildNode("region") is null) { _explicitNullValueRegion = default!; _explicitNullProperties?.Remove("region"); }
             else if (parseNode.GetChildNode("region") is { } nullNodeRegion && nullNodeRegion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Region = null;
             if (parseNode.GetChildNode("skipLocationKYC") is null) { _explicitNullValueSkipLocationKYC = default!; _explicitNullProperties?.Remove("skipLocationKYC"); }
             else if (parseNode.GetChildNode("skipLocationKYC") is { } nullNodeSkipLocationKYC && nullNodeSkipLocationKYC.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SkipLocationKYC = null;
+            if (parseNode.GetChildNode("stripeAccountId") is null) { _explicitNullValueStripeAccountId = default!; _explicitNullProperties?.Remove("stripeAccountId"); }
+            else if (parseNode.GetChildNode("stripeAccountId") is { } nullNodeStripeAccountId && nullNodeStripeAccountId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) StripeAccountId = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Twilio address SID for compliance</summary>
+        /// <summary>addressSid twilio address id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AddressSid { get => _explicitNullValueAddressSid; set { _explicitNullValueAddressSid = value; AdditionalData?.Remove("addressSid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("addressSid"); else _explicitNullProperties?.Remove("addressSid"); } }
@@ -49,7 +55,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string AddressSid { get => _explicitNullValueAddressSid; set { _explicitNullValueAddressSid = value; AdditionalData?.Remove("addressSid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("addressSid"); else _explicitNullProperties?.Remove("addressSid"); } }
         private string _explicitNullValueAddressSid = default!;
 #endif
-        /// <summary>Twilio bundle SID for regulatory compliance</summary>
+        /// <summary>bundleSid twilio bundle id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? BundleSid { get => _explicitNullValueBundleSid; set { _explicitNullValueBundleSid = value; AdditionalData?.Remove("bundleSid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bundleSid"); else _explicitNullProperties?.Remove("bundleSid"); } }
@@ -59,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string BundleSid { get => _explicitNullValueBundleSid; set { _explicitNullValueBundleSid = value; AdditionalData?.Remove("bundleSid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bundleSid"); else _explicitNullProperties?.Remove("bundleSid"); } }
         private string _explicitNullValueBundleSid = default!;
 #endif
-        /// <summary>ISO 3166-1 alpha-2 country code of the number</summary>
+        /// <summary>country for which the phone numbers are being requested</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CountryCode { get => _explicitNullValueCountryCode; set { _explicitNullValueCountryCode = value; AdditionalData?.Remove("countryCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("countryCode"); else _explicitNullProperties?.Remove("countryCode"); } }
@@ -69,7 +75,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CountryCode { get => _explicitNullValueCountryCode; set { _explicitNullValueCountryCode = value; AdditionalData?.Remove("countryCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("countryCode"); else _explicitNullProperties?.Remove("countryCode"); } }
         private string _explicitNullValueCountryCode = default!;
 #endif
-        /// <summary>Unique request ID for idempotency (fingerprint of the purchase request)</summary>
+        /// <summary>fingerprintId is request id which is unique for every purchase number request</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FingerprintId { get => _explicitNullValueFingerprintId; set { _explicitNullValueFingerprintId = value; AdditionalData?.Remove("fingerprintId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fingerprintId"); else _explicitNullProperties?.Remove("fingerprintId"); } }
@@ -79,7 +85,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string FingerprintId { get => _explicitNullValueFingerprintId; set { _explicitNullValueFingerprintId = value; AdditionalData?.Remove("fingerprintId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fingerprintId"); else _explicitNullProperties?.Remove("fingerprintId"); } }
         private string _explicitNullValueFingerprintId = default!;
 #endif
-        /// <summary>Locality where the number is being purchased</summary>
+        /// <summary>locality of the user in which number is being purchased</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Locality { get => _explicitNullValueLocality; set { _explicitNullValueLocality = value; AdditionalData?.Remove("locality"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locality"); else _explicitNullProperties?.Remove("locality"); } }
@@ -89,10 +95,37 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Locality { get => _explicitNullValueLocality; set { _explicitNullValueLocality = value; AdditionalData?.Remove("locality"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locality"); else _explicitNullProperties?.Remove("locality"); } }
         private string _explicitNullValueLocality = default!;
 #endif
-        /// <summary>Type of phone number</summary>
+        /// <summary>type of phone number to be purchased</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType? NumberType { get => _explicitNullValueNumberType; set { _explicitNullValueNumberType = value; AdditionalData?.Remove("numberType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("numberType"); else _explicitNullProperties?.Remove("numberType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType? _explicitNullValueNumberType = default!;
-        /// <summary>The phone number to purchase</summary>
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType NumberType { get => _explicitNullValueNumberType; set { _explicitNullValueNumberType = value; AdditionalData?.Remove("numberType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("numberType"); else _explicitNullProperties?.Remove("numberType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType _explicitNullValueNumberType = default!;
+#endif
+        /// <summary>stripe payment intent id</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PaymentIntentId { get => _explicitNullValuePaymentIntentId; set { _explicitNullValuePaymentIntentId = value; AdditionalData?.Remove("paymentIntentId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("paymentIntentId"); else _explicitNullProperties?.Remove("paymentIntentId"); } }
+        private string? _explicitNullValuePaymentIntentId = default!;
+#nullable restore
+#else
+        public string PaymentIntentId { get => _explicitNullValuePaymentIntentId; set { _explicitNullValuePaymentIntentId = value; AdditionalData?.Remove("paymentIntentId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("paymentIntentId"); else _explicitNullProperties?.Remove("paymentIntentId"); } }
+        private string _explicitNullValuePaymentIntentId = default!;
+#endif
+        /// <summary>stripe registered payment method id</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PaymentMethodId { get => _explicitNullValuePaymentMethodId; set { _explicitNullValuePaymentMethodId = value; AdditionalData?.Remove("paymentMethodId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("paymentMethodId"); else _explicitNullProperties?.Remove("paymentMethodId"); } }
+        private string? _explicitNullValuePaymentMethodId = default!;
+#nullable restore
+#else
+        public string PaymentMethodId { get => _explicitNullValuePaymentMethodId; set { _explicitNullValuePaymentMethodId = value; AdditionalData?.Remove("paymentMethodId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("paymentMethodId"); else _explicitNullProperties?.Remove("paymentMethodId"); } }
+        private string _explicitNullValuePaymentMethodId = default!;
+#endif
+        /// <summary>phoneNumber to purchase</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PhoneNumber { get => _explicitNullValuePhoneNumber; set { _explicitNullValuePhoneNumber = value; AdditionalData?.Remove("phoneNumber"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("phoneNumber"); else _explicitNullProperties?.Remove("phoneNumber"); } }
@@ -102,7 +135,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string PhoneNumber { get => _explicitNullValuePhoneNumber; set { _explicitNullValuePhoneNumber = value; AdditionalData?.Remove("phoneNumber"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("phoneNumber"); else _explicitNullProperties?.Remove("phoneNumber"); } }
         private string _explicitNullValuePhoneNumber = default!;
 #endif
-        /// <summary>Region where the number is being purchased</summary>
+        /// <summary>region of the user in which number is being purchased</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Region { get => _explicitNullValueRegion; set { _explicitNullValueRegion = value; AdditionalData?.Remove("region"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("region"); else _explicitNullProperties?.Remove("region"); } }
@@ -115,6 +148,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Skip location-level KYC verification if agency-level compliance has already been verified</summary>
         public bool? SkipLocationKYC { get => _explicitNullValueSkipLocationKYC; set { _explicitNullValueSkipLocationKYC = value; AdditionalData?.Remove("skipLocationKYC"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skipLocationKYC"); else _explicitNullProperties?.Remove("skipLocationKYC"); } }
         private bool? _explicitNullValueSkipLocationKYC = default!;
+        /// <summary>stripe account id</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? StripeAccountId { get => _explicitNullValueStripeAccountId; set { _explicitNullValueStripeAccountId = value; AdditionalData?.Remove("stripeAccountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stripeAccountId"); else _explicitNullProperties?.Remove("stripeAccountId"); } }
+        private string? _explicitNullValueStripeAccountId = default!;
+#nullable restore
+#else
+        public string StripeAccountId { get => _explicitNullValueStripeAccountId; set { _explicitNullValueStripeAccountId = value; AdditionalData?.Remove("stripeAccountId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stripeAccountId"); else _explicitNullProperties?.Remove("stripeAccountId"); } }
+        private string _explicitNullValueStripeAccountId = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDto"/> and sets the default values.
         /// </summary>
@@ -138,17 +181,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(9)
+            return new Dictionary<string, Action<IParseNode>>(12)
             {
                 { "addressSid", n => { AddressSid = n.GetStringValue(); } },
                 { "bundleSid", n => { BundleSid = n.GetStringValue(); } },
                 { "countryCode", n => { CountryCode = n.GetStringValue(); } },
                 { "fingerprintId", n => { FingerprintId = n.GetStringValue(); } },
                 { "locality", n => { Locality = n.GetStringValue(); } },
-                { "numberType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueNumberType = default; _explicitNullProperties?.Remove("numberType"); AdditionalData["numberType"] = unknown; } else { NumberType = parsed; AdditionalData.Remove("numberType"); } } },
+                { "numberType", n => { NumberType = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType>(global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType.CreateFromDiscriminatorValue); } },
+                { "paymentIntentId", n => { PaymentIntentId = n.GetStringValue(); } },
+                { "paymentMethodId", n => { PaymentMethodId = n.GetStringValue(); } },
                 { "phoneNumber", n => { PhoneNumber = n.GetStringValue(); } },
                 { "region", n => { Region = n.GetStringValue(); } },
                 { "skipLocationKYC", n => { SkipLocationKYC = n.GetBoolValue(); } },
+                { "stripeAccountId", n => { StripeAccountId = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -163,10 +209,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("countryCode", CountryCode);
             writer.WriteStringValue("fingerprintId", FingerprintId);
             writer.WriteStringValue("locality", Locality);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType>("numberType", NumberType);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PurchasePhoneNumberBodyDtoNumberType>("numberType", NumberType);
+            writer.WriteStringValue("paymentIntentId", PaymentIntentId);
+            writer.WriteStringValue("paymentMethodId", PaymentMethodId);
             writer.WriteStringValue("phoneNumber", PhoneNumber);
             writer.WriteStringValue("region", Region);
             writer.WriteBoolValue("skipLocationKYC", SkipLocationKYC);
+            writer.WriteStringValue("stripeAccountId", StripeAccountId);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

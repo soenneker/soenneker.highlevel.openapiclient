@@ -23,6 +23,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("isConnected") is null) { _explicitNullValueIsConnected = default!; _explicitNullProperties?.Remove("isConnected"); }
             else if (parseNode.GetChildNode("isConnected") is { } nullNodeIsConnected && nullNodeIsConnected.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsConnected = null;
+            if (parseNode.GetChildNode("isCreatorTask") is null) { _explicitNullValueIsCreatorTask = default!; _explicitNullProperties?.Remove("isCreatorTask"); }
+            else if (parseNode.GetChildNode("isCreatorTask") is { } nullNodeIsCreatorTask && nullNodeIsCreatorTask.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsCreatorTask = null;
             if (parseNode.GetChildNode("isOwned") is null) { _explicitNullValueIsOwned = default!; _explicitNullProperties?.Remove("isOwned"); }
             else if (parseNode.GetChildNode("isOwned") is { } nullNodeIsOwned && nullNodeIsOwned.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsOwned = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -31,7 +33,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The avatar property</summary>
+        /// <summary>Page picture URL from Facebook&apos;s `picture` field; absent if Facebook did not return one.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Avatar { get => _explicitNullValueAvatar; set { _explicitNullValueAvatar = value; AdditionalData?.Remove("avatar"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("avatar"); else _explicitNullProperties?.Remove("avatar"); } }
@@ -41,7 +43,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Avatar { get => _explicitNullValueAvatar; set { _explicitNullValueAvatar = value; AdditionalData?.Remove("avatar"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("avatar"); else _explicitNullProperties?.Remove("avatar"); } }
         private string _explicitNullValueAvatar = default!;
 #endif
-        /// <summary>The id property</summary>
+        /// <summary>Facebook page identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
@@ -51,13 +53,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>The isConnected property</summary>
+        /// <summary>True when this page&apos;s ID is already among the location&apos;s connected Facebook accounts — computed by this API, not returned by Facebook.</summary>
         public bool? IsConnected { get => _explicitNullValueIsConnected; set { _explicitNullValueIsConnected = value; AdditionalData?.Remove("isConnected"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isConnected"); else _explicitNullProperties?.Remove("isConnected"); } }
         private bool? _explicitNullValueIsConnected = default!;
-        /// <summary>The isOwned property</summary>
+        /// <summary>True when the authenticated user has the `CREATE_CONTENT` task permission on this page. Only present when this list was served from the background-fetched page cache rather than fetched live; absent otherwise.</summary>
+        public bool? IsCreatorTask { get => _explicitNullValueIsCreatorTask; set { _explicitNullValueIsCreatorTask = value; AdditionalData?.Remove("isCreatorTask"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isCreatorTask"); else _explicitNullProperties?.Remove("isCreatorTask"); } }
+        private bool? _explicitNullValueIsCreatorTask = default!;
+        /// <summary>Facebook&apos;s `is_owned` flag — true when the authenticated user is the Business Manager owner of this page, as opposed to only having a task-based role on it.</summary>
         public bool? IsOwned { get => _explicitNullValueIsOwned; set { _explicitNullValueIsOwned = value; AdditionalData?.Remove("isOwned"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isOwned"); else _explicitNullProperties?.Remove("isOwned"); } }
         private bool? _explicitNullValueIsOwned = default!;
-        /// <summary>The name property</summary>
+        /// <summary>Name of the Facebook page</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -90,11 +95,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(5)
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
                 { "avatar", n => { Avatar = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "isConnected", n => { IsConnected = n.GetBoolValue(); } },
+                { "isCreatorTask", n => { IsCreatorTask = n.GetBoolValue(); } },
                 { "isOwned", n => { IsOwned = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
             };
@@ -109,6 +115,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("avatar", Avatar);
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("isConnected", IsConnected);
+            writer.WriteBoolValue("isCreatorTask", IsCreatorTask);
             writer.WriteBoolValue("isOwned", IsOwned);
             writer.WriteStringValue("name", Name);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

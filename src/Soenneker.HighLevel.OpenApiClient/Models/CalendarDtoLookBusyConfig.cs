@@ -18,19 +18,25 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("LookBusyPercentage") is null) { _explicitNullValueCalendarDtoLookBusyConfigLookBusyPercentage = default!; _explicitNullProperties?.Remove("LookBusyPercentage"); }
+            else if (parseNode.GetChildNode("LookBusyPercentage") is { } nullNodeCalendarDtoLookBusyConfigLookBusyPercentage && nullNodeCalendarDtoLookBusyConfigLookBusyPercentage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CalendarDtoLookBusyConfigLookBusyPercentage = null;
             if (parseNode.GetChildNode("enabled") is null) { _explicitNullValueEnabled = default!; _explicitNullProperties?.Remove("enabled"); }
             else if (parseNode.GetChildNode("enabled") is { } nullNodeEnabled && nullNodeEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Enabled = null;
-            if (parseNode.GetChildNode("LookBusyPercentage") is null) { _explicitNullValueLookBusyPercentage = default!; _explicitNullProperties?.Remove("LookBusyPercentage"); }
-            else if (parseNode.GetChildNode("LookBusyPercentage") is { } nullNodeLookBusyPercentage && nullNodeLookBusyPercentage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LookBusyPercentage = null;
+            if (parseNode.GetChildNode("lookBusyPercentage") is null) { _explicitNullValueLookBusyPercentage = default!; _explicitNullProperties?.Remove("lookBusyPercentage"); }
+            else if (parseNode.GetChildNode("lookBusyPercentage") is { } nullNodeLookBusyPercentage && nullNodeLookBusyPercentage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LookBusyPercentage = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Percentage of slots that will be hidden (deprecated, use lookBusyPercentage)</summary>
+        [Obsolete("")]
+        public double? CalendarDtoLookBusyConfigLookBusyPercentage { get => _explicitNullValueCalendarDtoLookBusyConfigLookBusyPercentage; set { _explicitNullValueCalendarDtoLookBusyConfigLookBusyPercentage = value; AdditionalData?.Remove("LookBusyPercentage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("LookBusyPercentage"); else _explicitNullProperties?.Remove("LookBusyPercentage"); } }
+        private double? _explicitNullValueCalendarDtoLookBusyConfigLookBusyPercentage = default!;
         /// <summary>Apply Look Busy</summary>
         public bool? Enabled { get => _explicitNullValueEnabled; set { _explicitNullValueEnabled = value; AdditionalData?.Remove("enabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enabled"); else _explicitNullProperties?.Remove("enabled"); } }
         private bool? _explicitNullValueEnabled = default!;
         /// <summary>Percentage of slots that will be hidden</summary>
-        public double? LookBusyPercentage { get => _explicitNullValueLookBusyPercentage; set { _explicitNullValueLookBusyPercentage = value; AdditionalData?.Remove("LookBusyPercentage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("LookBusyPercentage"); else _explicitNullProperties?.Remove("LookBusyPercentage"); } }
+        public double? LookBusyPercentage { get => _explicitNullValueLookBusyPercentage; set { _explicitNullValueLookBusyPercentage = value; AdditionalData?.Remove("lookBusyPercentage"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lookBusyPercentage"); else _explicitNullProperties?.Remove("lookBusyPercentage"); } }
         private double? _explicitNullValueLookBusyPercentage = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarDtoLookBusyConfig"/> and sets the default values.
@@ -58,8 +64,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
+                { "LookBusyPercentage", n => { CalendarDtoLookBusyConfigLookBusyPercentage = n.GetDoubleValue(); } },
                 { "enabled", n => { Enabled = n.GetBoolValue(); } },
-                { "LookBusyPercentage", n => { LookBusyPercentage = n.GetDoubleValue(); } },
+                { "lookBusyPercentage", n => { LookBusyPercentage = n.GetDoubleValue(); } },
             };
         }
         /// <summary>
@@ -69,8 +76,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteDoubleValue("LookBusyPercentage", CalendarDtoLookBusyConfigLookBusyPercentage);
             writer.WriteBoolValue("enabled", Enabled);
-            writer.WriteDoubleValue("LookBusyPercentage", LookBusyPercentage);
+            writer.WriteDoubleValue("lookBusyPercentage", LookBusyPercentage);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Store front address
+    /// Postal address of the location as returned by Google (address lines, locality, region code, etc.).
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetGoogleLocationSchemaLocationStorefrontAddressProperty : IAdditionalDataHolder, IParsable

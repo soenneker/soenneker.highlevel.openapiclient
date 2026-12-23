@@ -27,7 +27,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The attrs property</summary>
+        /// <summary>Object mapping element IDs to their attributes and styles</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndAttrsProperty? Attrs { get => _explicitNullValueAttrs; set { _explicitNullValueAttrs = value; AdditionalData?.Remove("attrs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attrs"); else _explicitNullProperties?.Remove("attrs"); } }
@@ -37,7 +37,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndAttrsProperty Attrs { get => _explicitNullValueAttrs; set { _explicitNullValueAttrs = value; AdditionalData?.Remove("attrs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attrs"); else _explicitNullProperties?.Remove("attrs"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndAttrsProperty _explicitNullValueAttrs = default!;
 #endif
-        /// <summary>The elements property</summary>
+        /// <summary>Array of VNode elements representing the email structure</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Elements { get => _explicitNullValueElements; set { _explicitNullValueElements = value; AdditionalData?.Remove("elements"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("elements"); else _explicitNullProperties?.Remove("elements"); } }
@@ -47,15 +47,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Elements { get => _explicitNullValueElements; set { _explicitNullValueElements = value; AdditionalData?.Remove("elements"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("elements"); else _explicitNullProperties?.Remove("elements"); } }
         private List<string> _explicitNullValueElements = default!;
 #endif
-        /// <summary>The templateSettings property</summary>
+        /// <summary>Template-level settings and configuration</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettingsProperty? TemplateSettings { get => _explicitNullValueTemplateSettings; set { _explicitNullValueTemplateSettings = value; AdditionalData?.Remove("templateSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("templateSettings"); else _explicitNullProperties?.Remove("templateSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettingsProperty? _explicitNullValueTemplateSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettings? TemplateSettings { get => _explicitNullValueTemplateSettings; set { _explicitNullValueTemplateSettings = value; AdditionalData?.Remove("templateSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("templateSettings"); else _explicitNullProperties?.Remove("templateSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettings? _explicitNullValueTemplateSettings = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettingsProperty TemplateSettings { get => _explicitNullValueTemplateSettings; set { _explicitNullValueTemplateSettings = value; AdditionalData?.Remove("templateSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("templateSettings"); else _explicitNullProperties?.Remove("templateSettings"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettingsProperty _explicitNullValueTemplateSettings = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettings TemplateSettings { get => _explicitNullValueTemplateSettings; set { _explicitNullValueTemplateSettings = value; AdditionalData?.Remove("templateSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("templateSettings"); else _explicitNullProperties?.Remove("templateSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettings _explicitNullValueTemplateSettings = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDnd"/> and sets the default values.
@@ -84,7 +84,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             {
                 { "attrs", n => { Attrs = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndAttrsProperty>(global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndAttrsProperty.CreateFromDiscriminatorValue); } },
                 { "elements", n => { Elements = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "templateSettings", n => { TemplateSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettingsProperty>(global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettingsProperty.CreateFromDiscriminatorValue); } },
+                { "templateSettings", n => { TemplateSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettings>(global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettings.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -96,7 +96,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndAttrsProperty>("attrs", Attrs);
             writer.WriteCollectionOfPrimitiveValues<string>("elements", Elements);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettingsProperty>("templateSettings", TemplateSettings);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.SaveBuilderDataDtoDndTemplateSettings>("templateSettings", TemplateSettings);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

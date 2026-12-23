@@ -21,6 +21,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.locations.item.customValues.item collection</summary>
         /// <param name="position">Custom Value Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues.Item.CustomValuesItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues.Item.CustomValuesItemRequestBuilder this[string position]
         {
             get
@@ -47,13 +48,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues
         {
         }
         /// <summary>
-        /// Get Custom Values
+        /// Get Custom Values. Use [GET /locations/{locationId}/custom-values](/docs/v3/ghl/locations/get-custom-values-v-3) with the header `Version: v3` instead. Returns every custom value of the location in one response. There is no paging: `limit` and `skip` are ignored.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CustomValuesListSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValuesListSuccessfulResponseDto?> GetAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -74,15 +76,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValuesListSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CustomValuesListSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create Custom Value
+        /// Create Custom Value. Use [POST /locations/{locationId}/custom-values](/docs/v3/ghl/locations/create-custom-value-v-3) with the header `Version: v3` instead. The merge key (`fieldKey`) is built from the name: runs of whitespace (spaces, tabs, new lines) become `_`, every character other than a-z, A-Z, 0-9 and `_` is removed (accented letters included), and the result is lowercased. For example `ZZ Mixed Case Name` → `zz_mixed_case_name`, `zz Ünïcödé café` → `zz_ncd_caf`, `zz-dash/slash.dot` → `zzdashslashdot`. The key is set once, at create: renaming the custom value keeps its key. Two names that give the same key clash (400). A name with none of those characters (only spaces, symbols or non-Latin letters) builds an empty key, and only one custom value per location can have it. `value` is optional and has no length limit.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.DuplicateKeyBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CustomValuesDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -96,7 +99,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues
             var requestInfo = ToPostRequestInformation(body, requestConfiguration);
             var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
             {
-                { "400", global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
+                { "400", global::Soenneker.HighLevel.OpenApiClient.Models.DuplicateKeyBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.LocationsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
@@ -105,10 +108,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CustomValueIdSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Custom Values
+        /// Get Custom Values. Use [GET /locations/{locationId}/custom-values](/docs/v3/ghl/locations/get-custom-values-v-3) with the header `Version: v3` instead. Returns every custom value of the location in one response. There is no paging: `limit` and `skip` are ignored.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -124,11 +128,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues
             return requestInfo;
         }
         /// <summary>
-        /// Create Custom Value
+        /// Create Custom Value. Use [POST /locations/{locationId}/custom-values](/docs/v3/ghl/locations/create-custom-value-v-3) with the header `Version: v3` instead. The merge key (`fieldKey`) is built from the name: runs of whitespace (spaces, tabs, new lines) become `_`, every character other than a-z, A-Z, 0-9 and `_` is removed (accented letters included), and the result is lowercased. For example `ZZ Mixed Case Name` → `zz_mixed_case_name`, `zz Ünïcödé café` → `zz_ncd_caf`, `zz-dash/slash.dot` → `zzdashslashdot`. The key is set once, at create: renaming the custom value keeps its key. Two names that give the same key clash (400). A name with none of those characters (only spaces, symbols or non-Latin letters) builds an empty key, and only one custom value per location can have it. `value` is optional and has no length limit.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.CustomValuesDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -150,6 +155,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues.CustomValuesRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues.CustomValuesRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues.CustomValuesRequestBuilder(rawUrl, RequestAdapter);

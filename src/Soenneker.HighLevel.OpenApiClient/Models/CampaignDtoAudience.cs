@@ -22,8 +22,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("ageRange") is { } nullNodeAgeRange && nullNodeAgeRange.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AgeRange = null;
             if (parseNode.GetChildNode("gender") is null) { _explicitNullValueGender = default!; _explicitNullProperties?.Remove("gender"); }
             else if (parseNode.GetChildNode("gender") is { } nullNodeGender && nullNodeGender.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Gender = null;
-            if (parseNode.GetChildNode("geo_locations") is null) { _explicitNullValueGeoLocations = default!; _explicitNullProperties?.Remove("geo_locations"); }
-            else if (parseNode.GetChildNode("geo_locations") is { } nullNodeGeoLocations && nullNodeGeoLocations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GeoLocations = null;
+            if (parseNode.GetChildNode("geoLocations") is null) { _explicitNullValueGeoLocations = default!; _explicitNullProperties?.Remove("geoLocations"); }
+            else if (parseNode.GetChildNode("geoLocations") is { } nullNodeGeoLocations && nullNodeGeoLocations.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GeoLocations = null;
             if (parseNode.GetChildNode("locales") is null) { _explicitNullValueLocales = default!; _explicitNullProperties?.Remove("locales"); }
             else if (parseNode.GetChildNode("locales") is { } nullNodeLocales && nullNodeLocales.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Locales = null;
             if (parseNode.GetChildNode("segments") is null) { _explicitNullValueSegments = default!; _explicitNullProperties?.Remove("segments"); }
@@ -37,34 +37,34 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Age range targeting</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>? AgeRange { get => _explicitNullValueAgeRange; set { _explicitNullValueAgeRange = value; AdditionalData?.Remove("ageRange"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRange"); else _explicitNullProperties?.Remove("ageRange"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>? _explicitNullValueAgeRange = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAgeRangeTargetDto>? AgeRange { get => _explicitNullValueAgeRange; set { _explicitNullValueAgeRange = value; AdditionalData?.Remove("ageRange"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRange"); else _explicitNullProperties?.Remove("ageRange"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAgeRangeTargetDto>? _explicitNullValueAgeRange = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto> AgeRange { get => _explicitNullValueAgeRange; set { _explicitNullValueAgeRange = value; AdditionalData?.Remove("ageRange"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRange"); else _explicitNullProperties?.Remove("ageRange"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto> _explicitNullValueAgeRange = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAgeRangeTargetDto> AgeRange { get => _explicitNullValueAgeRange; set { _explicitNullValueAgeRange = value; AdditionalData?.Remove("ageRange"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ageRange"); else _explicitNullProperties?.Remove("ageRange"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAgeRangeTargetDto> _explicitNullValueAgeRange = default!;
 #endif
         /// <summary>Gender targeting</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>? Gender { get => _explicitNullValueGender; set { _explicitNullValueGender = value; AdditionalData?.Remove("gender"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gender"); else _explicitNullProperties?.Remove("gender"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>? _explicitNullValueGender = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGenderTargetDto>? Gender { get => _explicitNullValueGender; set { _explicitNullValueGender = value; AdditionalData?.Remove("gender"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gender"); else _explicitNullProperties?.Remove("gender"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGenderTargetDto>? _explicitNullValueGender = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto> Gender { get => _explicitNullValueGender; set { _explicitNullValueGender = value; AdditionalData?.Remove("gender"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gender"); else _explicitNullProperties?.Remove("gender"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto> _explicitNullValueGender = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGenderTargetDto> Gender { get => _explicitNullValueGender; set { _explicitNullValueGender = value; AdditionalData?.Remove("gender"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gender"); else _explicitNullProperties?.Remove("gender"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGenderTargetDto> _explicitNullValueGender = default!;
 #endif
-        /// <summary>Geo-location targeting</summary>
+        /// <summary>Geographic targeting</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto>? GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geo_locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geo_locations"); else _explicitNullProperties?.Remove("geo_locations"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto>? GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geoLocations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geoLocations"); else _explicitNullProperties?.Remove("geoLocations"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto>? _explicitNullValueGeoLocations = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto> GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geo_locations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geo_locations"); else _explicitNullProperties?.Remove("geo_locations"); } }
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto> GeoLocations { get => _explicitNullValueGeoLocations; set { _explicitNullValueGeoLocations = value; AdditionalData?.Remove("geoLocations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("geoLocations"); else _explicitNullProperties?.Remove("geoLocations"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto> _explicitNullValueGeoLocations = default!;
 #endif
-        /// <summary>Language/locale targeting</summary>
+        /// <summary>Language targeting</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleLocaleDto>? Locales { get => _explicitNullValueLocales; set { _explicitNullValueLocales = value; AdditionalData?.Remove("locales"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locales"); else _explicitNullProperties?.Remove("locales"); } }
@@ -74,17 +74,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleLocaleDto> Locales { get => _explicitNullValueLocales; set { _explicitNullValueLocales = value; AdditionalData?.Remove("locales"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locales"); else _explicitNullProperties?.Remove("locales"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleLocaleDto> _explicitNullValueLocales = default!;
 #endif
-        /// <summary>Audience segment targeting</summary>
+        /// <summary>Audience segment resource names</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleSegmentTargetDto>? Segments { get => _explicitNullValueSegments; set { _explicitNullValueSegments = value; AdditionalData?.Remove("segments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("segments"); else _explicitNullProperties?.Remove("segments"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleSegmentTargetDto>? _explicitNullValueSegments = default!;
+        public List<string>? Segments { get => _explicitNullValueSegments; set { _explicitNullValueSegments = value; AdditionalData?.Remove("segments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("segments"); else _explicitNullProperties?.Remove("segments"); } }
+        private List<string>? _explicitNullValueSegments = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleSegmentTargetDto> Segments { get => _explicitNullValueSegments; set { _explicitNullValueSegments = value; AdditionalData?.Remove("segments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("segments"); else _explicitNullProperties?.Remove("segments"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleSegmentTargetDto> _explicitNullValueSegments = default!;
+        public List<string> Segments { get => _explicitNullValueSegments; set { _explicitNullValueSegments = value; AdditionalData?.Remove("segments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("segments"); else _explicitNullProperties?.Remove("segments"); } }
+        private List<string> _explicitNullValueSegments = default!;
 #endif
-        /// <summary>Interest-based targeting</summary>
+        /// <summary>Affinity and in-market interests</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.GoogleCampaignAudienceDtoTargetInterests? TargetInterests { get => _explicitNullValueTargetInterests; set { _explicitNullValueTargetInterests = value; AdditionalData?.Remove("targetInterests"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("targetInterests"); else _explicitNullProperties?.Remove("targetInterests"); } }
@@ -119,11 +119,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>(6)
             {
-                { "ageRange", n => { AgeRange = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "gender", n => { Gender = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "geo_locations", n => { GeoLocations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "ageRange", n => { AgeRange = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAgeRangeTargetDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAgeRangeTargetDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "gender", n => { Gender = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGenderTargetDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGenderTargetDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "geoLocations", n => { GeoLocations = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "locales", n => { Locales = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleLocaleDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleLocaleDto.CreateFromDiscriminatorValue)?.AsList(); } },
-                { "segments", n => { Segments = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleSegmentTargetDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleSegmentTargetDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "segments", n => { Segments = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "targetInterests", n => { TargetInterests = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleCampaignAudienceDtoTargetInterests>(global::Soenneker.HighLevel.OpenApiClient.Models.GoogleCampaignAudienceDtoTargetInterests.CreateFromDiscriminatorValue); } },
             };
         }
@@ -134,11 +134,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>("ageRange", AgeRange);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleDemographicTargetDto>("gender", Gender);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto>("geo_locations", GeoLocations);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleAgeRangeTargetDto>("ageRange", AgeRange);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGenderTargetDto>("gender", Gender);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleGeoLocationDto>("geoLocations", GeoLocations);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleLocaleDto>("locales", Locales);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleSegmentTargetDto>("segments", Segments);
+            writer.WriteCollectionOfPrimitiveValues<string>("segments", Segments);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GoogleCampaignAudienceDtoTargetInterests>("targetInterests", TargetInterests);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

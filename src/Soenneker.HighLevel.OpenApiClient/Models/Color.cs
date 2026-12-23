@@ -33,7 +33,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Color in HEX format</summary>
+        /// <summary>Color in HEX format (3, 6, or 8 hex chars, optional #)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Hex { get => _explicitNullValueHex; set { _explicitNullValueHex = value; AdditionalData?.Remove("hex"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hex"); else _explicitNullProperties?.Remove("hex"); } }
@@ -43,7 +43,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Hex { get => _explicitNullValueHex; set { _explicitNullValueHex = value; AdditionalData?.Remove("hex"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hex"); else _explicitNullProperties?.Remove("hex"); } }
         private string _explicitNullValueHex = default!;
 #endif
-        /// <summary>Color in HEXA format (with alpha)</summary>
+        /// <summary>Color in 8-digit hexadecimal notation with alpha channel</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Hexa { get => _explicitNullValueHexa; set { _explicitNullValueHexa = value; AdditionalData?.Remove("hexa"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hexa"); else _explicitNullProperties?.Remove("hexa"); } }
@@ -83,7 +83,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Rgb { get => _explicitNullValueRgb; set { _explicitNullValueRgb = value; AdditionalData?.Remove("rgb"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rgb"); else _explicitNullProperties?.Remove("rgb"); } }
         private string _explicitNullValueRgb = default!;
 #endif
-        /// <summary>Color in RGBA format</summary>
+        /// <summary>Color with red, green, blue, and alpha channel values</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Rgba { get => _explicitNullValueRgba; set { _explicitNullValueRgba = value; AdditionalData?.Remove("rgba"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rgba"); else _explicitNullProperties?.Remove("rgba"); } }

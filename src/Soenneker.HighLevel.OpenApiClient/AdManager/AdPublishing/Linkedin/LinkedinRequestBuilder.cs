@@ -23,6 +23,7 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin
     public partial class LinkedinRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The adAccount property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.AdAccount.AdAccountRequestBuilder AdAccount
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.AdAccount.AdAccountRequestBuilder(PathParameters, RequestAdapter);

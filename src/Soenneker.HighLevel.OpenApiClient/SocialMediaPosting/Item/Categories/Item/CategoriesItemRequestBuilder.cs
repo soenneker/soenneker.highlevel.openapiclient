@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories.I
         {
         }
         /// <summary>
-        /// Get categories by id
+        /// Retrieve a specific category by its ID
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetByIdResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Categories.I
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetByIdResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetByIdResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get categories by id
+        /// Retrieve a specific category by its ID
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

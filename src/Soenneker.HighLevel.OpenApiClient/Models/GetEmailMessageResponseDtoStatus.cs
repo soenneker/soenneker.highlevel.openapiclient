@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Delivery status of the email message</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum GetEmailMessageResponseDtoStatus
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "pending")]
         #pragma warning disable CS1591
@@ -43,6 +42,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "opened")]
         #pragma warning disable CS1591
         Opened,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "clicked")]
+        #pragma warning disable CS1591
+        Clicked,
         #pragma warning restore CS1591
     }
 }

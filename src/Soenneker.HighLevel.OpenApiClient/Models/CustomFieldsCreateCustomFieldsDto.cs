@@ -54,8 +54,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public bool? AllowCustomOption { get => _explicitNullValueAllowCustomOption; set { _explicitNullValueAllowCustomOption = value; AdditionalData?.Remove("allowCustomOption"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("allowCustomOption"); else _explicitNullProperties?.Remove("allowCustomOption"); } }
         private bool? _explicitNullValueAllowCustomOption = default!;
         /// <summary>Type of field that you are trying to create</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType? DataType { get => _explicitNullValueDataType; set { _explicitNullValueDataType = value; AdditionalData?.Remove("dataType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dataType"); else _explicitNullProperties?.Remove("dataType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType? _explicitNullValueDataType = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldsCreateCustomFieldsDtoDataType? DataType { get => _explicitNullValueDataType; set { _explicitNullValueDataType = value; AdditionalData?.Remove("dataType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dataType"); else _explicitNullProperties?.Remove("dataType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldsCreateCustomFieldsDtoDataType? _explicitNullValueDataType = default!;
         /// <summary>Description of the field</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -169,7 +169,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             {
                 { "acceptedFormats", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoAcceptedFormats>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueAcceptedFormats = default; _explicitNullProperties?.Remove("acceptedFormats"); AdditionalData["acceptedFormats"] = unknown; } else { AcceptedFormats = parsed; AdditionalData.Remove("acceptedFormats"); } } },
                 { "allowCustomOption", n => { AllowCustomOption = n.GetBoolValue(); } },
-                { "dataType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDataType = default; _explicitNullProperties?.Remove("dataType"); AdditionalData["dataType"] = unknown; } else { DataType = parsed; AdditionalData.Remove("dataType"); } } },
+                { "dataType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldsCreateCustomFieldsDtoDataType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDataType = default; _explicitNullProperties?.Remove("dataType"); AdditionalData["dataType"] = unknown; } else { DataType = parsed; AdditionalData.Remove("dataType"); } } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "fieldKey", n => { FieldKey = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
@@ -191,7 +191,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoAcceptedFormats>("acceptedFormats", AcceptedFormats);
             writer.WriteBoolValue("allowCustomOption", AllowCustomOption);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoDataType>("dataType", DataType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomFieldsCreateCustomFieldsDtoDataType>("dataType", DataType);
             writer.WriteStringValue("description", Description);
             writer.WriteStringValue("fieldKey", FieldKey);
             writer.WriteStringValue("locationId", LocationId);

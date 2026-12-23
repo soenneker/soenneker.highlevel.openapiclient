@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Notification type</summary>
+    /// <summary>When it is sent. booked: an appointment becomes unconfirmed (new). confirmation: it becomes confirmed. cancellation: it is cancelled or marked invalid or no-show. reschedule: its time changes. reminder: before the appointment (beforeTime). followup: after it (afterTime). The visit-* types are for Field Services only.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum UpdateCalendarNotificationsDtoNotificationType
     {

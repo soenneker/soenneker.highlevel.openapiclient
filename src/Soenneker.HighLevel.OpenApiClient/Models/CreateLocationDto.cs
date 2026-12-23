@@ -186,7 +186,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Timezone { get => _explicitNullValueTimezone; set { _explicitNullValueTimezone = value; AdditionalData?.Remove("timezone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timezone"); else _explicitNullProperties?.Remove("timezone"); } }
         private string _explicitNullValueTimezone = default!;
 #endif
-        /// <summary>The twilio credentials for location</summary>
+        /// <summary>(DEPRECATED) The twilio credentials for location</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.CreateLocationDtoTwilio? Twilio { get => _explicitNullValueTwilio; set { _explicitNullValueTwilio = value; AdditionalData?.Remove("twilio"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("twilio"); else _explicitNullProperties?.Remove("twilio"); } }

@@ -17,12 +17,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item.Campaigns
     public partial class CampaignsRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The removeAll property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Campaigns.RemoveAll.RemoveAllRequestBuilder RemoveAll
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Campaigns.RemoveAll.RemoveAllRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.contacts.item.campaigns.item collection</summary>
-        /// <param name="position">Campaigns Id</param>
+        /// <param name="position">Campaign Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Campaigns.Item.WithCampaignItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Campaigns.Item.WithCampaignItemRequestBuilder this[string position]
         {

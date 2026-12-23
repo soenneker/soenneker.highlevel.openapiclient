@@ -79,7 +79,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Quantity of the resource</summary>
         public double? Quantity { get => _explicitNullValueQuantity; set { _explicitNullValueQuantity = value; AdditionalData?.Remove("quantity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("quantity"); else _explicitNullProperties?.Remove("quantity"); } }
         private double? _explicitNullValueQuantity = default!;
-        /// <summary>The resourceType property</summary>
+        /// <summary>Type of the calendar resource</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceResponseDtoResourceType? ResourceType { get => _explicitNullValueResourceType; set { _explicitNullValueResourceType = value; AdditionalData?.Remove("resourceType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("resourceType"); else _explicitNullProperties?.Remove("resourceType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarResourceResponseDtoResourceType? _explicitNullValueResourceType = default!;
         /// <summary>

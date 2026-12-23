@@ -16,8 +16,9 @@ namespace Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location
     public partial class LocationRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.phoneSystem.numbers.location.item collection</summary>
-        /// <param name="position">The unique identifier of the location</param>
+        /// <param name="position">Unique identifier of the item</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.PhoneSystem.Numbers.Location.Item.WithLocationItemRequestBuilder this[string position]
         {
             get

@@ -25,17 +25,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The contacts property</summary>
+        /// <summary>Contacts linked to the business for this page, sorted by name.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSchema>? Contacts { get => _explicitNullValueContacts; set { _explicitNullValueContacts = value; AdditionalData?.Remove("contacts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contacts"); else _explicitNullProperties?.Remove("contacts"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSchema>? _explicitNullValueContacts = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.BusinessContactDto>? Contacts { get => _explicitNullValueContacts; set { _explicitNullValueContacts = value; AdditionalData?.Remove("contacts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contacts"); else _explicitNullProperties?.Remove("contacts"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.BusinessContactDto>? _explicitNullValueContacts = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSchema> Contacts { get => _explicitNullValueContacts; set { _explicitNullValueContacts = value; AdditionalData?.Remove("contacts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contacts"); else _explicitNullProperties?.Remove("contacts"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSchema> _explicitNullValueContacts = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.BusinessContactDto> Contacts { get => _explicitNullValueContacts; set { _explicitNullValueContacts = value; AdditionalData?.Remove("contacts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contacts"); else _explicitNullProperties?.Remove("contacts"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.BusinessContactDto> _explicitNullValueContacts = default!;
 #endif
-        /// <summary>The count property</summary>
+        /// <summary>Total number of contacts that match the request across all pages, not the number of contacts in this page. Not returned by default.</summary>
         public double? Count { get => _explicitNullValueCount; set { _explicitNullValueCount = value; AdditionalData?.Remove("count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("count"); else _explicitNullProperties?.Remove("count"); } }
         private double? _explicitNullValueCount = default!;
         /// <summary>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "contacts", n => { Contacts = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "contacts", n => { Contacts = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BusinessContactDto>(global::Soenneker.HighLevel.OpenApiClient.Models.BusinessContactDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "count", n => { Count = n.GetDoubleValue(); } },
             };
         }
@@ -74,7 +74,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsSearchSchema>("contacts", Contacts);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BusinessContactDto>("contacts", Contacts);
             writer.WriteDoubleValue("count", Count);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

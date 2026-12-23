@@ -23,15 +23,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The group property</summary>
+        /// <summary>The created group object</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GroupDto? Group { get => _explicitNullValueGroup; set { _explicitNullValueGroup = value; AdditionalData?.Remove("group"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("group"); else _explicitNullProperties?.Remove("group"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GroupDto? _explicitNullValueGroup = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDtoGroup? Group { get => _explicitNullValueGroup; set { _explicitNullValueGroup = value; AdditionalData?.Remove("group"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("group"); else _explicitNullProperties?.Remove("group"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDtoGroup? _explicitNullValueGroup = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.GroupDto Group { get => _explicitNullValueGroup; set { _explicitNullValueGroup = value; AdditionalData?.Remove("group"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("group"); else _explicitNullProperties?.Remove("group"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.GroupDto _explicitNullValueGroup = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDtoGroup Group { get => _explicitNullValueGroup; set { _explicitNullValueGroup = value; AdditionalData?.Remove("group"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("group"); else _explicitNullProperties?.Remove("group"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDtoGroup _explicitNullValueGroup = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDto"/> and sets the default values.
@@ -58,7 +58,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "group", n => { Group = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GroupDto>(global::Soenneker.HighLevel.OpenApiClient.Models.GroupDto.CreateFromDiscriminatorValue); } },
+                { "group", n => { Group = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDtoGroup>(global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDtoGroup.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GroupDto>("group", Group);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GroupCreateSuccessfulResponseDtoGroup>("group", Group);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

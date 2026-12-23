@@ -35,7 +35,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchema> Conversations { get => _explicitNullValueConversations; set { _explicitNullValueConversations = value; AdditionalData?.Remove("conversations"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversations"); else _explicitNullProperties?.Remove("conversations"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchema> _explicitNullValueConversations = default!;
 #endif
-        /// <summary>Total Number of results found for the given query</summary>
+        /// <summary>Total number of results found for the given query, capped at 10000 (a value of 10000 means 10,000 or more)</summary>
         public double? Total { get => _explicitNullValueTotal; set { _explicitNullValueTotal = value; AdditionalData?.Remove("total"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("total"); else _explicitNullProperties?.Remove("total"); } }
         private double? _explicitNullValueTotal = default!;
         /// <summary>

@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.FreeSlots
         {
         }
         /// <summary>
-        /// Get free slots for a calendar between a date range. Optionally a consumer can also request free slots in a particular timezone and also for a particular user.
+        /// Get free slots for a calendar between a date range. Optionally a consumer can also request free slots in a particular timezone and also for a particular user. The response is keyed by date (YYYY-MM-DD). A date with no free slots (closed, blocked or fully booked) is left out of the response.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarsGetSlots200Response"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.FreeSlots
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarsGetSlots200Response>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CalendarsGetSlots200Response.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get free slots for a calendar between a date range. Optionally a consumer can also request free slots in a particular timezone and also for a particular user.
+        /// Get free slots for a calendar between a date range. Optionally a consumer can also request free slots in a particular timezone and also for a particular user. The response is keyed by date (YYYY-MM-DD). A date with no free slots (closed, blocked or fully booked) is left out of the response.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,12 +89,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.FreeSlots
             return new global::Soenneker.HighLevel.OpenApiClient.Calendars.Item.FreeSlots.FreeSlotsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get free slots for a calendar between a date range. Optionally a consumer can also request free slots in a particular timezone and also for a particular user.
+        /// Get free slots for a calendar between a date range. Optionally a consumer can also request free slots in a particular timezone and also for a particular user. The response is keyed by date (YYYY-MM-DD). A date with no free slots (closed, blocked or fully booked) is left out of the response.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FreeSlotsRequestBuilderGetQueryParameters 
         {
-            /// <summary>End Date (**⚠️ Important:** Date range cannot be more than 31 days)</summary>
+            /// <summary>End Date (**⚠️ Important:** Date range cannot be more than 31 days). Exclusive: the range ends just before this time. To include a whole day, end at the start of the next day (for Nov 9 only: startDate = Nov 9 00:00, endDate = Nov 10 00:00, both in epoch milliseconds).</summary>
             [QueryParameter("endDate")]
             public double? EndDate { get; set; }
             /// <summary>Start Date (**⚠️ Important:** Date range cannot be more than 31 days)</summary>

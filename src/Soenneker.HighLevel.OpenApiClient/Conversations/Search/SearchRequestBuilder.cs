@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public SearchRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/search?locationId={locationId}{&assignedTo*,contactId*,endDate*,followers*,id*,lastMessageAction*,lastMessageDirection*,lastMessageType*,limit*,mentions*,query*,scoreProfile*,scoreProfileMax*,scoreProfileMin*,sort*,sortBy*,sortScoreProfile*,startAfterDate*,startDate*,status*}", pathParameters)
+        public SearchRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/search{?assignedTo*,contactId*,endDate*,followers*,id*,lastMessageAction*,lastMessageDateEnd*,lastMessageDateStart*,lastMessageDirection*,lastMessageType*,limit*,locationId*,mentions*,query*,scoreProfile*,scoreProfileMax*,scoreProfileMin*,sort*,sortBy*,sortScoreProfile*,startAfterDate*,startDate*,status*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,17 +30,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public SearchRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/search?locationId={locationId}{&assignedTo*,contactId*,endDate*,followers*,id*,lastMessageAction*,lastMessageDirection*,lastMessageType*,limit*,mentions*,query*,scoreProfile*,scoreProfileMax*,scoreProfileMin*,sort*,sortBy*,sortScoreProfile*,startAfterDate*,startDate*,status*}", rawUrl)
+        public SearchRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/conversations/search{?assignedTo*,contactId*,endDate*,followers*,id*,lastMessageAction*,lastMessageDateEnd*,lastMessageDateStart*,lastMessageDirection*,lastMessageType*,limit*,locationId*,mentions*,query*,scoreProfile*,scoreProfileMax*,scoreProfileMin*,sort*,sortBy*,sortScoreProfile*,startAfterDate*,startDate*,status*}", rawUrl)
         {
         }
         /// <summary>
-        /// Returns a list of all conversations matching the search criteria along with the sort and filter options selected.
+        /// Search conversations by location or contact. Provide at least one of `locationId` or `contactId`. If you supply both, the contact must belong to that location.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SendConversationResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.SendConversationResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Conversations.Search.SearchRequestBuilder.SearchRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -55,13 +56,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ConversationsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.SendConversationResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.SendConversationResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Returns a list of all conversations matching the search criteria along with the sort and filter options selected.
+        /// Search conversations by location or contact. Provide at least one of `locationId` or `contactId`. If you supply both, the contact must belong to that location.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,7 +91,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
             return new global::Soenneker.HighLevel.OpenApiClient.Conversations.Search.SearchRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Returns a list of all conversations matching the search criteria along with the sort and filter options selected.
+        /// Search conversations by location or contact. Provide at least one of `locationId` or `contactId`. If you supply both, the contact must belong to that location.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class SearchRequestBuilderGetQueryParameters 
@@ -104,7 +106,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
             [QueryParameter("assignedTo")]
             public string AssignedTo { get; set; }
 #endif
-            /// <summary>Contact Id</summary>
+            /// <summary>Contact ID. Required when `locationId` is omitted.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("contactId")]
@@ -140,6 +142,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
             /// <summary>Action of the last outbound message in the conversation as string.</summary>
             [QueryParameter("lastMessageAction")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.SearchConversationLastMessageActionParameter? LastMessageAction { get; set; }
+            /// <summary>Filter conversations whose last message was sent on or before this time (Unix timestamp in milliseconds)</summary>
+            [QueryParameter("lastMessageDateEnd")]
+            public double? LastMessageDateEnd { get; set; }
+            /// <summary>Filter conversations whose last message was sent on or after this time (Unix timestamp in milliseconds)</summary>
+            [QueryParameter("lastMessageDateStart")]
+            public double? LastMessageDateStart { get; set; }
             /// <summary>Direction of the last message in the conversation as string.</summary>
             [QueryParameter("lastMessageDirection")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.SearchConversationLastMessageDirectionParameter? LastMessageDirection { get; set; }
@@ -149,7 +157,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
             /// <summary>Limit of conversations - Default is 20</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
-            /// <summary>Location Id</summary>
+            /// <summary>Location ID. Required when `contactId` is omitted.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("locationId")]
@@ -211,20 +219,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Search
             [QueryParameter("sortScoreProfile")]
             public string SortScoreProfile { get; set; }
 #endif
-            /// <summary>Search to begin after the specified date - should contain the sort value of the last document</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
+            /// <summary>Pass the last conversation’s `sort` value from the previous page. For multiple sort fields, pass the full array in the same order, with one non-null value per field.</summary>
             [QueryParameter("startAfterDate")]
-            public string? StartAfterDate { get; set; }
-#nullable restore
-#else
-            [QueryParameter("startAfterDate")]
-            public string StartAfterDate { get; set; }
-#endif
+            public double? StartAfterDate { get; set; }
             /// <summary>Start date filter for dateAdded field (Unix timestamp in milliseconds)</summary>
             [QueryParameter("startDate")]
             public double? StartDate { get; set; }
-            /// <summary>The status of the conversation to be filtered - all, read, unread, starred </summary>
+            /// <summary>The status of the conversation to be filtered - all, read, unread, starred, recents (conversations that are not archived)</summary>
             [QueryParameter("status")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.SearchConversationStatusParameter? Status { get; set; }
         }

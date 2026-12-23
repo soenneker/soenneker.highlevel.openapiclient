@@ -51,7 +51,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The additionalEmailIds property</summary>
+        /// <summary>Additional email addresses to receive notifications</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? AdditionalEmailIds { get => _explicitNullValueAdditionalEmailIds; set { _explicitNullValueAdditionalEmailIds = value; AdditionalData?.Remove("additionalEmailIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalEmailIds"); else _explicitNullProperties?.Remove("additionalEmailIds"); } }
@@ -61,7 +61,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> AdditionalEmailIds { get => _explicitNullValueAdditionalEmailIds; set { _explicitNullValueAdditionalEmailIds = value; AdditionalData?.Remove("additionalEmailIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalEmailIds"); else _explicitNullProperties?.Remove("additionalEmailIds"); } }
         private List<string> _explicitNullValueAdditionalEmailIds = default!;
 #endif
-        /// <summary>The additionalPhoneNumbers property</summary>
+        /// <summary>Additional phone numbers to receive notifications</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? AdditionalPhoneNumbers { get => _explicitNullValueAdditionalPhoneNumbers; set { _explicitNullValueAdditionalPhoneNumbers = value; AdditionalData?.Remove("additionalPhoneNumbers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalPhoneNumbers"); else _explicitNullProperties?.Remove("additionalPhoneNumbers"); } }
@@ -71,7 +71,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> AdditionalPhoneNumbers { get => _explicitNullValueAdditionalPhoneNumbers; set { _explicitNullValueAdditionalPhoneNumbers = value; AdditionalData?.Remove("additionalPhoneNumbers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalPhoneNumbers"); else _explicitNullProperties?.Remove("additionalPhoneNumbers"); } }
         private List<string> _explicitNullValueAdditionalPhoneNumbers = default!;
 #endif
-        /// <summary>The additionalWhatsappNumbers property</summary>
+        /// <summary>Additional WhatsApp numbers to receive notifications</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? AdditionalWhatsappNumbers { get => _explicitNullValueAdditionalWhatsappNumbers; set { _explicitNullValueAdditionalWhatsappNumbers = value; AdditionalData?.Remove("additionalWhatsappNumbers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalWhatsappNumbers"); else _explicitNullProperties?.Remove("additionalWhatsappNumbers"); } }
@@ -81,7 +81,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> AdditionalWhatsappNumbers { get => _explicitNullValueAdditionalWhatsappNumbers; set { _explicitNullValueAdditionalWhatsappNumbers = value; AdditionalData?.Remove("additionalWhatsappNumbers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalWhatsappNumbers"); else _explicitNullProperties?.Remove("additionalWhatsappNumbers"); } }
         private List<string> _explicitNullValueAdditionalWhatsappNumbers = default!;
 #endif
-        /// <summary>The afterTime property</summary>
+        /// <summary>Time schedules after which follow-up notifications are sent</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto>? AfterTime { get => _explicitNullValueAfterTime; set { _explicitNullValueAfterTime = value; AdditionalData?.Remove("afterTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("afterTime"); else _explicitNullProperties?.Remove("afterTime"); } }
@@ -91,7 +91,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> AfterTime { get => _explicitNullValueAfterTime; set { _explicitNullValueAfterTime = value; AdditionalData?.Remove("afterTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("afterTime"); else _explicitNullProperties?.Remove("afterTime"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> _explicitNullValueAfterTime = default!;
 #endif
-        /// <summary>The beforeTime property</summary>
+        /// <summary>Time schedules before which reminder notifications are sent</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto>? BeforeTime { get => _explicitNullValueBeforeTime; set { _explicitNullValueBeforeTime = value; AdditionalData?.Remove("beforeTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("beforeTime"); else _explicitNullProperties?.Remove("beforeTime"); } }
@@ -101,7 +101,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> BeforeTime { get => _explicitNullValueBeforeTime; set { _explicitNullValueBeforeTime = value; AdditionalData?.Remove("beforeTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("beforeTime"); else _explicitNullProperties?.Remove("beforeTime"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.SchedulesDto> _explicitNullValueBeforeTime = default!;
 #endif
-        /// <summary>The body property</summary>
+        /// <summary>Notification body content</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Body { get => _explicitNullValueBody; set { _explicitNullValueBody = value; AdditionalData?.Remove("body"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("body"); else _explicitNullProperties?.Remove("body"); } }
@@ -111,10 +111,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Body { get => _explicitNullValueBody; set { _explicitNullValueBody = value; AdditionalData?.Remove("body"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("body"); else _explicitNullProperties?.Remove("body"); } }
         private string _explicitNullValueBody = default!;
 #endif
-        /// <summary>The channel property</summary>
+        /// <summary>Channel: email, sms, whatsapp or inApp (in-app notification for users)</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDtoChannel? Channel { get => _explicitNullValueChannel; set { _explicitNullValueChannel = value; AdditionalData?.Remove("channel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channel"); else _explicitNullProperties?.Remove("channel"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDtoChannel? _explicitNullValueChannel = default!;
-        /// <summary>The deleted property</summary>
+        /// <summary>Whether the notification is deleted</summary>
         public bool? Deleted { get => _explicitNullValueDeleted; set { _explicitNullValueDeleted = value; AdditionalData?.Remove("deleted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("deleted"); else _explicitNullProperties?.Remove("deleted"); } }
         private bool? _explicitNullValueDeleted = default!;
         /// <summary>Notification ID</summary>
@@ -127,16 +127,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("_id"); else _explicitNullProperties?.Remove("_id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>The isActive property</summary>
+        /// <summary>Whether the notification is active</summary>
         public bool? IsActive { get => _explicitNullValueIsActive; set { _explicitNullValueIsActive = value; AdditionalData?.Remove("isActive"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isActive"); else _explicitNullProperties?.Remove("isActive"); } }
         private bool? _explicitNullValueIsActive = default!;
-        /// <summary>The notificationType property</summary>
+        /// <summary>When it is sent. booked: an appointment becomes unconfirmed (new). confirmation: it becomes confirmed. cancellation: it is cancelled or marked invalid or no-show. reschedule: its time changes. reminder: before the appointment (beforeTime). followup: after it (afterTime). The visit-* types are for Field Services only.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDtoNotificationType? NotificationType { get => _explicitNullValueNotificationType; set { _explicitNullValueNotificationType = value; AdditionalData?.Remove("notificationType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("notificationType"); else _explicitNullProperties?.Remove("notificationType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDtoNotificationType? _explicitNullValueNotificationType = default!;
-        /// <summary>The receiverType property</summary>
+        /// <summary>Who receives it. contact: the booked contact. guest: the appointment&apos;s guests. assignedUser: the appointment&apos;s host. emails: the addresses in additionalEmailIds. phoneNumbers: the numbers in additionalPhoneNumbers (SMS or WhatsApp). business: service and rental notifications only. In-app notifications go to selectedUsers.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDtoReceiverType? ReceiverType { get => _explicitNullValueReceiverType; set { _explicitNullValueReceiverType = value; AdditionalData?.Remove("receiverType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("receiverType"); else _explicitNullProperties?.Remove("receiverType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDtoReceiverType? _explicitNullValueReceiverType = default!;
-        /// <summary>The selectedUsers property</summary>
+        /// <summary>Selected user IDs for the notification</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? SelectedUsers { get => _explicitNullValueSelectedUsers; set { _explicitNullValueSelectedUsers = value; AdditionalData?.Remove("selectedUsers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selectedUsers"); else _explicitNullProperties?.Remove("selectedUsers"); } }
@@ -146,7 +146,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> SelectedUsers { get => _explicitNullValueSelectedUsers; set { _explicitNullValueSelectedUsers = value; AdditionalData?.Remove("selectedUsers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selectedUsers"); else _explicitNullProperties?.Remove("selectedUsers"); } }
         private List<string> _explicitNullValueSelectedUsers = default!;
 #endif
-        /// <summary>The subject property</summary>
+        /// <summary>Notification subject line</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Subject { get => _explicitNullValueSubject; set { _explicitNullValueSubject = value; AdditionalData?.Remove("subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subject"); else _explicitNullProperties?.Remove("subject"); } }
@@ -156,7 +156,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Subject { get => _explicitNullValueSubject; set { _explicitNullValueSubject = value; AdditionalData?.Remove("subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subject"); else _explicitNullProperties?.Remove("subject"); } }
         private string _explicitNullValueSubject = default!;
 #endif
-        /// <summary>The templateId property</summary>
+        /// <summary>Template ID for the notification</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TemplateId { get => _explicitNullValueTemplateId; set { _explicitNullValueTemplateId = value; AdditionalData?.Remove("templateId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("templateId"); else _explicitNullProperties?.Remove("templateId"); } }

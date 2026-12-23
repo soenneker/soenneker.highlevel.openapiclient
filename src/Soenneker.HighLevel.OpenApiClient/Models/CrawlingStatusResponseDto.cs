@@ -17,27 +17,34 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("data") is null) { _explicitNullValueData = default!; _explicitNullProperties?.Remove("data"); }
-            else if (parseNode.GetChildNode("data") is { } nullNodeData && nullNodeData.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Data = null;
-            if (parseNode.GetChildNode("success") is null) { _explicitNullValueSuccess = default!; _explicitNullProperties?.Remove("success"); }
-            else if (parseNode.GetChildNode("success") is { } nullNodeSuccess && nullNodeSuccess.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Success = null;
+            if (parseNode.GetChildNode("aggregate") is null) { _explicitNullValueAggregate = default!; _explicitNullProperties?.Remove("aggregate"); }
+            else if (parseNode.GetChildNode("aggregate") is { } nullNodeAggregate && nullNodeAggregate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Aggregate = null;
+            if (parseNode.GetChildNode("operationDetails") is null) { _explicitNullValueOperationDetails = default!; _explicitNullProperties?.Remove("operationDetails"); }
+            else if (parseNode.GetChildNode("operationDetails") is { } nullNodeOperationDetails && nullNodeOperationDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OperationDetails = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Detailed crawling status data</summary>
+        /// <summary>Aggregated crawling results by status</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoData? Data { get => _explicitNullValueData; set { _explicitNullValueData = value; AdditionalData?.Remove("data"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("data"); else _explicitNullProperties?.Remove("data"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoData? _explicitNullValueData = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingAggregateDto>? Aggregate { get => _explicitNullValueAggregate; set { _explicitNullValueAggregate = value; AdditionalData?.Remove("aggregate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("aggregate"); else _explicitNullProperties?.Remove("aggregate"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingAggregateDto>? _explicitNullValueAggregate = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoData Data { get => _explicitNullValueData; set { _explicitNullValueData = value; AdditionalData?.Remove("data"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("data"); else _explicitNullProperties?.Remove("data"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoData _explicitNullValueData = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingAggregateDto> Aggregate { get => _explicitNullValueAggregate; set { _explicitNullValueAggregate = value; AdditionalData?.Remove("aggregate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("aggregate"); else _explicitNullProperties?.Remove("aggregate"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingAggregateDto> _explicitNullValueAggregate = default!;
 #endif
-        /// <summary>Indicates if the operation was successful</summary>
-        public bool? Success { get => _explicitNullValueSuccess; set { _explicitNullValueSuccess = value; AdditionalData?.Remove("success"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("success"); else _explicitNullProperties?.Remove("success"); } }
-        private bool? _explicitNullValueSuccess = default!;
+        /// <summary>Detailed operation information</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoOperationDetails? OperationDetails { get => _explicitNullValueOperationDetails; set { _explicitNullValueOperationDetails = value; AdditionalData?.Remove("operationDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("operationDetails"); else _explicitNullProperties?.Remove("operationDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoOperationDetails? _explicitNullValueOperationDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoOperationDetails OperationDetails { get => _explicitNullValueOperationDetails; set { _explicitNullValueOperationDetails = value; AdditionalData?.Remove("operationDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("operationDetails"); else _explicitNullProperties?.Remove("operationDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoOperationDetails _explicitNullValueOperationDetails = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDto"/> and sets the default values.
         /// </summary>
@@ -63,8 +70,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "data", n => { Data = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoData>(global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoData.CreateFromDiscriminatorValue); } },
-                { "success", n => { Success = n.GetBoolValue(); } },
+                { "aggregate", n => { Aggregate = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingAggregateDto>(global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingAggregateDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "operationDetails", n => { OperationDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoOperationDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoOperationDetails.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -74,8 +81,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoData>("data", Data);
-            writer.WriteBoolValue("success", Success);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingAggregateDto>("aggregate", Aggregate);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CrawlingStatusResponseDtoOperationDetails>("operationDetails", OperationDetails);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

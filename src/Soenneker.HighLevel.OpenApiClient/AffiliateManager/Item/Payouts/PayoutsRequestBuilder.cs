@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Payouts
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public PayoutsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/affiliate-manager/{locationId}/payouts{?affiliateId*,campaignId*,end*,limit*,query*,skip*,start*,status*}", pathParameters)
+        public PayoutsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/affiliate-manager/{locationId}/payouts{?affiliateId*,campaignId*,end*,inFlight*,limit*,query*,skip*,start*,status*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Payouts
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public PayoutsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/affiliate-manager/{locationId}/payouts{?affiliateId*,campaignId*,end*,limit*,query*,skip*,start*,status*}", rawUrl)
+        public PayoutsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/affiliate-manager/{locationId}/payouts{?affiliateId*,campaignId*,end*,inFlight*,limit*,query*,skip*,start*,status*}", rawUrl)
         {
         }
         /// <summary>
@@ -116,23 +116,22 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Payouts
             [QueryParameter("campaignId")]
             public string CampaignId { get; set; }
 #endif
+            /// <summary>Filter payouts on or before this date (ISO 8601)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("end")]
             public string? End { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("end")]
             public string End { get; set; }
-            #pragma warning restore CS1591
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Filter by whether a payment gateway is still working on the payout. true drives the Processing tab; false excludes in-flight rows from Approved and Paid. Omit for the previous behaviour of no filter.</summary>
+            [QueryParameter("inFlight")]
+            public bool? InFlight { get; set; }
+            /// <summary>Maximum number of records to return</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
-            #pragma warning restore CS1591
             /// <summary>query</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -143,33 +142,22 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Payouts
             [QueryParameter("query")]
             public string Query { get; set; }
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Number of records to skip for pagination</summary>
             [QueryParameter("skip")]
             public double? Skip { get; set; }
-            #pragma warning restore CS1591
+            /// <summary>Filter payouts on or after this date (ISO 8601)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("start")]
             public string? Start { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("start")]
             public string Start { get; set; }
-            #pragma warning restore CS1591
 #endif
-            /// <summary>Payout status</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
+            /// <summary>Payout Status</summary>
             [QueryParameter("status")]
-            public string? Status { get; set; }
-#nullable restore
-#else
-            [QueryParameter("status")]
-            public string Status { get; set; }
-#endif
+            public global::Soenneker.HighLevel.OpenApiClient.Models.PayoutStatus? Status { get; set; }
         }
     }
 }

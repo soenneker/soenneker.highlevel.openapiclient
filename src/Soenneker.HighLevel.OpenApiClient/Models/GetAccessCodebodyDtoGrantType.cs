@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>The OAuth2 grant type — authorization_code, refresh_token, or client_credentials</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum GetAccessCodebodyDtoGrantType
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "authorization_code")]
         #pragma warning disable CS1591

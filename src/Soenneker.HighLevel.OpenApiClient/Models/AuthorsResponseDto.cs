@@ -19,6 +19,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("authors") is null) { _explicitNullValueAuthors = default!; _explicitNullProperties?.Remove("authors"); }
             else if (parseNode.GetChildNode("authors") is { } nullNodeAuthors && nullNodeAuthors.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Authors = null;
+            if (parseNode.GetChildNode("count") is null) { _explicitNullValueCount = default!; _explicitNullProperties?.Remove("count"); }
+            else if (parseNode.GetChildNode("count") is { } nullNodeCount && nullNodeCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Count = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -26,13 +28,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Array of authors</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AuthorResponseDto>? Authors { get => _explicitNullValueAuthors; set { _explicitNullValueAuthors = value; AdditionalData?.Remove("authors"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("authors"); else _explicitNullProperties?.Remove("authors"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AuthorResponseDto>? _explicitNullValueAuthors = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogAuthorResponseDto>? Authors { get => _explicitNullValueAuthors; set { _explicitNullValueAuthors = value; AdditionalData?.Remove("authors"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("authors"); else _explicitNullProperties?.Remove("authors"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogAuthorResponseDto>? _explicitNullValueAuthors = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.AuthorResponseDto> Authors { get => _explicitNullValueAuthors; set { _explicitNullValueAuthors = value; AdditionalData?.Remove("authors"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("authors"); else _explicitNullProperties?.Remove("authors"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.AuthorResponseDto> _explicitNullValueAuthors = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogAuthorResponseDto> Authors { get => _explicitNullValueAuthors; set { _explicitNullValueAuthors = value; AdditionalData?.Remove("authors"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("authors"); else _explicitNullProperties?.Remove("authors"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogAuthorResponseDto> _explicitNullValueAuthors = default!;
 #endif
+        /// <summary>Total number of authors matching the query, ignoring limit/offset</summary>
+        public double? Count { get => _explicitNullValueCount; set { _explicitNullValueCount = value; AdditionalData?.Remove("count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("count"); else _explicitNullProperties?.Remove("count"); } }
+        private double? _explicitNullValueCount = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.AuthorsResponseDto"/> and sets the default values.
         /// </summary>
@@ -58,7 +63,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "authors", n => { Authors = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AuthorResponseDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AuthorResponseDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "authors", n => { Authors = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BlogAuthorResponseDto>(global::Soenneker.HighLevel.OpenApiClient.Models.BlogAuthorResponseDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "count", n => { Count = n.GetDoubleValue(); } },
             };
         }
         /// <summary>
@@ -68,7 +74,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.AuthorResponseDto>("authors", Authors);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BlogAuthorResponseDto>("authors", Authors);
+            writer.WriteDoubleValue("count", Count);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

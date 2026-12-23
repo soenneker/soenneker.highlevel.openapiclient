@@ -19,6 +19,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("twilioMediaSids") is null) { _explicitNullValueTwilioMediaSids = default!; _explicitNullProperties?.Remove("twilioMediaSids"); }
             else if (parseNode.GetChildNode("twilioMediaSids") is { } nullNodeTwilioMediaSids && nullNodeTwilioMediaSids.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TwilioMediaSids = null;
+            if (parseNode.GetChildNode("uploadedFileDetails") is null) { _explicitNullValueUploadedFileDetails = default!; _explicitNullProperties?.Remove("uploadedFileDetails"); }
+            else if (parseNode.GetChildNode("uploadedFileDetails") is { } nullNodeUploadedFileDetails && nullNodeUploadedFileDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UploadedFileDetails = null;
             if (parseNode.GetChildNode("uploadedFiles") is null) { _explicitNullValueUploadedFiles = default!; _explicitNullProperties?.Remove("uploadedFiles"); }
             else if (parseNode.GetChildNode("uploadedFiles") is { } nullNodeUploadedFiles && nullNodeUploadedFiles.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UploadedFiles = null;
         }
@@ -35,7 +37,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> TwilioMediaSids { get => _explicitNullValueTwilioMediaSids; set { _explicitNullValueTwilioMediaSids = value; AdditionalData?.Remove("twilioMediaSids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("twilioMediaSids"); else _explicitNullProperties?.Remove("twilioMediaSids"); } }
         private List<string> _explicitNullValueTwilioMediaSids = default!;
 #endif
-        /// <summary>The uploadedFiles property</summary>
+        /// <summary>Per-file metadata for secure attachment uploads. Before 20 January 2027, set `isSecureAttachment` to `true` to request secure storage. Other uploads omit this field. From that date all uploads use secure storage.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UploadedFileDetailDto>? UploadedFileDetails { get => _explicitNullValueUploadedFileDetails; set { _explicitNullValueUploadedFileDetails = value; AdditionalData?.Remove("uploadedFileDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("uploadedFileDetails"); else _explicitNullProperties?.Remove("uploadedFileDetails"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UploadedFileDetailDto>? _explicitNullValueUploadedFileDetails = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UploadedFileDetailDto> UploadedFileDetails { get => _explicitNullValueUploadedFileDetails; set { _explicitNullValueUploadedFileDetails = value; AdditionalData?.Remove("uploadedFileDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("uploadedFileDetails"); else _explicitNullProperties?.Remove("uploadedFileDetails"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UploadedFileDetailDto> _explicitNullValueUploadedFileDetails = default!;
+#endif
+        /// <summary>Map of uploaded file names to their accessible URLs</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDtoUploadedFiles? UploadedFiles { get => _explicitNullValueUploadedFiles; set { _explicitNullValueUploadedFiles = value; AdditionalData?.Remove("uploadedFiles"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("uploadedFiles"); else _explicitNullProperties?.Remove("uploadedFiles"); } }
@@ -71,6 +83,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "twilioMediaSids", n => { TwilioMediaSids = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "uploadedFileDetails", n => { UploadedFileDetails = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UploadedFileDetailDto>(global::Soenneker.HighLevel.OpenApiClient.Models.UploadedFileDetailDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "uploadedFiles", n => { UploadedFiles = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDtoUploadedFiles>(global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDtoUploadedFiles.CreateFromDiscriminatorValue); } },
             };
         }
@@ -82,6 +95,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("twilioMediaSids", TwilioMediaSids);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UploadedFileDetailDto>("uploadedFileDetails", UploadedFileDetails);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UploadFilesResponseDtoUploadedFiles>("uploadedFiles", UploadedFiles);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

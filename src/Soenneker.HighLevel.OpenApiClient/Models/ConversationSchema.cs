@@ -17,24 +17,56 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("assignedTo") is null) { _explicitNullValueAssignedTo = default!; _explicitNullProperties?.Remove("assignedTo"); }
+            else if (parseNode.GetChildNode("assignedTo") is { } nullNodeAssignedTo && nullNodeAssignedTo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AssignedTo = null;
+            if (parseNode.GetChildNode("companyName") is null) { _explicitNullValueCompanyName = default!; _explicitNullProperties?.Remove("companyName"); }
+            else if (parseNode.GetChildNode("companyName") is { } nullNodeCompanyName && nullNodeCompanyName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CompanyName = null;
             if (parseNode.GetChildNode("contactId") is null) { _explicitNullValueContactId = default!; _explicitNullProperties?.Remove("contactId"); }
             else if (parseNode.GetChildNode("contactId") is { } nullNodeContactId && nullNodeContactId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContactId = null;
             if (parseNode.GetChildNode("contactName") is null) { _explicitNullValueContactName = default!; _explicitNullProperties?.Remove("contactName"); }
             else if (parseNode.GetChildNode("contactName") is { } nullNodeContactName && nullNodeContactName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContactName = null;
+            if (parseNode.GetChildNode("dateAdded") is null) { _explicitNullValueDateAdded = default!; _explicitNullProperties?.Remove("dateAdded"); }
+            else if (parseNode.GetChildNode("dateAdded") is { } nullNodeDateAdded && nullNodeDateAdded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateAdded = null;
+            if (parseNode.GetChildNode("dateUpdated") is null) { _explicitNullValueDateUpdated = default!; _explicitNullProperties?.Remove("dateUpdated"); }
+            else if (parseNode.GetChildNode("dateUpdated") is { } nullNodeDateUpdated && nullNodeDateUpdated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateUpdated = null;
             if (parseNode.GetChildNode("email") is null) { _explicitNullValueEmail = default!; _explicitNullProperties?.Remove("email"); }
             else if (parseNode.GetChildNode("email") is { } nullNodeEmail && nullNodeEmail.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Email = null;
+            if (parseNode.GetChildNode("followers") is null) { _explicitNullValueFollowers = default!; _explicitNullProperties?.Remove("followers"); }
+            else if (parseNode.GetChildNode("followers") is { } nullNodeFollowers && nullNodeFollowers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Followers = null;
             if (parseNode.GetChildNode("fullName") is null) { _explicitNullValueFullName = default!; _explicitNullProperties?.Remove("fullName"); }
             else if (parseNode.GetChildNode("fullName") is { } nullNodeFullName && nullNodeFullName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FullName = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("inbox") is null) { _explicitNullValueInbox = default!; _explicitNullProperties?.Remove("inbox"); }
+            else if (parseNode.GetChildNode("inbox") is { } nullNodeInbox && nullNodeInbox.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Inbox = null;
+            if (parseNode.GetChildNode("lastManualMessageDate") is null) { _explicitNullValueLastManualMessageDate = default!; _explicitNullProperties?.Remove("lastManualMessageDate"); }
+            else if (parseNode.GetChildNode("lastManualMessageDate") is { } nullNodeLastManualMessageDate && nullNodeLastManualMessageDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastManualMessageDate = null;
             if (parseNode.GetChildNode("lastMessageBody") is null) { _explicitNullValueLastMessageBody = default!; _explicitNullProperties?.Remove("lastMessageBody"); }
             else if (parseNode.GetChildNode("lastMessageBody") is { } nullNodeLastMessageBody && nullNodeLastMessageBody.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastMessageBody = null;
+            if (parseNode.GetChildNode("lastMessageDate") is null) { _explicitNullValueLastMessageDate = default!; _explicitNullProperties?.Remove("lastMessageDate"); }
+            else if (parseNode.GetChildNode("lastMessageDate") is { } nullNodeLastMessageDate && nullNodeLastMessageDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastMessageDate = null;
+            if (parseNode.GetChildNode("lastMessageDirection") is null) { _explicitNullValueLastMessageDirection = default!; _explicitNullProperties?.Remove("lastMessageDirection"); }
+            else if (parseNode.GetChildNode("lastMessageDirection") is { } nullNodeLastMessageDirection && nullNodeLastMessageDirection.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastMessageDirection = null;
             if (parseNode.GetChildNode("lastMessageType") is null) { _explicitNullValueLastMessageType = default!; _explicitNullProperties?.Remove("lastMessageType"); }
             else if (parseNode.GetChildNode("lastMessageType") is { } nullNodeLastMessageType && nullNodeLastMessageType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastMessageType = null;
+            if (parseNode.GetChildNode("lastOutboundMessageAction") is null) { _explicitNullValueLastOutboundMessageAction = default!; _explicitNullProperties?.Remove("lastOutboundMessageAction"); }
+            else if (parseNode.GetChildNode("lastOutboundMessageAction") is { } nullNodeLastOutboundMessageAction && nullNodeLastOutboundMessageAction.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastOutboundMessageAction = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("phone") is null) { _explicitNullValuePhone = default!; _explicitNullProperties?.Remove("phone"); }
             else if (parseNode.GetChildNode("phone") is { } nullNodePhone && nullNodePhone.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Phone = null;
+            if (parseNode.GetChildNode("profilePhoto") is null) { _explicitNullValueProfilePhoto = default!; _explicitNullProperties?.Remove("profilePhoto"); }
+            else if (parseNode.GetChildNode("profilePhoto") is { } nullNodeProfilePhoto && nullNodeProfilePhoto.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ProfilePhoto = null;
+            if (parseNode.GetChildNode("scoring") is null) { _explicitNullValueScoring = default!; _explicitNullProperties?.Remove("scoring"); }
+            else if (parseNode.GetChildNode("scoring") is { } nullNodeScoring && nullNodeScoring.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Scoring = null;
+            if (parseNode.GetChildNode("sort") is null) { _explicitNullValueSort = default!; _explicitNullProperties?.Remove("sort"); }
+            else if (parseNode.GetChildNode("sort") is { } nullNodeSort && nullNodeSort.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Sort = null;
+            if (parseNode.GetChildNode("starred") is null) { _explicitNullValueStarred = default!; _explicitNullProperties?.Remove("starred"); }
+            else if (parseNode.GetChildNode("starred") is { } nullNodeStarred && nullNodeStarred.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Starred = null;
+            if (parseNode.GetChildNode("subject") is null) { _explicitNullValueSubject = default!; _explicitNullProperties?.Remove("subject"); }
+            else if (parseNode.GetChildNode("subject") is { } nullNodeSubject && nullNodeSubject.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Subject = null;
+            if (parseNode.GetChildNode("tags") is null) { _explicitNullValueTags = default!; _explicitNullProperties?.Remove("tags"); }
+            else if (parseNode.GetChildNode("tags") is { } nullNodeTags && nullNodeTags.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Tags = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("unreadCount") is null) { _explicitNullValueUnreadCount = default!; _explicitNullProperties?.Remove("unreadCount"); }
@@ -43,6 +75,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Id of the user the conversation is assigned to. Mirrors the assigned user of the contact</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AssignedTo { get => _explicitNullValueAssignedTo; set { _explicitNullValueAssignedTo = value; AdditionalData?.Remove("assignedTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedTo"); else _explicitNullProperties?.Remove("assignedTo"); } }
+        private string? _explicitNullValueAssignedTo = default!;
+#nullable restore
+#else
+        public string AssignedTo { get => _explicitNullValueAssignedTo; set { _explicitNullValueAssignedTo = value; AdditionalData?.Remove("assignedTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedTo"); else _explicitNullProperties?.Remove("assignedTo"); } }
+        private string _explicitNullValueAssignedTo = default!;
+#endif
+        /// <summary>Company name of the contact</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CompanyName { get => _explicitNullValueCompanyName; set { _explicitNullValueCompanyName = value; AdditionalData?.Remove("companyName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyName"); else _explicitNullProperties?.Remove("companyName"); } }
+        private string? _explicitNullValueCompanyName = default!;
+#nullable restore
+#else
+        public string CompanyName { get => _explicitNullValueCompanyName; set { _explicitNullValueCompanyName = value; AdditionalData?.Remove("companyName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("companyName"); else _explicitNullProperties?.Remove("companyName"); } }
+        private string _explicitNullValueCompanyName = default!;
+#endif
         /// <summary>Contact Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -63,6 +115,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ContactName { get => _explicitNullValueContactName; set { _explicitNullValueContactName = value; AdditionalData?.Remove("contactName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactName"); else _explicitNullProperties?.Remove("contactName"); } }
         private string _explicitNullValueContactName = default!;
 #endif
+        /// <summary>When the conversation was created (Unix timestamp in milliseconds)</summary>
+        public double? DateAdded { get => _explicitNullValueDateAdded; set { _explicitNullValueDateAdded = value; AdditionalData?.Remove("dateAdded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateAdded"); else _explicitNullProperties?.Remove("dateAdded"); } }
+        private double? _explicitNullValueDateAdded = default!;
+        /// <summary>When the conversation was last updated (Unix timestamp in milliseconds)</summary>
+        public double? DateUpdated { get => _explicitNullValueDateUpdated; set { _explicitNullValueDateUpdated = value; AdditionalData?.Remove("dateUpdated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateUpdated"); else _explicitNullProperties?.Remove("dateUpdated"); } }
+        private double? _explicitNullValueDateUpdated = default!;
         /// <summary>Primary email address of the contact</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -72,6 +130,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string Email { get => _explicitNullValueEmail; set { _explicitNullValueEmail = value; AdditionalData?.Remove("email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email"); else _explicitNullProperties?.Remove("email"); } }
         private string _explicitNullValueEmail = default!;
+#endif
+        /// <summary>Ids of the users following the conversation. Mirrors the followers of the contact</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? Followers { get => _explicitNullValueFollowers; set { _explicitNullValueFollowers = value; AdditionalData?.Remove("followers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followers"); else _explicitNullProperties?.Remove("followers"); } }
+        private List<string>? _explicitNullValueFollowers = default!;
+#nullable restore
+#else
+        public List<string> Followers { get => _explicitNullValueFollowers; set { _explicitNullValueFollowers = value; AdditionalData?.Remove("followers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followers"); else _explicitNullProperties?.Remove("followers"); } }
+        private List<string> _explicitNullValueFollowers = default!;
 #endif
         /// <summary>Complete name of the contact (first and last name)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -93,6 +161,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
+        /// <summary>false when the conversation is archived</summary>
+        public bool? Inbox { get => _explicitNullValueInbox; set { _explicitNullValueInbox = value; AdditionalData?.Remove("inbox"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("inbox"); else _explicitNullProperties?.Remove("inbox"); } }
+        private bool? _explicitNullValueInbox = default!;
+        /// <summary>When the most recent manually sent message was added (Unix timestamp in milliseconds)</summary>
+        public double? LastManualMessageDate { get => _explicitNullValueLastManualMessageDate; set { _explicitNullValueLastManualMessageDate = value; AdditionalData?.Remove("lastManualMessageDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastManualMessageDate"); else _explicitNullProperties?.Remove("lastManualMessageDate"); } }
+        private double? _explicitNullValueLastManualMessageDate = default!;
         /// <summary>Content of the most recent message in the conversation</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -103,9 +177,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LastMessageBody { get => _explicitNullValueLastMessageBody; set { _explicitNullValueLastMessageBody = value; AdditionalData?.Remove("lastMessageBody"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastMessageBody"); else _explicitNullProperties?.Remove("lastMessageBody"); } }
         private string _explicitNullValueLastMessageBody = default!;
 #endif
+        /// <summary>When the most recent message was added (Unix timestamp in milliseconds). This is the default sort key</summary>
+        public double? LastMessageDate { get => _explicitNullValueLastMessageDate; set { _explicitNullValueLastMessageDate = value; AdditionalData?.Remove("lastMessageDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastMessageDate"); else _explicitNullProperties?.Remove("lastMessageDate"); } }
+        private double? _explicitNullValueLastMessageDate = default!;
+        /// <summary>Direction of the most recent message</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageDirection? LastMessageDirection { get => _explicitNullValueLastMessageDirection; set { _explicitNullValueLastMessageDirection = value; AdditionalData?.Remove("lastMessageDirection"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastMessageDirection"); else _explicitNullProperties?.Remove("lastMessageDirection"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageDirection? _explicitNullValueLastMessageDirection = default!;
         /// <summary>Channel/type of the most recent message (SMS, Email, Call, etc)</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageType? LastMessageType { get => _explicitNullValueLastMessageType; set { _explicitNullValueLastMessageType = value; AdditionalData?.Remove("lastMessageType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastMessageType"); else _explicitNullProperties?.Remove("lastMessageType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageType? _explicitNullValueLastMessageType = default!;
+        /// <summary>Whether the most recent outbound message was sent manually or by automation. Filter on it with the lastMessageAction query parameter</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastOutboundMessageAction? LastOutboundMessageAction { get => _explicitNullValueLastOutboundMessageAction; set { _explicitNullValueLastOutboundMessageAction = value; AdditionalData?.Remove("lastOutboundMessageAction"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lastOutboundMessageAction"); else _explicitNullProperties?.Remove("lastOutboundMessageAction"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastOutboundMessageAction? _explicitNullValueLastOutboundMessageAction = default!;
         /// <summary>Location Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -125,6 +208,59 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string Phone { get => _explicitNullValuePhone; set { _explicitNullValuePhone = value; AdditionalData?.Remove("phone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("phone"); else _explicitNullProperties?.Remove("phone"); } }
         private string _explicitNullValuePhone = default!;
+#endif
+        /// <summary>Profile photo URL of the contact</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ProfilePhoto { get => _explicitNullValueProfilePhoto; set { _explicitNullValueProfilePhoto = value; AdditionalData?.Remove("profilePhoto"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profilePhoto"); else _explicitNullProperties?.Remove("profilePhoto"); } }
+        private string? _explicitNullValueProfilePhoto = default!;
+#nullable restore
+#else
+        public string ProfilePhoto { get => _explicitNullValueProfilePhoto; set { _explicitNullValueProfilePhoto = value; AdditionalData?.Remove("profilePhoto"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("profilePhoto"); else _explicitNullProperties?.Remove("profilePhoto"); } }
+        private string _explicitNullValueProfilePhoto = default!;
+#endif
+        /// <summary>Scores of the contact, one entry per score profile</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationScoreSchema>? Scoring { get => _explicitNullValueScoring; set { _explicitNullValueScoring = value; AdditionalData?.Remove("scoring"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scoring"); else _explicitNullProperties?.Remove("scoring"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationScoreSchema>? _explicitNullValueScoring = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationScoreSchema> Scoring { get => _explicitNullValueScoring; set { _explicitNullValueScoring = value; AdditionalData?.Remove("scoring"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scoring"); else _explicitNullProperties?.Remove("scoring"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationScoreSchema> _explicitNullValueScoring = default!;
+#endif
+        /// <summary>Sort values of this conversation. Pass the sort value of the last conversation of a page as startAfterDate to fetch the next page</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<double?>? Sort { get => _explicitNullValueSort; set { _explicitNullValueSort = value; AdditionalData?.Remove("sort"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sort"); else _explicitNullProperties?.Remove("sort"); } }
+        private List<double?>? _explicitNullValueSort = default!;
+#nullable restore
+#else
+        public List<double?> Sort { get => _explicitNullValueSort; set { _explicitNullValueSort = value; AdditionalData?.Remove("sort"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sort"); else _explicitNullProperties?.Remove("sort"); } }
+        private List<double?> _explicitNullValueSort = default!;
+#endif
+        /// <summary>Whether the conversation is starred</summary>
+        public bool? Starred { get => _explicitNullValueStarred; set { _explicitNullValueStarred = value; AdditionalData?.Remove("starred"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("starred"); else _explicitNullProperties?.Remove("starred"); } }
+        private bool? _explicitNullValueStarred = default!;
+        /// <summary>Subject of the conversation, when it has one</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Subject { get => _explicitNullValueSubject; set { _explicitNullValueSubject = value; AdditionalData?.Remove("subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subject"); else _explicitNullProperties?.Remove("subject"); } }
+        private string? _explicitNullValueSubject = default!;
+#nullable restore
+#else
+        public string Subject { get => _explicitNullValueSubject; set { _explicitNullValueSubject = value; AdditionalData?.Remove("subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subject"); else _explicitNullProperties?.Remove("subject"); } }
+        private string _explicitNullValueSubject = default!;
+#endif
+        /// <summary>Tags of the contact</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
+        private List<string>? _explicitNullValueTags = default!;
+#nullable restore
+#else
+        public List<string> Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
+        private List<string> _explicitNullValueTags = default!;
 #endif
         /// <summary>Primary channel/type of the conversation (Phone, Email, etc)</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
@@ -155,17 +291,33 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(11)
+            return new Dictionary<string, Action<IParseNode>>(27)
             {
+                { "assignedTo", n => { AssignedTo = n.GetStringValue(); } },
+                { "companyName", n => { CompanyName = n.GetStringValue(); } },
                 { "contactId", n => { ContactId = n.GetStringValue(); } },
                 { "contactName", n => { ContactName = n.GetStringValue(); } },
+                { "dateAdded", n => { DateAdded = n.GetDoubleValue(); } },
+                { "dateUpdated", n => { DateUpdated = n.GetDoubleValue(); } },
                 { "email", n => { Email = n.GetStringValue(); } },
+                { "followers", n => { Followers = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "fullName", n => { FullName = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "inbox", n => { Inbox = n.GetBoolValue(); } },
+                { "lastManualMessageDate", n => { LastManualMessageDate = n.GetDoubleValue(); } },
                 { "lastMessageBody", n => { LastMessageBody = n.GetStringValue(); } },
+                { "lastMessageDate", n => { LastMessageDate = n.GetDoubleValue(); } },
+                { "lastMessageDirection", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageDirection>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueLastMessageDirection = default; _explicitNullProperties?.Remove("lastMessageDirection"); AdditionalData["lastMessageDirection"] = unknown; } else { LastMessageDirection = parsed; AdditionalData.Remove("lastMessageDirection"); } } },
                 { "lastMessageType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueLastMessageType = default; _explicitNullProperties?.Remove("lastMessageType"); AdditionalData["lastMessageType"] = unknown; } else { LastMessageType = parsed; AdditionalData.Remove("lastMessageType"); } } },
+                { "lastOutboundMessageAction", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastOutboundMessageAction>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueLastOutboundMessageAction = default; _explicitNullProperties?.Remove("lastOutboundMessageAction"); AdditionalData["lastOutboundMessageAction"] = unknown; } else { LastOutboundMessageAction = parsed; AdditionalData.Remove("lastOutboundMessageAction"); } } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "phone", n => { Phone = n.GetStringValue(); } },
+                { "profilePhoto", n => { ProfilePhoto = n.GetStringValue(); } },
+                { "scoring", n => { Scoring = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationScoreSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.ConversationScoreSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sort", n => { Sort = n.GetCollectionOfPrimitiveValues<double?>()?.AsList(); } },
+                { "starred", n => { Starred = n.GetBoolValue(); } },
+                { "subject", n => { Subject = n.GetStringValue(); } },
+                { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "unreadCount", n => { UnreadCount = n.GetDoubleValue(); } },
             };
@@ -177,15 +329,31 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("assignedTo", AssignedTo);
+            writer.WriteStringValue("companyName", CompanyName);
             writer.WriteStringValue("contactId", ContactId);
             writer.WriteStringValue("contactName", ContactName);
+            writer.WriteDoubleValue("dateAdded", DateAdded);
+            writer.WriteDoubleValue("dateUpdated", DateUpdated);
             writer.WriteStringValue("email", Email);
+            writer.WriteCollectionOfPrimitiveValues<string>("followers", Followers);
             writer.WriteStringValue("fullName", FullName);
             writer.WriteStringValue("id", Id);
+            writer.WriteBoolValue("inbox", Inbox);
+            writer.WriteDoubleValue("lastManualMessageDate", LastManualMessageDate);
             writer.WriteStringValue("lastMessageBody", LastMessageBody);
+            writer.WriteDoubleValue("lastMessageDate", LastMessageDate);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageDirection>("lastMessageDirection", LastMessageDirection);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastMessageType>("lastMessageType", LastMessageType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaLastOutboundMessageAction>("lastOutboundMessageAction", LastOutboundMessageAction);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("phone", Phone);
+            writer.WriteStringValue("profilePhoto", ProfilePhoto);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationScoreSchema>("scoring", Scoring);
+            writer.WriteCollectionOfPrimitiveValues<double?>("sort", Sort);
+            writer.WriteBoolValue("starred", Starred);
+            writer.WriteStringValue("subject", Subject);
+            writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationSchemaType>("type", Type);
             writer.WriteDoubleValue("unreadCount", UnreadCount);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

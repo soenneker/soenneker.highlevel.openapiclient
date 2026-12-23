@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.Token
         {
         }
         /// <summary>
-        /// Use Access Tokens to access GoHighLevel resources on behalf of an authenticated location/company.
+        /// Generate token to access CRM resources on behalf of an authenticated location/company.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetAccessCodeSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -65,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.Token
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetAccessCodeSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetAccessCodeSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Use Access Tokens to access GoHighLevel resources on behalf of an authenticated location/company.
+        /// Generate token to access CRM resources on behalf of an authenticated location/company.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

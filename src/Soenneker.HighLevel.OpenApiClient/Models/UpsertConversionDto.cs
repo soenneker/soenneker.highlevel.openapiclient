@@ -42,16 +42,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Attribution model used to credit conversions</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoAttributionModel? AttributionModel { get => _explicitNullValueAttributionModel; set { _explicitNullValueAttributionModel = value; AdditionalData?.Remove("attributionModel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attributionModel"); else _explicitNullProperties?.Remove("attributionModel"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoAttributionModel? _explicitNullValueAttributionModel = default!;
-        /// <summary>Conversion category</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Category { get => _explicitNullValueCategory; set { _explicitNullValueCategory = value; AdditionalData?.Remove("category"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("category"); else _explicitNullProperties?.Remove("category"); } }
-        private string? _explicitNullValueCategory = default!;
-#nullable restore
-#else
-        public string Category { get => _explicitNullValueCategory; set { _explicitNullValueCategory = value; AdditionalData?.Remove("category"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("category"); else _explicitNullProperties?.Remove("category"); } }
-        private string _explicitNullValueCategory = default!;
-#endif
+        /// <summary>Conversion action category</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoCategory? Category { get => _explicitNullValueCategory; set { _explicitNullValueCategory = value; AdditionalData?.Remove("category"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("category"); else _explicitNullProperties?.Remove("category"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoCategory? _explicitNullValueCategory = default!;
         /// <summary>Click-through conversion window in days</summary>
         public double? ClickThroughWindow { get => _explicitNullValueClickThroughWindow; set { _explicitNullValueClickThroughWindow = value; AdditionalData?.Remove("clickThroughWindow"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("clickThroughWindow"); else _explicitNullProperties?.Remove("clickThroughWindow"); } }
         private double? _explicitNullValueClickThroughWindow = default!;
@@ -88,9 +81,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>Conversion type</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoType? _explicitNullValueType = default!;
+        /// <summary>Conversion action type. Only `UPLOAD_CLICKS` is supported — the conversion list endpoint reads back UPLOAD_CLICKS actions only, so a conversion created with any other type would never be returned.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UploadClicksType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UploadClicksType? _explicitNullValueType = default!;
         /// <summary>Value settings that control how monetary value is attributed to conversions</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -127,13 +120,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>(9)
             {
                 { "attributionModel", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoAttributionModel>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueAttributionModel = default; _explicitNullProperties?.Remove("attributionModel"); AdditionalData["attributionModel"] = unknown; } else { AttributionModel = parsed; AdditionalData.Remove("attributionModel"); } } },
-                { "category", n => { Category = n.GetStringValue(); } },
+                { "category", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoCategory>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueCategory = default; _explicitNullProperties?.Remove("category"); AdditionalData["category"] = unknown; } else { Category = parsed; AdditionalData.Remove("category"); } } },
                 { "clickThroughWindow", n => { ClickThroughWindow = n.GetDoubleValue(); } },
                 { "conversionId", n => { ConversionId = n.GetStringValue(); } },
                 { "countingType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoCountingType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueCountingType = default; _explicitNullProperties?.Remove("countingType"); AdditionalData["countingType"] = unknown; } else { CountingType = parsed; AdditionalData.Remove("countingType"); } } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
-                { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
+                { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UploadClicksType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "valueSettings", n => { ValueSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoValueSettings>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoValueSettings.CreateFromDiscriminatorValue); } },
             };
         }
@@ -145,13 +138,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoAttributionModel>("attributionModel", AttributionModel);
-            writer.WriteStringValue("category", Category);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoCategory>("category", Category);
             writer.WriteDoubleValue("clickThroughWindow", ClickThroughWindow);
             writer.WriteStringValue("conversionId", ConversionId);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoCountingType>("countingType", CountingType);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("name", Name);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoType>("type", Type);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UploadClicksType>("type", Type);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertConversionDtoValueSettings>("valueSettings", ValueSettings);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

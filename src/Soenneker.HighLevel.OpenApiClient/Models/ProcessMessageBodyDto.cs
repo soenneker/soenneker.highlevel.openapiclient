@@ -65,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string AltId { get => _explicitNullValueAltId; set { _explicitNullValueAltId = value; AdditionalData?.Remove("altId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("altId"); else _explicitNullProperties?.Remove("altId"); } }
         private string _explicitNullValueAltId = default!;
 #endif
-        /// <summary>Array of attachments</summary>
+        /// <summary>If supplied, provide at least one attachment URL. Use HTTP or HTTPS URLs.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Attachments { get => _explicitNullValueAttachments; set { _explicitNullValueAttachments = value; AdditionalData?.Remove("attachments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attachments"); else _explicitNullProperties?.Remove("attachments"); } }
@@ -75,7 +75,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Attachments { get => _explicitNullValueAttachments; set { _explicitNullValueAttachments = value; AdditionalData?.Remove("attachments"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attachments"); else _explicitNullProperties?.Remove("attachments"); } }
         private List<string> _explicitNullValueAttachments = default!;
 #endif
-        /// <summary>Phone call dialer and receiver information</summary>
+        /// <summary>Call details. Required for OAuth apps submitting a `Call` message. Use the outbound message endpoint for outbound calls.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoCall? Call { get => _explicitNullValueCall; set { _explicitNullValueCall = value; AdditionalData?.Remove("call"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("call"); else _explicitNullProperties?.Remove("call"); } }
@@ -85,7 +85,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoCall Call { get => _explicitNullValueCall; set { _explicitNullValueCall = value; AdditionalData?.Remove("call"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("call"); else _explicitNullProperties?.Remove("call"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoCall _explicitNullValueCall = default!;
 #endif
-        /// <summary>Contact Id</summary>
+        /// <summary>Contact Id. Either conversationId or contactId is required</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
@@ -95,7 +95,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
         private string _explicitNullValueContactId = default!;
 #endif
-        /// <summary>Conversation Id</summary>
+        /// <summary>Conversation Id. Either conversationId or contactId is required</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ConversationId { get => _explicitNullValueConversationId; set { _explicitNullValueConversationId = value; AdditionalData?.Remove("conversationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversationId"); else _explicitNullProperties?.Remove("conversationId"); } }
@@ -105,7 +105,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ConversationId { get => _explicitNullValueConversationId; set { _explicitNullValueConversationId = value; AdditionalData?.Remove("conversationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversationId"); else _explicitNullProperties?.Remove("conversationId"); } }
         private string _explicitNullValueConversationId = default!;
 #endif
-        /// <summary>Conversation Provider Id</summary>
+        /// <summary>Required for `Custom` messages and for `Call` messages submitted by OAuth apps. The provider must exist and be connected to the conversation’s location. OAuth apps must own the provider. Use a custom provider for `Custom` and a matching non-custom provider for other message types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ConversationProviderId { get => _explicitNullValueConversationProviderId; set { _explicitNullValueConversationProviderId = value; AdditionalData?.Remove("conversationProviderId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversationProviderId"); else _explicitNullProperties?.Remove("conversationProviderId"); } }
@@ -119,15 +119,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public DateTimeOffset? Date { get => _explicitNullValueDate; set { _explicitNullValueDate = value; AdditionalData?.Remove("date"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date"); else _explicitNullProperties?.Remove("date"); } }
         private DateTimeOffset? _explicitNullValueDate = default!;
         /// <summary>Message direction, if required can be set manually, default is outbound</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
         public global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection? Direction { get => _explicitNullValueDirection; set { _explicitNullValueDirection = value; AdditionalData?.Remove("direction"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("direction"); else _explicitNullProperties?.Remove("direction"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection? _explicitNullValueDirection = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection Direction { get => _explicitNullValueDirection; set { _explicitNullValueDirection = value; AdditionalData?.Remove("direction"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("direction"); else _explicitNullProperties?.Remove("direction"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection _explicitNullValueDirection = default!;
-#endif
         /// <summary>List of email address to BCC</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -148,7 +141,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> EmailCc { get => _explicitNullValueEmailCc; set { _explicitNullValueEmailCc = value; AdditionalData?.Remove("emailCc"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailCc"); else _explicitNullProperties?.Remove("emailCc"); } }
         private List<string> _explicitNullValueEmailCc = default!;
 #endif
-        /// <summary>Email address to send from. This field is associated with the contact record and cannot be dynamically changed.</summary>
+        /// <summary>Sender email address of the inbound email.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EmailFrom { get => _explicitNullValueEmailFrom; set { _explicitNullValueEmailFrom = value; AdditionalData?.Remove("emailFrom"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailFrom"); else _explicitNullProperties?.Remove("emailFrom"); } }
@@ -158,7 +151,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EmailFrom { get => _explicitNullValueEmailFrom; set { _explicitNullValueEmailFrom = value; AdditionalData?.Remove("emailFrom"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailFrom"); else _explicitNullProperties?.Remove("emailFrom"); } }
         private string _explicitNullValueEmailFrom = default!;
 #endif
-        /// <summary>Send the email message id for which this email should be threaded. This is for replying to a specific email</summary>
+        /// <summary>Send the email message ID for which this email should be threaded. This is for replying to a specific email</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EmailMessageId { get => _explicitNullValueEmailMessageId; set { _explicitNullValueEmailMessageId = value; AdditionalData?.Remove("emailMessageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailMessageId"); else _explicitNullProperties?.Remove("emailMessageId"); } }
@@ -168,7 +161,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EmailMessageId { get => _explicitNullValueEmailMessageId; set { _explicitNullValueEmailMessageId = value; AdditionalData?.Remove("emailMessageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailMessageId"); else _explicitNullProperties?.Remove("emailMessageId"); } }
         private string _explicitNullValueEmailMessageId = default!;
 #endif
-        /// <summary>Recipient email address. This field is associated with the contact record and cannot be dynamically changed.</summary>
+        /// <summary>Recipient email address. Required for Email messages and custom email providers. Omitting it returns HTTP 400.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EmailTo { get => _explicitNullValueEmailTo; set { _explicitNullValueEmailTo = value; AdditionalData?.Remove("emailTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailTo"); else _explicitNullProperties?.Remove("emailTo"); } }
@@ -178,7 +171,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EmailTo { get => _explicitNullValueEmailTo; set { _explicitNullValueEmailTo = value; AdditionalData?.Remove("emailTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailTo"); else _explicitNullProperties?.Remove("emailTo"); } }
         private string _explicitNullValueEmailTo = default!;
 #endif
-        /// <summary>HTML Body of Email</summary>
+        /// <summary>HTML body of the email</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Html { get => _explicitNullValueHtml; set { _explicitNullValueHtml = value; AdditionalData?.Remove("html"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("html"); else _explicitNullProperties?.Remove("html"); } }
@@ -188,7 +181,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Html { get => _explicitNullValueHtml; set { _explicitNullValueHtml = value; AdditionalData?.Remove("html"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("html"); else _explicitNullProperties?.Remove("html"); } }
         private string _explicitNullValueHtml = default!;
 #endif
-        /// <summary>Message Body</summary>
+        /// <summary>Message body</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }
@@ -198,7 +191,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }
         private string _explicitNullValueMessage = default!;
 #endif
-        /// <summary>Subject of the Email</summary>
+        /// <summary>Subject of the email</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Subject { get => _explicitNullValueSubject; set { _explicitNullValueSubject = value; AdditionalData?.Remove("subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subject"); else _explicitNullProperties?.Remove("subject"); } }
@@ -243,7 +236,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "conversationId", n => { ConversationId = n.GetStringValue(); } },
                 { "conversationProviderId", n => { ConversationProviderId = n.GetStringValue(); } },
                 { "date", n => { Date = n.GetDateTimeOffsetValue(); } },
-                { "direction", n => { Direction = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection>(global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection.CreateFromDiscriminatorValue); } },
+                { "direction", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDirection = default; _explicitNullProperties?.Remove("direction"); AdditionalData["direction"] = unknown; } else { Direction = parsed; AdditionalData.Remove("direction"); } } },
                 { "emailBcc", n => { EmailBcc = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "emailCc", n => { EmailCc = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "emailFrom", n => { EmailFrom = n.GetStringValue(); } },
@@ -269,7 +262,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("conversationId", ConversationId);
             writer.WriteStringValue("conversationProviderId", ConversationProviderId);
             writer.WriteDateTimeOffsetValue("date", Date);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection>("direction", Direction);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProcessMessageBodyDtoDirection>("direction", Direction);
             writer.WriteCollectionOfPrimitiveValues<string>("emailBcc", EmailBcc);
             writer.WriteCollectionOfPrimitiveValues<string>("emailCc", EmailCc);
             writer.WriteStringValue("emailFrom", EmailFrom);

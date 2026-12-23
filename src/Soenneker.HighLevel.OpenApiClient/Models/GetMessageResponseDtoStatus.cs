@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Delivery status of the message</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum GetMessageResponseDtoStatus
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "connected")]
         #pragma warning disable CS1591
@@ -55,6 +54,26 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "queued")]
         #pragma warning disable CS1591
         Queued,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "submitted")]
+        #pragma warning disable CS1591
+        Submitted,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "initiated")]
+        #pragma warning disable CS1591
+        Initiated,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ringing")]
+        #pragma warning disable CS1591
+        Ringing,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "in-progress")]
+        #pragma warning disable CS1591
+        InProgress,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ai-review-pending")]
+        #pragma warning disable CS1591
+        AiReviewPending,
         #pragma warning restore CS1591
     }
 }

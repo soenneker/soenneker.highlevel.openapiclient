@@ -40,6 +40,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
             get => new global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Followers.FollowersRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The notes property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes.NotesRequestBuilder Notes
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Contacts.Item.Notes.NotesRequestBuilder(PathParameters, RequestAdapter);
@@ -76,14 +77,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
         {
         }
         /// <summary>
-        /// Delete Contact
+        /// Deletes the specified contact. No request body is required.The contact is soft deleted: it is marked as deleted rather than removed right away. After that, Get Contact, Update Contact and Delete Contact treat it as not found. Deleting a contact also starts a background cleanup of its related records, such as its opportunities. The API cannot restore a deleted contact.Deleting a contact that is already deleted, or that does not exist, returns 404 on Version v4 and later, and 400 on earlier versions.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.DeleteContactsSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto">When receiving a 403 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto">When receiving a 429 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.DeleteContactsSuccessfulResponseDto?> DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -98,21 +101,25 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "403", global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.DeleteContactsSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.DeleteContactsSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Contact
+        /// Get ContactThe response includes a weak `ETag` header, but conditional requests are not supported. Do not rely on `If-None-Match` to return `304`: a full `200` response can be returned even when the contact has not changed.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsByIdSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto">When receiving a 403 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto">When receiving a 429 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsByIdSuccessfulResponseDto?> GetAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -127,14 +134,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "403", global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.ContactsByIdSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.ContactsByIdSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Please find the list of acceptable values for the `country` field  &lt;a href=&quot;https://highlevel.stoplight.io/docs/integrations/ZG9jOjI4MzUzNDIy-country-list&quot; target=&quot;_blank&quot;&gt;here&lt;/a&gt;
+        /// Update a contact using contactIdConditional updates are not supported: `If-Match` is ignored, so the update is applied even if the contact changed after you read it. Do not use the response `ETag` for concurrency control. If a request times out, get the contact again before you retry.Update is a partial update. Only the fields you send change. Fields you leave out keep their current values.- To remove a value, send `null`. This works for `firstName`, `lastName`, `email`, `phone`, `address1`, `city`, `state`, `postalCode`, `country`, `website`, `timezone`, `dateOfBirth`, `assignedTo` and `source`. To remove the name, send `firstName` and `lastName` as `null`; `name: null` leaves the name unchanged. An empty string does not remove a value. Depending on the field, it is ignored or rejected with 422.- `tags` replaces all of the contact&apos;s tags. Send `[]` or `null` to remove every tag.- `additionalEmails` and `additionalPhones` replace the stored lists. Send `[]` or `null` to empty them.- In `customFields`, only the custom fields you list change. To clear one, send it with `value` set to `null` or an empty string.- `dndSettings` changes only the channels you send. `dndSettings: null` is rejected with 400.- If the contact has no country and the request does not set one, the location&apos;s country is saved on the contact, or the agency&apos;s country if the location has none.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -142,7 +151,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto">When receiving a 403 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto">When receiving a 429 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDto?> PutAsync(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -158,14 +169,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "403", global::Soenneker.HighLevel.OpenApiClient.Models.CommonSchemasForbiddenDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.TooManyRequestsDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.UpdateContactsSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete Contact
+        /// Deletes the specified contact. No request body is required.The contact is soft deleted: it is marked as deleted rather than removed right away. After that, Get Contact, Update Contact and Delete Contact treat it as not found. Deleting a contact also starts a background cleanup of its related records, such as its opportunities. The API cannot restore a deleted contact.Deleting a contact that is already deleted, or that does not exist, returns 404 on Version v4 and later, and 400 on earlier versions.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -184,7 +197,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get Contact
+        /// Get ContactThe response includes a weak `ETag` header, but conditional requests are not supported. Do not rely on `If-None-Match` to return `304`: a full `200` response can be returned even when the contact has not changed.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -203,7 +216,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Item
             return requestInfo;
         }
         /// <summary>
-        /// Please find the list of acceptable values for the `country` field  &lt;a href=&quot;https://highlevel.stoplight.io/docs/integrations/ZG9jOjI4MzUzNDIy-country-list&quot; target=&quot;_blank&quot;&gt;here&lt;/a&gt;
+        /// Update a contact using contactIdConditional updates are not supported: `If-Match` is ignored, so the update is applied even if the contact changed after you read it. Do not use the response `ETag` for concurrency control. If a request times out, get the contact again before you retry.Update is a partial update. Only the fields you send change. Fields you leave out keep their current values.- To remove a value, send `null`. This works for `firstName`, `lastName`, `email`, `phone`, `address1`, `city`, `state`, `postalCode`, `country`, `website`, `timezone`, `dateOfBirth`, `assignedTo` and `source`. To remove the name, send `firstName` and `lastName` as `null`; `name: null` leaves the name unchanged. An empty string does not remove a value. Depending on the field, it is ignored or rejected with 422.- `tags` replaces all of the contact&apos;s tags. Send `[]` or `null` to remove every tag.- `additionalEmails` and `additionalPhones` replace the stored lists. Send `[]` or `null` to empty them.- In `customFields`, only the custom fields you list change. To clear one, send it with `value` set to `null` or an empty string.- `dndSettings` changes only the channels you send. `dndSettings: null` is rejected with 400.- If the contact has no country and the request does not set one, the location&apos;s country is saved on the contact, or the agency&apos;s country if the location has none.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -37,12 +37,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("logos") is { } nullNodeLogos && nullNodeLogos.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Logos = null;
             if (parseNode.GetChildNode("meta") is null) { _explicitNullValueMeta = default!; _explicitNullProperties?.Remove("meta"); }
             else if (parseNode.GetChildNode("meta") is { } nullNodeMeta && nullNodeMeta.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Meta = null;
+            if (parseNode.GetChildNode("missingAssets") is null) { _explicitNullValueMissingAssets = default!; _explicitNullProperties?.Remove("missingAssets"); }
+            else if (parseNode.GetChildNode("missingAssets") is { } nullNodeMissingAssets && nullNodeMissingAssets.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MissingAssets = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("originId") is null) { _explicitNullValueOriginId = default!; _explicitNullProperties?.Remove("originId"); }
             else if (parseNode.GetChildNode("originId") is { } nullNodeOriginId && nullNodeOriginId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OriginId = null;
             if (parseNode.GetChildNode("parentId") is null) { _explicitNullValueParentId = default!; _explicitNullProperties?.Remove("parentId"); }
             else if (parseNode.GetChildNode("parentId") is { } nullNodeParentId && nullNodeParentId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ParentId = null;
+            if (parseNode.GetChildNode("typography") is null) { _explicitNullValueTypography = default!; _explicitNullProperties?.Remove("typography"); }
+            else if (parseNode.GetChildNode("typography") is { } nullNodeTypography && nullNodeTypography.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Typography = null;
             if (parseNode.GetChildNode("updatedAt") is null) { _explicitNullValueUpdatedAt = default!; _explicitNullProperties?.Remove("updatedAt"); }
             else if (parseNode.GetChildNode("updatedAt") is { } nullNodeUpdatedAt && nullNodeUpdatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedAt = null;
         }
@@ -135,6 +139,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMeta Meta { get => _explicitNullValueMeta; set { _explicitNullValueMeta = value; AdditionalData?.Remove("meta"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("meta"); else _explicitNullProperties?.Remove("meta"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMeta _explicitNullValueMeta = default!;
 #endif
+        /// <summary>Assets that used fallbacks/defaults (only returned when creating from URL)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMissingAssets? MissingAssets { get => _explicitNullValueMissingAssets; set { _explicitNullValueMissingAssets = value; AdditionalData?.Remove("missingAssets"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("missingAssets"); else _explicitNullProperties?.Remove("missingAssets"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMissingAssets? _explicitNullValueMissingAssets = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMissingAssets MissingAssets { get => _explicitNullValueMissingAssets; set { _explicitNullValueMissingAssets = value; AdditionalData?.Remove("missingAssets"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("missingAssets"); else _explicitNullProperties?.Remove("missingAssets"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMissingAssets _explicitNullValueMissingAssets = default!;
+#endif
         /// <summary>Brand board name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -164,6 +178,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string ParentId { get => _explicitNullValueParentId; set { _explicitNullValueParentId = value; AdditionalData?.Remove("parentId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parentId"); else _explicitNullProperties?.Remove("parentId"); } }
         private string _explicitNullValueParentId = default!;
+#endif
+        /// <summary>Resolved type scale. All 12 styles are always present.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoTypography? Typography { get => _explicitNullValueTypography; set { _explicitNullValueTypography = value; AdditionalData?.Remove("typography"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("typography"); else _explicitNullProperties?.Remove("typography"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoTypography? _explicitNullValueTypography = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoTypography Typography { get => _explicitNullValueTypography; set { _explicitNullValueTypography = value; AdditionalData?.Remove("typography"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("typography"); else _explicitNullProperties?.Remove("typography"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoTypography _explicitNullValueTypography = default!;
 #endif
         /// <summary>Last update timestamp</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -198,7 +222,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(14)
+            return new Dictionary<string, Action<IParseNode>>(16)
             {
                 { "colors", n => { Colors = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.Color>(global::Soenneker.HighLevel.OpenApiClient.Models.Color.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "createdAt", n => { CreatedAt = n.GetStringValue(); } },
@@ -210,9 +234,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "logos", n => { Logos = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.Logo>(global::Soenneker.HighLevel.OpenApiClient.Models.Logo.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "meta", n => { Meta = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMeta>(global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMeta.CreateFromDiscriminatorValue); } },
+                { "missingAssets", n => { MissingAssets = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMissingAssets>(global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMissingAssets.CreateFromDiscriminatorValue); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "originId", n => { OriginId = n.GetStringValue(); } },
                 { "parentId", n => { ParentId = n.GetStringValue(); } },
+                { "typography", n => { Typography = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoTypography>(global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoTypography.CreateFromDiscriminatorValue); } },
                 { "updatedAt", n => { UpdatedAt = n.GetStringValue(); } },
             };
         }
@@ -233,9 +259,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.Logo>("logos", Logos);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMeta>("meta", Meta);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoMissingAssets>("missingAssets", MissingAssets);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("originId", OriginId);
             writer.WriteStringValue("parentId", ParentId);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetBrandBoardSuccessDtoTypography>("typography", Typography);
             writer.WriteStringValue("updatedAt", UpdatedAt);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

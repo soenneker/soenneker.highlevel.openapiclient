@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.LocationToken
         {
         }
         /// <summary>
-        /// This API allows you to generate locationAccessToken from AgencyAccessToken
+        /// Generate location OAuth access token from agency OAuth access token.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetLocationAccessTokenSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -65,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.LocationToken
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetLocationAccessTokenSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetLocationAccessTokenSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// This API allows you to generate locationAccessToken from AgencyAccessToken
+        /// Generate location OAuth access token from agency OAuth access token.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

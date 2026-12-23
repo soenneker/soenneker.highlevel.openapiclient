@@ -23,15 +23,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The event property</summary>
+        /// <summary>Calendar event object</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDto? Event { get => _explicitNullValueEvent; set { _explicitNullValueEvent = value; AdditionalData?.Remove("event"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("event"); else _explicitNullProperties?.Remove("event"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDto? _explicitNullValueEvent = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDtoEvent? Event { get => _explicitNullValueEvent; set { _explicitNullValueEvent = value; AdditionalData?.Remove("event"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("event"); else _explicitNullProperties?.Remove("event"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDtoEvent? _explicitNullValueEvent = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDto Event { get => _explicitNullValueEvent; set { _explicitNullValueEvent = value; AdditionalData?.Remove("event"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("event"); else _explicitNullProperties?.Remove("event"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDto _explicitNullValueEvent = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDtoEvent Event { get => _explicitNullValueEvent; set { _explicitNullValueEvent = value; AdditionalData?.Remove("event"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("event"); else _explicitNullProperties?.Remove("event"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDtoEvent _explicitNullValueEvent = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDto"/> and sets the default values.
@@ -58,7 +58,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "event", n => { Event = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDto>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDto.CreateFromDiscriminatorValue); } },
+                { "event", n => { Event = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDtoEvent>(global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDtoEvent.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDto>("event", Event);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventSuccessfulResponseDtoEvent>("event", Event);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

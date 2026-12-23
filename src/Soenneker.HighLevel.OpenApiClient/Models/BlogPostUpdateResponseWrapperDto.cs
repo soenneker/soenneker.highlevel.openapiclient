@@ -23,15 +23,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The updatedBlogPost property</summary>
+        /// <summary>Object containing response data of blog post update</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto? UpdatedBlogPost { get => _explicitNullValueUpdatedBlogPost; set { _explicitNullValueUpdatedBlogPost = value; AdditionalData?.Remove("updatedBlogPost"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedBlogPost"); else _explicitNullProperties?.Remove("updatedBlogPost"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto? _explicitNullValueUpdatedBlogPost = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDtoUpdatedBlogPost? UpdatedBlogPost { get => _explicitNullValueUpdatedBlogPost; set { _explicitNullValueUpdatedBlogPost = value; AdditionalData?.Remove("updatedBlogPost"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedBlogPost"); else _explicitNullProperties?.Remove("updatedBlogPost"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDtoUpdatedBlogPost? _explicitNullValueUpdatedBlogPost = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto UpdatedBlogPost { get => _explicitNullValueUpdatedBlogPost; set { _explicitNullValueUpdatedBlogPost = value; AdditionalData?.Remove("updatedBlogPost"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedBlogPost"); else _explicitNullProperties?.Remove("updatedBlogPost"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto _explicitNullValueUpdatedBlogPost = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDtoUpdatedBlogPost UpdatedBlogPost { get => _explicitNullValueUpdatedBlogPost; set { _explicitNullValueUpdatedBlogPost = value; AdditionalData?.Remove("updatedBlogPost"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updatedBlogPost"); else _explicitNullProperties?.Remove("updatedBlogPost"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDtoUpdatedBlogPost _explicitNullValueUpdatedBlogPost = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDto"/> and sets the default values.
@@ -58,7 +58,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "updatedBlogPost", n => { UpdatedBlogPost = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto>(global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto.CreateFromDiscriminatorValue); } },
+                { "updatedBlogPost", n => { UpdatedBlogPost = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDtoUpdatedBlogPost>(global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDtoUpdatedBlogPost.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto>("updatedBlogPost", UpdatedBlogPost);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostUpdateResponseWrapperDtoUpdatedBlogPost>("updatedBlogPost", UpdatedBlogPost);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

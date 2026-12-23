@@ -40,7 +40,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.I
         {
         }
         /// <summary>
-        /// Delete CSV
+        /// Delete a CSV import and all its associated posts
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.DeleteCsvResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -69,7 +69,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.I
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.DeleteCsvResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.DeleteCsvResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get CSV Post
+        /// Get details of a specific CSV import including its posts
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetCsvPostResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -98,7 +98,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.I
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetCsvPostResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetCsvPostResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Start CSV Finalize
+        /// Finalize a CSV import and schedule all posts for publishing
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostStatusResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -129,7 +129,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.I
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostStatusResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CsvPostStatusResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete CSV
+        /// Delete a CSV import and all its associated posts
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -148,7 +148,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.I
             return requestInfo;
         }
         /// <summary>
-        /// Get CSV Post
+        /// Get details of a specific CSV import including its posts
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -167,7 +167,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.I
             return requestInfo;
         }
         /// <summary>
-        /// Start CSV Finalize
+        /// Finalize a CSV import and schedule all posts for publishing
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -198,36 +198,30 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.I
             return new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.CsvEscaped.Item.CsvItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get CSV Post
+        /// Get details of a specific CSV import including its posts
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CsvItemRequestBuilderGetQueryParameters 
         {
+            /// <summary>Maximum number of records to return</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("limit")]
             public string? Limit { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("limit")]
             public string Limit { get; set; }
-            #pragma warning restore CS1591
 #endif
+            /// <summary>Number of records to skip</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("skip")]
             public string? Skip { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("skip")]
             public string Skip { get; set; }
-            #pragma warning restore CS1591
 #endif
         }
     }

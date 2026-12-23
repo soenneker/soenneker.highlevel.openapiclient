@@ -34,14 +34,14 @@ namespace Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.EnableSaas.Item
         {
         }
         /// <summary>
-        /// &lt;div&gt;                  &lt;p&gt;Enable SaaS for Sub-Account (Formerly Location) based on the data provided&lt;/p&gt;                  &lt;div&gt;                    &lt;span style= &quot;display: inline-block;                                width: 25px; height: 25px;                                background-color: yellow;                                color: black;                                font-weight: bold;                                font-size: 24px;                                text-align: center;                                line-height: 22px;                                border: 2px solid black;                                border-radius: 10%;                                margin-right: 10px;&quot;&gt;                                !                      &lt;/span&gt;                      &lt;span&gt;                        &lt;strong&gt;                          This feature is only available on Agency Pro ($497) plan.                        &lt;/strong&gt;                      &lt;/span&gt;                  &lt;/div&gt;                &lt;/div&gt;    
+        /// &lt;div&gt;                  &lt;p&gt;Enable SaaS for Sub-Account (Formerly Location) based on the data provided&lt;/p&gt;                   &lt;div&gt;&lt;span&gt;                     :::info This feature is only available on Agency Pro ($497) plan. :::   &lt;/span&gt;                  &lt;/div&gt;                &lt;/div&gt;    
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.EnableSaasResponseDto"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SaasApiBadRequestDto">When receiving a 400 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SaasApiUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.UnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ResourceNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SaasApiInternalServerErrorDto">When receiving a 500 status code</exception>
         [Obsolete("")]
@@ -59,7 +59,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.EnableSaas.Item
             var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.SaasApiBadRequestDto.CreateFromDiscriminatorValue },
-                { "401", global::Soenneker.HighLevel.OpenApiClient.Models.SaasApiUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "401", global::Soenneker.HighLevel.OpenApiClient.Models.UnauthorizedDto.CreateFromDiscriminatorValue },
                 { "404", global::Soenneker.HighLevel.OpenApiClient.Models.ResourceNotFoundDto.CreateFromDiscriminatorValue },
                 { "500", global::Soenneker.HighLevel.OpenApiClient.Models.SaasApiInternalServerErrorDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
@@ -68,7 +68,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.EnableSaas.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.EnableSaasResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.EnableSaasResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// &lt;div&gt;                  &lt;p&gt;Enable SaaS for Sub-Account (Formerly Location) based on the data provided&lt;/p&gt;                  &lt;div&gt;                    &lt;span style= &quot;display: inline-block;                                width: 25px; height: 25px;                                background-color: yellow;                                color: black;                                font-weight: bold;                                font-size: 24px;                                text-align: center;                                line-height: 22px;                                border: 2px solid black;                                border-radius: 10%;                                margin-right: 10px;&quot;&gt;                                !                      &lt;/span&gt;                      &lt;span&gt;                        &lt;strong&gt;                          This feature is only available on Agency Pro ($497) plan.                        &lt;/strong&gt;                      &lt;/span&gt;                  &lt;/div&gt;                &lt;/div&gt;    
+        /// &lt;div&gt;                  &lt;p&gt;Enable SaaS for Sub-Account (Formerly Location) based on the data provided&lt;/p&gt;                   &lt;div&gt;&lt;span&gt;                     :::info This feature is only available on Agency Pro ($497) plan. :::   &lt;/span&gt;                  &lt;/div&gt;                &lt;/div&gt;    
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

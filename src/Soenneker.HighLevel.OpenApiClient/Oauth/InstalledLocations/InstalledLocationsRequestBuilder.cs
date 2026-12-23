@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public InstalledLocationsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/oauth/installedLocations?appId={appId}&companyId={companyId}{&isInstalled*,limit*,locationId*,onTrial*,planId*,query*,skip*,versionId*}", pathParameters)
+        public InstalledLocationsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/oauth/installedLocations?appId={appId}&companyId={companyId}{&installedAfter*,installedBefore*,isInstalled*,limit*,locationId*,onTrial*,planId*,query*,restrictToUserLocations*,skip*,sortOrder*,versionId*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,11 +30,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public InstalledLocationsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/oauth/installedLocations?appId={appId}&companyId={companyId}{&isInstalled*,limit*,locationId*,onTrial*,planId*,query*,skip*,versionId*}", rawUrl)
+        public InstalledLocationsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/oauth/installedLocations?appId={appId}&companyId={companyId}{&installedAfter*,installedBefore*,isInstalled*,limit*,locationId*,onTrial*,planId*,query*,restrictToUserLocations*,skip*,sortOrder*,versionId*}", rawUrl)
         {
         }
         /// <summary>
-        /// This API allows you fetch location where app is installed upon
+        /// Fetch the locations where the app is installed.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetInstalledLocationsSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetInstalledLocationsSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetInstalledLocationsSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// This API allows you fetch location where app is installed upon
+        /// Fetch the locations where the app is installed.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,7 +91,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations
             return new global::Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations.InstalledLocationsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// This API allows you fetch location where app is installed upon
+        /// Fetch the locations where the app is installed.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class InstalledLocationsRequestBuilderGetQueryParameters 
@@ -116,10 +116,30 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations
             [QueryParameter("companyId")]
             public string CompanyId { get; set; }
 #endif
+            /// <summary>Filter locations installed on or after this date (ISO 8601)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("installedAfter")]
+            public string? InstalledAfter { get; set; }
+#nullable restore
+#else
+            [QueryParameter("installedAfter")]
+            public string InstalledAfter { get; set; }
+#endif
+            /// <summary>Filter locations installed on or before this date (ISO 8601)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("installedBefore")]
+            public string? InstalledBefore { get; set; }
+#nullable restore
+#else
+            [QueryParameter("installedBefore")]
+            public string InstalledBefore { get; set; }
+#endif
             /// <summary>Filters out location which are installed for specified app under the specified company</summary>
             [QueryParameter("isInstalled")]
             public bool? IsInstalled { get; set; }
-            /// <summary>Parameter to limit the number installed locations</summary>
+            /// <summary>Parameter to limit the number installed locations (max 100)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("limit")]
@@ -162,6 +182,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations
             [QueryParameter("query")]
             public string Query { get; set; }
 #endif
+            /// <summary>When true, restricts the list to locations the current user has access to (for restricted agency admins and account admins). When false or omitted, no user-based filter is applied for installed list; for backward compatibility, install list (isInstalled=false) is still filtered by user when this param is omitted.</summary>
+            [QueryParameter("restrictToUserLocations")]
+            public bool? RestrictToUserLocations { get; set; }
             /// <summary>Parameter to skip the number installed locations</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -172,6 +195,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Oauth.InstalledLocations
             [QueryParameter("skip")]
             public string Skip { get; set; }
 #endif
+            /// <summary>Sort order for installedAt date. Defaults to desc (latest first)</summary>
+            [QueryParameter("sortOrder")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.GetInstalledLocationSortOrderParameter? SortOrder { get; set; }
             /// <summary>VersionId of the app</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

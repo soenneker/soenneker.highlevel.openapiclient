@@ -29,6 +29,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("altId") is { } nullNodeAltId && nullNodeAltId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AltId = null;
             if (parseNode.GetChildNode("amount") is null) { _explicitNullValueAmount = default!; _explicitNullProperties?.Remove("amount"); }
             else if (parseNode.GetChildNode("amount") is { } nullNodeAmount && nullNodeAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Amount = null;
+            if (parseNode.GetChildNode("attempt") is null) { _explicitNullValueAttempt = default!; _explicitNullProperties?.Remove("attempt"); }
+            else if (parseNode.GetChildNode("attempt") is { } nullNodeAttempt && nullNodeAttempt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Attempt = null;
             if (parseNode.GetChildNode("campaign") is null) { _explicitNullValueCampaign = default!; _explicitNullProperties?.Remove("campaign"); }
             else if (parseNode.GetChildNode("campaign") is { } nullNodeCampaign && nullNodeCampaign.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Campaign = null;
             if (parseNode.GetChildNode("campaignId") is null) { _explicitNullValueCampaignId = default!; _explicitNullProperties?.Remove("campaignId"); }
@@ -41,6 +43,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("deleted") is { } nullNodeDeleted && nullNodeDeleted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Deleted = null;
             if (parseNode.GetChildNode("dueAt") is null) { _explicitNullValueDueAt = default!; _explicitNullProperties?.Remove("dueAt"); }
             else if (parseNode.GetChildNode("dueAt") is { } nullNodeDueAt && nullNodeDueAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DueAt = null;
+            if (parseNode.GetChildNode("failureHistory") is null) { _explicitNullValueFailureHistory = default!; _explicitNullProperties?.Remove("failureHistory"); }
+            else if (parseNode.GetChildNode("failureHistory") is { } nullNodeFailureHistory && nullNodeFailureHistory.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FailureHistory = null;
+            if (parseNode.GetChildNode("gatewayProgress") is null) { _explicitNullValueGatewayProgress = default!; _explicitNullProperties?.Remove("gatewayProgress"); }
+            else if (parseNode.GetChildNode("gatewayProgress") is { } nullNodeGatewayProgress && nullNodeGatewayProgress.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GatewayProgress = null;
+            if (parseNode.GetChildNode("gatewayState") is null) { _explicitNullValueGatewayState = default!; _explicitNullProperties?.Remove("gatewayState"); }
+            else if (parseNode.GetChildNode("gatewayState") is { } nullNodeGatewayState && nullNodeGatewayState.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GatewayState = null;
             if (parseNode.GetChildNode("_id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("_id"); }
             else if (parseNode.GetChildNode("_id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("isMigrated") is null) { _explicitNullValueIsMigrated = default!; _explicitNullProperties?.Remove("isMigrated"); }
@@ -118,6 +126,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Payout amount</summary>
         public double? Amount { get => _explicitNullValueAmount; set { _explicitNullValueAmount = value; AdditionalData?.Remove("amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("amount"); else _explicitNullProperties?.Remove("amount"); } }
         private double? _explicitNullValueAmount = default!;
+        /// <summary>The public slice of an open gateway attempt.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAttempt? Attempt { get => _explicitNullValueAttempt; set { _explicitNullValueAttempt = value; AdditionalData?.Remove("attempt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attempt"); else _explicitNullProperties?.Remove("attempt"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAttempt? _explicitNullValueAttempt = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAttempt Attempt { get => _explicitNullValueAttempt; set { _explicitNullValueAttempt = value; AdditionalData?.Remove("attempt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("attempt"); else _explicitNullProperties?.Remove("attempt"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAttempt _explicitNullValueAttempt = default!;
+#endif
         /// <summary>Campaign name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -171,6 +189,22 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string DueAt { get => _explicitNullValueDueAt; set { _explicitNullValueDueAt = value; AdditionalData?.Remove("dueAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dueAt"); else _explicitNullProperties?.Remove("dueAt"); } }
         private string _explicitNullValueDueAt = default!;
 #endif
+        /// <summary>Why a gateway declined this payout, newest last. Present only on a failed payout.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<UntypedNode>? FailureHistory { get => _explicitNullValueFailureHistory; set { _explicitNullValueFailureHistory = value; AdditionalData?.Remove("failureHistory"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("failureHistory"); else _explicitNullProperties?.Remove("failureHistory"); } }
+        private List<UntypedNode>? _explicitNullValueFailureHistory = default!;
+#nullable restore
+#else
+        public List<UntypedNode> FailureHistory { get => _explicitNullValueFailureHistory; set { _explicitNullValueFailureHistory = value; AdditionalData?.Remove("failureHistory"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("failureHistory"); else _explicitNullProperties?.Remove("failureHistory"); } }
+        private List<UntypedNode> _explicitNullValueFailureHistory = default!;
+#endif
+        /// <summary>What an in-flight payout is waiting for. Present only while a gateway still holds it.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayProgress? GatewayProgress { get => _explicitNullValueGatewayProgress; set { _explicitNullValueGatewayProgress = value; AdditionalData?.Remove("gatewayProgress"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gatewayProgress"); else _explicitNullProperties?.Remove("gatewayProgress"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayProgress? _explicitNullValueGatewayProgress = default!;
+        /// <summary>What to show for a gateway-settled payout. Resolved by the backend; not a stored field.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayState? GatewayState { get => _explicitNullValueGatewayState; set { _explicitNullValueGatewayState = value; AdditionalData?.Remove("gatewayState"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gatewayState"); else _explicitNullProperties?.Remove("gatewayState"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayState? _explicitNullValueGatewayState = default!;
         /// <summary>Payout id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -244,16 +278,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string PayoutMonth { get => _explicitNullValuePayoutMonth; set { _explicitNullValuePayoutMonth = value; AdditionalData?.Remove("payoutMonth"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("payoutMonth"); else _explicitNullProperties?.Remove("payoutMonth"); } }
         private string _explicitNullValuePayoutMonth = default!;
 #endif
-        /// <summary>Payout status</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private string? _explicitNullValueStatus = default!;
-#nullable restore
-#else
-        public string Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
-        private string _explicitNullValueStatus = default!;
-#endif
+        /// <summary>Payout status. `payment_failed` is new: approved, attempted, and declined by the gateway.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoStatus? _explicitNullValueStatus = default!;
         /// <summary>Updated at timestamp</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -287,7 +314,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(22)
+            return new Dictionary<string, Action<IParseNode>>(26)
             {
                 { "affiliate", n => { Affiliate = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAffiliate>(global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAffiliate.CreateFromDiscriminatorValue); } },
                 { "affiliateEmail", n => { AffiliateEmail = n.GetStringValue(); } },
@@ -295,12 +322,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "affiliateName", n => { AffiliateName = n.GetStringValue(); } },
                 { "altId", n => { AltId = n.GetStringValue(); } },
                 { "amount", n => { Amount = n.GetDoubleValue(); } },
+                { "attempt", n => { Attempt = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAttempt>(global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAttempt.CreateFromDiscriminatorValue); } },
                 { "campaign", n => { Campaign = n.GetStringValue(); } },
                 { "campaignId", n => { CampaignId = n.GetStringValue(); } },
                 { "createdAt", n => { CreatedAt = n.GetStringValue(); } },
                 { "currency", n => { Currency = n.GetStringValue(); } },
                 { "deleted", n => { Deleted = n.GetBoolValue(); } },
                 { "dueAt", n => { DueAt = n.GetStringValue(); } },
+                { "failureHistory", n => { FailureHistory = n.GetCollectionOfObjectValues<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "gatewayProgress", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayProgress>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueGatewayProgress = default; _explicitNullProperties?.Remove("gatewayProgress"); AdditionalData["gatewayProgress"] = unknown; } else { GatewayProgress = parsed; AdditionalData.Remove("gatewayProgress"); } } },
+                { "gatewayState", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayState>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueGatewayState = default; _explicitNullProperties?.Remove("gatewayState"); AdditionalData["gatewayState"] = unknown; } else { GatewayState = parsed; AdditionalData.Remove("gatewayState"); } } },
                 { "_id", n => { Id = n.GetStringValue(); } },
                 { "isMigrated", n => { IsMigrated = n.GetBoolValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
@@ -309,7 +340,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "paidMethod", n => { PaidMethod = n.GetStringValue(); } },
                 { "payoutMethod", n => { PayoutMethod = n.GetStringValue(); } },
                 { "payoutMonth", n => { PayoutMonth = n.GetStringValue(); } },
-                { "status", n => { Status = n.GetStringValue(); } },
+                { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
                 { "updatedAt", n => { UpdatedAt = n.GetStringValue(); } },
             };
         }
@@ -326,12 +357,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("affiliateName", AffiliateName);
             writer.WriteStringValue("altId", AltId);
             writer.WriteDoubleValue("amount", Amount);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoAttempt>("attempt", Attempt);
             writer.WriteStringValue("campaign", Campaign);
             writer.WriteStringValue("campaignId", CampaignId);
             writer.WriteStringValue("createdAt", CreatedAt);
             writer.WriteStringValue("currency", Currency);
             writer.WriteBoolValue("deleted", Deleted);
             writer.WriteStringValue("dueAt", DueAt);
+            writer.WriteCollectionOfPrimitiveValues<UntypedNode>("failureHistory", FailureHistory);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayProgress>("gatewayProgress", GatewayProgress);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoGatewayState>("gatewayState", GatewayState);
             writer.WriteStringValue("_id", Id);
             writer.WriteBoolValue("isMigrated", IsMigrated);
             writer.WriteStringValue("locationId", LocationId);
@@ -340,7 +375,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("paidMethod", PaidMethod);
             writer.WriteStringValue("payoutMethod", PayoutMethod);
             writer.WriteStringValue("payoutMonth", PayoutMonth);
-            writer.WriteStringValue("status", Status);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PayoutListItemResponseDtoStatus>("status", Status);
             writer.WriteStringValue("updatedAt", UpdatedAt);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

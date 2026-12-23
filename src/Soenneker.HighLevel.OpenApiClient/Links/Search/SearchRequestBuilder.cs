@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Links.Search
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public SearchRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/links/search?locationId={locationId}{&limit*,query*,skip*}", pathParameters)
+        public SearchRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/links/search?locationId={locationId}{&folderId*,limit*,query*,skip*,sortBy*,sortOrder*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Links.Search
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public SearchRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/links/search?locationId={locationId}{&limit*,query*,skip*}", rawUrl)
+        public SearchRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/links/search?locationId={locationId}{&folderId*,limit*,query*,skip*,sortBy*,sortOrder*}", rawUrl)
         {
         }
         /// <summary>
@@ -39,8 +39,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Links.Search
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetLinksSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SearchTriggerLinks400ResponseError">When receiving a 400 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SearchTriggerLinks401ResponseError">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.LinksCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.LinksCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetLinksSuccessfulResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Links.Search.SearchRequestBuilder.SearchRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -53,8 +53,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Links.Search
             var requestInfo = ToGetRequestInformation(requestConfiguration);
             var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
             {
-                { "400", global::Soenneker.HighLevel.OpenApiClient.Models.SearchTriggerLinks400ResponseError.CreateFromDiscriminatorValue },
-                { "401", global::Soenneker.HighLevel.OpenApiClient.Models.SearchTriggerLinks401ResponseError.CreateFromDiscriminatorValue },
+                { "400", global::Soenneker.HighLevel.OpenApiClient.Models.LinksCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
+                { "401", global::Soenneker.HighLevel.OpenApiClient.Models.LinksCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
@@ -94,6 +94,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Links.Search
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class SearchRequestBuilderGetQueryParameters 
         {
+            /// <summary>Only return trigger links in this folder</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("folderId")]
+            public string? FolderId { get; set; }
+#nullable restore
+#else
+            [QueryParameter("folderId")]
+            public string FolderId { get; set; }
+#endif
             /// <summary>Limit on number of search results</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
@@ -120,6 +130,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Links.Search
             /// <summary>Numbers of query results to skip</summary>
             [QueryParameter("skip")]
             public double? Skip { get; set; }
+            /// <summary>Field to sort results by</summary>
+            [QueryParameter("sortBy")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.DateUpdatedSortBy? SortBy { get; set; }
+            /// <summary>Sort direction</summary>
+            [QueryParameter("sortOrder")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.SearchTriggerLinksSortOrderParameter? SortOrder { get; set; }
         }
     }
 }

@@ -25,6 +25,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("businessName") is { } nullNodeBusinessName && nullNodeBusinessName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BusinessName = null;
             if (parseNode.GetChildNode("channels") is null) { _explicitNullValueChannels = default!; _explicitNullProperties?.Remove("channels"); }
             else if (parseNode.GetChildNode("channels") is { } nullNodeChannels && nullNodeChannels.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Channels = null;
+            if (parseNode.GetChildNode("emailSettings") is null) { _explicitNullValueEmailSettings = default!; _explicitNullProperties?.Remove("emailSettings"); }
+            else if (parseNode.GetChildNode("emailSettings") is { } nullNodeEmailSettings && nullNodeEmailSettings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmailSettings = null;
+            if (parseNode.GetChildNode("emailWaitTime") is null) { _explicitNullValueEmailWaitTime = default!; _explicitNullProperties?.Remove("emailWaitTime"); }
+            else if (parseNode.GetChildNode("emailWaitTime") is { } nullNodeEmailWaitTime && nullNodeEmailWaitTime.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmailWaitTime = null;
+            if (parseNode.GetChildNode("emailWaitTimeUnit") is null) { _explicitNullValueEmailWaitTimeUnit = default!; _explicitNullProperties?.Remove("emailWaitTimeUnit"); }
+            else if (parseNode.GetChildNode("emailWaitTimeUnit") is { } nullNodeEmailWaitTimeUnit && nullNodeEmailWaitTimeUnit.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmailWaitTimeUnit = null;
+            if (parseNode.GetChildNode("fullPrompt") is null) { _explicitNullValueFullPrompt = default!; _explicitNullProperties?.Remove("fullPrompt"); }
+            else if (parseNode.GetChildNode("fullPrompt") is { } nullNodeFullPrompt && nullNodeFullPrompt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FullPrompt = null;
             if (parseNode.GetChildNode("goal") is null) { _explicitNullValueGoal = default!; _explicitNullProperties?.Remove("goal"); }
             else if (parseNode.GetChildNode("goal") is { } nullNodeGoal && nullNodeGoal.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Goal = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
@@ -35,6 +43,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("isPrimary") is { } nullNodeIsPrimary && nullNodeIsPrimary.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPrimary = null;
             if (parseNode.GetChildNode("knowledgeBaseIds") is null) { _explicitNullValueKnowledgeBaseIds = default!; _explicitNullProperties?.Remove("knowledgeBaseIds"); }
             else if (parseNode.GetChildNode("knowledgeBaseIds") is { } nullNodeKnowledgeBaseIds && nullNodeKnowledgeBaseIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) KnowledgeBaseIds = null;
+            if (parseNode.GetChildNode("knowledgeBaseTriggers") is null) { _explicitNullValueKnowledgeBaseTriggers = default!; _explicitNullProperties?.Remove("knowledgeBaseTriggers"); }
+            else if (parseNode.GetChildNode("knowledgeBaseTriggers") is { } nullNodeKnowledgeBaseTriggers && nullNodeKnowledgeBaseTriggers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) KnowledgeBaseTriggers = null;
             if (parseNode.GetChildNode("mode") is null) { _explicitNullValueMode = default!; _explicitNullProperties?.Remove("mode"); }
             else if (parseNode.GetChildNode("mode") is { } nullNodeMode && nullNodeMode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mode = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -55,6 +65,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("waitTime") is { } nullNodeWaitTime && nullNodeWaitTime.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WaitTime = null;
             if (parseNode.GetChildNode("waitTimeUnit") is null) { _explicitNullValueWaitTimeUnit = default!; _explicitNullProperties?.Remove("waitTimeUnit"); }
             else if (parseNode.GetChildNode("waitTimeUnit") is { } nullNodeWaitTimeUnit && nullNodeWaitTimeUnit.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WaitTimeUnit = null;
+            if (parseNode.GetChildNode("workingHours") is null) { _explicitNullValueWorkingHours = default!; _explicitNullProperties?.Remove("workingHours"); }
+            else if (parseNode.GetChildNode("workingHours") is { } nullNodeWorkingHours && nullNodeWorkingHours.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WorkingHours = null;
         }
 
         /// <summary>List of actions associated with this agent.</summary>
@@ -91,6 +103,32 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoChannelsItem?> Channels { get => _explicitNullValueChannels; set { _explicitNullValueChannels = value; AdditionalData?.Remove("channels"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channels"); else _explicitNullProperties?.Remove("channels"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoChannelsItem?> _explicitNullValueChannels = default!;
+#endif
+        /// <summary>Email channel formatting settings.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailSettings? EmailSettings { get => _explicitNullValueEmailSettings; set { _explicitNullValueEmailSettings = value; AdditionalData?.Remove("emailSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailSettings"); else _explicitNullProperties?.Remove("emailSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailSettings? _explicitNullValueEmailSettings = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailSettings EmailSettings { get => _explicitNullValueEmailSettings; set { _explicitNullValueEmailSettings = value; AdditionalData?.Remove("emailSettings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailSettings"); else _explicitNullProperties?.Remove("emailSettings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailSettings _explicitNullValueEmailSettings = default!;
+#endif
+        /// <summary>Email-specific wait time (max 12 hours).</summary>
+        public double? EmailWaitTime { get => _explicitNullValueEmailWaitTime; set { _explicitNullValueEmailWaitTime = value; AdditionalData?.Remove("emailWaitTime"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailWaitTime"); else _explicitNullProperties?.Remove("emailWaitTime"); } }
+        private double? _explicitNullValueEmailWaitTime = default!;
+        /// <summary>Unit for email wait time.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailWaitTimeUnit? EmailWaitTimeUnit { get => _explicitNullValueEmailWaitTimeUnit; set { _explicitNullValueEmailWaitTimeUnit = value; AdditionalData?.Remove("emailWaitTimeUnit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("emailWaitTimeUnit"); else _explicitNullProperties?.Remove("emailWaitTimeUnit"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailWaitTimeUnit? _explicitNullValueEmailWaitTimeUnit = default!;
+        /// <summary>Complete agent prompt when stored; when set and non-empty, used as the source of truth at generation time.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FullPrompt { get => _explicitNullValueFullPrompt; set { _explicitNullValueFullPrompt = value; AdditionalData?.Remove("fullPrompt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fullPrompt"); else _explicitNullProperties?.Remove("fullPrompt"); } }
+        private string? _explicitNullValueFullPrompt = default!;
+#nullable restore
+#else
+        public string FullPrompt { get => _explicitNullValueFullPrompt; set { _explicitNullValueFullPrompt = value; AdditionalData?.Remove("fullPrompt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fullPrompt"); else _explicitNullProperties?.Remove("fullPrompt"); } }
+        private string _explicitNullValueFullPrompt = default!;
 #endif
         /// <summary>The goal of the agent.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -134,6 +172,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public List<string> KnowledgeBaseIds { get => _explicitNullValueKnowledgeBaseIds; set { _explicitNullValueKnowledgeBaseIds = value; AdditionalData?.Remove("knowledgeBaseIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("knowledgeBaseIds"); else _explicitNullProperties?.Remove("knowledgeBaseIds"); } }
         private List<string> _explicitNullValueKnowledgeBaseIds = default!;
+#endif
+        /// <summary>Knowledge base trigger configurations</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.KnowledgeBaseTriggerDto>? KnowledgeBaseTriggers { get => _explicitNullValueKnowledgeBaseTriggers; set { _explicitNullValueKnowledgeBaseTriggers = value; AdditionalData?.Remove("knowledgeBaseTriggers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("knowledgeBaseTriggers"); else _explicitNullProperties?.Remove("knowledgeBaseTriggers"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.KnowledgeBaseTriggerDto>? _explicitNullValueKnowledgeBaseTriggers = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.KnowledgeBaseTriggerDto> KnowledgeBaseTriggers { get => _explicitNullValueKnowledgeBaseTriggers; set { _explicitNullValueKnowledgeBaseTriggers = value; AdditionalData?.Remove("knowledgeBaseTriggers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("knowledgeBaseTriggers"); else _explicitNullProperties?.Remove("knowledgeBaseTriggers"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.KnowledgeBaseTriggerDto> _explicitNullValueKnowledgeBaseTriggers = default!;
 #endif
         /// <summary>Current operating mode of the agent.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
@@ -180,6 +228,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Unit for wait time.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWaitTimeUnit? WaitTimeUnit { get => _explicitNullValueWaitTimeUnit; set { _explicitNullValueWaitTimeUnit = value; AdditionalData?.Remove("waitTimeUnit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("waitTimeUnit"); else _explicitNullProperties?.Remove("waitTimeUnit"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWaitTimeUnit? _explicitNullValueWaitTimeUnit = default!;
+        /// <summary>Working-hours schedule for this agent, or null when not configured. Manage it via the /working-hours routes.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWorkingHours? WorkingHours { get => _explicitNullValueWorkingHours; set { _explicitNullValueWorkingHours = value; AdditionalData?.Remove("workingHours"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("workingHours"); else _explicitNullProperties?.Remove("workingHours"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWorkingHours? _explicitNullValueWorkingHours = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWorkingHours WorkingHours { get => _explicitNullValueWorkingHours; set { _explicitNullValueWorkingHours = value; AdditionalData?.Remove("workingHours"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("workingHours"); else _explicitNullProperties?.Remove("workingHours"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWorkingHours _explicitNullValueWorkingHours = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDto"/> and sets the default values.
         /// </summary>
@@ -203,17 +261,22 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(19)
+            return new Dictionary<string, Action<IParseNode>>(25)
             {
                 { "actions", n => { Actions = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ActionsIdDto>(global::Soenneker.HighLevel.OpenApiClient.Models.ActionsIdDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "autoPilotMaxMessages", n => { AutoPilotMaxMessages = n.GetDoubleValue(); } },
                 { "businessName", n => { BusinessName = n.GetStringValue(); } },
                 { "channels", n => { Channels = n.GetCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoChannelsItem>()?.AsList(); } },
+                { "emailSettings", n => { EmailSettings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailSettings>(global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailSettings.CreateFromDiscriminatorValue); } },
+                { "emailWaitTime", n => { EmailWaitTime = n.GetDoubleValue(); } },
+                { "emailWaitTimeUnit", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailWaitTimeUnit>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEmailWaitTimeUnit = default; _explicitNullProperties?.Remove("emailWaitTimeUnit"); AdditionalData["emailWaitTimeUnit"] = unknown; } else { EmailWaitTimeUnit = parsed; AdditionalData.Remove("emailWaitTimeUnit"); } } },
+                { "fullPrompt", n => { FullPrompt = n.GetStringValue(); } },
                 { "goal", n => { Goal = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "instructions", n => { Instructions = n.GetStringValue(); } },
                 { "isPrimary", n => { IsPrimary = n.GetBoolValue(); } },
                 { "knowledgeBaseIds", n => { KnowledgeBaseIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "knowledgeBaseTriggers", n => { KnowledgeBaseTriggers = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.KnowledgeBaseTriggerDto>(global::Soenneker.HighLevel.OpenApiClient.Models.KnowledgeBaseTriggerDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "personality", n => { Personality = n.GetStringValue(); } },
@@ -224,6 +287,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "sleepTimeUnit", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoSleepTimeUnit>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueSleepTimeUnit = default; _explicitNullProperties?.Remove("sleepTimeUnit"); AdditionalData["sleepTimeUnit"] = unknown; } else { SleepTimeUnit = parsed; AdditionalData.Remove("sleepTimeUnit"); } } },
                 { "waitTime", n => { WaitTime = n.GetDoubleValue(); } },
                 { "waitTimeUnit", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWaitTimeUnit>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueWaitTimeUnit = default; _explicitNullProperties?.Remove("waitTimeUnit"); AdditionalData["waitTimeUnit"] = unknown; } else { WaitTimeUnit = parsed; AdditionalData.Remove("waitTimeUnit"); } } },
+                { "workingHours", n => { WorkingHours = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWorkingHours>(global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWorkingHours.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -237,11 +301,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteDoubleValue("autoPilotMaxMessages", AutoPilotMaxMessages);
             writer.WriteStringValue("businessName", BusinessName);
             writer.WriteCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoChannelsItem>("channels", Channels);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailSettings>("emailSettings", EmailSettings);
+            writer.WriteDoubleValue("emailWaitTime", EmailWaitTime);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoEmailWaitTimeUnit>("emailWaitTimeUnit", EmailWaitTimeUnit);
+            writer.WriteStringValue("fullPrompt", FullPrompt);
             writer.WriteStringValue("goal", Goal);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("instructions", Instructions);
             writer.WriteBoolValue("isPrimary", IsPrimary);
             writer.WriteCollectionOfPrimitiveValues<string>("knowledgeBaseIds", KnowledgeBaseIds);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.KnowledgeBaseTriggerDto>("knowledgeBaseTriggers", KnowledgeBaseTriggers);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoMode>("mode", Mode);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("personality", Personality);
@@ -252,6 +321,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoSleepTimeUnit>("sleepTimeUnit", SleepTimeUnit);
             writer.WriteDoubleValue("waitTime", WaitTime);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWaitTimeUnit>("waitTimeUnit", WaitTimeUnit);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.EmployeeResponseDtoWorkingHours>("workingHours", WorkingHours);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

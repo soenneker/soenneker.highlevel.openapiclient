@@ -28,7 +28,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Snapshots.SnapshotStatus.Item
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithSnapshotItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/snapshots/snapshot-status/{snapshotId}?companyId={companyId}&from={from}&lastDoc={lastDoc}&limit={limit}&to={to}", pathParameters)
+        public WithSnapshotItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/snapshots/snapshot-status/{snapshotId}?companyId={companyId}&from={from}&lastDoc={lastDoc}&to={to}{&limit*}", pathParameters)
         {
         }
         /// <summary>
@@ -36,7 +36,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Snapshots.SnapshotStatus.Item
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithSnapshotItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/snapshots/snapshot-status/{snapshotId}?companyId={companyId}&from={from}&lastDoc={lastDoc}&limit={limit}&to={to}", rawUrl)
+        public WithSnapshotItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/snapshots/snapshot-status/{snapshotId}?companyId={companyId}&from={from}&lastDoc={lastDoc}&to={to}{&limit*}", rawUrl)
         {
         }
         /// <summary>
@@ -113,18 +113,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Snapshots.SnapshotStatus.Item
             public string CompanyId { get; set; }
             #pragma warning restore CS1591
 #endif
+            /// <summary>Only accepts ISO 8601 format</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("from")]
             public string? From { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("from")]
             public string From { get; set; }
-            #pragma warning restore CS1591
 #endif
             /// <summary>Id for last document till what you want to skip</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -136,31 +133,25 @@ namespace Soenneker.HighLevel.OpenApiClient.Snapshots.SnapshotStatus.Item
             [QueryParameter("lastDoc")]
             public string LastDoc { get; set; }
 #endif
+            /// <summary>Limit of documents to return. Default is 20</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("limit")]
             public string? Limit { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("limit")]
             public string Limit { get; set; }
-            #pragma warning restore CS1591
 #endif
+            /// <summary>Only accepts ISO 8601 format</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("to")]
             public string? To { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("to")]
             public string To { get; set; }
-            #pragma warning restore CS1591
 #endif
         }
     }

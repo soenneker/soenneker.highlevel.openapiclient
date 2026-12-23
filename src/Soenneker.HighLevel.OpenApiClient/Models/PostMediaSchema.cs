@@ -17,23 +17,45 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("altText") is null) { _explicitNullValueAltText = default!; _explicitNullProperties?.Remove("altText"); }
+            else if (parseNode.GetChildNode("altText") is { } nullNodeAltText && nullNodeAltText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AltText = null;
             if (parseNode.GetChildNode("caption") is null) { _explicitNullValueCaption = default!; _explicitNullProperties?.Remove("caption"); }
             else if (parseNode.GetChildNode("caption") is { } nullNodeCaption && nullNodeCaption.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Caption = null;
             if (parseNode.GetChildNode("defaultThumb") is null) { _explicitNullValueDefaultThumb = default!; _explicitNullProperties?.Remove("defaultThumb"); }
             else if (parseNode.GetChildNode("defaultThumb") is { } nullNodeDefaultThumb && nullNodeDefaultThumb.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DefaultThumb = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("isModified") is null) { _explicitNullValueIsModified = default!; _explicitNullProperties?.Remove("isModified"); }
+            else if (parseNode.GetChildNode("isModified") is { } nullNodeIsModified && nullNodeIsModified.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsModified = null;
+            if (parseNode.GetChildNode("optimizedType") is null) { _explicitNullValueOptimizedType = default!; _explicitNullProperties?.Remove("optimizedType"); }
+            else if (parseNode.GetChildNode("optimizedType") is { } nullNodeOptimizedType && nullNodeOptimizedType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OptimizedType = null;
+            if (parseNode.GetChildNode("optimizedUrl") is null) { _explicitNullValueOptimizedUrl = default!; _explicitNullProperties?.Remove("optimizedUrl"); }
+            else if (parseNode.GetChildNode("optimizedUrl") is { } nullNodeOptimizedUrl && nullNodeOptimizedUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OptimizedUrl = null;
+            if (parseNode.GetChildNode("originalUrl") is null) { _explicitNullValueOriginalUrl = default!; _explicitNullProperties?.Remove("originalUrl"); }
+            else if (parseNode.GetChildNode("originalUrl") is { } nullNodeOriginalUrl && nullNodeOriginalUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OriginalUrl = null;
             if (parseNode.GetChildNode("thumbnail") is null) { _explicitNullValueThumbnail = default!; _explicitNullProperties?.Remove("thumbnail"); }
             else if (parseNode.GetChildNode("thumbnail") is { } nullNodeThumbnail && nullNodeThumbnail.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Thumbnail = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("url") is null) { _explicitNullValueUrl = default!; _explicitNullProperties?.Remove("url"); }
             else if (parseNode.GetChildNode("url") is { } nullNodeUrl && nullNodeUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Url = null;
+            if (parseNode.GetChildNode("watermarkedUrl") is null) { _explicitNullValueWatermarkedUrl = default!; _explicitNullProperties?.Remove("watermarkedUrl"); }
+            else if (parseNode.GetChildNode("watermarkedUrl") is { } nullNodeWatermarkedUrl && nullNodeWatermarkedUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WatermarkedUrl = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The caption property</summary>
+        /// <summary>Alt text for accessibility. Supported on Instagram, Threads, Pinterest, Bluesky, and LinkedIn image posts (ignored for video and other platforms). Auto-truncated per platform: Pinterest 500, Instagram/Threads 1000, Bluesky 2000, LinkedIn 4086 chars.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AltText { get => _explicitNullValueAltText; set { _explicitNullValueAltText = value; AdditionalData?.Remove("altText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("altText"); else _explicitNullProperties?.Remove("altText"); } }
+        private string? _explicitNullValueAltText = default!;
+#nullable restore
+#else
+        public string AltText { get => _explicitNullValueAltText; set { _explicitNullValueAltText = value; AdditionalData?.Remove("altText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("altText"); else _explicitNullProperties?.Remove("altText"); } }
+        private string _explicitNullValueAltText = default!;
+#endif
+        /// <summary>Alt text or caption for the media. Used for accessibility and SEO.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Caption { get => _explicitNullValueCaption; set { _explicitNullValueCaption = value; AdditionalData?.Remove("caption"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("caption"); else _explicitNullProperties?.Remove("caption"); } }
@@ -43,7 +65,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Caption { get => _explicitNullValueCaption; set { _explicitNullValueCaption = value; AdditionalData?.Remove("caption"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("caption"); else _explicitNullProperties?.Remove("caption"); } }
         private string _explicitNullValueCaption = default!;
 #endif
-        /// <summary>The defaultThumb property</summary>
+        /// <summary>Default thumbnail URL, auto-generated from video if not provided.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? DefaultThumb { get => _explicitNullValueDefaultThumb; set { _explicitNullValueDefaultThumb = value; AdditionalData?.Remove("defaultThumb"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("defaultThumb"); else _explicitNullProperties?.Remove("defaultThumb"); } }
@@ -53,7 +75,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string DefaultThumb { get => _explicitNullValueDefaultThumb; set { _explicitNullValueDefaultThumb = value; AdditionalData?.Remove("defaultThumb"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("defaultThumb"); else _explicitNullProperties?.Remove("defaultThumb"); } }
         private string _explicitNullValueDefaultThumb = default!;
 #endif
-        /// <summary>The id property</summary>
+        /// <summary>Unique identifier for the media item. Used for tracking and referencing.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
@@ -63,7 +85,40 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>The thumbnail property</summary>
+        /// <summary>Flag indicating if the media was modified (watermarked, optimized, or processed).</summary>
+        public bool? IsModified { get => _explicitNullValueIsModified; set { _explicitNullValueIsModified = value; AdditionalData?.Remove("isModified"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isModified"); else _explicitNullProperties?.Remove("isModified"); } }
+        private bool? _explicitNullValueIsModified = default!;
+        /// <summary>MIME type of the optimized media. May differ from original if format conversion occurred.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? OptimizedType { get => _explicitNullValueOptimizedType; set { _explicitNullValueOptimizedType = value; AdditionalData?.Remove("optimizedType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("optimizedType"); else _explicitNullProperties?.Remove("optimizedType"); } }
+        private string? _explicitNullValueOptimizedType = default!;
+#nullable restore
+#else
+        public string OptimizedType { get => _explicitNullValueOptimizedType; set { _explicitNullValueOptimizedType = value; AdditionalData?.Remove("optimizedType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("optimizedType"); else _explicitNullProperties?.Remove("optimizedType"); } }
+        private string _explicitNullValueOptimizedType = default!;
+#endif
+        /// <summary>URL of the optimized/compressed media. Set automatically when media optimization is enabled.**Enable Optimization:** Set `mediaOptimization: true` in the post request.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? OptimizedUrl { get => _explicitNullValueOptimizedUrl; set { _explicitNullValueOptimizedUrl = value; AdditionalData?.Remove("optimizedUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("optimizedUrl"); else _explicitNullProperties?.Remove("optimizedUrl"); } }
+        private string? _explicitNullValueOptimizedUrl = default!;
+#nullable restore
+#else
+        public string OptimizedUrl { get => _explicitNullValueOptimizedUrl; set { _explicitNullValueOptimizedUrl = value; AdditionalData?.Remove("optimizedUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("optimizedUrl"); else _explicitNullProperties?.Remove("optimizedUrl"); } }
+        private string _explicitNullValueOptimizedUrl = default!;
+#endif
+        /// <summary>Original media URL before any processing (watermarking/optimization). Set automatically by the system.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? OriginalUrl { get => _explicitNullValueOriginalUrl; set { _explicitNullValueOriginalUrl = value; AdditionalData?.Remove("originalUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("originalUrl"); else _explicitNullProperties?.Remove("originalUrl"); } }
+        private string? _explicitNullValueOriginalUrl = default!;
+#nullable restore
+#else
+        public string OriginalUrl { get => _explicitNullValueOriginalUrl; set { _explicitNullValueOriginalUrl = value; AdditionalData?.Remove("originalUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("originalUrl"); else _explicitNullProperties?.Remove("originalUrl"); } }
+        private string _explicitNullValueOriginalUrl = default!;
+#endif
+        /// <summary>Cover image URL for a video media item.**Scope**- Applies to the **first video** in `media[]`. Values supplied on subsequent video items are ignored.- Has no effect on image-only media items.**Response behavior**- After the post is published, the resolved cover image is surfaced on the post-level `thumbnail` field of the response and is no longer echoed back inside `media[]`. This represents the post&apos;s primary cover image and the cover used for the first video.**Limitations**- Per-item thumbnails for multi-video posts are not supported. Each destination network exposes a single cover image per post for the leading video; this matches the behavior of the underlying social platform APIs.**Format**- Provide a publicly accessible JPEG or PNG URL. Animated formats and video URLs are not accepted.- Recommended: an image matching the orientation of your video and ≤ 2 MB.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Thumbnail { get => _explicitNullValueThumbnail; set { _explicitNullValueThumbnail = value; AdditionalData?.Remove("thumbnail"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("thumbnail"); else _explicitNullProperties?.Remove("thumbnail"); } }
@@ -73,17 +128,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Thumbnail { get => _explicitNullValueThumbnail; set { _explicitNullValueThumbnail = value; AdditionalData?.Remove("thumbnail"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("thumbnail"); else _explicitNullProperties?.Remove("thumbnail"); } }
         private string _explicitNullValueThumbnail = default!;
 #endif
-        /// <summary>The type property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public string? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
-        private string? _explicitNullValueType = default!;
-#nullable restore
-#else
-        public string Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
-        private string _explicitNullValueType = default!;
-#endif
-        /// <summary>The url property</summary>
+        /// <summary>MIME type of the media file. See Platform Limitations Guide for platform-specific format support.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchemaType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchemaType? _explicitNullValueType = default!;
+        /// <summary>Public URL of the media file. Must be a valid, accessible HTTPS URL.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Url { get => _explicitNullValueUrl; set { _explicitNullValueUrl = value; AdditionalData?.Remove("url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("url"); else _explicitNullProperties?.Remove("url"); } }
@@ -92,6 +140,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string Url { get => _explicitNullValueUrl; set { _explicitNullValueUrl = value; AdditionalData?.Remove("url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("url"); else _explicitNullProperties?.Remove("url"); } }
         private string _explicitNullValueUrl = default!;
+#endif
+        /// <summary>URL of the media after watermarking. Set automatically when watermark is applied.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? WatermarkedUrl { get => _explicitNullValueWatermarkedUrl; set { _explicitNullValueWatermarkedUrl = value; AdditionalData?.Remove("watermarkedUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("watermarkedUrl"); else _explicitNullProperties?.Remove("watermarkedUrl"); } }
+        private string? _explicitNullValueWatermarkedUrl = default!;
+#nullable restore
+#else
+        public string WatermarkedUrl { get => _explicitNullValueWatermarkedUrl; set { _explicitNullValueWatermarkedUrl = value; AdditionalData?.Remove("watermarkedUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("watermarkedUrl"); else _explicitNullProperties?.Remove("watermarkedUrl"); } }
+        private string _explicitNullValueWatermarkedUrl = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchema"/> and sets the default values.
@@ -116,14 +174,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(6)
+            return new Dictionary<string, Action<IParseNode>>(12)
             {
+                { "altText", n => { AltText = n.GetStringValue(); } },
                 { "caption", n => { Caption = n.GetStringValue(); } },
                 { "defaultThumb", n => { DefaultThumb = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "isModified", n => { IsModified = n.GetBoolValue(); } },
+                { "optimizedType", n => { OptimizedType = n.GetStringValue(); } },
+                { "optimizedUrl", n => { OptimizedUrl = n.GetStringValue(); } },
+                { "originalUrl", n => { OriginalUrl = n.GetStringValue(); } },
                 { "thumbnail", n => { Thumbnail = n.GetStringValue(); } },
-                { "type", n => { Type = n.GetStringValue(); } },
+                { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchemaType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "url", n => { Url = n.GetStringValue(); } },
+                { "watermarkedUrl", n => { WatermarkedUrl = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -133,12 +197,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("altText", AltText);
             writer.WriteStringValue("caption", Caption);
             writer.WriteStringValue("defaultThumb", DefaultThumb);
             writer.WriteStringValue("id", Id);
+            writer.WriteBoolValue("isModified", IsModified);
+            writer.WriteStringValue("optimizedType", OptimizedType);
+            writer.WriteStringValue("optimizedUrl", OptimizedUrl);
+            writer.WriteStringValue("originalUrl", OriginalUrl);
             writer.WriteStringValue("thumbnail", Thumbnail);
-            writer.WriteStringValue("type", Type);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PostMediaSchemaType>("type", Type);
             writer.WriteStringValue("url", Url);
+            writer.WriteStringValue("watermarkedUrl", WatermarkedUrl);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

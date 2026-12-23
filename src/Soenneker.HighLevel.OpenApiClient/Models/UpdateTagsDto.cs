@@ -29,7 +29,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>list of contact ids to be processed</summary>
+        /// <summary>list of contact ids to be processed. Minimum 1, maximum 500 per request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Contacts { get => _explicitNullValueContacts; set { _explicitNullValueContacts = value; AdditionalData?.Remove("contacts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contacts"); else _explicitNullProperties?.Remove("contacts"); } }
@@ -49,10 +49,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>Option to implement remove all tags. if true, all tags will be removed from the contacts. Can only be used with remove type.</summary>
+        /// <summary>Optional. If `true`, removes all tags from the contacts, and `tags` can be empty. Can only be used with the `remove` type. Defaults to `false`.</summary>
         public bool? RemoveAllTags { get => _explicitNullValueRemoveAllTags; set { _explicitNullValueRemoveAllTags = value; AdditionalData?.Remove("removeAllTags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("removeAllTags"); else _explicitNullProperties?.Remove("removeAllTags"); } }
         private bool? _explicitNullValueRemoveAllTags = default!;
-        /// <summary>list of tags to be added or removed</summary>
+        /// <summary>list of tags to be added or removed. Minimum 1, maximum 50 per request. Can be empty only when removeAllTags is true.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }

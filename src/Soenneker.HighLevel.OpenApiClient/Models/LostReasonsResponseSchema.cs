@@ -25,7 +25,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The lostReasons property</summary>
+        /// <summary>List of lost reasons for the location</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.LostReasonResponseSchema>? LostReasons { get => _explicitNullValueLostReasons; set { _explicitNullValueLostReasons = value; AdditionalData?.Remove("lostReasons"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasons"); else _explicitNullProperties?.Remove("lostReasons"); } }
@@ -35,7 +35,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.LostReasonResponseSchema> LostReasons { get => _explicitNullValueLostReasons; set { _explicitNullValueLostReasons = value; AdditionalData?.Remove("lostReasons"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasons"); else _explicitNullProperties?.Remove("lostReasons"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.LostReasonResponseSchema> _explicitNullValueLostReasons = default!;
 #endif
-        /// <summary>The total property</summary>
+        /// <summary>Total number of lost reasons matching the query</summary>
         public double? Total { get => _explicitNullValueTotal; set { _explicitNullValueTotal = value; AdditionalData?.Remove("total"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("total"); else _explicitNullProperties?.Remove("total"); } }
         private double? _explicitNullValueTotal = default!;
         /// <summary>

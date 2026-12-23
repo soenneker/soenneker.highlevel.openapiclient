@@ -23,6 +23,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("businessName") is { } nullNodeBusinessName && nullNodeBusinessName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BusinessName = null;
             if (parseNode.GetChildNode("channels") is null) { _explicitNullValueChannels = default!; _explicitNullProperties?.Remove("channels"); }
             else if (parseNode.GetChildNode("channels") is { } nullNodeChannels && nullNodeChannels.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Channels = null;
+            if (parseNode.GetChildNode("fullPrompt") is null) { _explicitNullValueFullPrompt = default!; _explicitNullProperties?.Remove("fullPrompt"); }
+            else if (parseNode.GetChildNode("fullPrompt") is { } nullNodeFullPrompt && nullNodeFullPrompt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FullPrompt = null;
             if (parseNode.GetChildNode("goal") is null) { _explicitNullValueGoal = default!; _explicitNullProperties?.Remove("goal"); }
             else if (parseNode.GetChildNode("goal") is { } nullNodeGoal && nullNodeGoal.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Goal = null;
             if (parseNode.GetChildNode("instructions") is null) { _explicitNullValueInstructions = default!; _explicitNullProperties?.Remove("instructions"); }
@@ -81,6 +83,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateEmployeeDtoChannelsItem?> Channels { get => _explicitNullValueChannels; set { _explicitNullValueChannels = value; AdditionalData?.Remove("channels"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("channels"); else _explicitNullProperties?.Remove("channels"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateEmployeeDtoChannelsItem?> _explicitNullValueChannels = default!;
+#endif
+        /// <summary>Complete agent prompt. When set and non-empty, used as the source of truth at generation time instead of personality, goal, and instructions.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FullPrompt { get => _explicitNullValueFullPrompt; set { _explicitNullValueFullPrompt = value; AdditionalData?.Remove("fullPrompt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fullPrompt"); else _explicitNullProperties?.Remove("fullPrompt"); } }
+        private string? _explicitNullValueFullPrompt = default!;
+#nullable restore
+#else
+        public string FullPrompt { get => _explicitNullValueFullPrompt; set { _explicitNullValueFullPrompt = value; AdditionalData?.Remove("fullPrompt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fullPrompt"); else _explicitNullProperties?.Remove("fullPrompt"); } }
+        private string _explicitNullValueFullPrompt = default!;
 #endif
         /// <summary>The goal of the agent.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -192,11 +204,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(19)
+            return new Dictionary<string, Action<IParseNode>>(20)
             {
                 { "autoPilotMaxMessages", n => { AutoPilotMaxMessages = n.GetDoubleValue(); } },
                 { "businessName", n => { BusinessName = n.GetStringValue(); } },
                 { "channels", n => { Channels = n.GetCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateEmployeeDtoChannelsItem>()?.AsList(); } },
+                { "fullPrompt", n => { FullPrompt = n.GetStringValue(); } },
                 { "goal", n => { Goal = n.GetStringValue(); } },
                 { "instructions", n => { Instructions = n.GetStringValue(); } },
                 { "isPrimary", n => { IsPrimary = n.GetBoolValue(); } },
@@ -225,6 +238,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteDoubleValue("autoPilotMaxMessages", AutoPilotMaxMessages);
             writer.WriteStringValue("businessName", BusinessName);
             writer.WriteCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateEmployeeDtoChannelsItem>("channels", Channels);
+            writer.WriteStringValue("fullPrompt", FullPrompt);
             writer.WriteStringValue("goal", Goal);
             writer.WriteStringValue("instructions", Instructions);
             writer.WriteBoolValue("isPrimary", IsPrimary);

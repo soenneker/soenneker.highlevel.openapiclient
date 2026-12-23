@@ -35,6 +35,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("dateAdded") is { } nullNodeDateAdded && nullNodeDateAdded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateAdded = null;
             if (parseNode.GetChildNode("dateUpdated") is null) { _explicitNullValueDateUpdated = default!; _explicitNullProperties?.Remove("dateUpdated"); }
             else if (parseNode.GetChildNode("dateUpdated") is { } nullNodeDateUpdated && nullNodeDateUpdated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateUpdated = null;
+            if (parseNode.GetChildNode("deleted") is null) { _explicitNullValueDeleted = default!; _explicitNullProperties?.Remove("deleted"); }
+            else if (parseNode.GetChildNode("deleted") is { } nullNodeDeleted && nullNodeDeleted.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Deleted = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
             if (parseNode.GetChildNode("endTime") is null) { _explicitNullValueEndTime = default!; _explicitNullProperties?.Remove("endTime"); }
@@ -51,6 +53,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("masterEventId") is { } nullNodeMasterEventId && nullNodeMasterEventId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MasterEventId = null;
             if (parseNode.GetChildNode("notes") is null) { _explicitNullValueNotes = default!; _explicitNullProperties?.Remove("notes"); }
             else if (parseNode.GetChildNode("notes") is { } nullNodeNotes && nullNodeNotes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Notes = null;
+            if (parseNode.GetChildNode("rescheduledAt") is null) { _explicitNullValueRescheduledAt = default!; _explicitNullProperties?.Remove("rescheduledAt"); }
+            else if (parseNode.GetChildNode("rescheduledAt") is { } nullNodeRescheduledAt && nullNodeRescheduledAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RescheduledAt = null;
             if (parseNode.GetChildNode("rrule") is null) { _explicitNullValueRrule = default!; _explicitNullProperties?.Remove("rrule"); }
             else if (parseNode.GetChildNode("rrule") is { } nullNodeRrule && nullNodeRrule.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Rrule = null;
             if (parseNode.GetChildNode("startTime") is null) { _explicitNullValueStartTime = default!; _explicitNullProperties?.Remove("startTime"); }
@@ -153,6 +157,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateUpdated DateUpdated { get => _explicitNullValueDateUpdated; set { _explicitNullValueDateUpdated = value; AdditionalData?.Remove("dateUpdated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateUpdated"); else _explicitNullProperties?.Remove("dateUpdated"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateUpdated _explicitNullValueDateUpdated = default!;
 #endif
+        /// <summary>Tells if a calendar event has been deleted</summary>
+        public bool? Deleted { get => _explicitNullValueDeleted; set { _explicitNullValueDeleted = value; AdditionalData?.Remove("deleted"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("deleted"); else _explicitNullProperties?.Remove("deleted"); } }
+        private bool? _explicitNullValueDeleted = default!;
         /// <summary>Description</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -226,6 +233,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Notes { get => _explicitNullValueNotes; set { _explicitNullValueNotes = value; AdditionalData?.Remove("notes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("notes"); else _explicitNullProperties?.Remove("notes"); } }
         private string _explicitNullValueNotes = default!;
 #endif
+        /// <summary>Timestamp of when the appointment was last rescheduled. Only present for rescheduled appointments.</summary>
+        public DateTimeOffset? RescheduledAt { get => _explicitNullValueRescheduledAt; set { _explicitNullValueRescheduledAt = value; AdditionalData?.Remove("rescheduledAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rescheduledAt"); else _explicitNullProperties?.Remove("rescheduledAt"); } }
+        private DateTimeOffset? _explicitNullValueRescheduledAt = default!;
         /// <summary>RRULE as per the iCalendar (RFC 5545) specification for recurring events. DTSTART is not required, instance ids are calculated on the basis of startTime of the event.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -289,7 +299,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(21)
+            return new Dictionary<string, Action<IParseNode>>(23)
             {
                 { "address", n => { Address = n.GetStringValue(); } },
                 { "appointmentStatus", n => { AppointmentStatus = n.GetStringValue(); } },
@@ -300,6 +310,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "createdBy", n => { CreatedBy = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoCreatedBy>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoCreatedBy.CreateFromDiscriminatorValue); } },
                 { "dateAdded", n => { DateAdded = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateAdded>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateAdded.CreateFromDiscriminatorValue); } },
                 { "dateUpdated", n => { DateUpdated = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateUpdated>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateUpdated.CreateFromDiscriminatorValue); } },
+                { "deleted", n => { Deleted = n.GetBoolValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "endTime", n => { EndTime = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoEndTime>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoEndTime.CreateFromDiscriminatorValue); } },
                 { "groupId", n => { GroupId = n.GetStringValue(); } },
@@ -308,6 +319,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "masterEventId", n => { MasterEventId = n.GetStringValue(); } },
                 { "notes", n => { Notes = n.GetStringValue(); } },
+                { "rescheduledAt", n => { RescheduledAt = n.GetDateTimeOffsetValue(); } },
                 { "rrule", n => { Rrule = n.GetStringValue(); } },
                 { "startTime", n => { StartTime = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoStartTime>(global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoStartTime.CreateFromDiscriminatorValue); } },
                 { "title", n => { Title = n.GetStringValue(); } },
@@ -330,6 +342,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoCreatedBy>("createdBy", CreatedBy);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateAdded>("dateAdded", DateAdded);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoDateUpdated>("dateUpdated", DateUpdated);
+            writer.WriteBoolValue("deleted", Deleted);
             writer.WriteStringValue("description", Description);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoEndTime>("endTime", EndTime);
             writer.WriteStringValue("groupId", GroupId);
@@ -338,6 +351,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("masterEventId", MasterEventId);
             writer.WriteStringValue("notes", Notes);
+            writer.WriteDateTimeOffsetValue("rescheduledAt", RescheduledAt);
             writer.WriteStringValue("rrule", Rrule);
             writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarEventDtoStartTime>("startTime", StartTime);
             writer.WriteStringValue("title", Title);

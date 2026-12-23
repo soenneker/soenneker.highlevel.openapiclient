@@ -59,7 +59,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>visitorId is the Unique ID assigned to each Live chat visitor. visitorId will be added soon in &lt;a href=&quot;https://highlevel.stoplight.io/docs/integrations/00c5ff21f0030-get-contact&quot; target=&quot;_blank&quot;&gt;GET Contact API&lt;/a&gt;</summary>
+        /// <summary>Unique ID assigned to each live chat visitor.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? VisitorId { get => _explicitNullValueVisitorId; set { _explicitNullValueVisitorId = value; AdditionalData?.Remove("visitorId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("visitorId"); else _explicitNullProperties?.Remove("visitorId"); } }

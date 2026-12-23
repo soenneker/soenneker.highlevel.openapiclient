@@ -19,11 +19,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("blogs") is null) { _explicitNullValueBlogs = default!; _explicitNullProperties?.Remove("blogs"); }
             else if (parseNode.GetChildNode("blogs") is { } nullNodeBlogs && nullNodeBlogs.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Blogs = null;
+            if (parseNode.GetChildNode("count") is null) { _explicitNullValueCount = default!; _explicitNullProperties?.Remove("count"); }
+            else if (parseNode.GetChildNode("count") is { } nullNodeCount && nullNodeCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Count = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Object containing response data of blog posts</summary>
+        /// <summary>Blog posts matching the query</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto>? Blogs { get => _explicitNullValueBlogs; set { _explicitNullValueBlogs = value; AdditionalData?.Remove("blogs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("blogs"); else _explicitNullProperties?.Remove("blogs"); } }
@@ -33,6 +35,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto> Blogs { get => _explicitNullValueBlogs; set { _explicitNullValueBlogs = value; AdditionalData?.Remove("blogs"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("blogs"); else _explicitNullProperties?.Remove("blogs"); } }
         private List<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto> _explicitNullValueBlogs = default!;
 #endif
+        /// <summary>Total number of blog posts matching the query, ignoring limit/offset</summary>
+        public double? Count { get => _explicitNullValueCount; set { _explicitNullValueCount = value; AdditionalData?.Remove("count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("count"); else _explicitNullProperties?.Remove("count"); } }
+        private double? _explicitNullValueCount = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostGetResponseWrapperDto"/> and sets the default values.
         /// </summary>
@@ -59,6 +64,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "blogs", n => { Blogs = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto>(global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "count", n => { Count = n.GetDoubleValue(); } },
             };
         }
         /// <summary>
@@ -69,6 +75,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.BlogPostResponseDto>("blogs", Blogs);
+            writer.WriteDoubleValue("count", Count);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

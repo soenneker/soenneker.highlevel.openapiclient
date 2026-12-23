@@ -19,10 +19,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("assignedTo") is null) { _explicitNullValueAssignedTo = default!; _explicitNullProperties?.Remove("assignedTo"); }
             else if (parseNode.GetChildNode("assignedTo") is { } nullNodeAssignedTo && nullNodeAssignedTo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AssignedTo = null;
+            if (parseNode.GetChildNode("contactId") is null) { _explicitNullValueContactId = default!; _explicitNullProperties?.Remove("contactId"); }
+            else if (parseNode.GetChildNode("contactId") is { } nullNodeContactId && nullNodeContactId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContactId = null;
             if (parseNode.GetChildNode("followers") is null) { _explicitNullValueFollowers = default!; _explicitNullProperties?.Remove("followers"); }
             else if (parseNode.GetChildNode("followers") is { } nullNodeFollowers && nullNodeFollowers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Followers = null;
             if (parseNode.GetChildNode("followersActionType") is null) { _explicitNullValueFollowersActionType = default!; _explicitNullProperties?.Remove("followersActionType"); }
             else if (parseNode.GetChildNode("followersActionType") is { } nullNodeFollowersActionType && nullNodeFollowersActionType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FollowersActionType = null;
+            if (parseNode.GetChildNode("forecastExpectedCloseDate") is null) { _explicitNullValueForecastExpectedCloseDate = default!; _explicitNullProperties?.Remove("forecastExpectedCloseDate"); }
+            else if (parseNode.GetChildNode("forecastExpectedCloseDate") is { } nullNodeForecastExpectedCloseDate && nullNodeForecastExpectedCloseDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastExpectedCloseDate = null;
+            if (parseNode.GetChildNode("forecastProbability") is null) { _explicitNullValueForecastProbability = default!; _explicitNullProperties?.Remove("forecastProbability"); }
+            else if (parseNode.GetChildNode("forecastProbability") is { } nullNodeForecastProbability && nullNodeForecastProbability.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ForecastProbability = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("isRemoveAllFollowers") is null) { _explicitNullValueIsRemoveAllFollowers = default!; _explicitNullProperties?.Remove("isRemoveAllFollowers"); }
@@ -45,7 +51,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The assignedTo property</summary>
+        /// <summary>Identifier of the user the opportunity is assigned to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AssignedTo { get => _explicitNullValueAssignedTo; set { _explicitNullValueAssignedTo = value; AdditionalData?.Remove("assignedTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedTo"); else _explicitNullProperties?.Remove("assignedTo"); } }
@@ -55,7 +61,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string AssignedTo { get => _explicitNullValueAssignedTo; set { _explicitNullValueAssignedTo = value; AdditionalData?.Remove("assignedTo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assignedTo"); else _explicitNullProperties?.Remove("assignedTo"); } }
         private string _explicitNullValueAssignedTo = default!;
 #endif
-        /// <summary>contactId</summary>
+        /// <summary>Contact Id, the match key when `id` is not sent: the newest opportunity for this contact in `pipelineId` is updated, and a new one is created when there is none. Without `id` or `contactId` a new opportunity is always created, and `name` is required.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
+        private string? _explicitNullValueContactId = default!;
+#nullable restore
+#else
+        public string ContactId { get => _explicitNullValueContactId; set { _explicitNullValueContactId = value; AdditionalData?.Remove("contactId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("contactId"); else _explicitNullProperties?.Remove("contactId"); } }
+        private string _explicitNullValueContactId = default!;
+#endif
+        /// <summary>User ids to add to or remove from the followers, depending on `followersActionType`</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Followers { get => _explicitNullValueFollowers; set { _explicitNullValueFollowers = value; AdditionalData?.Remove("followers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followers"); else _explicitNullProperties?.Remove("followers"); } }
@@ -65,10 +81,23 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Followers { get => _explicitNullValueFollowers; set { _explicitNullValueFollowers = value; AdditionalData?.Remove("followers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followers"); else _explicitNullProperties?.Remove("followers"); } }
         private List<string> _explicitNullValueFollowers = default!;
 #endif
-        /// <summary>followers action type</summary>
+        /// <summary>Whether `followers` are added or removed</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoFollowersActionType? FollowersActionType { get => _explicitNullValueFollowersActionType; set { _explicitNullValueFollowersActionType = value; AdditionalData?.Remove("followersActionType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("followersActionType"); else _explicitNullProperties?.Remove("followersActionType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoFollowersActionType? _explicitNullValueFollowersActionType = default!;
-        /// <summary>opportunityId</summary>
+        /// <summary>Expected close date. Supported formats: YYYY/MM/DD, MM/DD/YYYY, YYYY-MM-DD, MM-DD-YYYY, YYYY.MM.DD, MM.DD.YYYY, or ISO 8601</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ForecastExpectedCloseDate { get => _explicitNullValueForecastExpectedCloseDate; set { _explicitNullValueForecastExpectedCloseDate = value; AdditionalData?.Remove("forecastExpectedCloseDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastExpectedCloseDate"); else _explicitNullProperties?.Remove("forecastExpectedCloseDate"); } }
+        private string? _explicitNullValueForecastExpectedCloseDate = default!;
+#nullable restore
+#else
+        public string ForecastExpectedCloseDate { get => _explicitNullValueForecastExpectedCloseDate; set { _explicitNullValueForecastExpectedCloseDate = value; AdditionalData?.Remove("forecastExpectedCloseDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastExpectedCloseDate"); else _explicitNullProperties?.Remove("forecastExpectedCloseDate"); } }
+        private string _explicitNullValueForecastExpectedCloseDate = default!;
+#endif
+        /// <summary>Forecast probability</summary>
+        public double? ForecastProbability { get => _explicitNullValueForecastProbability; set { _explicitNullValueForecastProbability = value; AdditionalData?.Remove("forecastProbability"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("forecastProbability"); else _explicitNullProperties?.Remove("forecastProbability"); } }
+        private double? _explicitNullValueForecastProbability = default!;
+        /// <summary>Opportunity id. When sent, that opportunity is updated. An id that does not exist creates a new opportunity instead; an id that belongs to another location returns 404.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
@@ -78,7 +107,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>isRemoveAllFollowers</summary>
+        /// <summary>Set to true to remove all followers</summary>
         public bool? IsRemoveAllFollowers { get => _explicitNullValueIsRemoveAllFollowers; set { _explicitNullValueIsRemoveAllFollowers = value; AdditionalData?.Remove("isRemoveAllFollowers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isRemoveAllFollowers"); else _explicitNullProperties?.Remove("isRemoveAllFollowers"); } }
         private bool? _explicitNullValueIsRemoveAllFollowers = default!;
         /// <summary>locationId</summary>
@@ -91,7 +120,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>lost reason Id</summary>
+        /// <summary>Lost reason id (24-character hex) from `GET /opportunities/lost-reason`. Used only when the opportunity&apos;s status is, or is set to, `lost`; any other status clears the stored lost reason, and `null` clears it too. A malformed id returns 400 `LOST_REASON_NOT_FOUND`; an id that is unknown, deleted or from another location is saved as `null`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LostReasonId { get => _explicitNullValueLostReasonId; set { _explicitNullValueLostReasonId = value; AdditionalData?.Remove("lostReasonId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasonId"); else _explicitNullProperties?.Remove("lostReasonId"); } }
@@ -101,17 +130,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LostReasonId { get => _explicitNullValueLostReasonId; set { _explicitNullValueLostReasonId = value; AdditionalData?.Remove("lostReasonId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lostReasonId"); else _explicitNullProperties?.Remove("lostReasonId"); } }
         private string _explicitNullValueLostReasonId = default!;
 #endif
-        /// <summary>The monetaryValue property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoMonetaryValue? MonetaryValue { get => _explicitNullValueMonetaryValue; set { _explicitNullValueMonetaryValue = value; AdditionalData?.Remove("monetaryValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("monetaryValue"); else _explicitNullProperties?.Remove("monetaryValue"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoMonetaryValue? _explicitNullValueMonetaryValue = default!;
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoMonetaryValue MonetaryValue { get => _explicitNullValueMonetaryValue; set { _explicitNullValueMonetaryValue = value; AdditionalData?.Remove("monetaryValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("monetaryValue"); else _explicitNullProperties?.Remove("monetaryValue"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoMonetaryValue _explicitNullValueMonetaryValue = default!;
-#endif
-        /// <summary>name</summary>
+        /// <summary>Monetary value of the opportunity. A number, or a numeric string such as `&quot;1200.50&quot;` or `&quot;$1,200.50&quot;` (characters other than digits and the decimal point are dropped). Must not be negative. `null`, an empty string, a value with no number in it, or a malformed amount (exponent notation such as `&quot;1e3&quot;`, more than one decimal point, or a comma after the decimal point) is ignored, and an existing opportunity keeps its stored value.</summary>
+        public double? MonetaryValue { get => _explicitNullValueMonetaryValue; set { _explicitNullValueMonetaryValue = value; AdditionalData?.Remove("monetaryValue"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("monetaryValue"); else _explicitNullProperties?.Remove("monetaryValue"); } }
+        private double? _explicitNullValueMonetaryValue = default!;
+        /// <summary>Name of the opportunity, up to 255 characters. A longer name returns 422, unless it is the name already stored.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -121,7 +143,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>pipeline Id</summary>
+        /// <summary>Pipeline Id. Required when `id` is not sent: the upsert then matches within this pipeline (see `contactId`).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PipelineId { get => _explicitNullValuePipelineId; set { _explicitNullValuePipelineId = value; AdditionalData?.Remove("pipelineId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineId"); else _explicitNullProperties?.Remove("pipelineId"); } }
@@ -131,7 +153,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string PipelineId { get => _explicitNullValuePipelineId; set { _explicitNullValuePipelineId = value; AdditionalData?.Remove("pipelineId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineId"); else _explicitNullProperties?.Remove("pipelineId"); } }
         private string _explicitNullValuePipelineId = default!;
 #endif
-        /// <summary>The pipelineStageId property</summary>
+        /// <summary>Identifier of the pipeline stage</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PipelineStageId { get => _explicitNullValuePipelineStageId; set { _explicitNullValuePipelineStageId = value; AdditionalData?.Remove("pipelineStageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineStageId"); else _explicitNullProperties?.Remove("pipelineStageId"); } }
@@ -141,7 +163,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string PipelineStageId { get => _explicitNullValuePipelineStageId; set { _explicitNullValuePipelineStageId = value; AdditionalData?.Remove("pipelineStageId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pipelineStageId"); else _explicitNullProperties?.Remove("pipelineStageId"); } }
         private string _explicitNullValuePipelineStageId = default!;
 #endif
-        /// <summary>The status property</summary>
+        /// <summary>Current status of the opportunity</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoStatus? _explicitNullValueStatus = default!;
         /// <summary>
@@ -167,16 +189,19 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(12)
+            return new Dictionary<string, Action<IParseNode>>(15)
             {
                 { "assignedTo", n => { AssignedTo = n.GetStringValue(); } },
+                { "contactId", n => { ContactId = n.GetStringValue(); } },
                 { "followers", n => { Followers = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "followersActionType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoFollowersActionType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueFollowersActionType = default; _explicitNullProperties?.Remove("followersActionType"); AdditionalData["followersActionType"] = unknown; } else { FollowersActionType = parsed; AdditionalData.Remove("followersActionType"); } } },
+                { "forecastExpectedCloseDate", n => { ForecastExpectedCloseDate = n.GetStringValue(); } },
+                { "forecastProbability", n => { ForecastProbability = n.GetDoubleValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "isRemoveAllFollowers", n => { IsRemoveAllFollowers = n.GetBoolValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "lostReasonId", n => { LostReasonId = n.GetStringValue(); } },
-                { "monetaryValue", n => { MonetaryValue = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoMonetaryValue>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoMonetaryValue.CreateFromDiscriminatorValue); } },
+                { "monetaryValue", n => { MonetaryValue = n.GetDoubleValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "pipelineId", n => { PipelineId = n.GetStringValue(); } },
                 { "pipelineStageId", n => { PipelineStageId = n.GetStringValue(); } },
@@ -191,13 +216,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("assignedTo", AssignedTo);
+            writer.WriteStringValue("contactId", ContactId);
             writer.WriteCollectionOfPrimitiveValues<string>("followers", Followers);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoFollowersActionType>("followersActionType", FollowersActionType);
+            writer.WriteStringValue("forecastExpectedCloseDate", ForecastExpectedCloseDate);
+            writer.WriteDoubleValue("forecastProbability", ForecastProbability);
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("isRemoveAllFollowers", IsRemoveAllFollowers);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("lostReasonId", LostReasonId);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertOpportunityDtoMonetaryValue>("monetaryValue", MonetaryValue);
+            writer.WriteDoubleValue("monetaryValue", MonetaryValue);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("pipelineId", PipelineId);
             writer.WriteStringValue("pipelineStageId", PipelineStageId);

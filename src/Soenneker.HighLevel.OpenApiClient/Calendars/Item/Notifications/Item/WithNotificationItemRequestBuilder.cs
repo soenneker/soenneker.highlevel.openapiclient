@@ -88,7 +88,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update Event notification by id
+        /// Update a notification by id. Only the fields sent change. Subject/body/templateId changes set isDefault false so outbound send uses the stored copy you wrote. For email and SMS, isDefault true goes back to the default copy and clears templateId; WhatsApp and in-app notifications ignore it. Returns a confirmation message, not the notification.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CalendarNotificationDeleteResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -155,7 +155,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Item.Notifications.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update Event notification by id
+        /// Update a notification by id. Only the fields sent change. Subject/body/templateId changes set isDefault false so outbound send uses the stored copy you wrote. For email and SMS, isDefault true goes back to the default copy and clears templateId; WhatsApp and in-app notifications ignore it. Returns a confirmation message, not the notification.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public RecordsItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/objects/{key}/records/{id}", pathParameters)
+        public RecordsItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/objects/{key}/records/{id}{?deleteRecurringTask*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public RecordsItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/objects/{key}/records/{id}", rawUrl)
+        public RecordsItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/objects/{key}/records/{id}{?deleteRecurringTask*}", rawUrl)
         {
         }
         /// <summary>
@@ -43,11 +43,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectRecordDeleteResponseDto?> DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectRecordDeleteResponseDto?> DeleteAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderDeleteQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectRecordDeleteResponseDto> DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectRecordDeleteResponseDto> DeleteAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderDeleteQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToDeleteRequestInformation(requestConfiguration);
@@ -99,11 +99,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDto?> PutAsync(global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsUpdateObjectRecordRequest body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDto?> PutAsync(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectRecordDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDto> PutAsync(global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsUpdateObjectRecordRequest body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.RecordByIdResponseDto> PutAsync(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectRecordDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
@@ -124,11 +124,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderDeleteQueryParameters>>? requestConfiguration = default)
         {
 #nullable restore
 #else
-        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderDeleteQueryParameters>> requestConfiguration = default)
         {
 #endif
             var requestInfo = new RequestInformation(Method.DELETE, UrlTemplate, PathParameters);
@@ -163,11 +163,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public RequestInformation ToPutRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsUpdateObjectRecordRequest body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>>? requestConfiguration = default)
+        public RequestInformation ToPutRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectRecordDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>>? requestConfiguration = default)
         {
 #nullable restore
 #else
-        public RequestInformation ToPutRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsUpdateObjectRecordRequest body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>> requestConfiguration = default)
+        public RequestInformation ToPutRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCustomObjectRecordDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder.RecordsItemRequestBuilderPutQueryParameters>> requestConfiguration = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
@@ -187,23 +187,30 @@ namespace Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item
             return new global::Soenneker.HighLevel.OpenApiClient.Objects.Item.Records.Item.RecordsItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
+        /// Delete Record By Id . Supported Objects are business and custom objects.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+        public partial class RecordsItemRequestBuilderDeleteQueryParameters 
+        {
+            /// <summary>Set to true to delete the recurring task configuration when deleting a task</summary>
+            [QueryParameter("deleteRecurringTask")]
+            public bool? DeleteRecurringTask { get; set; }
+        }
+        /// <summary>
         /// Update a Custom Object Record by Id. Supported Objects are business and custom objects. Documentation Link - https://doc.clickup.com/8631005/d/h/87cpx-277156/93bf0c2e23177b0/87cpx-376296
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class RecordsItemRequestBuilderPutQueryParameters 
         {
+            /// <summary>Your Sub Accounts ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string? LocationId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
-            #pragma warning restore CS1591
 #endif
         }
     }

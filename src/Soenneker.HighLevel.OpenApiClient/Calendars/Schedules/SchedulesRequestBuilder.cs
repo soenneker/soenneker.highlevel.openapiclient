@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.EventCalendar;
 using Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Item;
 using Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Search;
 using Soenneker.HighLevel.OpenApiClient.Models;
@@ -19,6 +20,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Schedules
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class SchedulesRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The eventCalendar property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.EventCalendar.EventCalendarRequestBuilder EventCalendar
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.EventCalendar.EventCalendarRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The search property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Search.SearchRequestBuilder Search
         {

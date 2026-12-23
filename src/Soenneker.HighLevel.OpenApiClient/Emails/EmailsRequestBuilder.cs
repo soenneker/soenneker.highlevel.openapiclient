@@ -3,7 +3,10 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.Emails.Builder;
+using Soenneker.HighLevel.OpenApiClient.Emails.Campaigns;
+using Soenneker.HighLevel.OpenApiClient.Emails.Public;
 using Soenneker.HighLevel.OpenApiClient.Emails.Schedule;
+using Soenneker.HighLevel.OpenApiClient.Emails.Stats;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -17,14 +20,31 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails
     public partial class EmailsRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The builder property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder Builder
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The campaigns property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Emails.Campaigns.CampaignsRequestBuilder Campaigns
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Emails.Campaigns.CampaignsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The public property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Emails.Public.PublicRequestBuilder Public
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Emails.Public.PublicRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The schedule property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Emails.Schedule.ScheduleRequestBuilder Schedule
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Emails.Schedule.ScheduleRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The stats property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Emails.Stats.StatsRequestBuilder Stats
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Emails.Stats.StatsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Emails.EmailsRequestBuilder"/> and sets the default values.

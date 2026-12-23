@@ -5,6 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.Actions;
 using Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.FollowupSettings;
+using Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.WorkingHours;
 using Soenneker.HighLevel.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -28,6 +29,11 @@ namespace Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item
         public global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.FollowupSettings.FollowupSettingsRequestBuilder FollowupSettings
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.FollowupSettings.FollowupSettingsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The workingHours property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.WorkingHours.WorkingHoursRequestBuilder WorkingHours
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.WorkingHours.WorkingHoursRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.ConversationAi.Agents.Item.WithAgentItemRequestBuilder"/> and sets the default values.

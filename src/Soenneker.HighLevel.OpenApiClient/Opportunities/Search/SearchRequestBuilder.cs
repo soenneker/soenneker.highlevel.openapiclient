@@ -42,6 +42,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto">When receiving a 429 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto">When receiving a 500 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesSearchSuccessfulResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Search.SearchRequestBuilder.SearchRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -57,14 +60,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto.CreateFromDiscriminatorValue },
+                { "500", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesSearchSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesSearchSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Search Opportunities based on combinations of advanced filters. Documentation Link - https://doc.clickup.com/8631005/d/h/87cpx-424216/7bf11bc9b94f80f
-        /// Click here for more information <see href="https://doc.clickup.com/8631005/d/h/87cpx-424216/7bf11bc9b94f80f" />
+        /// Search Opportunities based on combinations of advanced filters, with sorting and pagination. Send `filters` (each with `field`, `operator` and `value`, or a `group` of `AND`/`OR` filters) and `sort` (`field` and `direction`); the request body fields below list every supported filter field, operator and sort field, with examples. `page` starts at 1 (0 is treated as 1) and works with `limit`; `page * limit` cannot exceed 10,000, so use `searchAfter` without `page` to read further.⚠️ Because of the advanced filtering, changes can take a few seconds to appear in the search results.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
@@ -73,6 +77,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto">When receiving a 429 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto">When receiving a 500 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.PostSearchSuccessfulResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -89,6 +95,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "429", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesTooManyRequestsDto.CreateFromDiscriminatorValue },
+                { "500", global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitiesInternalServerErrorDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
@@ -99,6 +107,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Opportunities.Search.SearchRequestBuilder.SearchRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -114,7 +123,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
             return requestInfo;
         }
         /// <summary>
-        /// Search Opportunities based on combinations of advanced filters. Documentation Link - https://doc.clickup.com/8631005/d/h/87cpx-424216/7bf11bc9b94f80f
+        /// Search Opportunities based on combinations of advanced filters, with sorting and pagination. Send `filters` (each with `field`, `operator` and `value`, or a `group` of `AND`/`OR` filters) and `sort` (`field` and `direction`); the request body fields below list every supported filter field, operator and sort field, with examples. `page` starts at 1 (0 is treated as 1) and works with `limit`; `page * limit` cannot exceed 10,000, so use `searchAfter` without `page` to read further.⚠️ Because of the advanced filtering, changes can take a few seconds to appear in the search results.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -150,18 +159,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class SearchRequestBuilderGetQueryParameters 
         {
+            /// <summary>Filter by assigned user identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("assigned_to")]
             public string? AssignedTo { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("assigned_to")]
             public string AssignedTo { get; set; }
-            #pragma warning restore CS1591
 #endif
             /// <summary>Campaign Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -183,20 +189,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
             [QueryParameter("contact_id")]
             public string ContactId { get; set; }
 #endif
+            /// <summary>Country code (ISO 3166-1 alpha-2) used to read a phone number in `q`. Not a filter. Defaults to US.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("country")]
             public string? Country { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("country")]
             public string Country { get; set; }
-            #pragma warning restore CS1591
 #endif
-            /// <summary>Start date</summary>
+            /// <summary>Start date: MM-DD-YYYY (optionally followed by HH:mm:ss) or epoch milliseconds</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("date")]
@@ -206,7 +209,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
             [QueryParameter("date")]
             public string Date { get; set; }
 #endif
-            /// <summary>End date</summary>
+            /// <summary>End date: MM-DD-YYYY (optionally followed by HH:mm:ss) or epoch milliseconds. A date without a time covers the whole day.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("endDate")]
@@ -235,7 +238,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
             [QueryParameter("id")]
             public string Id { get; set; }
 #endif
-            /// <summary>Limit Per Page records count. will allow maximum up to 100 and default will be 20</summary>
+            /// <summary>Results per page, up to 100. 0 or absent means 20.</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
             /// <summary>Location Id</summary>
@@ -248,23 +251,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
             [QueryParameter("location_id")]
             public string LocationId { get; set; }
 #endif
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-            #pragma warning disable CS1591
+            /// <summary>Sort order by date added: `added_desc` (default) or `added_asc`. `desc` and `asc` are accepted as aliases.</summary>
             [QueryParameter("order")]
-            public string? Order { get; set; }
-            #pragma warning restore CS1591
-#nullable restore
-#else
-            #pragma warning disable CS1591
-            [QueryParameter("order")]
-            public string Order { get; set; }
-            #pragma warning restore CS1591
-#endif
-            #pragma warning disable CS1591
+            public global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunityOrderParameter? Order { get; set; }
+            /// <summary>Page number, starting at 1. Cannot be combined with `startAfter`. `page * limit` cannot exceed 10,000; use `startAfter` and `startAfterId` to read further.</summary>
             [QueryParameter("page")]
             public double? Page { get; set; }
-            #pragma warning restore CS1591
             /// <summary>Pipeline Id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -285,20 +277,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
             [QueryParameter("pipeline_stage_id")]
             public string PipelineStageId { get; set; }
 #endif
+            /// <summary>Search query (max 75 characters)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("q")]
             public string? Q { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("q")]
             public string Q { get; set; }
-            #pragma warning restore CS1591
 #endif
-            /// <summary>Start After</summary>
+            /// <summary>Cursor timestamp (epoch ms) for pagination.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("startAfter")]
@@ -318,10 +307,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Opportunities.Search
             [QueryParameter("startAfterId")]
             public string StartAfterId { get; set; }
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Filter by opportunity status. `all` means no status filter, the same as leaving `status` out. (On POST `/opportunities/search`, `all` is not special: a `status` filter with `all` matches only opportunities stored with that value, so leave the status filter out to get every status.)</summary>
             [QueryParameter("status")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.SearchOpportunityStatusParameter? Status { get; set; }
-            #pragma warning restore CS1591
         }
     }
 }

@@ -39,12 +39,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("limitPerCustomer") is { } nullNodeLimitPerCustomer && nullNodeLimitPerCustomer.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LimitPerCustomer = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
+            if (parseNode.GetChildNode("priceIds") is null) { _explicitNullValuePriceIds = default!; _explicitNullProperties?.Remove("priceIds"); }
+            else if (parseNode.GetChildNode("priceIds") is { } nullNodePriceIds && nullNodePriceIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PriceIds = null;
             if (parseNode.GetChildNode("productIds") is null) { _explicitNullValueProductIds = default!; _explicitNullProperties?.Remove("productIds"); }
             else if (parseNode.GetChildNode("productIds") is { } nullNodeProductIds && nullNodeProductIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ProductIds = null;
             if (parseNode.GetChildNode("startDate") is null) { _explicitNullValueStartDate = default!; _explicitNullProperties?.Remove("startDate"); }
             else if (parseNode.GetChildNode("startDate") is { } nullNodeStartDate && nullNodeStartDate.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) StartDate = null;
             if (parseNode.GetChildNode("usageLimit") is null) { _explicitNullValueUsageLimit = default!; _explicitNullProperties?.Remove("usageLimit"); }
             else if (parseNode.GetChildNode("usageLimit") is { } nullNodeUsageLimit && nullNodeUsageLimit.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UsageLimit = null;
+            if (parseNode.GetChildNode("variantIds") is null) { _explicitNullValueVariantIds = default!; _explicitNullProperties?.Remove("variantIds"); }
+            else if (parseNode.GetChildNode("variantIds") is { } nullNodeVariantIds && nullNodeVariantIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VariantIds = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -124,6 +128,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
+        /// <summary>Price Ids</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? PriceIds { get => _explicitNullValuePriceIds; set { _explicitNullValuePriceIds = value; AdditionalData?.Remove("priceIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("priceIds"); else _explicitNullProperties?.Remove("priceIds"); } }
+        private List<string>? _explicitNullValuePriceIds = default!;
+#nullable restore
+#else
+        public List<string> PriceIds { get => _explicitNullValuePriceIds; set { _explicitNullValuePriceIds = value; AdditionalData?.Remove("priceIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("priceIds"); else _explicitNullProperties?.Remove("priceIds"); } }
+        private List<string> _explicitNullValuePriceIds = default!;
+#endif
         /// <summary>Product Ids</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -147,6 +161,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Max number of times coupon can be used</summary>
         public double? UsageLimit { get => _explicitNullValueUsageLimit; set { _explicitNullValueUsageLimit = value; AdditionalData?.Remove("usageLimit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("usageLimit"); else _explicitNullProperties?.Remove("usageLimit"); } }
         private double? _explicitNullValueUsageLimit = default!;
+        /// <summary>Variant Ids</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? VariantIds { get => _explicitNullValueVariantIds; set { _explicitNullValueVariantIds = value; AdditionalData?.Remove("variantIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("variantIds"); else _explicitNullProperties?.Remove("variantIds"); } }
+        private List<string>? _explicitNullValueVariantIds = default!;
+#nullable restore
+#else
+        public List<string> VariantIds { get => _explicitNullValueVariantIds; set { _explicitNullValueVariantIds = value; AdditionalData?.Remove("variantIds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("variantIds"); else _explicitNullProperties?.Remove("variantIds"); } }
+        private List<string> _explicitNullValueVariantIds = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateCouponParams"/> and sets the default values.
         /// </summary>
@@ -172,7 +196,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(14)
+            return new Dictionary<string, Action<IParseNode>>(16)
             {
                 { "altId", n => { AltId = n.GetStringValue(); } },
                 { "altType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.LocationAltType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueAltType = default; _explicitNullProperties?.Remove("altType"); AdditionalData["altType"] = unknown; } else { AltType = parsed; AdditionalData.Remove("altType"); } } },
@@ -185,9 +209,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "limitPerCustomer", n => { LimitPerCustomer = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
+                { "priceIds", n => { PriceIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "productIds", n => { ProductIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "startDate", n => { StartDate = n.GetStringValue(); } },
                 { "usageLimit", n => { UsageLimit = n.GetDoubleValue(); } },
+                { "variantIds", n => { VariantIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -208,9 +234,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("limitPerCustomer", LimitPerCustomer);
             writer.WriteStringValue("name", Name);
+            writer.WriteCollectionOfPrimitiveValues<string>("priceIds", PriceIds);
             writer.WriteCollectionOfPrimitiveValues<string>("productIds", ProductIds);
             writer.WriteStringValue("startDate", StartDate);
             writer.WriteDoubleValue("usageLimit", UsageLimit);
+            writer.WriteCollectionOfPrimitiveValues<string>("variantIds", VariantIds);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

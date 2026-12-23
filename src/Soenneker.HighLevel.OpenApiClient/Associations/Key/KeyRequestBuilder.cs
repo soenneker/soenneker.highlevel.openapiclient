@@ -16,7 +16,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Key
     public partial class KeyRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.associations.key.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Association&apos;s unique key</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Associations.Key.Item.WithKeyNameItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Associations.Key.Item.WithKeyNameItemRequestBuilder this[string position]
         {

@@ -34,20 +34,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate
         {
         }
         /// <summary>
-        /// Get Duplicate Contact.&lt;br/&gt;&lt;br/&gt;If `Allow Duplicate Contact` is disabled under Settings, the global unique identifier will be used for searching the contact. If the setting is enabled, first priority for search is `email` and the second priority will be `phone`.
+        /// Get Duplicate Contact.If `Allow Duplicate Contact` is disabled under Settings, the global unique identifier will be used for searching the contact. If the setting is enabled, first priority for search is `email` and the second priority will be `phone`.`email` and `phone` are matched against both the primary and the additional emails and phone numbers of each contact.
         /// </summary>
-        /// <returns>A <see cref="Stream"/></returns>
+        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.DuplicateContactResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ContactsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<Stream?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate.DuplicateRequestBuilder.DuplicateRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.DuplicateContactResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate.DuplicateRequestBuilder.DuplicateRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<Stream> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate.DuplicateRequestBuilder.DuplicateRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.DuplicateContactResponseDto> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate.DuplicateRequestBuilder.DuplicateRequestBuilderGetQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToGetRequestInformation(requestConfiguration);
@@ -58,10 +58,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
-            return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
+            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.DuplicateContactResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.DuplicateContactResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Duplicate Contact.&lt;br/&gt;&lt;br/&gt;If `Allow Duplicate Contact` is disabled under Settings, the global unique identifier will be used for searching the contact. If the setting is enabled, first priority for search is `email` and the second priority will be `phone`.
+        /// Get Duplicate Contact.If `Allow Duplicate Contact` is disabled under Settings, the global unique identifier will be used for searching the contact. If the setting is enabled, first priority for search is `email` and the second priority will be `phone`.`email` and `phone` are matched against both the primary and the additional emails and phone numbers of each contact.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,12 +89,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate
             return new global::Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate.DuplicateRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get Duplicate Contact.&lt;br/&gt;&lt;br/&gt;If `Allow Duplicate Contact` is disabled under Settings, the global unique identifier will be used for searching the contact. If the setting is enabled, first priority for search is `email` and the second priority will be `phone`.
+        /// Get Duplicate Contact.If `Allow Duplicate Contact` is disabled under Settings, the global unique identifier will be used for searching the contact. If the setting is enabled, first priority for search is `email` and the second priority will be `phone`.`email` and `phone` are matched against both the primary and the additional emails and phone numbers of each contact.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class DuplicateRequestBuilderGetQueryParameters 
         {
-            /// <summary>Email - Pass in URL Encoded form. i.e test+abc@gmail.com will become `test%2Babc%40gmail.com`</summary>
+            /// <summary>Email — URL-encoded. E.g. test+abc@gmail.com → test%2Babc%40gmail.com</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("email")]
@@ -114,7 +114,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Contacts.Search.Duplicate
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
 #endif
-            /// <summary>Phone Number - Pass in URL Encoded form. i.e +1423164516 will become `%2B1423164516`</summary>
+            /// <summary>Phone number to look for. URL-encode it, so `+14155550123` becomes `%2B14155550123`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("number")]

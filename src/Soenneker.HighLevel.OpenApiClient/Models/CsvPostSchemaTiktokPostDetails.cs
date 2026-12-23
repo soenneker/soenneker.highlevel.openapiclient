@@ -18,12 +18,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("autoAddMusic") is null) { _explicitNullValueAutoAddMusic = default!; _explicitNullProperties?.Remove("autoAddMusic"); }
+            else if (parseNode.GetChildNode("autoAddMusic") is { } nullNodeAutoAddMusic && nullNodeAutoAddMusic.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AutoAddMusic = null;
             if (parseNode.GetChildNode("enableComment") is null) { _explicitNullValueEnableComment = default!; _explicitNullProperties?.Remove("enableComment"); }
             else if (parseNode.GetChildNode("enableComment") is { } nullNodeEnableComment && nullNodeEnableComment.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnableComment = null;
             if (parseNode.GetChildNode("enableDuet") is null) { _explicitNullValueEnableDuet = default!; _explicitNullProperties?.Remove("enableDuet"); }
             else if (parseNode.GetChildNode("enableDuet") is { } nullNodeEnableDuet && nullNodeEnableDuet.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnableDuet = null;
             if (parseNode.GetChildNode("enableStitch") is null) { _explicitNullValueEnableStitch = default!; _explicitNullProperties?.Remove("enableStitch"); }
             else if (parseNode.GetChildNode("enableStitch") is { } nullNodeEnableStitch && nullNodeEnableStitch.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnableStitch = null;
+            if (parseNode.GetChildNode("photoTitle") is null) { _explicitNullValuePhotoTitle = default!; _explicitNullProperties?.Remove("photoTitle"); }
+            else if (parseNode.GetChildNode("photoTitle") is { } nullNodePhotoTitle && nullNodePhotoTitle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PhotoTitle = null;
             if (parseNode.GetChildNode("privacyLevel") is null) { _explicitNullValuePrivacyLevel = default!; _explicitNullProperties?.Remove("privacyLevel"); }
             else if (parseNode.GetChildNode("privacyLevel") is { } nullNodePrivacyLevel && nullNodePrivacyLevel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PrivacyLevel = null;
             if (parseNode.GetChildNode("promoteOtherBrand") is null) { _explicitNullValuePromoteOtherBrand = default!; _explicitNullProperties?.Remove("promoteOtherBrand"); }
@@ -36,32 +40,38 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>enable comment</summary>
+        /// <summary>Automatically add background music to TikTok photo carousel posts.**Note:** Only applicable when posting images. Ignored for video posts.</summary>
+        public bool? AutoAddMusic { get => _explicitNullValueAutoAddMusic; set { _explicitNullValueAutoAddMusic = value; AdditionalData?.Remove("autoAddMusic"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("autoAddMusic"); else _explicitNullProperties?.Remove("autoAddMusic"); } }
+        private bool? _explicitNullValueAutoAddMusic = default!;
+        /// <summary>Allow users to comment on the post (video or photo). Default is determined by account settings.</summary>
         public bool? EnableComment { get => _explicitNullValueEnableComment; set { _explicitNullValueEnableComment = value; AdditionalData?.Remove("enableComment"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enableComment"); else _explicitNullProperties?.Remove("enableComment"); } }
         private bool? _explicitNullValueEnableComment = default!;
-        /// <summary>enable duet</summary>
+        /// <summary>Allow users to create Duet videos with your content.**Duet:** Side-by-side video featuring your content and the creator&apos;s reaction/addition.**Note:** Only applicable to video posts. Ignored for photo posts.</summary>
         public bool? EnableDuet { get => _explicitNullValueEnableDuet; set { _explicitNullValueEnableDuet = value; AdditionalData?.Remove("enableDuet"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enableDuet"); else _explicitNullProperties?.Remove("enableDuet"); } }
         private bool? _explicitNullValueEnableDuet = default!;
-        /// <summary>enable stitch</summary>
+        /// <summary>Allow users to create Stitch videos with your content.**Stitch:** Clips up to 5 seconds of your video that creators can use in their own videos.**Note:** Only applicable to video posts. Ignored for photo posts.</summary>
         public bool? EnableStitch { get => _explicitNullValueEnableStitch; set { _explicitNullValueEnableStitch = value; AdditionalData?.Remove("enableStitch"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enableStitch"); else _explicitNullProperties?.Remove("enableStitch"); } }
         private bool? _explicitNullValueEnableStitch = default!;
-        /// <summary>privacy level is an enum and must be one of the following values: PUBLIC_TO_EVERYONE, MUTUAL_FOLLOW_FRIENDS, SELF_ONLY</summary>
+        /// <summary>Short title for TikTok photo carousel posts.**Max length:** 90 UTF-16 characters**Note:** Only applicable when posting images. Ignored for video posts.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetailsPrivacyLevel? PrivacyLevel { get => _explicitNullValuePrivacyLevel; set { _explicitNullValuePrivacyLevel = value; AdditionalData?.Remove("privacyLevel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("privacyLevel"); else _explicitNullProperties?.Remove("privacyLevel"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetailsPrivacyLevel? _explicitNullValuePrivacyLevel = default!;
+        public string? PhotoTitle { get => _explicitNullValuePhotoTitle; set { _explicitNullValuePhotoTitle = value; AdditionalData?.Remove("photoTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("photoTitle"); else _explicitNullProperties?.Remove("photoTitle"); } }
+        private string? _explicitNullValuePhotoTitle = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetailsPrivacyLevel PrivacyLevel { get => _explicitNullValuePrivacyLevel; set { _explicitNullValuePrivacyLevel = value; AdditionalData?.Remove("privacyLevel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("privacyLevel"); else _explicitNullProperties?.Remove("privacyLevel"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetailsPrivacyLevel _explicitNullValuePrivacyLevel = default!;
+        public string PhotoTitle { get => _explicitNullValuePhotoTitle; set { _explicitNullValuePhotoTitle = value; AdditionalData?.Remove("photoTitle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("photoTitle"); else _explicitNullProperties?.Remove("photoTitle"); } }
+        private string _explicitNullValuePhotoTitle = default!;
 #endif
-        /// <summary>promote other brand</summary>
+        /// <summary>Privacy level controlling who can view the post (video or photo).**Available Values:**- `PUBLIC_TO_EVERYONE` - Anyone can view (default)- `MUTUAL_FOLLOW_FRIENDS` - Only mutual followers can view- `SELF_ONLY` - Only you can view (private)**Note:** If set to `SELF_ONLY`, `videoDisclosure` must be `false`.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.TiktokPostSchemaPrivacyLevel? PrivacyLevel { get => _explicitNullValuePrivacyLevel; set { _explicitNullValuePrivacyLevel = value; AdditionalData?.Remove("privacyLevel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("privacyLevel"); else _explicitNullProperties?.Remove("privacyLevel"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.TiktokPostSchemaPrivacyLevel? _explicitNullValuePrivacyLevel = default!;
+        /// <summary>Indicates if the post (video or photo) promotes a third-party brand or product.**Required:** Must be `true` if `videoDisclosure` is enabled and you&apos;re promoting another brand.</summary>
         public bool? PromoteOtherBrand { get => _explicitNullValuePromoteOtherBrand; set { _explicitNullValuePromoteOtherBrand = value; AdditionalData?.Remove("promoteOtherBrand"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promoteOtherBrand"); else _explicitNullProperties?.Remove("promoteOtherBrand"); } }
         private bool? _explicitNullValuePromoteOtherBrand = default!;
-        /// <summary>promote your brand</summary>
+        /// <summary>Indicates if the post (video or photo) promotes your own brand or product.**Required:** Must be `true` if `videoDisclosure` is enabled and you&apos;re promoting your own brand.</summary>
         public bool? PromoteYourBrand { get => _explicitNullValuePromoteYourBrand; set { _explicitNullValuePromoteYourBrand = value; AdditionalData?.Remove("promoteYourBrand"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promoteYourBrand"); else _explicitNullProperties?.Remove("promoteYourBrand"); } }
         private bool? _explicitNullValuePromoteYourBrand = default!;
-        /// <summary>video disclosure</summary>
+        /// <summary>Enable branded content disclosure. Required when the post (video or photo) is promotional content.**Validations:**- Cannot be `true` if `privacyLevel` is `SELF_ONLY`- If enabled, at least one of `promoteYourBrand` or `promoteOtherBrand` must be `true`</summary>
         public bool? VideoDisclosure { get => _explicitNullValueVideoDisclosure; set { _explicitNullValueVideoDisclosure = value; AdditionalData?.Remove("videoDisclosure"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("videoDisclosure"); else _explicitNullProperties?.Remove("videoDisclosure"); } }
         private bool? _explicitNullValueVideoDisclosure = default!;
         /// <summary>
@@ -87,12 +97,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(7)
+            return new Dictionary<string, Action<IParseNode>>(9)
             {
+                { "autoAddMusic", n => { AutoAddMusic = n.GetBoolValue(); } },
                 { "enableComment", n => { EnableComment = n.GetBoolValue(); } },
                 { "enableDuet", n => { EnableDuet = n.GetBoolValue(); } },
                 { "enableStitch", n => { EnableStitch = n.GetBoolValue(); } },
-                { "privacyLevel", n => { PrivacyLevel = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetailsPrivacyLevel>(global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetailsPrivacyLevel.CreateFromDiscriminatorValue); } },
+                { "photoTitle", n => { PhotoTitle = n.GetStringValue(); } },
+                { "privacyLevel", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.TiktokPostSchemaPrivacyLevel>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValuePrivacyLevel = default; _explicitNullProperties?.Remove("privacyLevel"); AdditionalData["privacyLevel"] = unknown; } else { PrivacyLevel = parsed; AdditionalData.Remove("privacyLevel"); } } },
                 { "promoteOtherBrand", n => { PromoteOtherBrand = n.GetBoolValue(); } },
                 { "promoteYourBrand", n => { PromoteYourBrand = n.GetBoolValue(); } },
                 { "videoDisclosure", n => { VideoDisclosure = n.GetBoolValue(); } },
@@ -105,10 +117,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("autoAddMusic", AutoAddMusic);
             writer.WriteBoolValue("enableComment", EnableComment);
             writer.WriteBoolValue("enableDuet", EnableDuet);
             writer.WriteBoolValue("enableStitch", EnableStitch);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CreatePostDtoTiktokPostDetailsPrivacyLevel>("privacyLevel", PrivacyLevel);
+            writer.WriteStringValue("photoTitle", PhotoTitle);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.TiktokPostSchemaPrivacyLevel>("privacyLevel", PrivacyLevel);
             writer.WriteBoolValue("promoteOtherBrand", PromoteOtherBrand);
             writer.WriteBoolValue("promoteYourBrand", PromoteYourBrand);
             writer.WriteBoolValue("videoDisclosure", VideoDisclosure);

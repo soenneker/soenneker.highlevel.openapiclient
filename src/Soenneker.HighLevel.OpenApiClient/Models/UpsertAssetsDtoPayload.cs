@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Composed type wrapper for classes <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CallAssetPayloadDto"/>, <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.LeadFormAssetPayloadDto"/>, <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SitelinkAssetPayloadDto"/>
+    /// Composed type wrapper for classes <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CallAssetPayloadDto"/>, <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SitelinkAssetPayloadDto"/>
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class UpsertAssetsDtoPayload : IComposedTypeWrapper, IParsable
@@ -25,14 +25,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #nullable restore
 #else
         public global::Soenneker.HighLevel.OpenApiClient.Models.CallAssetPayloadDto CallAssetPayloadDto { get; set; }
-#endif
-        /// <summary>Composed type representation for type <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.LeadFormAssetPayloadDto"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.LeadFormAssetPayloadDto? LeadFormAssetPayloadDto { get; set; }
-#nullable restore
-#else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.LeadFormAssetPayloadDto LeadFormAssetPayloadDto { get; set; }
 #endif
         /// <summary>Composed type representation for type <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.SitelinkAssetPayloadDto"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -56,29 +48,22 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             {
                 
             }
-            else if("LeadFormAssetPayloadDto".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
-            {
-                
-            }
             else if("SitelinkAssetPayloadDto".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
             {
                 
             }
             
             var unionPayload = parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue);
-            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema1986(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema15047(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema11710(unionPayload) } : null;
+            var unionBranchMatches = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? new bool?[] { global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema2886(unionPayload), global::Soenneker.OpenApi.Generated.OpenApiUnionMatchers.MatchSchema25493(unionPayload) } : null;
             bool? matchesUnionBranch0 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![0] : (bool?)false;
             bool? matchesUnionBranch1 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![1] : (bool?)false;
-            bool? matchesUnionBranch2 = unionPayload is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject ? unionBranchMatches![2] : (bool?)false;
             int matchingUnionBranches = 0;
             if (matchesUnionBranch0 != false) matchingUnionBranches++;
             if (matchesUnionBranch1 != false) matchingUnionBranches++;
-            if (matchesUnionBranch2 != false) matchingUnionBranches++;
-            bool noSelectedUnionBranch = result.CallAssetPayloadDto == null && result.LeadFormAssetPayloadDto == null && result.SitelinkAssetPayloadDto == null;
+            bool noSelectedUnionBranch = result.CallAssetPayloadDto == null && result.SitelinkAssetPayloadDto == null;
             if (noSelectedUnionBranch && matchesUnionBranch0 == true && matchingUnionBranches == 1) result.CallAssetPayloadDto = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HighLevel.OpenApiClient.Models.CallAssetPayloadDto(), parseNode);
             if (noSelectedUnionBranch && matchesUnionBranch1 == true && matchingUnionBranches == 1) result.SitelinkAssetPayloadDto = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HighLevel.OpenApiClient.Models.SitelinkAssetPayloadDto(), parseNode);
-            if (noSelectedUnionBranch && matchesUnionBranch2 == true && matchingUnionBranches == 1) result.LeadFormAssetPayloadDto = global::Soenneker.OpenApi.Generated.OpenApiNullTracking.Capture(new global::Soenneker.HighLevel.OpenApiClient.Models.LeadFormAssetPayloadDto(), parseNode);
-            if (result.CallAssetPayloadDto == null && result.LeadFormAssetPayloadDto == null && result.SitelinkAssetPayloadDto == null) result.UnrecognizedValue = unionPayload;
+            if (result.CallAssetPayloadDto == null && result.SitelinkAssetPayloadDto == null) result.UnrecognizedValue = unionPayload;
 return result;
         }
         /// <summary>
@@ -93,10 +78,6 @@ return result;
             {
                 return CallAssetPayloadDto.GetFieldDeserializers();
             }
-            else if(LeadFormAssetPayloadDto != null)
-            {
-                return LeadFormAssetPayloadDto.GetFieldDeserializers();
-            }
             else if(SitelinkAssetPayloadDto != null)
             {
                 return SitelinkAssetPayloadDto.GetFieldDeserializers();
@@ -110,13 +91,11 @@ return result;
         public virtual void Serialize(ISerializationWriter writer)
         {
             if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
-            if (CallAssetPayloadDto == null && LeadFormAssetPayloadDto == null && SitelinkAssetPayloadDto == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
+            if (CallAssetPayloadDto == null && SitelinkAssetPayloadDto == null) { if (UnrecognizedValue is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject rawObject) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData, rawObject)); else if (UnrecognizedValue != null) writer.WriteObjectValue(null, UnrecognizedValue); else if (AdditionalData.Count > 0) writer.WriteObjectValue(null, new global::Soenneker.OpenApi.Generated.OpenApiUnionAdditionalData(AdditionalData)); else writer.WriteNullValue(null); return; }
             int selectedUnionBranches = 0;
             if (CallAssetPayloadDto != null) selectedUnionBranches++;
-            if (LeadFormAssetPayloadDto != null) selectedUnionBranches++;
             if (SitelinkAssetPayloadDto != null) selectedUnionBranches++;
             if (CallAssetPayloadDto != null && selectedUnionBranches == 1) { if (CallAssetPayloadDto is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, CallAssetPayloadDto); return; }
-            if (LeadFormAssetPayloadDto != null && selectedUnionBranches == 1) { if (LeadFormAssetPayloadDto is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, LeadFormAssetPayloadDto); return; }
             if (SitelinkAssetPayloadDto != null && selectedUnionBranches == 1) { if (SitelinkAssetPayloadDto is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder selectedData) foreach (var entry in AdditionalData) selectedData.AdditionalData[entry.Key] = entry.Value; writer.WriteObjectValue(null, SitelinkAssetPayloadDto); return; }
 
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
@@ -124,11 +103,6 @@ return result;
             {
                 if (CallAssetPayloadDto is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
                 writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.CallAssetPayloadDto>(null, CallAssetPayloadDto);
-            }
-            else if(LeadFormAssetPayloadDto != null)
-            {
-                if (LeadFormAssetPayloadDto is global::Microsoft.Kiota.Abstractions.Serialization.IAdditionalDataHolder unionData) foreach (var entry in AdditionalData) unionData.AdditionalData[entry.Key] = entry.Value;
-                writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.LeadFormAssetPayloadDto>(null, LeadFormAssetPayloadDto);
             }
             else if(SitelinkAssetPayloadDto != null)
             {

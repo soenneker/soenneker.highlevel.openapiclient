@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Search
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public SearchRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/calendars/schedules/search?locationId={locationId}&userId={userId}{&calendarId*,limit*,skip*}", pathParameters)
+        public SearchRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/calendars/schedules/search?locationId={locationId}{&calendarId*,limit*,skip*,userId*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Search
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public SearchRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/calendars/schedules/search?locationId={locationId}&userId={userId}{&calendarId*,limit*,skip*}", rawUrl)
+        public SearchRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/calendars/schedules/search?locationId={locationId}{&calendarId*,limit*,skip*,userId*}", rawUrl)
         {
         }
         /// <summary>
@@ -120,7 +120,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.Schedules.Search
             /// <summary>Number of items to skip for pagination</summary>
             [QueryParameter("skip")]
             public double? Skip { get; set; }
-            /// <summary>User ID to filter schedules by specific user</summary>
+            /// <summary>User ID to filter schedules by specific user. Optional.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("userId")]

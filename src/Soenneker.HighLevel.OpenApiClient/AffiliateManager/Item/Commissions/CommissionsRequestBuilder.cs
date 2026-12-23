@@ -116,18 +116,15 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commissions
             [QueryParameter("campaignId")]
             public string CampaignId { get; set; }
 #endif
+            /// <summary>Filter commissions created on or after this date (YYYY-MM-DD)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("fromDate")]
             public string? FromDate { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("fromDate")]
             public string FromDate { get; set; }
-            #pragma warning restore CS1591
 #endif
             /// <summary>Maximum number of records to return. Maximum allowed value is 100.</summary>
             [QueryParameter("limit")]
@@ -142,32 +139,21 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Commissions
             [QueryParameter("query")]
             public string Query { get; set; }
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Number of records to skip for pagination</summary>
             [QueryParameter("skip")]
             public double? Skip { get; set; }
-            #pragma warning restore CS1591
             /// <summary>Status</summary>
+            [QueryParameter("status")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.CommissionStatus? Status { get; set; }
+            /// <summary>Filter commissions created on or before this date (YYYY-MM-DD)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            [QueryParameter("status")]
-            public string? Status { get; set; }
-#nullable restore
-#else
-            [QueryParameter("status")]
-            public string Status { get; set; }
-#endif
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("toDate")]
             public string? ToDate { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("toDate")]
             public string ToDate { get; set; }
-            #pragma warning restore CS1591
 #endif
         }
     }

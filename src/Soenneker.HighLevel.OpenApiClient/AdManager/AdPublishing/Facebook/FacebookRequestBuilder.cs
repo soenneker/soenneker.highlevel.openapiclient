@@ -4,7 +4,6 @@ using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.AdAccounts;
 using Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Ads;
-using Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.AdsV2;
 using Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Adsets;
 using Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Campaign;
 using Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Campaigns;
@@ -45,11 +44,6 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Adsets.AdsetsRequestBuilder Adsets
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Adsets.AdsetsRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The adsV2 property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.AdsV2.AdsV2RequestBuilder AdsV2
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.AdsV2.AdsV2RequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The campaign property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Campaign.CampaignRequestBuilder Campaign
@@ -92,6 +86,7 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Me.MeRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The page property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Page.PageRequestBuilder Page
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Facebook.Page.PageRequestBuilder(PathParameters, RequestAdapter);

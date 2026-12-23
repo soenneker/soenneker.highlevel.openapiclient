@@ -20,6 +20,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
     public partial class BuilderRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The data property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.Data.DataRequestBuilder Data
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.Data.DataRequestBuilder(PathParameters, RequestAdapter);
@@ -27,6 +28,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.emails.builder.item collection</summary>
         /// <param name="position">Unique identifier of the item</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.Item.WithLocationItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.Item.WithLocationItemRequestBuilder this[string position]
         {
             get
@@ -41,7 +43,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public BuilderRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/builder{?archived*,builderVersion*,limit*,name*,offset*,originId*,parentId*,search*,sortByDate*,templatesOnly*}", pathParameters)
+        public BuilderRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/builder{?archived*,builderVersion*,editorType*,lastUpdatedFrom*,lastUpdatedTo*,limit*,name*,offset*,originId*,parentId*,search*,sortBy*,sortByDate*,sortOrder*,status*,templatesOnly*,type*,updatedBy*}", pathParameters)
         {
         }
         /// <summary>
@@ -49,7 +51,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public BuilderRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/builder{?archived*,builderVersion*,limit*,name*,offset*,originId*,parentId*,search*,sortByDate*,templatesOnly*}", rawUrl)
+        public BuilderRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/emails/builder{?archived*,builderVersion*,editorType*,lastUpdatedFrom*,lastUpdatedTo*,limit*,name*,offset*,originId*,parentId*,search*,sortBy*,sortByDate*,sortOrder*,status*,templatesOnly*,type*,updatedBy*}", rawUrl)
         {
         }
         /// <summary>
@@ -61,6 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.FetchBuilderSuccesfulResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder.BuilderRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -91,6 +94,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.EmailsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderSuccesfulResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -117,6 +121,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder.BuilderRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -126,7 +131,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder.BuilderRequestBuilderGetQueryParameters>> requestConfiguration = default)
         {
 #endif
-            var requestInfo = new RequestInformation(Method.GET, "{+baseurl}/emails/builder?locationId={locationId}{&archived*,builderVersion*,limit*,name*,offset*,originId*,parentId*,search*,sortByDate*,templatesOnly*}", PathParameters);
+            var requestInfo = new RequestInformation(Method.GET, "{+baseurl}/emails/builder?locationId={locationId}{&archived*,builderVersion*,editorType*,lastUpdatedFrom*,lastUpdatedTo*,limit*,name*,offset*,originId*,parentId*,search*,sortBy*,sortByDate*,sortOrder*,status*,templatesOnly*,type*,updatedBy*}", PathParameters);
             requestInfo.Configure(requestConfiguration);
             requestInfo.Headers.TryAdd("Accept", "application/json");
             return requestInfo;
@@ -137,6 +142,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.CreateBuilderDto body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
@@ -158,6 +164,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Emails.Builder.BuilderRequestBuilder(rawUrl, RequestAdapter);
@@ -168,36 +175,42 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class BuilderRequestBuilderGetQueryParameters 
         {
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
             #pragma warning disable CS1591
             [QueryParameter("archived")]
-            public string? Archived { get; set; }
+            public bool? Archived { get; set; }
             #pragma warning restore CS1591
-#nullable restore
-#else
-            #pragma warning disable CS1591
-            [QueryParameter("archived")]
-            public string Archived { get; set; }
-            #pragma warning restore CS1591
-#endif
             #pragma warning disable CS1591
             [QueryParameter("builderVersion")]
             public global::Soenneker.HighLevel.OpenApiClient.Models.FetchTemplateBuilderVersionParameter? BuilderVersion { get; set; }
             #pragma warning restore CS1591
+            #pragma warning disable CS1591
+            [QueryParameter("editorType")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchTemplateEditorTypeParameter? EditorType { get; set; }
+            #pragma warning restore CS1591
+            /// <summary>Filter last-updated timestamps from this ISO-8601 instant</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
-            [QueryParameter("limit")]
-            public string? Limit { get; set; }
-            #pragma warning restore CS1591
+            [QueryParameter("lastUpdatedFrom")]
+            public string? LastUpdatedFrom { get; set; }
 #nullable restore
 #else
+            [QueryParameter("lastUpdatedFrom")]
+            public string LastUpdatedFrom { get; set; }
+#endif
+            /// <summary>Filter last-updated timestamps through this ISO-8601 instant</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("lastUpdatedTo")]
+            public string? LastUpdatedTo { get; set; }
+#nullable restore
+#else
+            [QueryParameter("lastUpdatedTo")]
+            public string LastUpdatedTo { get; set; }
+#endif
             #pragma warning disable CS1591
             [QueryParameter("limit")]
-            public string Limit { get; set; }
+            public double? Limit { get; set; }
             #pragma warning restore CS1591
-#endif
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
@@ -224,19 +237,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
             public string Name { get; set; }
             #pragma warning restore CS1591
 #endif
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
             #pragma warning disable CS1591
             [QueryParameter("offset")]
-            public string? Offset { get; set; }
+            public double? Offset { get; set; }
             #pragma warning restore CS1591
-#nullable restore
-#else
-            #pragma warning disable CS1591
-            [QueryParameter("offset")]
-            public string Offset { get; set; }
-            #pragma warning restore CS1591
-#endif
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
@@ -276,6 +280,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
             public string Search { get; set; }
             #pragma warning restore CS1591
 #endif
+            #pragma warning disable CS1591
+            [QueryParameter("sortBy")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchTemplateSortByParameter? SortBy { get; set; }
+            #pragma warning restore CS1591
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             #pragma warning disable CS1591
@@ -289,18 +297,31 @@ namespace Soenneker.HighLevel.OpenApiClient.Emails.Builder
             public string SortByDate { get; set; }
             #pragma warning restore CS1591
 #endif
+            #pragma warning disable CS1591
+            [QueryParameter("sortOrder")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchTemplateSortOrderParameter? SortOrder { get; set; }
+            #pragma warning restore CS1591
+            #pragma warning disable CS1591
+            [QueryParameter("status")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchTemplateStatusParameter? Status { get; set; }
+            #pragma warning restore CS1591
+            #pragma warning disable CS1591
+            [QueryParameter("templatesOnly")]
+            public bool? TemplatesOnly { get; set; }
+            #pragma warning restore CS1591
+            #pragma warning disable CS1591
+            [QueryParameter("type")]
+            public global::Soenneker.HighLevel.OpenApiClient.Models.FetchTemplateTypeParameter? Type { get; set; }
+            #pragma warning restore CS1591
+            /// <summary>Filter by updater user ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
-            [QueryParameter("templatesOnly")]
-            public string? TemplatesOnly { get; set; }
-            #pragma warning restore CS1591
+            [QueryParameter("updatedBy")]
+            public string? UpdatedBy { get; set; }
 #nullable restore
 #else
-            #pragma warning disable CS1591
-            [QueryParameter("templatesOnly")]
-            public string TemplatesOnly { get; set; }
-            #pragma warning restore CS1591
+            [QueryParameter("updatedBy")]
+            public string UpdatedBy { get; set; }
 #endif
         }
     }

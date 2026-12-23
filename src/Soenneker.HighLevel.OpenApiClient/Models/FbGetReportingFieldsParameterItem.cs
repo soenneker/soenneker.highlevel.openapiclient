@@ -32,6 +32,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Conversions,
         #pragma warning restore CS1591
+        [EnumMember(Value = "results")]
+        #pragma warning disable CS1591
+        Results,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "cost_per_result")]
+        #pragma warning disable CS1591
+        CostPerResult,
+        #pragma warning restore CS1591
         [EnumMember(Value = "cpm")]
         #pragma warning disable CS1591
         Cpm,
@@ -43,6 +51,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "frequency")]
         #pragma warning disable CS1591
         Frequency,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ctr")]
+        #pragma warning disable CS1591
+        Ctr,
         #pragma warning restore CS1591
     }
 }

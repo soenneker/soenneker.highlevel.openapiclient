@@ -18,16 +18,19 @@ namespace Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Item
     public partial class WithAccountItemRequestBuilder : BaseRequestBuilder
     {
         /// <summary>The form property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Item.Form.FormRequestBuilder Form
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Item.Form.FormRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The forms property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Item.Forms.FormsRequestBuilder Forms
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Item.Forms.FormsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The status property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Item.Status.StatusRequestBuilder Status
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.AdManager.AdPublishing.Linkedin.Item.Status.StatusRequestBuilder(PathParameters, RequestAdapter);

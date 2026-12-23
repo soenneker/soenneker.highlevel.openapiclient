@@ -2,6 +2,8 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.HighLevel.OpenApiClient.Links.Bulk;
+using Soenneker.HighLevel.OpenApiClient.Links.Folders;
 using Soenneker.HighLevel.OpenApiClient.Links.Id;
 using Soenneker.HighLevel.OpenApiClient.Links.Item;
 using Soenneker.HighLevel.OpenApiClient.Links.Search;
@@ -17,10 +19,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Links
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class LinksRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The bulk property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Links.Bulk.BulkRequestBuilder Bulk
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Links.Bulk.BulkRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The EmptyPathSegment property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Links.EmptyPathSegmentRequestBuilder EmptyPathSegment
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Links.EmptyPathSegmentRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The folders property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Links.Folders.FoldersRequestBuilder Folders
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Links.Folders.FoldersRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The id property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Links.Id.IdRequestBuilder Id

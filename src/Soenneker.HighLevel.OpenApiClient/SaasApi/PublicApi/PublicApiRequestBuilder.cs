@@ -5,6 +5,7 @@ using Microsoft.Kiota.Abstractions;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.AgencyPlans;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.BulkDisableSaas;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.BulkEnableSaas;
+using Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.Companies;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.EnableSaas;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.GetSaasSubscription;
 using Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.Locations;
@@ -39,6 +40,11 @@ namespace Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi
         public global::Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.BulkEnableSaas.BulkEnableSaasRequestBuilder BulkEnableSaas
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.BulkEnableSaas.BulkEnableSaasRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The companies property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.Companies.CompaniesRequestBuilder Companies
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.Companies.CompaniesRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The enableSaas property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.SaasApi.PublicApi.EnableSaas.EnableSaasRequestBuilder EnableSaas

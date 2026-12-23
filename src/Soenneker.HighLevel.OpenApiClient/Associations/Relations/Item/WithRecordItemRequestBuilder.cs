@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithRecordItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/associations/relations/{recordId}?locationId={locationId}{&associationIds*}", pathParameters)
+        public WithRecordItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/associations/relations/{recordId}?locationId={locationId}{&associationId*,limit*,skip*,startAfter*,updateFutureTasks*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,11 +30,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public WithRecordItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/associations/relations/{recordId}?locationId={locationId}{&associationIds*}", rawUrl)
+        public WithRecordItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/associations/relations/{recordId}?locationId={locationId}{&associationId*,limit*,skip*,startAfter*,updateFutureTasks*}", rawUrl)
         {
         }
         /// <summary>
-        /// Delete Relation
+        /// Delete Relation**Removing a task link**Use the relation id `&lt;taskId&gt;-&lt;recordId&gt;` returned when the link was created, and pass the same `associationId` as a query parameter, for example `TASK_BUSINESS_ASSOCIATION`; it is required for task links. If the task has no link to that record under that association, the request fails with 404. Set `updateFutureTasks=true` to remove the link from the future tasks of a recurring series too; the 404 check then does not apply.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -92,7 +92,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete Relation
+        /// Delete Relation**Removing a task link**Use the relation id `&lt;taskId&gt;-&lt;recordId&gt;` returned when the link was created, and pass the same `associationId` as a query parameter, for example `TASK_BUSINESS_ASSOCIATION`; it is required for task links. If the task has no link to that record under that association, the request fails with 404. Set `updateFutureTasks=true` to remove the link from the future tasks of a recurring series too; the 404 check then does not apply.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -124,7 +124,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item.WithRecordItemRequestBuilder.WithRecordItemRequestBuilderGetQueryParameters>> requestConfiguration = default)
         {
 #endif
-            var requestInfo = new RequestInformation(Method.GET, "{+baseurl}/associations/relations/{recordId}?limit={limit}&locationId={locationId}&skip={skip}{&associationIds*}", PathParameters);
+            var requestInfo = new RequestInformation(Method.GET, UrlTemplate, PathParameters);
             requestInfo.Configure(requestConfiguration);
             requestInfo.Headers.TryAdd("Accept", "application/json");
             return requestInfo;
@@ -139,11 +139,21 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
             return new global::Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item.WithRecordItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Delete Relation
+        /// Delete Relation**Removing a task link**Use the relation id `&lt;taskId&gt;-&lt;recordId&gt;` returned when the link was created, and pass the same `associationId` as a query parameter, for example `TASK_BUSINESS_ASSOCIATION`; it is required for task links. If the task has no link to that record under that association, the request fails with 404. Set `updateFutureTasks=true` to remove the link from the future tasks of a recurring series too; the 404 check then does not apply.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithRecordItemRequestBuilderDeleteQueryParameters 
         {
+            /// <summary>Association id of the relation. Required when removing a task link: the same `associationId` the link was created with, for example `TASK_BUSINESS_ASSOCIATION` or `TASK_CUSTOM_OBJECTS.PETS_ASSOCIATION`.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("associationId")]
+            public string? AssociationId { get; set; }
+#nullable restore
+#else
+            [QueryParameter("associationId")]
+            public string AssociationId { get; set; }
+#endif
             /// <summary>Your Sub Account&apos;s ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -154,6 +164,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
 #endif
+            /// <summary>Whether to update future tasks in recurring series (only applicable for task relations)</summary>
+            [QueryParameter("updateFutureTasks")]
+            public bool? UpdateFutureTasks { get; set; }
         }
         /// <summary>
         /// Get all relations by record Id
@@ -161,20 +174,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithRecordItemRequestBuilderGetQueryParameters 
         {
-            /// <summary>Association Ids</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-            [QueryParameter("associationIds")]
-            public string[]? AssociationIds { get; set; }
-#nullable restore
-#else
-            [QueryParameter("associationIds")]
-            public string[] AssociationIds { get; set; }
-#endif
-            #pragma warning disable CS1591
+            /// <summary>Maximum number of records to return</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
-            #pragma warning restore CS1591
             /// <summary>Your Sub Account&apos;s ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -185,10 +187,19 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations.Item
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
 #endif
-            #pragma warning disable CS1591
+            /// <summary>Number of records to skip for pagination</summary>
             [QueryParameter("skip")]
             public double? Skip { get; set; }
-            #pragma warning restore CS1591
+            /// <summary>Start after record id</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("startAfter")]
+            public string? StartAfter { get; set; }
+#nullable restore
+#else
+            [QueryParameter("startAfter")]
+            public string StartAfter { get; set; }
+#endif
         }
     }
 }

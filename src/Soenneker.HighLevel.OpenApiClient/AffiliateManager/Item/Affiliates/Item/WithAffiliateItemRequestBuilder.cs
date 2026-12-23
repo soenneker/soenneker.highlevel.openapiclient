@@ -3,6 +3,11 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Customer;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Customers;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Lead;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Status;
+using Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.TaxForm;
 using Soenneker.HighLevel.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -17,6 +22,31 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Ite
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WithAffiliateItemRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The customer property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Customer.CustomerRequestBuilder Customer
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Customer.CustomerRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The customers property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Customers.CustomersRequestBuilder Customers
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Customers.CustomersRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The lead property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Lead.LeadRequestBuilder Lead
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Lead.LeadRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The status property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Status.StatusRequestBuilder Status
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.Status.StatusRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The taxForm property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.TaxForm.TaxFormRequestBuilder TaxForm
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.TaxForm.TaxFormRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Item.WithAffiliateItemRequestBuilder"/> and sets the default values.
         /// </summary>
@@ -63,6 +93,37 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Ite
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
+        /// Replace an affiliate for a location. Fields omitted from the body are cleared, so send the complete affiliate.
+        /// </summary>
+        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDto"/></returns>
+        /// <param name="body">The request body</param>
+        /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
+        /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AffiliateManagerCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AffiliateManagerCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AffiliateManagerCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDto?> PutAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRequest body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        {
+#nullable restore
+#else
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDto> PutAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRequest body, Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        {
+#endif
+            if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
+            var requestInfo = ToPutRequestInformation(body, requestConfiguration);
+            var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
+            {
+                { "400", global::Soenneker.HighLevel.OpenApiClient.Models.AffiliateManagerCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
+                { "401", global::Soenneker.HighLevel.OpenApiClient.Models.AffiliateManagerCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
+                { "422", global::Soenneker.HighLevel.OpenApiClient.Models.AffiliateManagerCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
+                { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
+                { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
+            };
+            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetAffiliateResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
+        }
+        /// <summary>
         /// Retrieve a single affiliate by id for a location.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
@@ -79,6 +140,28 @@ namespace Soenneker.HighLevel.OpenApiClient.AffiliateManager.Item.Affiliates.Ite
             var requestInfo = new RequestInformation(Method.GET, UrlTemplate, PathParameters);
             requestInfo.Configure(requestConfiguration);
             requestInfo.Headers.TryAdd("Accept", "application/json");
+            return requestInfo;
+        }
+        /// <summary>
+        /// Replace an affiliate for a location. Fields omitted from the body are cleared, so send the complete affiliate.
+        /// </summary>
+        /// <returns>A <see cref="RequestInformation"/></returns>
+        /// <param name="body">The request body</param>
+        /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public RequestInformation ToPutRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRequest body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
+        {
+#nullable restore
+#else
+        public RequestInformation ToPutRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRequest body, Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default)
+        {
+#endif
+            if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
+            var requestInfo = new RequestInformation(Method.PUT, UrlTemplate, PathParameters);
+            requestInfo.Configure(requestConfiguration);
+            requestInfo.Headers.TryAdd("Accept", "application/json");
+            requestInfo.SetContentFromParsable(RequestAdapter, "application/json", body);
             return requestInfo;
         }
         /// <summary>

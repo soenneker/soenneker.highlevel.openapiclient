@@ -22,7 +22,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Authors
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AuthorsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/authors?limit={limit}&locationId={locationId}&offset={offset}", pathParameters)
+        public AuthorsRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/authors?limit={limit}&locationId={locationId}&offset={offset}{&searchTerm*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,11 +30,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Authors
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AuthorsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/authors?limit={limit}&locationId={locationId}&offset={offset}", rawUrl)
+        public AuthorsRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/blogs/authors?limit={limit}&locationId={locationId}&offset={offset}{&searchTerm*}", rawUrl)
         {
         }
         /// <summary>
-        /// The &quot;Get all authors&quot; Api return the blog authors for a given location ID. Please use &quot;blogs/author.readonly&quot; 
+        /// The &quot;Get all blog authors&quot; API returns the blog authors for a given location ID.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.AuthorsResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Authors
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.AuthorsResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.AuthorsResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The &quot;Get all authors&quot; Api return the blog authors for a given location ID. Please use &quot;blogs/author.readonly&quot; 
+        /// The &quot;Get all blog authors&quot; API returns the blog authors for a given location ID.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,15 +91,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Authors
             return new global::Soenneker.HighLevel.OpenApiClient.Blogs.Authors.AuthorsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The &quot;Get all authors&quot; Api return the blog authors for a given location ID. Please use &quot;blogs/author.readonly&quot; 
+        /// The &quot;Get all blog authors&quot; API returns the blog authors for a given location ID.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AuthorsRequestBuilderGetQueryParameters 
         {
-            /// <summary>Number of authors to show in the listing</summary>
+            /// <summary>Maximum number of authors to return (0-50)</summary>
             [QueryParameter("limit")]
             public double? Limit { get; set; }
-            /// <summary>Location Id</summary>
+            /// <summary>Sub-account (location) identifier the author belongs to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("locationId")]
@@ -109,9 +109,19 @@ namespace Soenneker.HighLevel.OpenApiClient.Blogs.Authors
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
 #endif
-            /// <summary>Number of authors to skip in listing</summary>
+            /// <summary>Number of authors to skip before returning results</summary>
             [QueryParameter("offset")]
             public double? Offset { get; set; }
+            /// <summary>Free-text search across author name and description</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("searchTerm")]
+            public string? SearchTerm { get; set; }
+#nullable restore
+#else
+            [QueryParameter("searchTerm")]
+            public string SearchTerm { get; set; }
+#endif
         }
     }
 }

@@ -18,6 +18,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Marketplace.App.Item.RebillingConfig
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.marketplace.app.item.rebillingConfig.location.item collection</summary>
         /// <param name="position">ID of the Sub-Account location to get rebilling config for</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Marketplace.App.Item.RebillingConfig.Location.Item.WithLocationItemRequestBuilder"/></returns>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Marketplace.App.Item.RebillingConfig.Location.Item.WithLocationItemRequestBuilder this[string position]
         {
             get

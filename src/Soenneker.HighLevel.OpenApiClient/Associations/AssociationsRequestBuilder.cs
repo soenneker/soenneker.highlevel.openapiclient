@@ -39,7 +39,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations
             get => new global::Soenneker.HighLevel.OpenApiClient.Associations.Relations.RelationsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.associations.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Association Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Associations.Item.WithAssociationItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Associations.Item.WithAssociationItemRequestBuilder this[string position]
         {

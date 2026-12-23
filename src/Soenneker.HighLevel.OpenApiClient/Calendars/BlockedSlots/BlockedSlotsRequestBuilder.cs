@@ -34,7 +34,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.BlockedSlots
         {
         }
         /// <summary>
-        /// Get Blocked Slots
+        /// Get Blocked Slots. calendarId finds blocks set on an event calendar only. Blocks set on a host (assignedUserId) are found by userId: the host whose blocks to list, including blocks made for personal, round robin and collective calendars.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventsSuccessfulResponseDto"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.BlockedSlots
             return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventsSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetCalendarEventsSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Blocked Slots
+        /// Get Blocked Slots. calendarId finds blocks set on an event calendar only. Blocks set on a host (assignedUserId) are found by userId: the host whose blocks to list, including blocks made for personal, round robin and collective calendars.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,7 +89,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.BlockedSlots
             return new global::Soenneker.HighLevel.OpenApiClient.Calendars.BlockedSlots.BlockedSlotsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get Blocked Slots
+        /// Get Blocked Slots. calendarId finds blocks set on an event calendar only. Blocks set on a host (assignedUserId) are found by userId: the host whose blocks to list, including blocks made for personal, round robin and collective calendars.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class BlockedSlotsRequestBuilderGetQueryParameters 
@@ -104,7 +104,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.BlockedSlots
             [QueryParameter("calendarId")]
             public string CalendarId { get; set; }
 #endif
-            /// <summary>End Time (in millis)</summary>
+            /// <summary>End of the range, epoch milliseconds</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("endTime")]
@@ -134,7 +134,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Calendars.BlockedSlots
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
 #endif
-            /// <summary>Start Time (in millis)</summary>
+            /// <summary>Start of the range, epoch milliseconds</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("startTime")]

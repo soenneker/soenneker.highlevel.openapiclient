@@ -27,12 +27,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("cta") is { } nullNodeCta && nullNodeCta.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Cta = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
+            if (parseNode.GetChildNode("descriptions") is null) { _explicitNullValueDescriptions = default!; _explicitNullProperties?.Remove("descriptions"); }
+            else if (parseNode.GetChildNode("descriptions") is { } nullNodeDescriptions && nullNodeDescriptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Descriptions = null;
             if (parseNode.GetChildNode("destinationFormId") is null) { _explicitNullValueDestinationFormId = default!; _explicitNullProperties?.Remove("destinationFormId"); }
             else if (parseNode.GetChildNode("destinationFormId") is { } nullNodeDestinationFormId && nullNodeDestinationFormId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DestinationFormId = null;
             if (parseNode.GetChildNode("destinationLink") is null) { _explicitNullValueDestinationLink = default!; _explicitNullProperties?.Remove("destinationLink"); }
             else if (parseNode.GetChildNode("destinationLink") is { } nullNodeDestinationLink && nullNodeDestinationLink.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DestinationLink = null;
             if (parseNode.GetChildNode("headline") is null) { _explicitNullValueHeadline = default!; _explicitNullProperties?.Remove("headline"); }
             else if (parseNode.GetChildNode("headline") is { } nullNodeHeadline && nullNodeHeadline.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Headline = null;
+            if (parseNode.GetChildNode("headlines") is null) { _explicitNullValueHeadlines = default!; _explicitNullProperties?.Remove("headlines"); }
+            else if (parseNode.GetChildNode("headlines") is { } nullNodeHeadlines && nullNodeHeadlines.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Headlines = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("imageUrl") is null) { _explicitNullValueImageUrl = default!; _explicitNullProperties?.Remove("imageUrl"); }
@@ -49,6 +53,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("primaryText") is null) { _explicitNullValuePrimaryText = default!; _explicitNullProperties?.Remove("primaryText"); }
             else if (parseNode.GetChildNode("primaryText") is { } nullNodePrimaryText && nullNodePrimaryText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PrimaryText = null;
+            if (parseNode.GetChildNode("primaryTexts") is null) { _explicitNullValuePrimaryTexts = default!; _explicitNullProperties?.Remove("primaryTexts"); }
+            else if (parseNode.GetChildNode("primaryTexts") is { } nullNodePrimaryTexts && nullNodePrimaryTexts.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PrimaryTexts = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -83,7 +89,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ConversationFormId { get => _explicitNullValueConversationFormId; set { _explicitNullValueConversationFormId = value; AdditionalData?.Remove("conversationFormId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversationFormId"); else _explicitNullProperties?.Remove("conversationFormId"); } }
         private string _explicitNullValueConversationFormId = default!;
 #endif
-        /// <summary>Call to action type</summary>
+        /// <summary>Call-to-action button. Valid values depend on the parent campaign objective (and, for sales, the ad set `conversionLocation`) — OUTCOME_LEADS: `APPLY_NOW`, `DOWNLOAD`, `GET_OFFER`, `GET_QUOTE`, `LEARN_MORE`, `SIGN_UP`, `SUBSCRIBE`; OUTCOME_TRAFFIC: `APPLY_NOW`, `BOOK_TRAVEL`, `BUY_NOW`, `CONTACT_US`, `GET_OFFER`, `GET_PROMOTIONS`, `GET_QUOTE`, `LEARN_MORE`, `NO_BUTTON`, `ORDER_NOW`, `SHOP_NOW`, `SIGN_UP`, `SUBSCRIBE`; OUTCOME_ENGAGEMENT: `APPLY_NOW`, `BOOK_TRAVEL`, `CONTACT_US`, `GET_PROMOTIONS`, `GET_QUOTE`, `INQUIRE_NOW`, `LEARN_MORE`, `MESSAGE_PAGE`, `ORDER_NOW`, `SEND_UPDATES`, `SHOP_NOW`, `SIGN_UP`, `SUBSCRIBE`; OUTCOME_SALES with `conversionLocation: messaging`: `APPLY_NOW`, `BOOK_TRAVEL`, `CONTACT_US`, `GET_QUOTE`, `LEARN_MORE`, `MESSAGE_PAGE`, `ORDER_NOW`, `PLAY_GAME`, `SHOP_NOW`, `SIGN_UP`, `SUBSCRIBE`; OUTCOME_SALES with `conversionLocation: website`: `APPLY_NOW`, `BOOK_TRAVEL`, `BUY_TICKETS`, `CONTACT_US`, `GET_OFFER`, `GET_QUOTE`, `GET_SHOWTIMES`, `LEARN_MORE`, `LISTEN_NOW`, `ORDER_NOW`, `PLAY_GAME`, `SHOP_NOW`, `SIGN_UP`, `SUBSCRIBE`, `WATCH_MORE`. Note `BOOK_TRAVEL` is the &quot;Book now&quot; button. Not validated server-side, so values outside this set are forwarded to Facebook and may be rejected there.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Cta { get => _explicitNullValueCta; set { _explicitNullValueCta = value; AdditionalData?.Remove("cta"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("cta"); else _explicitNullProperties?.Remove("cta"); } }
@@ -93,7 +99,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Cta { get => _explicitNullValueCta; set { _explicitNullValueCta = value; AdditionalData?.Remove("cta"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("cta"); else _explicitNullProperties?.Remove("cta"); } }
         private string _explicitNullValueCta = default!;
 #endif
-        /// <summary>Ad description text</summary>
+        /// <summary>Single ad description. SINGLE (image and video) ads take their description from the `descriptions` array, and carousel cards from `media[].description`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
@@ -102,6 +108,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private string _explicitNullValueDescription = default!;
+#endif
+        /// <summary>Description variants. Applies to SINGLE (image and video) ads only — carousel ads take their per-card description from `media[].description`. Supply more than one to run Facebook text variations.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoDescriptionsItem>? Descriptions { get => _explicitNullValueDescriptions; set { _explicitNullValueDescriptions = value; AdditionalData?.Remove("descriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("descriptions"); else _explicitNullProperties?.Remove("descriptions"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoDescriptionsItem>? _explicitNullValueDescriptions = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoDescriptionsItem> Descriptions { get => _explicitNullValueDescriptions; set { _explicitNullValueDescriptions = value; AdditionalData?.Remove("descriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("descriptions"); else _explicitNullProperties?.Remove("descriptions"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoDescriptionsItem> _explicitNullValueDescriptions = default!;
 #endif
         /// <summary>Destination form ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -123,7 +139,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string DestinationLink { get => _explicitNullValueDestinationLink; set { _explicitNullValueDestinationLink = value; AdditionalData?.Remove("destinationLink"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("destinationLink"); else _explicitNullProperties?.Remove("destinationLink"); } }
         private string _explicitNullValueDestinationLink = default!;
 #endif
-        /// <summary>Ad headline text</summary>
+        /// <summary>Ad-level headline for CAROUSEL ads — used for any card that does not set its own `media[].headline`. SINGLE (image and video) ads take their headline from the `headlines` array instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Headline { get => _explicitNullValueHeadline; set { _explicitNullValueHeadline = value; AdditionalData?.Remove("headline"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("headline"); else _explicitNullProperties?.Remove("headline"); } }
@@ -132,6 +148,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string Headline { get => _explicitNullValueHeadline; set { _explicitNullValueHeadline = value; AdditionalData?.Remove("headline"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("headline"); else _explicitNullProperties?.Remove("headline"); } }
         private string _explicitNullValueHeadline = default!;
+#endif
+        /// <summary>Headline variants. Applies to SINGLE (image and video) ads only — carousel ads take their per-card headline from `media[].headline`, falling back to the singular `headline`. Supply more than one to run Facebook text variations.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoHeadlinesItem>? Headlines { get => _explicitNullValueHeadlines; set { _explicitNullValueHeadlines = value; AdditionalData?.Remove("headlines"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("headlines"); else _explicitNullProperties?.Remove("headlines"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoHeadlinesItem>? _explicitNullValueHeadlines = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoHeadlinesItem> Headlines { get => _explicitNullValueHeadlines; set { _explicitNullValueHeadlines = value; AdditionalData?.Remove("headlines"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("headlines"); else _explicitNullProperties?.Remove("headlines"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoHeadlinesItem> _explicitNullValueHeadlines = default!;
 #endif
         /// <summary>Ad identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -189,7 +215,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>Ad primary text</summary>
+        /// <summary>Single primary text. Normalised into `primaryTexts` when that array is empty, so send `primaryTexts` instead unless you have exactly one variant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PrimaryText { get => _explicitNullValuePrimaryText; set { _explicitNullValuePrimaryText = value; AdditionalData?.Remove("primaryText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("primaryText"); else _explicitNullProperties?.Remove("primaryText"); } }
@@ -198,6 +224,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #else
         public string PrimaryText { get => _explicitNullValuePrimaryText; set { _explicitNullValuePrimaryText = value; AdditionalData?.Remove("primaryText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("primaryText"); else _explicitNullProperties?.Remove("primaryText"); } }
         private string _explicitNullValuePrimaryText = default!;
+#endif
+        /// <summary>Primary text variants. Used by every media type. Supply more than one to run Facebook text variations; with a single entry it becomes the ad message. Prefer this over the singular `primaryText`.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoPrimaryTextsItem>? PrimaryTexts { get => _explicitNullValuePrimaryTexts; set { _explicitNullValuePrimaryTexts = value; AdditionalData?.Remove("primaryTexts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("primaryTexts"); else _explicitNullProperties?.Remove("primaryTexts"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoPrimaryTextsItem>? _explicitNullValuePrimaryTexts = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoPrimaryTextsItem> PrimaryTexts { get => _explicitNullValuePrimaryTexts; set { _explicitNullValuePrimaryTexts = value; AdditionalData?.Remove("primaryTexts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("primaryTexts"); else _explicitNullProperties?.Remove("primaryTexts"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoPrimaryTextsItem> _explicitNullValuePrimaryTexts = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDto"/> and sets the default values.
@@ -222,16 +258,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(16)
+            return new Dictionary<string, Action<IParseNode>>(19)
             {
                 { "adsetId", n => { AdsetId = n.GetStringValue(); } },
                 { "campaignId", n => { CampaignId = n.GetStringValue(); } },
                 { "conversationFormId", n => { ConversationFormId = n.GetStringValue(); } },
                 { "cta", n => { Cta = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
+                { "descriptions", n => { Descriptions = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoDescriptionsItem>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoDescriptionsItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "destinationFormId", n => { DestinationFormId = n.GetStringValue(); } },
                 { "destinationLink", n => { DestinationLink = n.GetStringValue(); } },
                 { "headline", n => { Headline = n.GetStringValue(); } },
+                { "headlines", n => { Headlines = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoHeadlinesItem>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoHeadlinesItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "imageUrl", n => { ImageUrl = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
@@ -240,6 +278,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "multiAdvertiserAds", n => { MultiAdvertiserAds = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "primaryText", n => { PrimaryText = n.GetStringValue(); } },
+                { "primaryTexts", n => { PrimaryTexts = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoPrimaryTextsItem>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoPrimaryTextsItem.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -254,9 +293,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteStringValue("conversationFormId", ConversationFormId);
             writer.WriteStringValue("cta", Cta);
             writer.WriteStringValue("description", Description);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoDescriptionsItem>("descriptions", Descriptions);
             writer.WriteStringValue("destinationFormId", DestinationFormId);
             writer.WriteStringValue("destinationLink", DestinationLink);
             writer.WriteStringValue("headline", Headline);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoHeadlinesItem>("headlines", Headlines);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("imageUrl", ImageUrl);
             writer.WriteStringValue("locationId", LocationId);
@@ -265,6 +306,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteBoolValue("multiAdvertiserAds", MultiAdvertiserAds);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("primaryText", PrimaryText);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertAdDtoPrimaryTextsItem>("primaryTexts", PrimaryTexts);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

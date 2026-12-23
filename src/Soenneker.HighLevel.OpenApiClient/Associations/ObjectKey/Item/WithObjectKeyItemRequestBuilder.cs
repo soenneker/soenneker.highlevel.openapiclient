@@ -43,6 +43,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto?> GetAsync(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item.WithObjectKeyItemRequestBuilder.WithObjectKeyItemRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -68,6 +69,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public RequestInformation ToGetRequestInformation(Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item.WithObjectKeyItemRequestBuilder.WithObjectKeyItemRequestBuilderGetQueryParameters>>? requestConfiguration = default)
@@ -87,6 +89,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item.WithObjectKeyItemRequestBuilder"/></returns>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item.WithObjectKeyItemRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item.WithObjectKeyItemRequestBuilder(rawUrl, RequestAdapter);
@@ -97,18 +100,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.ObjectKey.Item
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithObjectKeyItemRequestBuilderGetQueryParameters 
         {
+            /// <summary>Your Sub Account&apos;s ID</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string? LocationId { get; set; }
-            #pragma warning restore CS1591
 #nullable restore
 #else
-            #pragma warning disable CS1591
             [QueryParameter("locationId")]
             public string LocationId { get; set; }
-            #pragma warning restore CS1591
 #endif
         }
     }

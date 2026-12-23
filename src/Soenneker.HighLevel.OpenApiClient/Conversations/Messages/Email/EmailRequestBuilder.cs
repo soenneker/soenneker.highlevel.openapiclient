@@ -16,7 +16,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Email
     public partial class EmailRequestBuilder : BaseRequestBuilder
     {
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.conversations.messages.email.item collection</summary>
-        /// <param name="position">Unique identifier of the item</param>
+        /// <param name="position">Email message Id</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Email.Item.EmailItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.Conversations.Messages.Email.Item.EmailItemRequestBuilder this[string position]
         {

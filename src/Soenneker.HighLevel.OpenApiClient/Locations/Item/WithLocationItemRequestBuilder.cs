@@ -3,8 +3,10 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.HighLevel.OpenApiClient.Locations.Item.ConversationChannels;
 using Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomFields;
 using Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues;
+using Soenneker.HighLevel.OpenApiClient.Locations.Item.Permissions;
 using Soenneker.HighLevel.OpenApiClient.Locations.Item.RecurringTasks;
 using Soenneker.HighLevel.OpenApiClient.Locations.Item.Tags;
 using Soenneker.HighLevel.OpenApiClient.Locations.Item.Tasks;
@@ -24,15 +26,27 @@ namespace Soenneker.HighLevel.OpenApiClient.Locations.Item
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WithLocationItemRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The conversationChannels property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Locations.Item.ConversationChannels.ConversationChannelsRequestBuilder ConversationChannels
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Locations.Item.ConversationChannels.ConversationChannelsRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The customFields property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomFields.CustomFieldsRequestBuilder CustomFields
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomFields.CustomFieldsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The customValues property</summary>
+        [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues.CustomValuesRequestBuilder CustomValues
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.Locations.Item.CustomValues.CustomValuesRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The permissions property</summary>
+        [Obsolete("")]
+        public global::Soenneker.HighLevel.OpenApiClient.Locations.Item.Permissions.PermissionsRequestBuilder Permissions
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.Locations.Item.Permissions.PermissionsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The recurringTasks property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Locations.Item.RecurringTasks.RecurringTasksRequestBuilder RecurringTasks

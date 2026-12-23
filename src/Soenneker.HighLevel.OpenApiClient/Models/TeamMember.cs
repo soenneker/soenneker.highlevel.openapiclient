@@ -54,10 +54,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>🚨 Deprecated! Use `locationConfigurations.kind` instead.</summary>
         [Obsolete("")]
         public global::Soenneker.HighLevel.OpenApiClient.Models.TeamMemberMeetingLocationType? MeetingLocationType { get; private set; }
-        /// <summary>The priority property</summary>
+        /// <summary>Priority of the team member for round robin</summary>
         public double? Priority { get => _explicitNullValuePriority; set { _explicitNullValuePriority = value; AdditionalData?.Remove("priority"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("priority"); else _explicitNullProperties?.Remove("priority"); } }
         private double? _explicitNullValuePriority = default!;
-        /// <summary>The userId property</summary>
+        /// <summary>User ID of the team member</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UserId { get => _explicitNullValueUserId; set { _explicitNullValueUserId = value; AdditionalData?.Remove("userId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("userId"); else _explicitNullProperties?.Remove("userId"); } }

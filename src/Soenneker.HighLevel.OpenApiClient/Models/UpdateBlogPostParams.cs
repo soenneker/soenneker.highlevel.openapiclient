@@ -17,6 +17,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("archived") is null) { _explicitNullValueArchived = default!; _explicitNullProperties?.Remove("archived"); }
+            else if (parseNode.GetChildNode("archived") is { } nullNodeArchived && nullNodeArchived.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Archived = null;
+            if (parseNode.GetChildNode("assistModeData") is null) { _explicitNullValueAssistModeData = default!; _explicitNullProperties?.Remove("assistModeData"); }
+            else if (parseNode.GetChildNode("assistModeData") is { } nullNodeAssistModeData && nullNodeAssistModeData.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AssistModeData = null;
             if (parseNode.GetChildNode("author") is null) { _explicitNullValueAuthor = default!; _explicitNullProperties?.Remove("author"); }
             else if (parseNode.GetChildNode("author") is { } nullNodeAuthor && nullNodeAuthor.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Author = null;
             if (parseNode.GetChildNode("blogId") is null) { _explicitNullValueBlogId = default!; _explicitNullProperties?.Remove("blogId"); }
@@ -25,31 +29,72 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("canonicalLink") is { } nullNodeCanonicalLink && nullNodeCanonicalLink.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CanonicalLink = null;
             if (parseNode.GetChildNode("categories") is null) { _explicitNullValueCategories = default!; _explicitNullProperties?.Remove("categories"); }
             else if (parseNode.GetChildNode("categories") is { } nullNodeCategories && nullNodeCategories.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Categories = null;
+            if (parseNode.GetChildNode("conversationHistoryPath") is null) { _explicitNullValueConversationHistoryPath = default!; _explicitNullProperties?.Remove("conversationHistoryPath"); }
+            else if (parseNode.GetChildNode("conversationHistoryPath") is { } nullNodeConversationHistoryPath && nullNodeConversationHistoryPath.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ConversationHistoryPath = null;
+            if (parseNode.GetChildNode("currentVersion") is null) { _explicitNullValueCurrentVersion = default!; _explicitNullProperties?.Remove("currentVersion"); }
+            else if (parseNode.GetChildNode("currentVersion") is { } nullNodeCurrentVersion && nullNodeCurrentVersion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CurrentVersion = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
+            if (parseNode.GetChildNode("externalFonts") is null) { _explicitNullValueExternalFonts = default!; _explicitNullProperties?.Remove("externalFonts"); }
+            else if (parseNode.GetChildNode("externalFonts") is { } nullNodeExternalFonts && nullNodeExternalFonts.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExternalFonts = null;
             if (parseNode.GetChildNode("imageAltText") is null) { _explicitNullValueImageAltText = default!; _explicitNullProperties?.Remove("imageAltText"); }
             else if (parseNode.GetChildNode("imageAltText") is { } nullNodeImageAltText && nullNodeImageAltText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ImageAltText = null;
             if (parseNode.GetChildNode("imageUrl") is null) { _explicitNullValueImageUrl = default!; _explicitNullProperties?.Remove("imageUrl"); }
             else if (parseNode.GetChildNode("imageUrl") is { } nullNodeImageUrl && nullNodeImageUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ImageUrl = null;
+            if (parseNode.GetChildNode("importId") is null) { _explicitNullValueImportId = default!; _explicitNullProperties?.Remove("importId"); }
+            else if (parseNode.GetChildNode("importId") is { } nullNodeImportId && nullNodeImportId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ImportId = null;
+            if (parseNode.GetChildNode("isAiGenerated") is null) { _explicitNullValueIsAiGenerated = default!; _explicitNullProperties?.Remove("isAiGenerated"); }
+            else if (parseNode.GetChildNode("isAiGenerated") is { } nullNodeIsAiGenerated && nullNodeIsAiGenerated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsAiGenerated = null;
+            if (parseNode.GetChildNode("isAutoSave") is null) { _explicitNullValueIsAutoSave = default!; _explicitNullProperties?.Remove("isAutoSave"); }
+            else if (parseNode.GetChildNode("isAutoSave") is { } nullNodeIsAutoSave && nullNodeIsAutoSave.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsAutoSave = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
+            if (parseNode.GetChildNode("metaData") is null) { _explicitNullValueMetaData = default!; _explicitNullProperties?.Remove("metaData"); }
+            else if (parseNode.GetChildNode("metaData") is { } nullNodeMetaData && nullNodeMetaData.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MetaData = null;
+            if (parseNode.GetChildNode("originId") is null) { _explicitNullValueOriginId = default!; _explicitNullProperties?.Remove("originId"); }
+            else if (parseNode.GetChildNode("originId") is { } nullNodeOriginId && nullNodeOriginId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OriginId = null;
             if (parseNode.GetChildNode("publishedAt") is null) { _explicitNullValuePublishedAt = default!; _explicitNullProperties?.Remove("publishedAt"); }
             else if (parseNode.GetChildNode("publishedAt") is { } nullNodePublishedAt && nullNodePublishedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PublishedAt = null;
             if (parseNode.GetChildNode("rawHTML") is null) { _explicitNullValueRawHTML = default!; _explicitNullProperties?.Remove("rawHTML"); }
             else if (parseNode.GetChildNode("rawHTML") is { } nullNodeRawHTML && nullNodeRawHTML.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RawHTML = null;
+            if (parseNode.GetChildNode("readTimeInMinutes") is null) { _explicitNullValueReadTimeInMinutes = default!; _explicitNullProperties?.Remove("readTimeInMinutes"); }
+            else if (parseNode.GetChildNode("readTimeInMinutes") is { } nullNodeReadTimeInMinutes && nullNodeReadTimeInMinutes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReadTimeInMinutes = null;
+            if (parseNode.GetChildNode("scheduledAt") is null) { _explicitNullValueScheduledAt = default!; _explicitNullProperties?.Remove("scheduledAt"); }
+            else if (parseNode.GetChildNode("scheduledAt") is { } nullNodeScheduledAt && nullNodeScheduledAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ScheduledAt = null;
             if (parseNode.GetChildNode("status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("status"); }
             else if (parseNode.GetChildNode("status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
             if (parseNode.GetChildNode("tags") is null) { _explicitNullValueTags = default!; _explicitNullProperties?.Remove("tags"); }
             else if (parseNode.GetChildNode("tags") is { } nullNodeTags && nullNodeTags.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Tags = null;
             if (parseNode.GetChildNode("title") is null) { _explicitNullValueTitle = default!; _explicitNullProperties?.Remove("title"); }
             else if (parseNode.GetChildNode("title") is { } nullNodeTitle && nullNodeTitle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Title = null;
+            if (parseNode.GetChildNode("tocStyle") is null) { _explicitNullValueTocStyle = default!; _explicitNullProperties?.Remove("tocStyle"); }
+            else if (parseNode.GetChildNode("tocStyle") is { } nullNodeTocStyle && nullNodeTocStyle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TocStyle = null;
+            if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
+            else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
+            if (parseNode.GetChildNode("isAIGenerated") is null) { _explicitNullValueUpdateBlogPostParamsIsAIGenerated = default!; _explicitNullProperties?.Remove("isAIGenerated"); }
+            else if (parseNode.GetChildNode("isAIGenerated") is { } nullNodeUpdateBlogPostParamsIsAIGenerated && nullNodeUpdateBlogPostParamsIsAIGenerated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdateBlogPostParamsIsAIGenerated = null;
             if (parseNode.GetChildNode("urlSlug") is null) { _explicitNullValueUrlSlug = default!; _explicitNullProperties?.Remove("urlSlug"); }
             else if (parseNode.GetChildNode("urlSlug") is { } nullNodeUrlSlug && nullNodeUrlSlug.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UrlSlug = null;
+            if (parseNode.GetChildNode("wordCount") is null) { _explicitNullValueWordCount = default!; _explicitNullProperties?.Remove("wordCount"); }
+            else if (parseNode.GetChildNode("wordCount") is { } nullNodeWordCount && nullNodeWordCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WordCount = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>This needs to be author id, which you can get from the author get api call.</summary>
+        /// <summary>Whether the blog post is archived</summary>
+        public bool? Archived { get => _explicitNullValueArchived; set { _explicitNullValueArchived = value; AdditionalData?.Remove("archived"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("archived"); else _explicitNullProperties?.Remove("archived"); } }
+        private bool? _explicitNullValueArchived = default!;
+        /// <summary>Assist-mode configuration captured at the time of generation</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsAssistModeData? AssistModeData { get => _explicitNullValueAssistModeData; set { _explicitNullValueAssistModeData = value; AdditionalData?.Remove("assistModeData"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assistModeData"); else _explicitNullProperties?.Remove("assistModeData"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsAssistModeData? _explicitNullValueAssistModeData = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsAssistModeData AssistModeData { get => _explicitNullValueAssistModeData; set { _explicitNullValueAssistModeData = value; AdditionalData?.Remove("assistModeData"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("assistModeData"); else _explicitNullProperties?.Remove("assistModeData"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsAssistModeData _explicitNullValueAssistModeData = default!;
+#endif
+        /// <summary>Identifier of the author of the blog post</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Author { get => _explicitNullValueAuthor; set { _explicitNullValueAuthor = value; AdditionalData?.Remove("author"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("author"); else _explicitNullProperties?.Remove("author"); } }
@@ -59,7 +104,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Author { get => _explicitNullValueAuthor; set { _explicitNullValueAuthor = value; AdditionalData?.Remove("author"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("author"); else _explicitNullProperties?.Remove("author"); } }
         private string _explicitNullValueAuthor = default!;
 #endif
-        /// <summary>You can find the blog id from blog site dashboard link</summary>
+        /// <summary>Identifier of the blog site the post belongs to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? BlogId { get => _explicitNullValueBlogId; set { _explicitNullValueBlogId = value; AdditionalData?.Remove("blogId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("blogId"); else _explicitNullProperties?.Remove("blogId"); } }
@@ -69,7 +114,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string BlogId { get => _explicitNullValueBlogId; set { _explicitNullValueBlogId = value; AdditionalData?.Remove("blogId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("blogId"); else _explicitNullProperties?.Remove("blogId"); } }
         private string _explicitNullValueBlogId = default!;
 #endif
-        /// <summary>The canonicalLink property</summary>
+        /// <summary>Canonical link override for SEO</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? CanonicalLink { get => _explicitNullValueCanonicalLink; set { _explicitNullValueCanonicalLink = value; AdditionalData?.Remove("canonicalLink"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("canonicalLink"); else _explicitNullProperties?.Remove("canonicalLink"); } }
@@ -79,7 +124,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string CanonicalLink { get => _explicitNullValueCanonicalLink; set { _explicitNullValueCanonicalLink = value; AdditionalData?.Remove("canonicalLink"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("canonicalLink"); else _explicitNullProperties?.Remove("canonicalLink"); } }
         private string _explicitNullValueCanonicalLink = default!;
 #endif
-        /// <summary>This needs to be array of category ids, which you can get from the category get api call.</summary>
+        /// <summary>Identifiers of categories the blog post belongs to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Categories { get => _explicitNullValueCategories; set { _explicitNullValueCategories = value; AdditionalData?.Remove("categories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categories"); else _explicitNullProperties?.Remove("categories"); } }
@@ -89,7 +134,27 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Categories { get => _explicitNullValueCategories; set { _explicitNullValueCategories = value; AdditionalData?.Remove("categories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("categories"); else _explicitNullProperties?.Remove("categories"); } }
         private List<string> _explicitNullValueCategories = default!;
 #endif
-        /// <summary>The description property</summary>
+        /// <summary>Storage path of the conversation history for AI-assisted edits</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ConversationHistoryPath { get => _explicitNullValueConversationHistoryPath; set { _explicitNullValueConversationHistoryPath = value; AdditionalData?.Remove("conversationHistoryPath"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversationHistoryPath"); else _explicitNullProperties?.Remove("conversationHistoryPath"); } }
+        private string? _explicitNullValueConversationHistoryPath = default!;
+#nullable restore
+#else
+        public string ConversationHistoryPath { get => _explicitNullValueConversationHistoryPath; set { _explicitNullValueConversationHistoryPath = value; AdditionalData?.Remove("conversationHistoryPath"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("conversationHistoryPath"); else _explicitNullProperties?.Remove("conversationHistoryPath"); } }
+        private string _explicitNullValueConversationHistoryPath = default!;
+#endif
+        /// <summary>Identifier of the current version of the blog post</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? CurrentVersion { get => _explicitNullValueCurrentVersion; set { _explicitNullValueCurrentVersion = value; AdditionalData?.Remove("currentVersion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("currentVersion"); else _explicitNullProperties?.Remove("currentVersion"); } }
+        private string? _explicitNullValueCurrentVersion = default!;
+#nullable restore
+#else
+        public string CurrentVersion { get => _explicitNullValueCurrentVersion; set { _explicitNullValueCurrentVersion = value; AdditionalData?.Remove("currentVersion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("currentVersion"); else _explicitNullProperties?.Remove("currentVersion"); } }
+        private string _explicitNullValueCurrentVersion = default!;
+#endif
+        /// <summary>Short description or excerpt for the blog post</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
@@ -99,7 +164,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private string _explicitNullValueDescription = default!;
 #endif
-        /// <summary>The imageAltText property</summary>
+        /// <summary>External fonts referenced by the blog post body</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? ExternalFonts { get => _explicitNullValueExternalFonts; set { _explicitNullValueExternalFonts = value; AdditionalData?.Remove("externalFonts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("externalFonts"); else _explicitNullProperties?.Remove("externalFonts"); } }
+        private List<string>? _explicitNullValueExternalFonts = default!;
+#nullable restore
+#else
+        public List<string> ExternalFonts { get => _explicitNullValueExternalFonts; set { _explicitNullValueExternalFonts = value; AdditionalData?.Remove("externalFonts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("externalFonts"); else _explicitNullProperties?.Remove("externalFonts"); } }
+        private List<string> _explicitNullValueExternalFonts = default!;
+#endif
+        /// <summary>Alt text for the cover image</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ImageAltText { get => _explicitNullValueImageAltText; set { _explicitNullValueImageAltText = value; AdditionalData?.Remove("imageAltText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("imageAltText"); else _explicitNullProperties?.Remove("imageAltText"); } }
@@ -109,7 +184,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ImageAltText { get => _explicitNullValueImageAltText; set { _explicitNullValueImageAltText = value; AdditionalData?.Remove("imageAltText"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("imageAltText"); else _explicitNullProperties?.Remove("imageAltText"); } }
         private string _explicitNullValueImageAltText = default!;
 #endif
-        /// <summary>The imageUrl property</summary>
+        /// <summary>Cover image URL for the blog post</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ImageUrl { get => _explicitNullValueImageUrl; set { _explicitNullValueImageUrl = value; AdditionalData?.Remove("imageUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("imageUrl"); else _explicitNullProperties?.Remove("imageUrl"); } }
@@ -119,7 +194,23 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string ImageUrl { get => _explicitNullValueImageUrl; set { _explicitNullValueImageUrl = value; AdditionalData?.Remove("imageUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("imageUrl"); else _explicitNullProperties?.Remove("imageUrl"); } }
         private string _explicitNullValueImageUrl = default!;
 #endif
-        /// <summary>The locationId property</summary>
+        /// <summary>Identifier of the import record this post was created from</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ImportId { get => _explicitNullValueImportId; set { _explicitNullValueImportId = value; AdditionalData?.Remove("importId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("importId"); else _explicitNullProperties?.Remove("importId"); } }
+        private string? _explicitNullValueImportId = default!;
+#nullable restore
+#else
+        public string ImportId { get => _explicitNullValueImportId; set { _explicitNullValueImportId = value; AdditionalData?.Remove("importId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("importId"); else _explicitNullProperties?.Remove("importId"); } }
+        private string _explicitNullValueImportId = default!;
+#endif
+        /// <summary>Whether the blog post was generated using AI assistance</summary>
+        public bool? IsAiGenerated { get => _explicitNullValueIsAiGenerated; set { _explicitNullValueIsAiGenerated = value; AdditionalData?.Remove("isAiGenerated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isAiGenerated"); else _explicitNullProperties?.Remove("isAiGenerated"); } }
+        private bool? _explicitNullValueIsAiGenerated = default!;
+        /// <summary>Whether this update is an automatic save from the editor</summary>
+        public bool? IsAutoSave { get => _explicitNullValueIsAutoSave; set { _explicitNullValueIsAutoSave = value; AdditionalData?.Remove("isAutoSave"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isAutoSave"); else _explicitNullProperties?.Remove("isAutoSave"); } }
+        private bool? _explicitNullValueIsAutoSave = default!;
+        /// <summary>Sub-account (location) identifier the blog post belongs to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
@@ -129,7 +220,27 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>Provide ISO timestamp</summary>
+        /// <summary>Metadata about actors that performed lifecycle actions on the post</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsMetaData? MetaData { get => _explicitNullValueMetaData; set { _explicitNullValueMetaData = value; AdditionalData?.Remove("metaData"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metaData"); else _explicitNullProperties?.Remove("metaData"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsMetaData? _explicitNullValueMetaData = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsMetaData MetaData { get => _explicitNullValueMetaData; set { _explicitNullValueMetaData = value; AdditionalData?.Remove("metaData"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("metaData"); else _explicitNullProperties?.Remove("metaData"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsMetaData _explicitNullValueMetaData = default!;
+#endif
+        /// <summary>External identifier when the post was imported from another system</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? OriginId { get => _explicitNullValueOriginId; set { _explicitNullValueOriginId = value; AdditionalData?.Remove("originId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("originId"); else _explicitNullProperties?.Remove("originId"); } }
+        private string? _explicitNullValueOriginId = default!;
+#nullable restore
+#else
+        public string OriginId { get => _explicitNullValueOriginId; set { _explicitNullValueOriginId = value; AdditionalData?.Remove("originId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("originId"); else _explicitNullProperties?.Remove("originId"); } }
+        private string _explicitNullValueOriginId = default!;
+#endif
+        /// <summary>Timestamp when the post was (or will be) published</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PublishedAt { get => _explicitNullValuePublishedAt; set { _explicitNullValuePublishedAt = value; AdditionalData?.Remove("publishedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("publishedAt"); else _explicitNullProperties?.Remove("publishedAt"); } }
@@ -139,7 +250,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string PublishedAt { get => _explicitNullValuePublishedAt; set { _explicitNullValuePublishedAt = value; AdditionalData?.Remove("publishedAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("publishedAt"); else _explicitNullProperties?.Remove("publishedAt"); } }
         private string _explicitNullValuePublishedAt = default!;
 #endif
-        /// <summary>The rawHTML property</summary>
+        /// <summary>Full HTML body of the blog post</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? RawHTML { get => _explicitNullValueRawHTML; set { _explicitNullValueRawHTML = value; AdditionalData?.Remove("rawHTML"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rawHTML"); else _explicitNullProperties?.Remove("rawHTML"); } }
@@ -149,10 +260,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string RawHTML { get => _explicitNullValueRawHTML; set { _explicitNullValueRawHTML = value; AdditionalData?.Remove("rawHTML"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rawHTML"); else _explicitNullProperties?.Remove("rawHTML"); } }
         private string _explicitNullValueRawHTML = default!;
 #endif
-        /// <summary>The status property</summary>
+        /// <summary>Estimated read time of the blog post, in minutes</summary>
+        public double? ReadTimeInMinutes { get => _explicitNullValueReadTimeInMinutes; set { _explicitNullValueReadTimeInMinutes = value; AdditionalData?.Remove("readTimeInMinutes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("readTimeInMinutes"); else _explicitNullProperties?.Remove("readTimeInMinutes"); } }
+        private double? _explicitNullValueReadTimeInMinutes = default!;
+        /// <summary>Timestamp when the post is scheduled to publish. Required when status is SCHEDULED; must be at least 10 minutes in the future</summary>
+        public DateTimeOffset? ScheduledAt { get => _explicitNullValueScheduledAt; set { _explicitNullValueScheduledAt = value; AdditionalData?.Remove("scheduledAt"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("scheduledAt"); else _explicitNullProperties?.Remove("scheduledAt"); } }
+        private DateTimeOffset? _explicitNullValueScheduledAt = default!;
+        /// <summary>Publication status of the blog post</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsStatus? _explicitNullValueStatus = default!;
-        /// <summary>The tags property</summary>
+        /// <summary>Tags applied to the blog post</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
@@ -162,7 +279,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public List<string> Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
         private List<string> _explicitNullValueTags = default!;
 #endif
-        /// <summary>The title property</summary>
+        /// <summary>Title of the blog post</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }
@@ -172,7 +289,31 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Title { get => _explicitNullValueTitle; set { _explicitNullValueTitle = value; AdditionalData?.Remove("title"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("title"); else _explicitNullProperties?.Remove("title"); } }
         private string _explicitNullValueTitle = default!;
 #endif
-        /// <summary>The urlSlug property</summary>
+        /// <summary>Table-of-contents style preference for the post</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? TocStyle { get => _explicitNullValueTocStyle; set { _explicitNullValueTocStyle = value; AdditionalData?.Remove("tocStyle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tocStyle"); else _explicitNullProperties?.Remove("tocStyle"); } }
+        private string? _explicitNullValueTocStyle = default!;
+#nullable restore
+#else
+        public string TocStyle { get => _explicitNullValueTocStyle; set { _explicitNullValueTocStyle = value; AdditionalData?.Remove("tocStyle"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tocStyle"); else _explicitNullProperties?.Remove("tocStyle"); } }
+        private string _explicitNullValueTocStyle = default!;
+#endif
+        /// <summary>Post type marker (e.g., &quot;preview&quot;)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
+        private string? _explicitNullValueType = default!;
+#nullable restore
+#else
+        public string Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
+        private string _explicitNullValueType = default!;
+#endif
+        /// <summary>Deprecated. Use `isAiGenerated` instead. Kept for backwards compatibility.</summary>
+        [Obsolete("")]
+        public bool? UpdateBlogPostParamsIsAIGenerated { get => _explicitNullValueUpdateBlogPostParamsIsAIGenerated; set { _explicitNullValueUpdateBlogPostParamsIsAIGenerated = value; AdditionalData?.Remove("isAIGenerated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isAIGenerated"); else _explicitNullProperties?.Remove("isAIGenerated"); } }
+        private bool? _explicitNullValueUpdateBlogPostParamsIsAIGenerated = default!;
+        /// <summary>URL-safe slug used in the blog post path</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? UrlSlug { get => _explicitNullValueUrlSlug; set { _explicitNullValueUrlSlug = value; AdditionalData?.Remove("urlSlug"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("urlSlug"); else _explicitNullProperties?.Remove("urlSlug"); } }
@@ -182,6 +323,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string UrlSlug { get => _explicitNullValueUrlSlug; set { _explicitNullValueUrlSlug = value; AdditionalData?.Remove("urlSlug"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("urlSlug"); else _explicitNullProperties?.Remove("urlSlug"); } }
         private string _explicitNullValueUrlSlug = default!;
 #endif
+        /// <summary>Total word count of the blog post body</summary>
+        public double? WordCount { get => _explicitNullValueWordCount; set { _explicitNullValueWordCount = value; AdditionalData?.Remove("wordCount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("wordCount"); else _explicitNullProperties?.Remove("wordCount"); } }
+        private double? _explicitNullValueWordCount = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParams"/> and sets the default values.
         /// </summary>
@@ -205,22 +349,38 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(14)
+            return new Dictionary<string, Action<IParseNode>>(30)
             {
+                { "archived", n => { Archived = n.GetBoolValue(); } },
+                { "assistModeData", n => { AssistModeData = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsAssistModeData>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsAssistModeData.CreateFromDiscriminatorValue); } },
                 { "author", n => { Author = n.GetStringValue(); } },
                 { "blogId", n => { BlogId = n.GetStringValue(); } },
                 { "canonicalLink", n => { CanonicalLink = n.GetStringValue(); } },
                 { "categories", n => { Categories = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "conversationHistoryPath", n => { ConversationHistoryPath = n.GetStringValue(); } },
+                { "currentVersion", n => { CurrentVersion = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
+                { "externalFonts", n => { ExternalFonts = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "imageAltText", n => { ImageAltText = n.GetStringValue(); } },
                 { "imageUrl", n => { ImageUrl = n.GetStringValue(); } },
+                { "importId", n => { ImportId = n.GetStringValue(); } },
+                { "isAiGenerated", n => { IsAiGenerated = n.GetBoolValue(); } },
+                { "isAutoSave", n => { IsAutoSave = n.GetBoolValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
+                { "metaData", n => { MetaData = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsMetaData>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsMetaData.CreateFromDiscriminatorValue); } },
+                { "originId", n => { OriginId = n.GetStringValue(); } },
                 { "publishedAt", n => { PublishedAt = n.GetStringValue(); } },
                 { "rawHTML", n => { RawHTML = n.GetStringValue(); } },
+                { "readTimeInMinutes", n => { ReadTimeInMinutes = n.GetDoubleValue(); } },
+                { "scheduledAt", n => { ScheduledAt = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
                 { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
+                { "tocStyle", n => { TocStyle = n.GetStringValue(); } },
+                { "type", n => { Type = n.GetStringValue(); } },
+                { "isAIGenerated", n => { UpdateBlogPostParamsIsAIGenerated = n.GetBoolValue(); } },
                 { "urlSlug", n => { UrlSlug = n.GetStringValue(); } },
+                { "wordCount", n => { WordCount = n.GetDoubleValue(); } },
             };
         }
         /// <summary>
@@ -230,20 +390,36 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("archived", Archived);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsAssistModeData>("assistModeData", AssistModeData);
             writer.WriteStringValue("author", Author);
             writer.WriteStringValue("blogId", BlogId);
             writer.WriteStringValue("canonicalLink", CanonicalLink);
             writer.WriteCollectionOfPrimitiveValues<string>("categories", Categories);
+            writer.WriteStringValue("conversationHistoryPath", ConversationHistoryPath);
+            writer.WriteStringValue("currentVersion", CurrentVersion);
             writer.WriteStringValue("description", Description);
+            writer.WriteCollectionOfPrimitiveValues<string>("externalFonts", ExternalFonts);
             writer.WriteStringValue("imageAltText", ImageAltText);
             writer.WriteStringValue("imageUrl", ImageUrl);
+            writer.WriteStringValue("importId", ImportId);
+            writer.WriteBoolValue("isAiGenerated", IsAiGenerated);
+            writer.WriteBoolValue("isAutoSave", IsAutoSave);
             writer.WriteStringValue("locationId", LocationId);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsMetaData>("metaData", MetaData);
+            writer.WriteStringValue("originId", OriginId);
             writer.WriteStringValue("publishedAt", PublishedAt);
             writer.WriteStringValue("rawHTML", RawHTML);
+            writer.WriteDoubleValue("readTimeInMinutes", ReadTimeInMinutes);
+            writer.WriteDateTimeOffsetValue("scheduledAt", ScheduledAt);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateBlogPostParamsStatus>("status", Status);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteStringValue("title", Title);
+            writer.WriteStringValue("tocStyle", TocStyle);
+            writer.WriteStringValue("type", Type);
+            writer.WriteBoolValue("isAIGenerated", UpdateBlogPostParamsIsAIGenerated);
             writer.WriteStringValue("urlSlug", UrlSlug);
+            writer.WriteDoubleValue("wordCount", WordCount);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

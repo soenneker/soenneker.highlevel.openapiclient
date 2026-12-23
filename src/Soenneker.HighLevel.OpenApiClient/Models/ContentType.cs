@@ -20,5 +20,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Quiz,
         #pragma warning restore CS1591
+        [EnumMember(Value = "funnel")]
+        #pragma warning disable CS1591
+        Funnel,
+        #pragma warning restore CS1591
     }
 }

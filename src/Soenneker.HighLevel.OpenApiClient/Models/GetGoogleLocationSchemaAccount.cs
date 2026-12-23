@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
     /// <summary>
-    /// Google Account Details
+    /// The Business Profile account that owns the location above, paired with it for this entry.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class GetGoogleLocationSchemaAccount : IAdditionalDataHolder, IParsable
@@ -30,7 +30,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("vettedState") is { } nullNodeVettedState && nullNodeVettedState.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VettedState = null;
         }
 
-        /// <summary>The accountName property</summary>
+        /// <summary>Display name of the Google Business account</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AccountName { get => _explicitNullValueAccountName; set { _explicitNullValueAccountName = value; AdditionalData?.Remove("accountName"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("accountName"); else _explicitNullProperties?.Remove("accountName"); } }
@@ -42,7 +42,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The name property</summary>
+        /// <summary>Business Profile account resource name, in the form `accounts/{accountId}`. Returned as-is from Google&apos;s Accounts API alongside each location; pass it back as `account.name` in the Attach Account (Step 3) request body.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -52,7 +52,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>The type property</summary>
+        /// <summary>Google account type, e.g. `PERSONAL`, `LOCATION_GROUP` or `ORGANIZATION`. Passed through from Google&apos;s API unmodified.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
@@ -62,7 +62,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private string _explicitNullValueType = default!;
 #endif
-        /// <summary>The verificationState property</summary>
+        /// <summary>Google&apos;s verification state for the account, e.g. `VERIFIED` or `UNVERIFIED`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? VerificationState { get => _explicitNullValueVerificationState; set { _explicitNullValueVerificationState = value; AdditionalData?.Remove("verificationState"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("verificationState"); else _explicitNullProperties?.Remove("verificationState"); } }
@@ -72,7 +72,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string VerificationState { get => _explicitNullValueVerificationState; set { _explicitNullValueVerificationState = value; AdditionalData?.Remove("verificationState"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("verificationState"); else _explicitNullProperties?.Remove("verificationState"); } }
         private string _explicitNullValueVerificationState = default!;
 #endif
-        /// <summary>The vettedState property</summary>
+        /// <summary>Google&apos;s vetting state for the account, e.g. `VETTED` or `NOT_VETTED`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? VettedState { get => _explicitNullValueVettedState; set { _explicitNullValueVettedState = value; AdditionalData?.Remove("vettedState"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("vettedState"); else _explicitNullProperties?.Remove("vettedState"); } }

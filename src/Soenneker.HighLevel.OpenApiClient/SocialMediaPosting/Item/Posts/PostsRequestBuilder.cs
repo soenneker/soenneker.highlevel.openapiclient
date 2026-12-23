@@ -31,7 +31,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Posts
             get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Posts.List.ListRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.socialMediaPosting.item.posts.item collection</summary>
-        /// <param name="position">Post Id</param>
+        /// <param name="position">Post Id. Accepts either a 24-character post id or a native platform post id (24-hex).</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Posts.Item.PostsItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Posts.Item.PostsItemRequestBuilder this[string position]
         {

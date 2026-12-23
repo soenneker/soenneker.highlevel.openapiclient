@@ -8,6 +8,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
     public enum GetBlogPostStatusParameter
     #pragma warning restore CS1591
     {
+        [EnumMember(Value = "ALL")]
+        #pragma warning disable CS1591
+        All,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "DRAFT")]
+        #pragma warning disable CS1591
+        Draft,
+        #pragma warning restore CS1591
         [EnumMember(Value = "PUBLISHED")]
         #pragma warning disable CS1591
         Published,
@@ -16,13 +24,17 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Scheduled,
         #pragma warning restore CS1591
+        [EnumMember(Value = "SCHEDULE_FAILED")]
+        #pragma warning disable CS1591
+        ScheduleFailed,
+        #pragma warning restore CS1591
         [EnumMember(Value = "ARCHIVED")]
         #pragma warning disable CS1591
         Archived,
         #pragma warning restore CS1591
-        [EnumMember(Value = "DRAFT")]
+        [EnumMember(Value = "DELETED")]
         #pragma warning disable CS1591
-        Draft,
+        Deleted,
         #pragma warning restore CS1591
     }
 }

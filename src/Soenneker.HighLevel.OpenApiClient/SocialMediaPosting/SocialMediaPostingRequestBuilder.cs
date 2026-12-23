@@ -2,9 +2,12 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Category;
+using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Comments;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Statistics;
+using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Trends;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -17,6 +20,16 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class SocialMediaPostingRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The category property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Category.CategoryRequestBuilder Category
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Category.CategoryRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The comments property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Comments.CommentsRequestBuilder Comments
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Comments.CommentsRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The oauth property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.OauthRequestBuilder Oauth
         {
@@ -27,8 +40,13 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting
         {
             get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Statistics.StatisticsRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The trends property</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Trends.TrendsRequestBuilder Trends
+        {
+            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Trends.TrendsRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.socialMediaPosting.item collection</summary>
-        /// <param name="position">Location Id</param>
+        /// <param name="position">Location ID (also known as Sub-Account ID) for the business location.</param>
         /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.WithLocationItemRequestBuilder"/></returns>
         public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.WithLocationItemRequestBuilder this[string position]
         {

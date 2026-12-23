@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Type of guest allowed</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum CalendarCreateDtoGuestType
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "count_only")]
         #pragma warning disable CS1591

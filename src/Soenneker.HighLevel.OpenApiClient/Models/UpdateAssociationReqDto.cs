@@ -25,25 +25,25 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The firstObjectLabel property</summary>
+        /// <summary>First Object&apos;s Association Label</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoFirstObjectLabel? FirstObjectLabel { get => _explicitNullValueFirstObjectLabel; set { _explicitNullValueFirstObjectLabel = value; AdditionalData?.Remove("firstObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstObjectLabel"); else _explicitNullProperties?.Remove("firstObjectLabel"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoFirstObjectLabel? _explicitNullValueFirstObjectLabel = default!;
+        public string? FirstObjectLabel { get => _explicitNullValueFirstObjectLabel; set { _explicitNullValueFirstObjectLabel = value; AdditionalData?.Remove("firstObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstObjectLabel"); else _explicitNullProperties?.Remove("firstObjectLabel"); } }
+        private string? _explicitNullValueFirstObjectLabel = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoFirstObjectLabel FirstObjectLabel { get => _explicitNullValueFirstObjectLabel; set { _explicitNullValueFirstObjectLabel = value; AdditionalData?.Remove("firstObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstObjectLabel"); else _explicitNullProperties?.Remove("firstObjectLabel"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoFirstObjectLabel _explicitNullValueFirstObjectLabel = default!;
+        public string FirstObjectLabel { get => _explicitNullValueFirstObjectLabel; set { _explicitNullValueFirstObjectLabel = value; AdditionalData?.Remove("firstObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("firstObjectLabel"); else _explicitNullProperties?.Remove("firstObjectLabel"); } }
+        private string _explicitNullValueFirstObjectLabel = default!;
 #endif
-        /// <summary>The secondObjectLabel property</summary>
+        /// <summary>Second Object&apos;s Association Label</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoSecondObjectLabel? SecondObjectLabel { get => _explicitNullValueSecondObjectLabel; set { _explicitNullValueSecondObjectLabel = value; AdditionalData?.Remove("secondObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("secondObjectLabel"); else _explicitNullProperties?.Remove("secondObjectLabel"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoSecondObjectLabel? _explicitNullValueSecondObjectLabel = default!;
+        public string? SecondObjectLabel { get => _explicitNullValueSecondObjectLabel; set { _explicitNullValueSecondObjectLabel = value; AdditionalData?.Remove("secondObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("secondObjectLabel"); else _explicitNullProperties?.Remove("secondObjectLabel"); } }
+        private string? _explicitNullValueSecondObjectLabel = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoSecondObjectLabel SecondObjectLabel { get => _explicitNullValueSecondObjectLabel; set { _explicitNullValueSecondObjectLabel = value; AdditionalData?.Remove("secondObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("secondObjectLabel"); else _explicitNullProperties?.Remove("secondObjectLabel"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoSecondObjectLabel _explicitNullValueSecondObjectLabel = default!;
+        public string SecondObjectLabel { get => _explicitNullValueSecondObjectLabel; set { _explicitNullValueSecondObjectLabel = value; AdditionalData?.Remove("secondObjectLabel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("secondObjectLabel"); else _explicitNullProperties?.Remove("secondObjectLabel"); } }
+        private string _explicitNullValueSecondObjectLabel = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDto"/> and sets the default values.
@@ -70,8 +70,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "firstObjectLabel", n => { FirstObjectLabel = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoFirstObjectLabel>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoFirstObjectLabel.CreateFromDiscriminatorValue); } },
-                { "secondObjectLabel", n => { SecondObjectLabel = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoSecondObjectLabel>(global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoSecondObjectLabel.CreateFromDiscriminatorValue); } },
+                { "firstObjectLabel", n => { FirstObjectLabel = n.GetStringValue(); } },
+                { "secondObjectLabel", n => { SecondObjectLabel = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -81,8 +81,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoFirstObjectLabel>("firstObjectLabel", FirstObjectLabel);
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpdateAssociationReqDtoSecondObjectLabel>("secondObjectLabel", SecondObjectLabel);
+            writer.WriteStringValue("firstObjectLabel", FirstObjectLabel);
+            writer.WriteStringValue("secondObjectLabel", SecondObjectLabel);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

@@ -19,26 +19,54 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("colorRenderMode") is null) { _explicitNullValueColorRenderMode = default!; _explicitNullProperties?.Remove("colorRenderMode"); }
             else if (parseNode.GetChildNode("colorRenderMode") is { } nullNodeColorRenderMode && nullNodeColorRenderMode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ColorRenderMode = null;
+            if (parseNode.GetChildNode("dateAdded") is null) { _explicitNullValueDateAdded = default!; _explicitNullProperties?.Remove("dateAdded"); }
+            else if (parseNode.GetChildNode("dateAdded") is { } nullNodeDateAdded && nullNodeDateAdded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateAdded = null;
+            if (parseNode.GetChildNode("dateUpdated") is null) { _explicitNullValueDateUpdated = default!; _explicitNullProperties?.Remove("dateUpdated"); }
+            else if (parseNode.GetChildNode("dateUpdated") is { } nullNodeDateUpdated && nullNodeDateUpdated.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DateUpdated = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
+            if (parseNode.GetChildNode("position") is null) { _explicitNullValuePosition = default!; _explicitNullProperties?.Remove("position"); }
+            else if (parseNode.GetChildNode("position") is { } nullNodePosition && nullNodePosition.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Position = null;
             if (parseNode.GetChildNode("showInFunnel") is null) { _explicitNullValueShowInFunnel = default!; _explicitNullProperties?.Remove("showInFunnel"); }
             else if (parseNode.GetChildNode("showInFunnel") is { } nullNodeShowInFunnel && nullNodeShowInFunnel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShowInFunnel = null;
             if (parseNode.GetChildNode("showInPieChart") is null) { _explicitNullValueShowInPieChart = default!; _explicitNullProperties?.Remove("showInPieChart"); }
             else if (parseNode.GetChildNode("showInPieChart") is { } nullNodeShowInPieChart && nullNodeShowInPieChart.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShowInPieChart = null;
             if (parseNode.GetChildNode("stages") is null) { _explicitNullValueStages = default!; _explicitNullProperties?.Remove("stages"); }
             else if (parseNode.GetChildNode("stages") is { } nullNodeStages && nullNodeStages.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Stages = null;
+            if (parseNode.GetChildNode("useOpportunityProbability") is null) { _explicitNullValueUseOpportunityProbability = default!; _explicitNullProperties?.Remove("useOpportunityProbability"); }
+            else if (parseNode.GetChildNode("useOpportunityProbability") is { } nullNodeUseOpportunityProbability && nullNodeUseOpportunityProbability.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UseOpportunityProbability = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>How pipeline/stage colors are rendered</summary>
+        /// <summary>How stage colors are shown: `dot` shows a colored dot next to each stage, `bg-tint` tints the stage background and `none` shows no color, whatever the stage `color` values are.</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.PipelinesResponseSchemaColorRenderMode? ColorRenderMode { get => _explicitNullValueColorRenderMode; set { _explicitNullValueColorRenderMode = value; AdditionalData?.Remove("colorRenderMode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("colorRenderMode"); else _explicitNullProperties?.Remove("colorRenderMode"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.PipelinesResponseSchemaColorRenderMode? _explicitNullValueColorRenderMode = default!;
-        /// <summary>The id property</summary>
+        /// <summary>ISO 8601 timestamp when the pipeline was created</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? DateAdded { get => _explicitNullValueDateAdded; set { _explicitNullValueDateAdded = value; AdditionalData?.Remove("dateAdded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateAdded"); else _explicitNullProperties?.Remove("dateAdded"); } }
+        private string? _explicitNullValueDateAdded = default!;
+#nullable restore
+#else
+        public string DateAdded { get => _explicitNullValueDateAdded; set { _explicitNullValueDateAdded = value; AdditionalData?.Remove("dateAdded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateAdded"); else _explicitNullProperties?.Remove("dateAdded"); } }
+        private string _explicitNullValueDateAdded = default!;
+#endif
+        /// <summary>ISO 8601 timestamp when the pipeline was last updated</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? DateUpdated { get => _explicitNullValueDateUpdated; set { _explicitNullValueDateUpdated = value; AdditionalData?.Remove("dateUpdated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateUpdated"); else _explicitNullProperties?.Remove("dateUpdated"); } }
+        private string? _explicitNullValueDateUpdated = default!;
+#nullable restore
+#else
+        public string DateUpdated { get => _explicitNullValueDateUpdated; set { _explicitNullValueDateUpdated = value; AdditionalData?.Remove("dateUpdated"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dateUpdated"); else _explicitNullProperties?.Remove("dateUpdated"); } }
+        private string _explicitNullValueDateUpdated = default!;
+#endif
+        /// <summary>Unique identifier of the pipeline</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
@@ -48,7 +76,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>The locationId property</summary>
+        /// <summary>Identifier of the location (sub-account) this pipeline belongs to</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
@@ -58,7 +86,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>The name property</summary>
+        /// <summary>Name of the pipeline</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -68,22 +96,35 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>The showInFunnel property</summary>
-        public bool? ShowInFunnel { get => _explicitNullValueShowInFunnel; set { _explicitNullValueShowInFunnel = value; AdditionalData?.Remove("showInFunnel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("showInFunnel"); else _explicitNullProperties?.Remove("showInFunnel"); } }
-        private bool? _explicitNullValueShowInFunnel = default!;
-        /// <summary>The showInPieChart property</summary>
-        public bool? ShowInPieChart { get => _explicitNullValueShowInPieChart; set { _explicitNullValueShowInPieChart = value; AdditionalData?.Remove("showInPieChart"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("showInPieChart"); else _explicitNullProperties?.Remove("showInPieChart"); } }
-        private bool? _explicitNullValueShowInPieChart = default!;
-        /// <summary>The stages property</summary>
+        /// <summary>Fractional-index key used to sort pipelines. Updated when the user reorders pipelines (via drag-and-drop or the reorder modal).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<UntypedNode>? Stages { get => _explicitNullValueStages; set { _explicitNullValueStages = value; AdditionalData?.Remove("stages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stages"); else _explicitNullProperties?.Remove("stages"); } }
-        private List<UntypedNode>? _explicitNullValueStages = default!;
+        public string? Position { get => _explicitNullValuePosition; set { _explicitNullValuePosition = value; AdditionalData?.Remove("position"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("position"); else _explicitNullProperties?.Remove("position"); } }
+        private string? _explicitNullValuePosition = default!;
 #nullable restore
 #else
-        public List<UntypedNode> Stages { get => _explicitNullValueStages; set { _explicitNullValueStages = value; AdditionalData?.Remove("stages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stages"); else _explicitNullProperties?.Remove("stages"); } }
-        private List<UntypedNode> _explicitNullValueStages = default!;
+        public string Position { get => _explicitNullValuePosition; set { _explicitNullValuePosition = value; AdditionalData?.Remove("position"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("position"); else _explicitNullProperties?.Remove("position"); } }
+        private string _explicitNullValuePosition = default!;
 #endif
+        /// <summary>Whether the pipeline is shown in the funnel view</summary>
+        public bool? ShowInFunnel { get => _explicitNullValueShowInFunnel; set { _explicitNullValueShowInFunnel = value; AdditionalData?.Remove("showInFunnel"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("showInFunnel"); else _explicitNullProperties?.Remove("showInFunnel"); } }
+        private bool? _explicitNullValueShowInFunnel = default!;
+        /// <summary>Whether the pipeline is shown in the pie chart view</summary>
+        public bool? ShowInPieChart { get => _explicitNullValueShowInPieChart; set { _explicitNullValueShowInPieChart = value; AdditionalData?.Remove("showInPieChart"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("showInPieChart"); else _explicitNullProperties?.Remove("showInPieChart"); } }
+        private bool? _explicitNullValueShowInPieChart = default!;
+        /// <summary>Stages belonging to this pipeline</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.StagesSchema>? Stages { get => _explicitNullValueStages; set { _explicitNullValueStages = value; AdditionalData?.Remove("stages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stages"); else _explicitNullProperties?.Remove("stages"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.StagesSchema>? _explicitNullValueStages = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.StagesSchema> Stages { get => _explicitNullValueStages; set { _explicitNullValueStages = value; AdditionalData?.Remove("stages"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stages"); else _explicitNullProperties?.Remove("stages"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.StagesSchema> _explicitNullValueStages = default!;
+#endif
+        /// <summary>When `true`, forecasting uses an opportunity&apos;s own `forecastProbability` when it has one, and its stage&apos;s win probability otherwise. When `false` or unset, the stage probability is always used.</summary>
+        public bool? UseOpportunityProbability { get => _explicitNullValueUseOpportunityProbability; set { _explicitNullValueUseOpportunityProbability = value; AdditionalData?.Remove("useOpportunityProbability"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("useOpportunityProbability"); else _explicitNullProperties?.Remove("useOpportunityProbability"); } }
+        private bool? _explicitNullValueUseOpportunityProbability = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.PipelinesResponseSchema"/> and sets the default values.
         /// </summary>
@@ -107,15 +148,19 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(7)
+            return new Dictionary<string, Action<IParseNode>>(11)
             {
                 { "colorRenderMode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PipelinesResponseSchemaColorRenderMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueColorRenderMode = default; _explicitNullProperties?.Remove("colorRenderMode"); AdditionalData["colorRenderMode"] = unknown; } else { ColorRenderMode = parsed; AdditionalData.Remove("colorRenderMode"); } } },
+                { "dateAdded", n => { DateAdded = n.GetStringValue(); } },
+                { "dateUpdated", n => { DateUpdated = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
+                { "position", n => { Position = n.GetStringValue(); } },
                 { "showInFunnel", n => { ShowInFunnel = n.GetBoolValue(); } },
                 { "showInPieChart", n => { ShowInPieChart = n.GetBoolValue(); } },
-                { "stages", n => { Stages = n.GetCollectionOfObjectValues<UntypedNode>(UntypedNode.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "stages", n => { Stages = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.StagesSchema>(global::Soenneker.HighLevel.OpenApiClient.Models.StagesSchema.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "useOpportunityProbability", n => { UseOpportunityProbability = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -126,12 +171,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.PipelinesResponseSchemaColorRenderMode>("colorRenderMode", ColorRenderMode);
+            writer.WriteStringValue("dateAdded", DateAdded);
+            writer.WriteStringValue("dateUpdated", DateUpdated);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("name", Name);
+            writer.WriteStringValue("position", Position);
             writer.WriteBoolValue("showInFunnel", ShowInFunnel);
             writer.WriteBoolValue("showInPieChart", ShowInPieChart);
-            writer.WriteCollectionOfPrimitiveValues<UntypedNode>("stages", Stages);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.StagesSchema>("stages", Stages);
+            writer.WriteBoolValue("useOpportunityProbability", UseOpportunityProbability);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

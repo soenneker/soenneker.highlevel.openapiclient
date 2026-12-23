@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>List of OAuth scopes granted to this user</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum UserSchemaScopes
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "campaigns.readonly")]
         #pragma warning disable CS1591
@@ -91,6 +90,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "opportunities/bulkActions.write")]
         #pragma warning disable CS1591
         OpportunitiesBulkActionsWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "pipelines.create")]
+        #pragma warning disable CS1591
+        PipelinesCreate,
         #pragma warning restore CS1591
         [EnumMember(Value = "reporting/phone.readonly")]
         #pragma warning disable CS1591
@@ -307,6 +310,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "contentAI.write")]
         #pragma warning disable CS1591
         ContentAiWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ai-studio.readonly")]
+        #pragma warning disable CS1591
+        AiStudioReadonly,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ai-studio.write")]
+        #pragma warning disable CS1591
+        AiStudioWrite,
         #pragma warning restore CS1591
         [EnumMember(Value = "dashboard/stats.readonly")]
         #pragma warning disable CS1591
@@ -731,6 +742,14 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [EnumMember(Value = "locations.delete")]
         #pragma warning disable CS1591
         LocationsDelete,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "askai.write")]
+        #pragma warning disable CS1591
+        AskaiWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "copilot.readonly")]
+        #pragma warning disable CS1591
+        CopilotReadonly,
         #pragma warning restore CS1591
         [EnumMember(Value = "locations.export.list")]
         #pragma warning disable CS1591

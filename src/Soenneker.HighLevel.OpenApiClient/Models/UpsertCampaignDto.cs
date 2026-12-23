@@ -17,8 +17,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("adsetBudgetSharing") is null) { _explicitNullValueAdsetBudgetSharing = default!; _explicitNullProperties?.Remove("adsetBudgetSharing"); }
+            else if (parseNode.GetChildNode("adsetBudgetSharing") is { } nullNodeAdsetBudgetSharing && nullNodeAdsetBudgetSharing.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsetBudgetSharing = null;
+            if (parseNode.GetChildNode("bidAmount") is null) { _explicitNullValueBidAmount = default!; _explicitNullProperties?.Remove("bidAmount"); }
+            else if (parseNode.GetChildNode("bidAmount") is { } nullNodeBidAmount && nullNodeBidAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BidAmount = null;
+            if (parseNode.GetChildNode("bidStrategy") is null) { _explicitNullValueBidStrategy = default!; _explicitNullProperties?.Remove("bidStrategy"); }
+            else if (parseNode.GetChildNode("bidStrategy") is { } nullNodeBidStrategy && nullNodeBidStrategy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BidStrategy = null;
+            if (parseNode.GetChildNode("budget") is null) { _explicitNullValueBudget = default!; _explicitNullProperties?.Remove("budget"); }
+            else if (parseNode.GetChildNode("budget") is { } nullNodeBudget && nullNodeBudget.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Budget = null;
+            if (parseNode.GetChildNode("customValueMappings") is null) { _explicitNullValueCustomValueMappings = default!; _explicitNullProperties?.Remove("customValueMappings"); }
+            else if (parseNode.GetChildNode("customValueMappings") is { } nullNodeCustomValueMappings && nullNodeCustomValueMappings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomValueMappings = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("isCampaignBudget") is null) { _explicitNullValueIsCampaignBudget = default!; _explicitNullProperties?.Remove("isCampaignBudget"); }
+            else if (parseNode.GetChildNode("isCampaignBudget") is { } nullNodeIsCampaignBudget && nullNodeIsCampaignBudget.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsCampaignBudget = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
             else if (parseNode.GetChildNode("locationId") is { } nullNodeLocationId && nullNodeLocationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LocationId = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -33,6 +45,35 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Ad set budget sharing: Meta may move up to 20% of an ad set budget to sibling ad sets. Mutually exclusive with isCampaignBudget.</summary>
+        public bool? AdsetBudgetSharing { get => _explicitNullValueAdsetBudgetSharing; set { _explicitNullValueAdsetBudgetSharing = value; AdditionalData?.Remove("adsetBudgetSharing"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("adsetBudgetSharing"); else _explicitNullProperties?.Remove("adsetBudgetSharing"); } }
+        private bool? _explicitNullValueAdsetBudgetSharing = default!;
+        /// <summary>Default bid cap / cost-per-result goal in account currency for every ad set; an ad set&apos;s own bidAmount wins. Only with isCampaignBudget or adsetBudgetSharing.</summary>
+        public double? BidAmount { get => _explicitNullValueBidAmount; set { _explicitNullValueBidAmount = value; AdditionalData?.Remove("bidAmount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bidAmount"); else _explicitNullProperties?.Remove("bidAmount"); } }
+        private double? _explicitNullValueBidAmount = default!;
+        /// <summary>Campaign-level bid strategy. Only with isCampaignBudget.</summary>
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBidStrategy? BidStrategy { get => _explicitNullValueBidStrategy; set { _explicitNullValueBidStrategy = value; AdditionalData?.Remove("bidStrategy"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bidStrategy"); else _explicitNullProperties?.Remove("bidStrategy"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBidStrategy? _explicitNullValueBidStrategy = default!;
+        /// <summary>Campaign-level budget (Advantage campaign budget). Requires isCampaignBudget.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBudget? Budget { get => _explicitNullValueBudget; set { _explicitNullValueBudget = value; AdditionalData?.Remove("budget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budget"); else _explicitNullProperties?.Remove("budget"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBudget? _explicitNullValueBudget = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBudget Budget { get => _explicitNullValueBudget; set { _explicitNullValueBudget = value; AdditionalData?.Remove("budget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("budget"); else _explicitNullProperties?.Remove("budget"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBudget _explicitNullValueBudget = default!;
+#endif
+        /// <summary>User-provided overrides for custom_values merge tags used in ad copy</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoCustomValueMappings? CustomValueMappings { get => _explicitNullValueCustomValueMappings; set { _explicitNullValueCustomValueMappings = value; AdditionalData?.Remove("customValueMappings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValueMappings"); else _explicitNullProperties?.Remove("customValueMappings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoCustomValueMappings? _explicitNullValueCustomValueMappings = default!;
+#nullable restore
+#else
+        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoCustomValueMappings CustomValueMappings { get => _explicitNullValueCustomValueMappings; set { _explicitNullValueCustomValueMappings = value; AdditionalData?.Remove("customValueMappings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customValueMappings"); else _explicitNullProperties?.Remove("customValueMappings"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoCustomValueMappings _explicitNullValueCustomValueMappings = default!;
+#endif
         /// <summary>Campaign identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -43,6 +84,9 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
+        /// <summary>Advantage campaign budget. When true the campaign carries `budget` and `bidStrategy`, and ad sets carry no budget of their own.</summary>
+        public bool? IsCampaignBudget { get => _explicitNullValueIsCampaignBudget; set { _explicitNullValueIsCampaignBudget = value; AdditionalData?.Remove("isCampaignBudget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isCampaignBudget"); else _explicitNullProperties?.Remove("isCampaignBudget"); } }
+        private bool? _explicitNullValueIsCampaignBudget = default!;
         /// <summary>Location identifier</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -77,8 +121,15 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private string _explicitNullValueSource = default!;
 #endif
         /// <summary>Special ad categories</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategories? SpecialAdCategories { get => _explicitNullValueSpecialAdCategories; set { _explicitNullValueSpecialAdCategories = value; AdditionalData?.Remove("specialAdCategories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("specialAdCategories"); else _explicitNullProperties?.Remove("specialAdCategories"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategories? _explicitNullValueSpecialAdCategories = default!;
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategoriesItem?>? SpecialAdCategories { get => _explicitNullValueSpecialAdCategories; set { _explicitNullValueSpecialAdCategories = value; AdditionalData?.Remove("specialAdCategories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("specialAdCategories"); else _explicitNullProperties?.Remove("specialAdCategories"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategoriesItem?>? _explicitNullValueSpecialAdCategories = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategoriesItem?> SpecialAdCategories { get => _explicitNullValueSpecialAdCategories; set { _explicitNullValueSpecialAdCategories = value; AdditionalData?.Remove("specialAdCategories"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("specialAdCategories"); else _explicitNullProperties?.Remove("specialAdCategories"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategoriesItem?> _explicitNullValueSpecialAdCategories = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDto"/> and sets the default values.
         /// </summary>
@@ -102,14 +153,20 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(6)
+            return new Dictionary<string, Action<IParseNode>>(12)
             {
+                { "adsetBudgetSharing", n => { AdsetBudgetSharing = n.GetBoolValue(); } },
+                { "bidAmount", n => { BidAmount = n.GetDoubleValue(); } },
+                { "bidStrategy", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBidStrategy>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueBidStrategy = default; _explicitNullProperties?.Remove("bidStrategy"); AdditionalData["bidStrategy"] = unknown; } else { BidStrategy = parsed; AdditionalData.Remove("bidStrategy"); } } },
+                { "budget", n => { Budget = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBudget>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBudget.CreateFromDiscriminatorValue); } },
+                { "customValueMappings", n => { CustomValueMappings = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoCustomValueMappings>(global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoCustomValueMappings.CreateFromDiscriminatorValue); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "isCampaignBudget", n => { IsCampaignBudget = n.GetBoolValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "objective", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoObjective>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueObjective = default; _explicitNullProperties?.Remove("objective"); AdditionalData["objective"] = unknown; } else { Objective = parsed; AdditionalData.Remove("objective"); } } },
                 { "source", n => { Source = n.GetStringValue(); } },
-                { "specialAdCategories", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategories>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueSpecialAdCategories = default; _explicitNullProperties?.Remove("specialAdCategories"); AdditionalData["specialAdCategories"] = unknown; } else { SpecialAdCategories = parsed; AdditionalData.Remove("specialAdCategories"); } } },
+                { "specialAdCategories", n => { SpecialAdCategories = n.GetCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategoriesItem>()?.AsList(); } },
             };
         }
         /// <summary>
@@ -119,12 +176,18 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("adsetBudgetSharing", AdsetBudgetSharing);
+            writer.WriteDoubleValue("bidAmount", BidAmount);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBidStrategy>("bidStrategy", BidStrategy);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoBudget>("budget", Budget);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoCustomValueMappings>("customValueMappings", CustomValueMappings);
             writer.WriteStringValue("id", Id);
+            writer.WriteBoolValue("isCampaignBudget", IsCampaignBudget);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteStringValue("name", Name);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoObjective>("objective", Objective);
             writer.WriteStringValue("source", Source);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategories>("specialAdCategories", SpecialAdCategories);
+            writer.WriteCollectionOfEnumValues<global::Soenneker.HighLevel.OpenApiClient.Models.UpsertCampaignDtoSpecialAdCategoriesItem>("specialAdCategories", SpecialAdCategories);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

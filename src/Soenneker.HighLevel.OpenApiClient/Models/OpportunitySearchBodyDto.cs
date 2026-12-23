@@ -19,6 +19,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("additionalDetails") is null) { _explicitNullValueAdditionalDetails = default!; _explicitNullProperties?.Remove("additionalDetails"); }
             else if (parseNode.GetChildNode("additionalDetails") is { } nullNodeAdditionalDetails && nullNodeAdditionalDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdditionalDetails = null;
+            if (parseNode.GetChildNode("filters") is null) { _explicitNullValueFilters = default!; _explicitNullProperties?.Remove("filters"); }
+            else if (parseNode.GetChildNode("filters") is { } nullNodeFilters && nullNodeFilters.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Filters = null;
             if (parseNode.GetChildNode("limit") is null) { _explicitNullValueLimit = default!; _explicitNullProperties?.Remove("limit"); }
             else if (parseNode.GetChildNode("limit") is { } nullNodeLimit && nullNodeLimit.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Limit = null;
             if (parseNode.GetChildNode("locationId") is null) { _explicitNullValueLocationId = default!; _explicitNullProperties?.Remove("locationId"); }
@@ -29,24 +31,36 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             else if (parseNode.GetChildNode("query") is { } nullNodeQuery && nullNodeQuery.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Query = null;
             if (parseNode.GetChildNode("searchAfter") is null) { _explicitNullValueSearchAfter = default!; _explicitNullProperties?.Remove("searchAfter"); }
             else if (parseNode.GetChildNode("searchAfter") is { } nullNodeSearchAfter && nullNodeSearchAfter.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SearchAfter = null;
+            if (parseNode.GetChildNode("sort") is null) { _explicitNullValueSort = default!; _explicitNullProperties?.Remove("sort"); }
+            else if (parseNode.GetChildNode("sort") is { } nullNodeSort && nullNodeSort.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Sort = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The additionalDetails property</summary>
+        /// <summary>Related data to include with each opportunity: notes, tasks and calendar events</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.HighLevel.OpenApiClient.Models.AdditionalDetailsDto? AdditionalDetails { get => _explicitNullValueAdditionalDetails; set { _explicitNullValueAdditionalDetails = value; AdditionalData?.Remove("additionalDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalDetails"); else _explicitNullProperties?.Remove("additionalDetails"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.AdditionalDetailsDto? _explicitNullValueAdditionalDetails = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoAdditionalDetails? AdditionalDetails { get => _explicitNullValueAdditionalDetails; set { _explicitNullValueAdditionalDetails = value; AdditionalData?.Remove("additionalDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalDetails"); else _explicitNullProperties?.Remove("additionalDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoAdditionalDetails? _explicitNullValueAdditionalDetails = default!;
 #nullable restore
 #else
-        public global::Soenneker.HighLevel.OpenApiClient.Models.AdditionalDetailsDto AdditionalDetails { get => _explicitNullValueAdditionalDetails; set { _explicitNullValueAdditionalDetails = value; AdditionalData?.Remove("additionalDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalDetails"); else _explicitNullProperties?.Remove("additionalDetails"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.AdditionalDetailsDto _explicitNullValueAdditionalDetails = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoAdditionalDetails AdditionalDetails { get => _explicitNullValueAdditionalDetails; set { _explicitNullValueAdditionalDetails = value; AdditionalData?.Remove("additionalDetails"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("additionalDetails"); else _explicitNullProperties?.Remove("additionalDetails"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoAdditionalDetails _explicitNullValueAdditionalDetails = default!;
 #endif
-        /// <summary>The limit property</summary>
+        /// <summary>Filters, or groups of filters, to narrow the results. Each filter has three parts:1. **Field**: the opportunity attribute the filter applies to, e.g. `status`.2. **Operator**: the comparison to run on the field, e.g. `eq` or `range`.3. **Value**: the value the field is compared with; a string, number or other type that fits the field.- Each item is either a **filter** (`field`, `operator`, `value`) or a **group** (`group`: `AND` / `OR`, with nested `filters`). Groups can be nested.- ⚠️ By default every filter in the `filters` array is combined with **AND**.- Results can take a few seconds to reflect recent changes.Example: open opportunities worth 1,000 to 5,000, assigned to a user or with a source set```json[  {    &quot;group&quot;: &quot;AND&quot;,    &quot;filters&quot;: [      {        &quot;field&quot;: &quot;status&quot;,        &quot;operator&quot;: &quot;eq&quot;,        &quot;value&quot;: &quot;open&quot;      },      {        &quot;field&quot;: &quot;monetary_value&quot;,        &quot;operator&quot;: &quot;range&quot;,        &quot;value&quot;: {          &quot;gte&quot;: 1000,          &quot;lte&quot;: 5000        }      }    ]  },  {    &quot;group&quot;: &quot;OR&quot;,    &quot;filters&quot;: [      {        &quot;field&quot;: &quot;assigned_to&quot;,        &quot;operator&quot;: &quot;eq&quot;,        &quot;value&quot;: &quot;082goXVW3lIExEQPOnd3&quot;      },      {        &quot;field&quot;: &quot;source&quot;,        &quot;operator&quot;: &quot;exists&quot;      }    ]  }]```**Opportunities changed since a time** (incremental sync): filter `date_updated` with `range` and `gte` set to your last sync time. Sort by `date_updated` ascending and paginate with `searchAfter`.- **Time range:** `gte` and `lte` include the boundary; `gt` and `lt` exclude it. If you send both `gte` and `gt`, only `gte` is used (likewise `lte` over `lt`). Use ISO 8601 timestamps with a time zone (e.g. `2026-11-05T20:21:00.000Z`) or epoch milliseconds. `date_updated` has millisecond precision.- **Indexing delay:** changes usually appear in search within 10 seconds. Start each sync at least 10 seconds before your previous sync time so the windows overlap, and de-duplicate by opportunity `id`. For changes as they happen, use the [OpportunityCreate](/docs/webhook/OpportunityCreate), [OpportunityUpdate](/docs/webhook/OpportunityUpdate) and [OpportunityStatusUpdate](/docs/webhook/OpportunityStatusUpdate) webhooks alongside search.- **Pagination:** pass the `sort` values of the last returned opportunity as `searchAfter`, unchanged. The cursor is only those values; nothing is kept on the server, so it does not expire. Results are not a snapshot: an opportunity updated while you page moves later in `date_updated` order and can appear again. To resume a later sync, filter by `date_updated` again rather than reusing an old `searchAfter`.- **Deletions:** deleted opportunities are not returned. Use the [OpportunityDelete](/docs/webhook/OpportunityDelete) webhook to track deletions.- **Contacts:** creating or updating an opportunity, or changing its contact, does not change the contact&apos;s `dateUpdated`. Sync contacts and opportunities separately.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoFiltersItem>? Filters { get => _explicitNullValueFilters; set { _explicitNullValueFilters = value; AdditionalData?.Remove("filters"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filters"); else _explicitNullProperties?.Remove("filters"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoFiltersItem>? _explicitNullValueFilters = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoFiltersItem> Filters { get => _explicitNullValueFilters; set { _explicitNullValueFilters = value; AdditionalData?.Remove("filters"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("filters"); else _explicitNullProperties?.Remove("filters"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoFiltersItem> _explicitNullValueFilters = default!;
+#endif
+        /// <summary>Number of opportunities per page. Minimum 1, maximum 500.</summary>
         public double? Limit { get => _explicitNullValueLimit; set { _explicitNullValueLimit = value; AdditionalData?.Remove("limit"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("limit"); else _explicitNullProperties?.Remove("limit"); } }
         private double? _explicitNullValueLimit = default!;
-        /// <summary>Location Id</summary>
+        /// <summary>Location ID in which the search needs to be performed</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
@@ -56,10 +70,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string LocationId { get => _explicitNullValueLocationId; set { _explicitNullValueLocationId = value; AdditionalData?.Remove("locationId"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("locationId"); else _explicitNullProperties?.Remove("locationId"); } }
         private string _explicitNullValueLocationId = default!;
 #endif
-        /// <summary>The page property</summary>
+        /// <summary>Page number for standard pagination, starting at 1 (0 is treated as 1).- Standard pagination returns up to **10,000** records in total: `page × limit` must not exceed 10,000. For example, `page: 20` with `limit: 500` returns the last set.- To go past 10,000 records, use `searchAfter`.- ⚠️ When you use `searchAfter`, do not send `page`: it is ignored for the results but still counts toward the 10,000 limit.</summary>
         public double? Page { get => _explicitNullValuePage; set { _explicitNullValuePage = value; AdditionalData?.Remove("page"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("page"); else _explicitNullProperties?.Remove("page"); } }
         private double? _explicitNullValuePage = default!;
-        /// <summary>The query property</summary>
+        /// <summary>Text to search for within your opportunities. It is matched against the opportunity fields marked searchable in the location&apos;s settings. Maximum 75 characters.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Query { get => _explicitNullValueQuery; set { _explicitNullValueQuery = value; AdditionalData?.Remove("query"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("query"); else _explicitNullProperties?.Remove("query"); } }
@@ -69,15 +83,25 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string Query { get => _explicitNullValueQuery; set { _explicitNullValueQuery = value; AdditionalData?.Remove("query"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("query"); else _explicitNullProperties?.Remove("query"); } }
         private string _explicitNullValueQuery = default!;
 #endif
-        /// <summary>The searchAfter property</summary>
+        /// <summary>Use this to get the next page of results (cursor-based pagination).• Copy the `sort` value from the last opportunity in the previous response and send it here unchanged. Its values can be numbers or strings.• You need it to go past the first **10,000** opportunities.• Do not send `page` with it.• To start from the first page, leave it out or send an empty list (`[]`).• If the response has no opportunities, you have reached the end.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<string>? SearchAfter { get => _explicitNullValueSearchAfter; set { _explicitNullValueSearchAfter = value; AdditionalData?.Remove("searchAfter"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("searchAfter"); else _explicitNullProperties?.Remove("searchAfter"); } }
-        private List<string>? _explicitNullValueSearchAfter = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter>? SearchAfter { get => _explicitNullValueSearchAfter; set { _explicitNullValueSearchAfter = value; AdditionalData?.Remove("searchAfter"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("searchAfter"); else _explicitNullProperties?.Remove("searchAfter"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter>? _explicitNullValueSearchAfter = default!;
 #nullable restore
 #else
-        public List<string> SearchAfter { get => _explicitNullValueSearchAfter; set { _explicitNullValueSearchAfter = value; AdditionalData?.Remove("searchAfter"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("searchAfter"); else _explicitNullProperties?.Remove("searchAfter"); } }
-        private List<string> _explicitNullValueSearchAfter = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter> SearchAfter { get => _explicitNullValueSearchAfter; set { _explicitNullValueSearchAfter = value; AdditionalData?.Remove("searchAfter"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("searchAfter"); else _explicitNullProperties?.Remove("searchAfter"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter> _explicitNullValueSearchAfter = default!;
+#endif
+        /// <summary>Sort order, applied in the order given. Without `sort`, the newest opportunities come first (`date_added` `desc`). Opportunities that tie are ordered by id, so `searchAfter` paging is stable.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoSortItem>? Sort { get => _explicitNullValueSort; set { _explicitNullValueSort = value; AdditionalData?.Remove("sort"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sort"); else _explicitNullProperties?.Remove("sort"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoSortItem>? _explicitNullValueSort = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoSortItem> Sort { get => _explicitNullValueSort; set { _explicitNullValueSort = value; AdditionalData?.Remove("sort"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sort"); else _explicitNullProperties?.Remove("sort"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoSortItem> _explicitNullValueSort = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto"/> and sets the default values.
@@ -102,14 +126,16 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(6)
+            return new Dictionary<string, Action<IParseNode>>(8)
             {
-                { "additionalDetails", n => { AdditionalDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdditionalDetailsDto>(global::Soenneker.HighLevel.OpenApiClient.Models.AdditionalDetailsDto.CreateFromDiscriminatorValue); } },
+                { "additionalDetails", n => { AdditionalDetails = n.GetObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoAdditionalDetails>(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoAdditionalDetails.CreateFromDiscriminatorValue); } },
+                { "filters", n => { Filters = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoFiltersItem>(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoFiltersItem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "limit", n => { Limit = n.GetDoubleValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "page", n => { Page = n.GetDoubleValue(); } },
                 { "query", n => { Query = n.GetStringValue(); } },
-                { "searchAfter", n => { SearchAfter = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "searchAfter", n => { SearchAfter = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter>(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "sort", n => { Sort = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoSortItem>(global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoSortItem.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -119,14 +145,85 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.AdditionalDetailsDto>("additionalDetails", AdditionalDetails);
+            writer.WriteObjectValue<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoAdditionalDetails>("additionalDetails", AdditionalDetails);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoFiltersItem>("filters", Filters);
             writer.WriteDoubleValue("limit", Limit);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteDoubleValue("page", Page);
             writer.WriteStringValue("query", Query);
-            writer.WriteCollectionOfPrimitiveValues<string>("searchAfter", SearchAfter);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter>("searchAfter", SearchAfter);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDtoSortItem>("sort", Sort);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
+        }
+        /// <summary>
+        /// Composed type wrapper for classes <see cref="double"/>, <see cref="string"/>
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+        public partial class OpportunitySearchBodyDto_searchAfter : IComposedTypeWrapper, IParsable
+        {
+            /// <summary>Composed type representation for type <see cref="double"/></summary>
+            public double? Double { get; set; }
+            /// <summary>Composed type representation for type <see cref="string"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            public string? String { get; set; }
+#nullable restore
+#else
+            public string String { get; set; }
+#endif
+            /// <summary>
+            /// Creates a new instance of the appropriate class based on discriminator value
+            /// </summary>
+            /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter"/></returns>
+            /// <param name="parseNode">The parse node to use to read the discriminator value and create the object</param>
+            public static global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter CreateFromDiscriminatorValue(IParseNode parseNode)
+            {
+            // A null union input must not initialize an object branch.
+            if (global::System.Object.ReferenceEquals(parseNode, null)) throw new global::System.ArgumentNullException(nameof(parseNode));
+            if (parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return new global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter();
+
+                if(ReferenceEquals(parseNode, null)) throw new ArgumentNullException(nameof(parseNode));
+                var mappingValue = parseNode.GetChildNode("")?.GetStringValue();
+                var result = new global::Soenneker.HighLevel.OpenApiClient.Models.OpportunitySearchBodyDto.OpportunitySearchBodyDto_searchAfter();
+                if(parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is (global::Microsoft.Kiota.Abstractions.Serialization.UntypedInteger or global::Microsoft.Kiota.Abstractions.Serialization.UntypedLong or global::Microsoft.Kiota.Abstractions.Serialization.UntypedFloat or global::Microsoft.Kiota.Abstractions.Serialization.UntypedDouble or global::Microsoft.Kiota.Abstractions.Serialization.UntypedDecimal) && parseNode.GetDoubleValue() is double doubleValue)
+                {
+                    result.Double = doubleValue;
+                }
+                else if(parseNode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is global::Microsoft.Kiota.Abstractions.Serialization.UntypedString && parseNode.GetStringValue() is string stringValue)
+                {
+                    result.String = stringValue;
+                }
+                return result;
+            }
+            /// <summary>
+            /// The deserialization information for the current model
+            /// </summary>
+            /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
+            public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
+            {
+                return new Dictionary<string, Action<IParseNode>>();
+            }
+            /// <summary>
+            /// Serializes information the current object
+            /// </summary>
+            /// <param name="writer">Serialization writer to use to serialize this model</param>
+            public virtual void Serialize(ISerializationWriter writer)
+            {
+            // Empty composed wrappers serialize as JSON null.
+            if (global::System.Object.ReferenceEquals(writer, null)) throw new global::System.ArgumentNullException(nameof(writer));
+            if (Double == null && String == null) { writer.WriteNullValue(null); return; }
+
+                if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+                if(Double != null)
+                {
+                    writer.WriteDoubleValue(null, Double);
+                }
+                else if(String != null)
+                {
+                    writer.WriteStringValue(null, String);
+                }
+            }
         }
     }
 }

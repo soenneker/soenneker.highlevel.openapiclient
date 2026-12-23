@@ -2,14 +2,7 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
-using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Facebook;
-using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Google;
-using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Instagram;
 using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Item;
-using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Linkedin;
-using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Tiktok;
-using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.TiktokBusiness;
-using Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Twitter;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -22,51 +15,16 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class OauthRequestBuilder : BaseRequestBuilder
     {
-        /// <summary>The facebook property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Facebook.FacebookRequestBuilder Facebook
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Facebook.FacebookRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The google property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Google.GoogleRequestBuilder Google
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Google.GoogleRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The instagram property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Instagram.InstagramRequestBuilder Instagram
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Instagram.InstagramRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The linkedin property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Linkedin.LinkedinRequestBuilder Linkedin
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Linkedin.LinkedinRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The tiktok property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Tiktok.TiktokRequestBuilder Tiktok
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Tiktok.TiktokRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The tiktokBusiness property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.TiktokBusiness.TiktokBusinessRequestBuilder TiktokBusiness
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.TiktokBusiness.TiktokBusinessRequestBuilder(PathParameters, RequestAdapter);
-        }
-        /// <summary>The twitter property</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Twitter.TwitterRequestBuilder Twitter
-        {
-            get => new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Twitter.TwitterRequestBuilder(PathParameters, RequestAdapter);
-        }
         /// <summary>Gets an item from the Soenneker.HighLevel.OpenApiClient.socialMediaPosting.oauth.item collection</summary>
-        /// <param name="position">Account Location Id</param>
-        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Item.WithLocationItemRequestBuilder"/></returns>
-        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Item.WithLocationItemRequestBuilder this[string position]
+        /// <param name="position">Social media platform to connect. Each platform has specific account types:- **google**: Google Business Profile locations- **facebook**: Facebook Pages- **instagram**: Instagram Professional Accounts (Business/Creator)- **linkedin**: LinkedIn Pages and Profiles- **tiktok**: TikTok Creator Accounts- **tiktok-business**: TikTok Business Center Accounts- **youtube**: YouTube Channels- **pinterest**: Pinterest Business Accounts- **threads**: Threads Profiles- **bluesky**: Bluesky Accounts (currently not supported)</param>
+        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Item.WithPlatformItemRequestBuilder"/></returns>
+        public global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Item.WithPlatformItemRequestBuilder this[string position]
         {
             get
             {
                 var urlTplParams = new Dictionary<string, object>(PathParameters);
-                urlTplParams.Add("locationId", position);
-                return new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Item.WithLocationItemRequestBuilder(urlTplParams, RequestAdapter);
+                urlTplParams.Add("platform", position);
+                return new global::Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Oauth.Item.WithPlatformItemRequestBuilder(urlTplParams, RequestAdapter);
             }
         }
         /// <summary>
