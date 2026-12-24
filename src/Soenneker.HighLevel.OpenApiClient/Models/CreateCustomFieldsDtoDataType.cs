@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Data type of the custom field.</summary>
+    /// <summary>Type of field that you are trying to create</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum CreateCustomFieldsDtoDataType
     {
@@ -39,14 +39,6 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         MultipleOptions,
         #pragma warning restore CS1591
-        [EnumMember(Value = "FLOAT")]
-        #pragma warning disable CS1591
-        FloatValue,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "TIME")]
-        #pragma warning disable CS1591
-        Time,
-        #pragma warning restore CS1591
         [EnumMember(Value = "DATE")]
         #pragma warning disable CS1591
         Date,
@@ -59,29 +51,13 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         FileUpload,
         #pragma warning restore CS1591
-        [EnumMember(Value = "SIGNATURE")]
-        #pragma warning disable CS1591
-        Signature,
-        #pragma warning restore CS1591
         [EnumMember(Value = "RADIO")]
         #pragma warning disable CS1591
         Radio,
         #pragma warning restore CS1591
-        [EnumMember(Value = "URL")]
+        [EnumMember(Value = "EMAIL")]
         #pragma warning disable CS1591
-        Url,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "DATE_TIME")]
-        #pragma warning disable CS1591
-        DateTime,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "USER")]
-        #pragma warning disable CS1591
-        User,
-        #pragma warning restore CS1591
-        [EnumMember(Value = "RICH_TEXT")]
-        #pragma warning disable CS1591
-        RichText,
+        Email,
         #pragma warning restore CS1591
     }
 }

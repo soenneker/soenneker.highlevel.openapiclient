@@ -49,8 +49,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private List<string> _explicitNullValueBlockedDomains = default!;
 #endif
         /// <summary>allow_all: any url. allow_only: only allowedDomains. block: anything but blockedDomains.</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.UrlValidationDtoMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.UrlValidationDtoMode? _explicitNullValueMode = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.LocationsUrlValidationDtoMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.LocationsUrlValidationDtoMode? _explicitNullValueMode = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.CreateCustomFieldsDtoUrlValidation"/> and sets the default values.
         /// </summary>
@@ -78,7 +78,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             {
                 { "allowedDomains", n => { AllowedDomains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "blockedDomains", n => { BlockedDomains = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UrlValidationDtoMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
+                { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.LocationsUrlValidationDtoMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
             };
         }
         /// <summary>
@@ -90,7 +90,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfPrimitiveValues<string>("allowedDomains", AllowedDomains);
             writer.WriteCollectionOfPrimitiveValues<string>("blockedDomains", BlockedDomains);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.UrlValidationDtoMode>("mode", Mode);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.LocationsUrlValidationDtoMode>("mode", Mode);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

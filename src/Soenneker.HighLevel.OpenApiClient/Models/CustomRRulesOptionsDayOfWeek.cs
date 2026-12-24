@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Day of week for weekly recurrence. Allowed: `MO`, `TU`, `WE`, `TH`, `FR`, `SA`, `SU`.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum CustomRRulesOptionsDayOfWeek
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "MO")]
         #pragma warning disable CS1591

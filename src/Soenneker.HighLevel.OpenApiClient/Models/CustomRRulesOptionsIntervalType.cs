@@ -3,10 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
+    /// <summary>Recurrence interval unit. Allowed: `yearly`, `monthly`, `weekly`, `daily`, `hourly`.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    #pragma warning disable CS1591
     public enum CustomRRulesOptionsIntervalType
-    #pragma warning restore CS1591
     {
         [EnumMember(Value = "yearly")]
         #pragma warning disable CS1591

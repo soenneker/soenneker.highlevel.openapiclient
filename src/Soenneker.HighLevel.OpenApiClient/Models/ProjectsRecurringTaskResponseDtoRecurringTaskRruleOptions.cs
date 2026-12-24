@@ -52,8 +52,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public double? DayOfMonth { get => _explicitNullValueDayOfMonth; set { _explicitNullValueDayOfMonth = value; AdditionalData?.Remove("dayOfMonth"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dayOfMonth"); else _explicitNullProperties?.Remove("dayOfMonth"); } }
         private double? _explicitNullValueDayOfMonth = default!;
         /// <summary>Day of week for weekly recurrence. Allowed: `MO`, `TU`, `WE`, `TH`, `FR`, `SA`, `SU`.</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsDayOfWeek? DayOfWeek { get => _explicitNullValueDayOfWeek; set { _explicitNullValueDayOfWeek = value; AdditionalData?.Remove("dayOfWeek"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dayOfWeek"); else _explicitNullProperties?.Remove("dayOfWeek"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsDayOfWeek? _explicitNullValueDayOfWeek = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsDayOfWeek? DayOfWeek { get => _explicitNullValueDayOfWeek; set { _explicitNullValueDayOfWeek = value; AdditionalData?.Remove("dayOfWeek"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dayOfWeek"); else _explicitNullProperties?.Remove("dayOfWeek"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsDayOfWeek? _explicitNullValueDayOfWeek = default!;
         /// <summary>Due after seconds</summary>
         public double? DueAfterSeconds { get => _explicitNullValueDueAfterSeconds; set { _explicitNullValueDueAfterSeconds = value; AdditionalData?.Remove("dueAfterSeconds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dueAfterSeconds"); else _explicitNullProperties?.Remove("dueAfterSeconds"); } }
         private double? _explicitNullValueDueAfterSeconds = default!;
@@ -71,8 +71,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public double? Interval { get => _explicitNullValueInterval; set { _explicitNullValueInterval = value; AdditionalData?.Remove("interval"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("interval"); else _explicitNullProperties?.Remove("interval"); } }
         private double? _explicitNullValueInterval = default!;
         /// <summary>Recurrence interval unit. Allowed: `yearly`, `monthly`, `weekly`, `daily`, `hourly`.</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsIntervalType? IntervalType { get => _explicitNullValueIntervalType; set { _explicitNullValueIntervalType = value; AdditionalData?.Remove("intervalType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("intervalType"); else _explicitNullProperties?.Remove("intervalType"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsIntervalType? _explicitNullValueIntervalType = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsIntervalType? IntervalType { get => _explicitNullValueIntervalType; set { _explicitNullValueIntervalType = value; AdditionalData?.Remove("intervalType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("intervalType"); else _explicitNullProperties?.Remove("intervalType"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsIntervalType? _explicitNullValueIntervalType = default!;
         /// <summary>1, 2, ....., 11, 12</summary>
         public double? MonthOfYear { get => _explicitNullValueMonthOfYear; set { _explicitNullValueMonthOfYear = value; AdditionalData?.Remove("monthOfYear"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("monthOfYear"); else _explicitNullProperties?.Remove("monthOfYear"); } }
         private double? _explicitNullValueMonthOfYear = default!;
@@ -114,11 +114,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "count", n => { Count = n.GetDoubleValue(); } },
                 { "createTaskIfOverDue", n => { CreateTaskIfOverDue = n.GetBoolValue(); } },
                 { "dayOfMonth", n => { DayOfMonth = n.GetDoubleValue(); } },
-                { "dayOfWeek", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsDayOfWeek>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDayOfWeek = default; _explicitNullProperties?.Remove("dayOfWeek"); AdditionalData["dayOfWeek"] = unknown; } else { DayOfWeek = parsed; AdditionalData.Remove("dayOfWeek"); } } },
+                { "dayOfWeek", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsDayOfWeek>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDayOfWeek = default; _explicitNullProperties?.Remove("dayOfWeek"); AdditionalData["dayOfWeek"] = unknown; } else { DayOfWeek = parsed; AdditionalData.Remove("dayOfWeek"); } } },
                 { "dueAfterSeconds", n => { DueAfterSeconds = n.GetDoubleValue(); } },
                 { "endDate", n => { EndDate = n.GetStringValue(); } },
                 { "interval", n => { Interval = n.GetDoubleValue(); } },
-                { "intervalType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsIntervalType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueIntervalType = default; _explicitNullProperties?.Remove("intervalType"); AdditionalData["intervalType"] = unknown; } else { IntervalType = parsed; AdditionalData.Remove("intervalType"); } } },
+                { "intervalType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsIntervalType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueIntervalType = default; _explicitNullProperties?.Remove("intervalType"); AdditionalData["intervalType"] = unknown; } else { IntervalType = parsed; AdditionalData.Remove("intervalType"); } } },
                 { "monthOfYear", n => { MonthOfYear = n.GetDoubleValue(); } },
                 { "startDate", n => { StartDate = n.GetStringValue(); } },
             };
@@ -133,11 +133,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteDoubleValue("count", Count);
             writer.WriteBoolValue("createTaskIfOverDue", CreateTaskIfOverDue);
             writer.WriteDoubleValue("dayOfMonth", DayOfMonth);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsDayOfWeek>("dayOfWeek", DayOfWeek);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsDayOfWeek>("dayOfWeek", DayOfWeek);
             writer.WriteDoubleValue("dueAfterSeconds", DueAfterSeconds);
             writer.WriteStringValue("endDate", EndDate);
             writer.WriteDoubleValue("interval", Interval);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsCustomRRulesOptionsIntervalType>("intervalType", IntervalType);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsIntervalType>("intervalType", IntervalType);
             writer.WriteDoubleValue("monthOfYear", MonthOfYear);
             writer.WriteStringValue("startDate", StartDate);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

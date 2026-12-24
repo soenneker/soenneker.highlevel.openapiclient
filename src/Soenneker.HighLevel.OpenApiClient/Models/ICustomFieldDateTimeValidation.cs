@@ -48,8 +48,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         private List<double?> _explicitNullValueDaysAllowed = default!;
 #endif
         /// <summary>- `any`: no restriction.- `future_only`: value must be in future.- `past_only`: value must be in past.- `range`: value within rangeMin-rangeMax.&amp;nbsp;TIME fields support any and range only.</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsDateTimeValidationDtoMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsDateTimeValidationDtoMode? _explicitNullValueMode = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode? _explicitNullValueMode = default!;
         /// <summary>Required when mode is range. Date (YYYY-MM-DD) for DATE and DATE_TIME fields, time (24-hour HH:MM) for TIME fields.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -100,7 +100,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             {
                 { "bufferDays", n => { BufferDays = n.GetDoubleValue(); } },
                 { "daysAllowed", n => { DaysAllowed = n.GetCollectionOfPrimitiveValues<double?>()?.AsList(); } },
-                { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsDateTimeValidationDtoMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
+                { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
                 { "rangeMax", n => { RangeMax = n.GetStringValue(); } },
                 { "rangeMin", n => { RangeMin = n.GetStringValue(); } },
                 { "rollingDays", n => { RollingDays = n.GetDoubleValue(); } },
@@ -115,7 +115,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDoubleValue("bufferDays", BufferDays);
             writer.WriteCollectionOfPrimitiveValues<double?>("daysAllowed", DaysAllowed);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.ObjectsDateTimeValidationDtoMode>("mode", Mode);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode>("mode", Mode);
             writer.WriteStringValue("rangeMax", RangeMax);
             writer.WriteStringValue("rangeMin", RangeMin);
             writer.WriteDoubleValue("rollingDays", RollingDays);
