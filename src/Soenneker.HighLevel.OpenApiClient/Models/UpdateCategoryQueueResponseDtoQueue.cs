@@ -138,12 +138,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Time slots for scheduling posts</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>? TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>? _explicitNullValueTimeSlots = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>? TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>? _explicitNullValueTimeSlots = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto> TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto> _explicitNullValueTimeSlots = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto> TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto> _explicitNullValueTimeSlots = default!;
 #endif
         /// <summary>Total number of posts in the queue</summary>
         public double? TotalPosts { get => _explicitNullValueTotalPosts; set { _explicitNullValueTotalPosts = value; AdditionalData?.Remove("totalPosts"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("totalPosts"); else _explicitNullProperties?.Remove("totalPosts"); } }
@@ -189,7 +189,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "skipDateTime", n => { SkipDateTime = n.GetCollectionOfPrimitiveValues<DateTimeOffset?>()?.AsList(); } },
                 { "startDate", n => { StartDate = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryQueueDtoStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
-                { "timeSlots", n => { TimeSlots = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>(global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timeSlots", n => { TimeSlots = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>(global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "totalPosts", n => { TotalPosts = n.GetDoubleValue(); } },
                 { "updatedAt", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
             };
@@ -214,7 +214,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<DateTimeOffset?>("skipDateTime", SkipDateTime);
             writer.WriteDateTimeOffsetValue("startDate", StartDate);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.CategoryQueueDtoStatus>("status", Status);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>("timeSlots", TimeSlots);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>("timeSlots", TimeSlots);
             writer.WriteDoubleValue("totalPosts", TotalPosts);
             writer.WriteDateTimeOffsetValue("updatedAt", UpdatedAt);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

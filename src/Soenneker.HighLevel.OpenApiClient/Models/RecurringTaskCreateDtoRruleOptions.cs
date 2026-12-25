@@ -51,7 +51,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>1, 2, 3, ..., 27, 31</summary>
         public double? DayOfMonth { get => _explicitNullValueDayOfMonth; set { _explicitNullValueDayOfMonth = value; AdditionalData?.Remove("dayOfMonth"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dayOfMonth"); else _explicitNullProperties?.Remove("dayOfMonth"); } }
         private double? _explicitNullValueDayOfMonth = default!;
-        /// <summary>Day of week for weekly recurrence. Allowed: `MO`, `TU`, `WE`, `TH`, `FR`, `SA`, `SU`.</summary>
+        /// <summary>The dayOfWeek property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsDayOfWeek? DayOfWeek { get => _explicitNullValueDayOfWeek; set { _explicitNullValueDayOfWeek = value; AdditionalData?.Remove("dayOfWeek"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dayOfWeek"); else _explicitNullProperties?.Remove("dayOfWeek"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsDayOfWeek? _explicitNullValueDayOfWeek = default!;
         /// <summary>Due after seconds</summary>
@@ -67,10 +67,10 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public string EndDate { get => _explicitNullValueEndDate; set { _explicitNullValueEndDate = value; AdditionalData?.Remove("endDate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("endDate"); else _explicitNullProperties?.Remove("endDate"); } }
         private string _explicitNullValueEndDate = default!;
 #endif
-        /// <summary>Recurrence interval count</summary>
+        /// <summary>The interval property</summary>
         public double? Interval { get => _explicitNullValueInterval; set { _explicitNullValueInterval = value; AdditionalData?.Remove("interval"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("interval"); else _explicitNullProperties?.Remove("interval"); } }
         private double? _explicitNullValueInterval = default!;
-        /// <summary>Recurrence interval unit. Allowed: `yearly`, `monthly`, `weekly`, `daily`, `hourly`.</summary>
+        /// <summary>The intervalType property</summary>
         public global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsIntervalType? IntervalType { get => _explicitNullValueIntervalType; set { _explicitNullValueIntervalType = value; AdditionalData?.Remove("intervalType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("intervalType"); else _explicitNullProperties?.Remove("intervalType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.CustomRRulesOptionsIntervalType? _explicitNullValueIntervalType = default!;
         /// <summary>1, 2, ....., 11, 12</summary>

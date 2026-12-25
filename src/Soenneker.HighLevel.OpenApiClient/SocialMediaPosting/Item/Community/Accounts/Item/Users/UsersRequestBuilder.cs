@@ -41,7 +41,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Community.Ac
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingCommonSchemasBadRequestDto">When receiving a 400 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingCommonSchemasUnauthorizedDto">When receiving a 401 status code</exception>
-        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.NotFoundDto">When receiving a 404 status code</exception>
+        /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingNotFoundDto">When receiving a 404 status code</exception>
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -57,7 +57,7 @@ namespace Soenneker.HighLevel.OpenApiClient.SocialMediaPosting.Item.Community.Ac
             {
                 { "400", global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingCommonSchemasBadRequestDto.CreateFromDiscriminatorValue },
                 { "401", global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingCommonSchemasUnauthorizedDto.CreateFromDiscriminatorValue },
-                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.NotFoundDto.CreateFromDiscriminatorValue },
+                { "404", global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingNotFoundDto.CreateFromDiscriminatorValue },
                 { "422", global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingCommonSchemasUnprocessableDto.CreateFromDiscriminatorValue },
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },

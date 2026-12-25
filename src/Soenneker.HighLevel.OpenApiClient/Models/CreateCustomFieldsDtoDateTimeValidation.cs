@@ -53,8 +53,8 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         public global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoInputType? InputType { get => _explicitNullValueInputType; set { _explicitNullValueInputType = value; AdditionalData?.Remove("inputType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("inputType"); else _explicitNullProperties?.Remove("inputType"); } }
         private global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoInputType? _explicitNullValueInputType = default!;
         /// <summary>any: no restriction. future_only: value must be in future. past_only: value must be in past. range: value within rangeMin-rangeMax.</summary>
-        public global::Soenneker.HighLevel.OpenApiClient.Models.LocationsDateTimeValidationDtoMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
-        private global::Soenneker.HighLevel.OpenApiClient.Models.LocationsDateTimeValidationDtoMode? _explicitNullValueMode = default!;
+        public global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
+        private global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode? _explicitNullValueMode = default!;
         /// <summary>Required when mode is range. ISO date or datetime string</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -106,7 +106,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "bufferDays", n => { BufferDays = n.GetDoubleValue(); } },
                 { "daysAllowed", n => { DaysAllowed = n.GetCollectionOfPrimitiveValues<double?>()?.AsList(); } },
                 { "inputType", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoInputType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueInputType = default; _explicitNullProperties?.Remove("inputType"); AdditionalData["inputType"] = unknown; } else { InputType = parsed; AdditionalData.Remove("inputType"); } } },
-                { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.LocationsDateTimeValidationDtoMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
+                { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
                 { "rangeMax", n => { RangeMax = n.GetStringValue(); } },
                 { "rangeMin", n => { RangeMin = n.GetStringValue(); } },
                 { "rollingDays", n => { RollingDays = n.GetDoubleValue(); } },
@@ -122,7 +122,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteDoubleValue("bufferDays", BufferDays);
             writer.WriteCollectionOfPrimitiveValues<double?>("daysAllowed", DaysAllowed);
             writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoInputType>("inputType", InputType);
-            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.LocationsDateTimeValidationDtoMode>("mode", Mode);
+            writer.WriteEnumValue<global::Soenneker.HighLevel.OpenApiClient.Models.DateTimeValidationDtoMode>("mode", Mode);
             writer.WriteStringValue("rangeMax", RangeMax);
             writer.WriteStringValue("rangeMin", RangeMin);
             writer.WriteDoubleValue("rollingDays", RollingDays);

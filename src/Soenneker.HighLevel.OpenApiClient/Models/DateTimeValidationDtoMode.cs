@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>- `any`: no restriction.- `future_only`: value must be in future.- `past_only`: value must be in past.- `range`: value within rangeMin-rangeMax.&amp;nbsp;TIME fields support any and range only.</summary>
+    /// <summary>any: no restriction. future_only: value must be in future. past_only: value must be in past. range: value within rangeMin-rangeMax.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum DateTimeValidationDtoMode
     {

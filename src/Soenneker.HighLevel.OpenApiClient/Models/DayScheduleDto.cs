@@ -31,12 +31,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>The slots property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiTimeSlotDto>? Slots { get => _explicitNullValueSlots; set { _explicitNullValueSlots = value; AdditionalData?.Remove("slots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slots"); else _explicitNullProperties?.Remove("slots"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiTimeSlotDto>? _explicitNullValueSlots = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>? Slots { get => _explicitNullValueSlots; set { _explicitNullValueSlots = value; AdditionalData?.Remove("slots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slots"); else _explicitNullProperties?.Remove("slots"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>? _explicitNullValueSlots = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiTimeSlotDto> Slots { get => _explicitNullValueSlots; set { _explicitNullValueSlots = value; AdditionalData?.Remove("slots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slots"); else _explicitNullProperties?.Remove("slots"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiTimeSlotDto> _explicitNullValueSlots = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto> Slots { get => _explicitNullValueSlots; set { _explicitNullValueSlots = value; AdditionalData?.Remove("slots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slots"); else _explicitNullProperties?.Remove("slots"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto> _explicitNullValueSlots = default!;
 #endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.DayScheduleDto"/> and sets the default values.
@@ -64,7 +64,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "enabled", n => { Enabled = n.GetBoolValue(); } },
-                { "slots", n => { Slots = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiTimeSlotDto>(global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiTimeSlotDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "slots", n => { Slots = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>(global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -75,7 +75,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("enabled", Enabled);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.ConversationAiTimeSlotDto>("slots", Slots);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>("slots", Slots);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

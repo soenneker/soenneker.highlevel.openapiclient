@@ -61,11 +61,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsErrorResponseDto">When receiving a 429 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.RecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskResponseDto> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.RecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskResponseDto> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
@@ -91,11 +91,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.RecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>>? requestConfiguration = default)
+        public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>>? requestConfiguration = default)
         {
 #nullable restore
 #else
-        public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.RecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>> requestConfiguration = default)
+        public RequestInformation ToPostRequestInformation(global::Soenneker.HighLevel.OpenApiClient.Models.ProjectsRecurringTaskCreateDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Projects.RecurringTasks.RecurringTasksRequestBuilder.RecurringTasksRequestBuilderPostQueryParameters>> requestConfiguration = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
