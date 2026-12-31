@@ -3,9 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.HighLevel.OpenApiClient.Models
 {
-    /// <summary>Required.- `allow_all`: any URL.- `allow_only`: only allowedDomains.- `block`: anything except blockedDomains.</summary>
+    /// <summary>allow_all: any url. allow_only: only allowedDomains. block: anything but blockedDomains.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public enum ObjectsUrlValidationDtoMode
+    public enum LocationsUrlValidationDtoMode
     {
         [EnumMember(Value = "allow_all")]
         #pragma warning disable CS1591

@@ -62,12 +62,12 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         /// <summary>Time slots defining when posts should be published</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>? TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>? _explicitNullValueTimeSlots = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>? TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>? _explicitNullValueTimeSlots = default!;
 #nullable restore
 #else
-        public List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto> TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
-        private List<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto> _explicitNullValueTimeSlots = default!;
+        public List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto> TimeSlots { get => _explicitNullValueTimeSlots; set { _explicitNullValueTimeSlots = value; AdditionalData?.Remove("timeSlots"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("timeSlots"); else _explicitNullProperties?.Remove("timeSlots"); } }
+        private List<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto> _explicitNullValueTimeSlots = default!;
 #endif
         /// <summary>User id</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -108,7 +108,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
                 { "enableFuturePosts", n => { EnableFuturePosts = n.GetBoolValue(); } },
                 { "locationId", n => { LocationId = n.GetStringValue(); } },
                 { "prioritizeNewContent", n => { PrioritizeNewContent = n.GetBoolValue(); } },
-                { "timeSlots", n => { TimeSlots = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>(global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "timeSlots", n => { TimeSlots = n.GetCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>(global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "userId", n => { UserId = n.GetStringValue(); } },
             };
         }
@@ -123,7 +123,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
             writer.WriteBoolValue("enableFuturePosts", EnableFuturePosts);
             writer.WriteStringValue("locationId", LocationId);
             writer.WriteBoolValue("prioritizeNewContent", PrioritizeNewContent);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.SocialMediaPostingTimeSlotDto>("timeSlots", TimeSlots);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.HighLevel.OpenApiClient.Models.TimeSlotDto>("timeSlots", TimeSlots);
             writer.WriteStringValue("userId", UserId);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

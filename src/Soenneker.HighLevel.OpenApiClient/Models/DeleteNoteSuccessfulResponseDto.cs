@@ -29,7 +29,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         [Obsolete("")]
         public bool? Succeded { get => _explicitNullValueSucceded; set { _explicitNullValueSucceded = value; AdditionalData?.Remove("succeded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("succeded"); else _explicitNullProperties?.Remove("succeded"); } }
         private bool? _explicitNullValueSucceded = default!;
-        /// <summary>Whether the note was deleted</summary>
+        /// <summary>Whether the note was successfully deleted</summary>
         public bool? Succeeded { get => _explicitNullValueSucceeded; set { _explicitNullValueSucceeded = value; AdditionalData?.Remove("succeeded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("succeeded"); else _explicitNullProperties?.Remove("succeeded"); } }
         private bool? _explicitNullValueSucceeded = default!;
         /// <summary>

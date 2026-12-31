@@ -50,7 +50,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations
         /// Create Relation.Documentation Link - https://doc.clickup.com/8631005/d/h/87cpx-293776/cd0f4122abc04d3**Linking a task to a company or a custom object record**- `associationId`: `TASK_BUSINESS_ASSOCIATION` for a company. For a custom object, use `TASK_`, the full object key in capitals (including `CUSTOM_OBJECTS.`) and `_ASSOCIATION`: for the object key `custom_objects.pets` that is `TASK_CUSTOM_OBJECTS.PETS_ASSOCIATION`.- `firstRecordId`: the task id. `secondRecordId`: the company id, or the id of a record of that custom object.- The task and the record must both belong to `locationId`.- The response `id` is the relation id, `&lt;taskId&gt;-&lt;recordId&gt;`. Use it to remove the link with Delete Relation.- For a task in a recurring series, set `updateFutureTasks=true` to link the future tasks of the series too.- With an OAuth or Private Integration token, a task can be linked only to a company or a custom object record. Its contact, opportunity and task links can&apos;t be changed here.- Task links are not returned by Get Relations (`GET /associations/relations/{recordId}`).
         /// Click here for more information <see href="https://doc.clickup.com/8631005/d/h/87cpx-293776/cd0f4122abc04d3" />
         /// </summary>
-        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto"/></returns>
+        /// <returns>A <see cref="global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsGetPostSuccessfulResponseDto"/></returns>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -59,11 +59,11 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations
         /// <exception cref="global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsCommonSchemasUnprocessableDto">When receiving a 422 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRelationReqDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Associations.Relations.RelationsRequestBuilder.RelationsRequestBuilderPostQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsGetPostSuccessfulResponseDto?> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRelationReqDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Associations.Relations.RelationsRequestBuilder.RelationsRequestBuilderPostQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRelationReqDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Associations.Relations.RelationsRequestBuilder.RelationsRequestBuilderPostQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsGetPostSuccessfulResponseDto> PostAsync(global::Soenneker.HighLevel.OpenApiClient.Models.CreateRelationReqDto body, Action<RequestConfiguration<global::Soenneker.HighLevel.OpenApiClient.Associations.Relations.RelationsRequestBuilder.RelationsRequestBuilderPostQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
@@ -76,7 +76,7 @@ namespace Soenneker.HighLevel.OpenApiClient.Associations.Relations
                 { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
                 { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
             };
-            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.GetPostSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
+            return await RequestAdapter.SendAsync<global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsGetPostSuccessfulResponseDto>(requestInfo, global::Soenneker.HighLevel.OpenApiClient.Models.AssociationsGetPostSuccessfulResponseDto.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
         /// Create Relation.Documentation Link - https://doc.clickup.com/8631005/d/h/87cpx-293776/cd0f4122abc04d3**Linking a task to a company or a custom object record**- `associationId`: `TASK_BUSINESS_ASSOCIATION` for a company. For a custom object, use `TASK_`, the full object key in capitals (including `CUSTOM_OBJECTS.`) and `_ASSOCIATION`: for the object key `custom_objects.pets` that is `TASK_CUSTOM_OBJECTS.PETS_ASSOCIATION`.- `firstRecordId`: the task id. `secondRecordId`: the company id, or the id of a record of that custom object.- The task and the record must both belong to `locationId`.- The response `id` is the relation id, `&lt;taskId&gt;-&lt;recordId&gt;`. Use it to remove the link with Delete Relation.- For a task in a recurring series, set `updateFutureTasks=true` to link the future tasks of the series too.- With an OAuth or Private Integration token, a task can be linked only to a company or a custom object record. Its contact, opportunity and task links can&apos;t be changed here.- Task links are not returned by Get Relations (`GET /associations/relations/{recordId}`).

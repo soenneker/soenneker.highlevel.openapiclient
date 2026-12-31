@@ -55,5 +55,29 @@ namespace Soenneker.HighLevel.OpenApiClient.Models
         #pragma warning disable CS1591
         Radio,
         #pragma warning restore CS1591
+        [EnumMember(Value = "EMAIL")]
+        #pragma warning disable CS1591
+        Email,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "URL")]
+        #pragma warning disable CS1591
+        Url,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TIME")]
+        #pragma warning disable CS1591
+        Time,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "DATE_TIME")]
+        #pragma warning disable CS1591
+        DateTime,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "USER")]
+        #pragma warning disable CS1591
+        User,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "RICH_TEXT")]
+        #pragma warning disable CS1591
+        RichText,
+        #pragma warning restore CS1591
     }
 }
